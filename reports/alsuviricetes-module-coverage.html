@@ -1,0 +1,187 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Alsuviricetes Module Coverage</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root{
+    color-scheme:light;
+    --plane:#f6f6f3; --surface:#fcfcfa; --ink:#15181a; --ink2:#4e5457; --muted:#8a8f8c;
+    --rule:#dfdfd8; --hair:rgba(21,24,26,.10); --base:#c2c3ba;
+    --clinical:#a5352a; --clinical-bg:rgba(165,53,42,.07);
+    --crop:#3d6b52; --crop-bg:rgba(61,107,82,.07);
+    --serif:"Newsreader",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    color-scheme:dark;
+    --plane:#111312; --surface:#191c1b; --ink:#f2f3f0; --ink2:#bcc2be; --muted:#868b87;
+    --rule:#2b2f2d; --hair:rgba(242,243,240,.12); --base:#454a47;
+    --clinical:#e2766a; --clinical-bg:rgba(226,118,106,.10);
+    --crop:#7fb495; --crop-bg:rgba(127,180,149,.10);
+  }}
+  :root[data-theme="dark"]{
+    color-scheme:dark;
+    --plane:#111312; --surface:#191c1b; --ink:#f2f3f0; --ink2:#bcc2be; --muted:#868b87;
+    --rule:#2b2f2d; --hair:rgba(242,243,240,.12); --base:#454a47;
+    --clinical:#e2766a; --clinical-bg:rgba(226,118,106,.10);
+    --crop:#7fb495; --crop-bg:rgba(127,180,149,.10);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--plane);color:var(--ink);font-family:var(--sans);
+       font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:0 80px}
+
+  header{padding-block:52px 26px;border-bottom:1px solid var(--base)}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+           color:var(--muted);margin-bottom:14px}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(32px,6vw,50px);line-height:1.06;
+     margin:0 0 14px;letter-spacing:-.018em;text-wrap:balance}
+  .stand{font-size:17px;line-height:1.55;color:var(--ink2);max-width:62ch;margin:0}
+  .stand b{color:var(--ink);font-weight:600}
+
+  .topline{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));
+           gap:1px;background:var(--hair);border:1px solid var(--hair);margin-top:28px}
+  .cell{background:var(--surface);padding:14px 15px 13px}
+  .cell .v{font-family:var(--mono);font-size:24px;font-weight:500;line-height:1.05;
+           font-variant-numeric:tabular-nums;display:block}
+  .cell .k{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.35}
+
+  h2{font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.2;
+     margin:52px 0 6px;letter-spacing:-.012em;text-wrap:balance}
+  .lede{color:var(--ink2);margin:0 0 18px;max-width:64ch}
+  p{max-width:66ch}
+
+  .path{border-left:3px solid var(--clinical);background:var(--clinical-bg);
+        padding:16px 18px;margin:0 0 14px}
+  .path .nm{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.2}
+  .path .sci{font-style:italic;color:var(--ink2);font-size:14px}
+  .path .meta{font-family:var(--mono);font-size:11.5px;color:var(--muted);
+              margin:6px 0 9px;letter-spacing:.02em}
+  .path p{margin:0;font-size:14.5px;color:var(--ink2);max-width:none}
+  .path p+p{margin-top:8px}
+  .path b{color:var(--ink);font-weight:600}
+
+  .scroll{overflow-x:auto;margin:20px 0 0}
+  table{border-collapse:collapse;width:100%;font-size:13.5px}
+  thead th{text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;
+           text-transform:uppercase;color:var(--muted);font-weight:500;
+           padding:0 14px 8px 0;white-space:nowrap;border-bottom:1px solid var(--base)}
+  tbody td{padding:9px 14px 9px 0;border-bottom:1px solid var(--hair);color:var(--ink2);
+           vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  td.nm{color:var(--ink);font-weight:500;white-space:nowrap}
+  td.n{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;
+       white-space:nowrap;color:var(--ink)}
+  .tag{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;
+       padding:2px 7px;border-radius:2px;white-space:nowrap;display:inline-block}
+  .tag.h{background:var(--clinical-bg);color:var(--clinical);border:1px solid var(--clinical)}
+  .tag.c{background:var(--crop-bg);color:var(--crop);border:1px solid var(--crop)}
+  .dim{color:var(--muted)}
+  .ship{color:var(--crop);font-weight:600}
+
+  .note{border-top:1px solid var(--rule);margin-top:54px;padding-top:18px;
+        font-size:13px;color:var(--muted)}
+  .note code{font-family:var(--mono);font-size:12px}
+  code{font-family:var(--mono);font-size:.9em;background:var(--surface);
+       border:1px solid var(--hair);padding:.06em .3em;border-radius:2px}
+  @media (max-width:560px){ .cell .v{font-size:20px} }
+</style>
+
+<div class="wrap">
+ <header>
+  <div class="eyebrow">LowVan &middot; class Alsuviricetes &middot; 18 September 2026</div>
+  <h1>Which of these viruses infect people?</h1>
+  <p class="stand">Alsuviricetes holds <b>110,310 genome records across 17 families</b>. Three of those families cause human disease, and between them they are <b>48% of the class by genome count</b>. The other fourteen are viruses of plants, fungi and insects &mdash; economically serious, clinically irrelevant.</p>
+  <div class="topline">
+   <div class="cell"><span class="v">17</span><span class="k">families in the class</span></div>
+   <div class="cell"><span class="v">3</span><span class="k">with human pathogens</span></div>
+   <div class="cell"><span class="v">52,742</span><span class="k">genomes in those three</span></div>
+   <div class="cell"><span class="v">6</span><span class="k">modules built or building</span></div>
+   <div class="cell"><span class="v">61%</span><span class="k">of the class covered</span></div>
+  </div>
+ </header>
+
+ <h2>The three that matter clinically</h2>
+ <p class="lede">All three were already annotated before the current round of work, which is why the recent building has been agricultural.</p>
+
+ <div class="path">
+  <div class="nm">Hepeviridae &mdash; hepatitis E</div>
+  <div class="sci">Paslahepevirus balayani</div>
+  <div class="meta">29,294 genomes &middot; module shipped &middot; 4 features, 63 profiles &middot; 89.1% clean</div>
+  <p>The largest family in the class and the most consequential. Roughly <b>20 million infections a year</b>, 3.3 million symptomatic, on the order of <b>44,000 deaths</b>. Genotypes 1 and 2 drive waterborne epidemics in South Asia and sub-Saharan Africa; 3 and 4 are zoonotic from pork and game meat in high-income countries.</p>
+  <p>The reason it is not simply "a mild hepatitis": mortality in <b>pregnant women reaches 15&ndash;25%</b> with genotype 1, and chronic infection with progression to cirrhosis occurs in transplant recipients and other immunosuppressed patients.</p>
+ </div>
+
+ <div class="path">
+  <div class="nm">Togaviridae &mdash; the alphaviruses</div>
+  <div class="sci">Alphavirus chikungunya, A. easternequine, A. venezuelanequine and relatives</div>
+  <div class="meta">19,180 genomes &middot; module shipped &middot; 14 features, 228 profiles</div>
+  <p><b>Chikungunya</b> is the volume: millions of cases across the Americas, Asia and Africa, with chronic incapacitating arthralgia persisting for months to years in a substantial minority.</p>
+  <p><b>Eastern equine encephalitis</b> is the severity: rare, but roughly <b>30% case fatality</b> and permanent neurological damage in most survivors. Venezuelan and Western EE, Ross River, Mayaro, o'nyong-nyong, Sindbis and Semliki Forest fill in the rest. EEEV and VEEV are US select agents.</p>
+ </div>
+
+ <div class="path">
+  <div class="nm">Matonaviridae &mdash; rubella</div>
+  <div class="sci">Rubivirus rubellae</div>
+  <div class="meta">4,268 genomes &middot; module shipped &middot; 7 features, 16 profiles</div>
+  <p>Acquired rubella is mild. <b>Congenital rubella syndrome</b> is why the virus is tracked: infection in the first trimester causes deafness, cataracts, and cardiac and neurological defects. Vaccine-preventable and eliminated across the Americas, but still endemic where MMR coverage is low.</p>
+ </div>
+
+ <h2>Everything else is agricultural</h2>
+ <p class="lede">Fourteen families, 57,568 genomes. No human disease, but several of the most damaging crop pathogens in the world.</p>
+ <p>Tomato brown rugose fruit virus (<i>Tobamovirus</i>) has closed greenhouses on four continents since 2014. Citrus tristeza (<i>Closteroviridae</i>) has killed on the order of 100 million citrus trees. Cucumber mosaic virus (<i>Bromoviridae</i>) has the broadest host range of any known plant virus. Apple chlorotic leaf spot, grapevine Pinot gris disease, citrus leaf blotch and plum pox sit in the flexiviruses.</p>
+
+ <h2>Module coverage</h2>
+ <p class="lede">A module is one group of taxa sharing a gene layout. Quality is reported as <b>genuinely clean</b> &mdash; no genome, contig or feature flag &mdash; which runs 1&ndash;4 points below the headline the tooling prints.</p>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>Module</th><th>Scope</th><th style="text-align:right">Genomes</th><th style="text-align:right">Feat</th><th style="text-align:right">Profiles</th><th>Clean</th><th></th></tr></thead>
+  <tbody>
+   <tr><td class="nm">Hepeviridae</td><td>whole family</td><td class="n">29,294</td><td class="n">4</td><td class="n">63</td><td class="n">89.1%</td><td><span class="tag h">human</span></td></tr>
+   <tr><td class="nm">Togaviridae</td><td>whole family</td><td class="n">19,180</td><td class="n">14</td><td class="n">228</td><td class="dim">&mdash;</td><td><span class="tag h">human</span></td></tr>
+   <tr><td class="nm">Matonaviridae</td><td>whole family</td><td class="n">4,268</td><td class="n">7</td><td class="n">16</td><td class="dim">&mdash;</td><td><span class="tag h">human</span></td></tr>
+   <tr><td class="nm">Trivirinae</td><td>8 genera of Betaflexiviridae</td><td class="n">5,293</td><td class="n">5</td><td class="n">157</td><td class="n">88.5%</td><td><span class="tag c">crop</span></td></tr>
+   <tr><td class="nm">Tobamovirus</td><td>1 genus of Virgaviridae</td><td class="n">3,940</td><td class="n">4</td><td class="n">98</td><td class="n">89.4%</td><td><span class="tag c">crop</span></td></tr>
+   <tr><td class="nm">Alphaflexiviridae</td><td>3 genera, in progress</td><td class="n">5,374</td><td class="n">7</td><td class="n">259</td><td class="dim">pending</td><td><span class="tag c">crop</span></td></tr>
+  </tbody>
+ </table>
+ </div>
+ <p style="margin-top:16px"><b>61,975 genomes (56%) are covered by a shipped module</b>, rising to 61% when Alphaflexiviridae lands. The three human-pathogen families are complete.</p>
+
+ <h2>The whole class, by size</h2>
+ <div class="scroll">
+ <table>
+  <thead><tr><th>Family</th><th style="text-align:right">Genomes</th><th>Hosts</th><th>Module</th></tr></thead>
+  <tbody>
+   <tr><td class="nm">Hepeviridae</td><td class="n">29,294</td><td><span class="tag h">human</span></td><td class="ship">shipped</td></tr>
+   <tr><td class="nm">Togaviridae</td><td class="n">19,180</td><td><span class="tag h">human</span></td><td class="ship">shipped</td></tr>
+   <tr><td class="nm">Closteroviridae</td><td class="n">15,788</td><td><span class="tag c">crop</span></td><td class="dim">tabled &mdash; routes 74.6%</td></tr>
+   <tr><td class="nm">Betaflexiviridae</td><td class="n">14,388</td><td><span class="tag c">crop</span></td><td class="ship">Trivirinae shipped; Quinvirinae next</td></tr>
+   <tr><td class="nm">Bromoviridae</td><td class="n">9,908</td><td><span class="tag c">crop</span></td><td class="dim">queued &mdash; 3 segments</td></tr>
+   <tr><td class="nm">Virgaviridae</td><td class="n">5,467</td><td><span class="tag c">crop</span></td><td class="ship">Tobamovirus shipped</td></tr>
+   <tr><td class="nm">Alphaflexiviridae</td><td class="n">5,448</td><td><span class="tag c">crop</span></td><td>in progress</td></tr>
+   <tr><td class="nm">Matonaviridae</td><td class="n">4,268</td><td><span class="tag h">human</span></td><td class="ship">shipped</td></tr>
+   <tr><td class="nm">Benyviridae</td><td class="n">2,292</td><td><span class="tag c">crop</span></td><td class="dim">queued</td></tr>
+   <tr><td class="nm">Tymoviridae</td><td class="n">1,637</td><td><span class="tag c">crop</span></td><td class="dim">tabled &mdash; routes 74.6%</td></tr>
+   <tr><td class="nm">Endornaviridae</td><td class="n">1,043</td><td><span class="tag c">crop</span></td><td class="dim">tabled &mdash; routes ~30%</td></tr>
+   <tr><td class="nm">Kitaviridae</td><td class="n">1,025</td><td><span class="tag c">crop</span></td><td class="dim">queued</td></tr>
+   <tr><td class="nm">Mayoviridae</td><td class="n">359</td><td><span class="tag c">crop</span></td><td class="dim">queued</td></tr>
+   <tr><td class="nm">Alphatetraviridae</td><td class="n">86</td><td><span class="tag c">insect</span></td><td class="dim">may not ship</td></tr>
+   <tr><td class="nm">Deltaflexiviridae</td><td class="n">71</td><td><span class="tag c">fungal</span></td><td class="dim">queued</td></tr>
+   <tr><td class="nm">Gammaflexiviridae</td><td class="n">48</td><td><span class="tag c">fungal</span></td><td class="dim">queued</td></tr>
+   <tr><td class="nm">Mycoalphaviridae</td><td class="n">8</td><td><span class="tag c">fungal</span></td><td class="dim">may not ship</td></tr>
+  </tbody>
+ </table>
+ </div>
+
+ <h2>What is not yet covered, and why</h2>
+ <p>Three families are <b>tabled on the routing budget</b> rather than on difficulty. A module has to reach most of its genomes on 25 reference contigs; Endornaviridae has 141 species in 141 clusters and reaches about 30%, so it does not ship however trivial its single ORF would be to model. Closteroviridae and Tymoviridae sit at 74.6% and are worth re-trying after a split &mdash; splitting is what took Betaflexiviridae from 75.3% lumped to 91.6%.</p>
+ <p>Bromoviridae is the largest real gap and the most valuable remaining target: cucumber mosaic virus, three genomic segments, needing per-segment clustering.</p>
+
+ <div class="note">
+  <p>Genome counts are BV-BRC records in the class dump, not distinct isolates. &ldquo;Clean&rdquo; is the share of a held-out panel with no genome, contig or feature quality flag. Pepper mild mottle virus (<i>Tobamovirus</i>) is abundant in human faeces and used as a water-quality indicator; a single 2010 report associated it with fever and abdominal pain, but it is not established as a human pathogen and is treated here as dietary passage.</p>
+  <p>A separate <code>Merhavirus</code> module was built in the same period. It is <b>not</b> Alsuviricetes &mdash; it is Rhabdoviridae, split out so that the spliced L gene of Culex tritaeniorhynchus rhabdovirus could be called. Mosquito virus, no human disease association.</p>
+ </div>
+</div>
+
+</body></html>

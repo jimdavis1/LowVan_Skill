@@ -56,7 +56,7 @@ CHECK = "--check" in sys.argv
 
 ROW = re.compile(
     r"^\|\s*([^|]+?)\s*\|\s*\[open\]\(https://claude\.ai/artifact/([A-Za-z0-9]+)\)"
-    r"\s*\|\s*(?:\[source\]\(reports/([a-z0-9._-]+\.html)\)|—)\s*\|\s*([0-9-]+)\s*\|",
+    r"\s*\|\s*(?:\[source\]\(reports/([A-Za-z0-9._-]+\.html)\)|—)\s*\|\s*([0-9-]+)\s*\|",
     re.M)
 DATED = re.compile(r"\|\s*([0-9]{4}-[0-9]{2}-[0-9]{2})\s*\|")
 

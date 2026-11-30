@@ -1,0 +1,773 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>RdRp Read Nucleation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+  :root{
+    --ground:#f6f7f4;
+    --surface:#ffffff;
+    --surface-2:#ecefe9;
+    --text:#17202a;
+    --text-dim:#5a6673;
+    --text-faint:#8b959e;
+    --rule:#d5dad1;
+    --rule-strong:#b6bdb3;
+    --accent:#0b6e5f;
+    --accent-ink:#07564a;
+    --accent-soft:#d9e9e4;
+    --slate:#3d5a8a;
+    --slate-soft:#dde3ee;
+    --warn:#8f4512;
+    --warn-soft:#f2e4d8;
+    --c1:#0b6e5f;
+    --c2:#3d5a8a;
+    --c3:#8f4512;
+
+    --display:"Archivo","Helvetica Neue",Arial,sans-serif;
+    --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+    --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+
+    --measure:68ch;
+    --shell:1060px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --ground:#0e141b;
+      --surface:#151d26;
+      --surface-2:#1c2632;
+      --text:#e3e8e6;
+      --text-dim:#97a3ae;
+      --text-faint:#6d7a85;
+      --rule:#28333f;
+      --rule-strong:#3a4756;
+      --accent:#4fbfa8;
+      --accent-ink:#7fd6c4;
+      --accent-soft:#14312c;
+      --slate:#82a0d2;
+      --slate-soft:#1b2537;
+      --warn:#d98c4f;
+      --warn-soft:#32241a;
+      --c1:#4fbfa8;
+      --c2:#82a0d2;
+      --c3:#d98c4f;
+    }
+  }
+  :root[data-theme="dark"]{
+    --ground:#0e141b;
+    --surface:#151d26;
+    --surface-2:#1c2632;
+    --text:#e3e8e6;
+    --text-dim:#97a3ae;
+    --text-faint:#6d7a85;
+    --rule:#28333f;
+    --rule-strong:#3a4756;
+    --accent:#4fbfa8;
+    --accent-ink:#7fd6c4;
+    --accent-soft:#14312c;
+    --slate:#82a0d2;
+    --slate-soft:#1b2537;
+    --warn:#d98c4f;
+    --warn-soft:#32241a;
+    --c1:#4fbfa8;
+    --c2:#82a0d2;
+    --c3:#d98c4f;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    background:var(--ground);
+    color:var(--text);
+    font-family:var(--body);
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .shell{max-width:var(--shell);margin:0 auto;padding-inline:24px;padding-block:0 96px}
+  .prose{max-width:var(--measure)}
+
+  /* ---------- masthead ---------- */
+  .mast{border-bottom:1px solid var(--rule-strong);padding-block:56px 30px;margin-bottom:44px}
+  .eyebrow{
+    font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--accent);margin:0 0 20px;
+    display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;
+  }
+  .eyebrow span:not(:first-child){color:var(--text-faint)}
+  h1{
+    font-family:var(--display);font-weight:700;font-size:clamp(2.3rem,6vw,3.7rem);
+    line-height:1.02;letter-spacing:-.022em;margin:0 0 18px;text-wrap:balance;
+  }
+  .standfirst{
+    font-size:clamp(1.05rem,2.3vw,1.28rem);line-height:1.5;color:var(--text-dim);
+    max-width:56ch;margin:0 0 30px;text-wrap:pretty;
+  }
+  .runline{
+    display:flex;flex-wrap:wrap;gap:10px 28px;font-family:var(--mono);font-size:12.5px;
+    color:var(--text-dim);padding-top:22px;border-top:1px solid var(--rule);
+  }
+  .runline b{color:var(--text);font-weight:500}
+
+  /* ---------- headings ---------- */
+  h2{
+    font-family:var(--display);font-weight:700;font-size:1.62rem;letter-spacing:-.014em;
+    margin:66px 0 6px;text-wrap:balance;
+  }
+  h2 + .dek{color:var(--text-dim);font-style:italic;margin:0 0 26px;max-width:58ch}
+  h3{
+    font-family:var(--display);font-weight:600;font-size:1.06rem;letter-spacing:-.005em;
+    margin:34px 0 8px;
+  }
+  p{margin:0 0 17px;text-wrap:pretty}
+  a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+  strong{font-weight:600}
+  code{font-family:var(--mono);font-size:.86em;background:var(--surface-2);padding:.1em .34em;border-radius:3px}
+
+  /* ---------- headline figures ---------- */
+  .figures{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));
+    gap:1px;background:var(--rule);border:1px solid var(--rule);margin:36px 0 8px;
+  }
+  .fig{background:var(--surface);padding:20px 18px 18px}
+  .fig .n{
+    font-family:var(--display);font-weight:700;font-size:1.95rem;letter-spacing:-.02em;
+    line-height:1;color:var(--accent);font-variant-numeric:tabular-nums;
+  }
+  .fig .n small{font-size:.5em;font-weight:600;letter-spacing:0;margin-left:2px}
+  .fig .k{
+    display:block;font-family:var(--display);font-size:10.5px;font-weight:600;
+    letter-spacing:.11em;text-transform:uppercase;color:var(--text-faint);margin-top:9px;
+  }
+  .fig .s{display:block;font-size:13.5px;color:var(--text-dim);margin-top:5px;line-height:1.4}
+
+  /* ---------- pipeline stages ---------- */
+  .stages{display:grid;gap:14px;margin:30px 0 8px}
+  .stage{
+    display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;
+    border-left:2px solid var(--accent);background:var(--surface);
+    padding:18px 20px;
+  }
+  .stage .num{
+    font-family:var(--mono);font-size:12px;font-weight:500;color:var(--accent);
+    padding-top:3px;
+  }
+  .stage h4{font-family:var(--display);font-weight:600;font-size:1rem;margin:0 0 4px}
+  .stage p{margin:0;font-size:15.5px;color:var(--text-dim)}
+  .stage .tool{font-family:var(--mono);font-size:12px;color:var(--text-faint);display:block;margin-top:7px}
+
+  /* ---------- tables ---------- */
+  .tw{overflow-x:auto;margin:24px 0 10px;border:1px solid var(--rule);background:var(--surface)}
+  table{border-collapse:collapse;width:100%;font-size:14px;min-width:min(100%,520px)}
+  caption{
+    caption-side:bottom;text-align:left;font-size:13px;color:var(--text-dim);
+    padding:11px 14px;border-top:1px solid var(--rule);font-style:italic;
+  }
+  th,td{padding:8px 14px;text-align:left;border-bottom:1px solid var(--rule)}
+  thead th{
+    font-family:var(--display);font-weight:600;font-size:10.5px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--text-faint);border-bottom:1px solid var(--rule-strong);
+    white-space:nowrap;
+  }
+  tbody tr:last-child td{border-bottom:none}
+  td.n,th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+  td.name{font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+  .good{color:var(--accent);font-weight:500}
+  .bad{color:var(--warn);font-weight:500}
+  tr.hl td{background:var(--accent-soft)}
+  tr.dim td{color:var(--text-faint)}
+
+  /* ---------- callouts ---------- */
+  .note{
+    border:1px solid var(--rule);border-left:2px solid var(--slate);
+    background:var(--surface);padding:18px 20px;margin:26px 0;
+  }
+  .note.warn{border-left-color:var(--warn);background:var(--warn-soft)}
+  .note .lab{
+    font-family:var(--display);font-size:10.5px;font-weight:600;letter-spacing:.11em;
+    text-transform:uppercase;color:var(--slate);display:block;margin-bottom:8px;
+  }
+  .note.warn .lab{color:var(--warn)}
+  .note p{margin:0 0 12px;font-size:15.5px}
+  .note p:last-child{margin-bottom:0}
+
+  /* ---------- peptide specimens ---------- */
+  .spec{
+    font-family:var(--mono);font-size:13px;background:var(--surface);
+    border:1px solid var(--rule);padding:14px 16px;margin:18px 0;overflow-x:auto;
+  }
+  .spec .hdr{color:var(--text-faint);font-size:11.5px;display:block;margin-bottom:6px}
+  .spec .seq{white-space:pre;letter-spacing:.055em}
+  .spec .seq.ok{color:var(--accent)}
+  .spec .seq.no{color:var(--warn)}
+
+  /* ---------- charts ---------- */
+  .chart{margin:28px 0 10px;border:1px solid var(--rule);background:var(--surface);padding:20px 18px 14px}
+  .chart .ct{
+    font-family:var(--display);font-weight:600;font-size:13px;margin:0 0 2px;
+  }
+  .chart .cs{font-size:13px;color:var(--text-dim);margin:0 0 16px;font-style:italic}
+  .csvg{width:100%;height:auto;display:block;color:var(--text-dim);overflow:visible}
+  .csvg .b1{fill:var(--c1)}
+  .csvg .b2{fill:var(--c2)}
+  .csvg .b3{fill:var(--c3)}
+  .sw1{background:var(--c1)}
+  .sw2{background:var(--c2)}
+  .sw3{background:var(--c3)}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:12.5px;color:var(--text-dim)}
+  .legend i{width:11px;height:11px;display:inline-block;margin-right:7px;vertical-align:-1px}
+
+  /* funnel */
+  .funnel{display:grid;gap:9px;margin-top:6px}
+  .frow{display:grid;grid-template-columns:minmax(120px,168px) 1fr;gap:14px;align-items:center}
+  .frow .fl{font-size:13px;color:var(--text-dim);line-height:1.3}
+  .ftrack{position:relative;height:26px;background:var(--surface-2)}
+  .fbar{position:absolute;inset-block:0;left:0;background:var(--accent);opacity:.82}
+  .frow.last .fbar{background:var(--warn);opacity:1}
+  .fval{
+    position:absolute;top:50%;transform:translateY(-50%);left:10px;
+    font-family:var(--mono);font-size:12px;color:var(--surface);font-variant-numeric:tabular-nums;
+  }
+  .frow.narrow .fval{left:auto;margin-left:10px;color:var(--text)}
+  .fscale{
+    display:grid;grid-template-columns:minmax(120px,168px) 1fr;gap:14px;
+    margin-top:10px;font-family:var(--mono);font-size:11px;color:var(--text-faint);
+  }
+  .fticks{position:relative;height:16px;border-top:1px solid var(--rule)}
+  .fticks span{position:absolute;top:3px;transform:translateX(-50%);white-space:nowrap}
+
+  /* ---------- corrections ---------- */
+  .corr{list-style:none;padding:0;margin:26px 0 0;counter-reset:c;display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+  .corr li{background:var(--surface);padding:17px 20px;counter-increment:c}
+  .corr li::before{
+    content:counter(c);font-family:var(--mono);font-size:11px;color:var(--warn);
+    display:block;margin-bottom:6px;
+  }
+  .corr b{font-family:var(--display);font-weight:600;font-size:14.5px;display:block;margin-bottom:4px}
+  .corr p{margin:0;font-size:15px;color:var(--text-dim)}
+
+  ul.plain{padding-left:20px;margin:0 0 17px}
+  ul.plain li{margin-bottom:7px}
+
+  footer{
+    margin-top:76px;padding-top:24px;border-top:1px solid var(--rule-strong);
+    font-family:var(--mono);font-size:12px;color:var(--text-faint);
+    display:flex;flex-wrap:wrap;gap:8px 26px;
+  }
+
+  @media (max-width:620px){
+    body{font-size:16px}
+    .stage{grid-template-columns:1fr;gap:8px}
+    .frow,.fscale{grid-template-columns:1fr}
+    .frow .fl{font-size:12.5px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="shell">
+
+  <header class="mast">
+    <p class="eyebrow"><span>BV-BRC Hackathon</span><span>16 September 2026</span><span>rdrp-nucleate</span></p>
+    <h1>RdRp Read Nucleation</h1>
+    <p class="standfirst">Recruiting RNA-dependent RNA polymerase reads straight out of a FASTQ using curated protein PSSMs, then assembling them into full-length genes.</p>
+    <div class="runline">
+      <span><b>140</b> profiles</span>
+      <span><b>313,844</b> profile columns</span>
+      <span><b>SRR7479359</b> · 2 RdRp genes, 85-98% recovered</span>
+      <span><b>SRR25779722</b> · 57.3M pairs in 101.6 s</span>
+    </div>
+  </header>
+
+  <div class="prose">
+    <h2>The problem</h2>
+    <p class="dek">Protein profiles on one side, 150-nucleotide DNA reads on the other.</p>
+    <p>The curated LowVan RdRp PSSMs are protein profiles built from alignments; sequencing reads are ~150 nt of DNA. BLAST can bridge that gap with <code>rpstblastn</code>, but it rescans every profile column for every read — far too slow for a whole run — and it hands back no coordinate system you can tile reads into a gene with.</p>
+    <p>The fix is to invert the index. Instead of indexing reads and scanning profiles, build the index <em>over the profiles</em> and stream reads past it. A 150 nt read is six frames of ~48 residues, and 48 residues against an RdRp profile is a great deal of signal — RdRp is the most conserved protein an RNA virus has. Sensitivity was never the hard part. Throughput was.</p>
+  </div>
+
+  <div class="figures">
+    <div class="fig">
+      <div class="n">101.6<small>s</small></div>
+      <span class="k">Full run</span>
+      <span class="s">57.28M pairs, 10 cores — 811K reads/s</span>
+    </div>
+    <div class="fig">
+      <div class="n">8868<small>/8868</small></div>
+      <span class="k">Control recall</span>
+      <span class="s">Six RdRp families, zero false positives</span>
+    </div>
+    <div class="fig">
+      <div class="n">10<small>×</small></div>
+      <span class="k">Depth for a full gene</span>
+      <span class="s">Below it the gene arrives in pieces</span>
+    </div>
+    <div class="fig">
+      <div class="n">2</div>
+      <span class="k">Genes from real data</span>
+      <span class="s">L genes out of a 0.21 GB tick metagenome, 85% and 98% recovered</span>
+    </div>
+    <div class="fig">
+      <div class="n">151<small>×</small></div>
+      <span class="k">Faster than MMseqs2</span>
+      <span class="s">2.5 min against an extrapolated 8.6 h</span>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h2>What was built</h2>
+    <p class="dek">Three stages, each with a different job and a different failure mode.</p>
+  </div>
+
+  <div class="stages">
+    <div class="stage">
+      <div class="num">01</div>
+      <div>
+        <h4>Seeding — index the profiles, not the reads</h4>
+        <p>For every column of every profile, enumerate the amino-acid 6-mers whose profile score clears a threshold, and store <code>key(w) → (profile, column)</code>. This is BLAST's neighborhood-word trick computed once per profile position instead of once per query. Enumeration is a depth-first branch and bound, vectorised one level at a time.</p>
+        <span class="tool">build_index.py → 16,080,123 seeds · 51.2 words/column · 306 MB</span>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="num">02</div>
+      <div>
+        <h4>Extension — vote on diagonals, then one Kadane pass</h4>
+        <p>Seed hits vote for a diagonal (<code>column − offset</code>); a diagonal carrying two non-overlapping seeds gets extended. Along a diagonal the read is a <em>gapless</em> alignment, so the best local score is the maximum-scoring contiguous run of per-position profile scores. Gapped alignment buys nothing over 48 residues: an indel that would need a gap has already broken the reading frame, and the frame-shifted remainder is picked up as its own segment.</p>
+        <span class="tool">rdrp_nucleate.c → bits via each PSSM's ungapped Karlin-Altschul λ, K</span>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="num">03</div>
+      <div>
+        <h4>Assembly, then contigs resolved to genes</h4>
+        <p>megahit assembles the recruited pairs. The contigs are not yet genes — one may carry flanking genome, more than one gene, or a gene on either strand — so each contig's six-frame ORFs are aligned to the RdRp profile HMMs to locate the gene, trim the 5' end to a start codon, and merge co-linear fragments of a gene broken by a frameshift or assembly error. The HMMs share no code with stage 1, which is the only reason this can tell you the recruitment was not self-fulfilling.</p>
+        <span class="tool">megahit · hmmsearch · <code>--genes trimmed | untrimmed | both</code> · per-end completeness</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h2>The decision that mattered</h2>
+    <p class="dek">How the seed threshold is set, and why the obvious way fails.</p>
+    <p>The first attempt set each column's threshold as a fraction of that column's maximum attainable score. It failed completely, and instructively: a flat, uninformative column gets a proportionally low bar and emits thousands of junk words, so the per-column word cap bound at every threshold value tried and the index filled with noise.</p>
+    <p>What replaced it thresholds on the statistic actually worth controlling — the <strong>background probability that a random read 6-mer matches a column's word set</strong>. That distribution is computable exactly: convolve the six per-column score distributions under Robinson &amp; Robinson background frequencies. A flat column has a fat tail, so it earns a <em>high</em> bar and few words, which is the correct behaviour.</p>
+    <p>Because the budget is per column, total expected chance hits per lookup is just <code>bg_prob × n_columns</code> — a number you set directly rather than discover. The model predicted <strong>0.251</strong> chance hits per lookup. Measured on 114.6 million shuffled real reads: <strong>0.2342</strong>.</p>
+
+    <div class="note">
+      <span class="lab">Counter-intuitive result</span>
+      <p><strong>Do not use a reduced amino-acid alphabet.</strong> The instinct is to compress 20 letters to ~10 for substitution tolerance. The arithmetic kills it: at k=6 a reduced-10 alphabet has 1M keys against 16M seeds — 22 seeds per key, ~5,500 chance hits per read, and roughly 43 spurious same-diagonal pairs per read. The full 20-letter alphabet gives 64M keys, 0.34 seeds per key, and about 1%. The PSSM neighborhood already supplies the tolerance a reduced alphabet would buy; doing both just drowns the diagonal vote.</p>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h2>Does it find what it should?</h2>
+    <p class="dek">14,000 simulated pairs from six references whose RdRp is in the profile set — plus one whose RdRp deliberately is not.</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <caption>Pairs classed as fully inside or fully outside the true RdRp CDS; boundary-straddling pairs excluded so neither column is contaminated by edge effects. ρ is Spearman correlation between genome coordinate and assigned profile column.</caption>
+      <thead>
+        <tr><th>Reference</th><th>Profile matched</th><th class="n">In-gene</th><th class="n">Recall</th><th class="n">Out-of-gene FP</th><th class="n">ρ</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="name">NC_005222</td><td>Hantaviridae L</td><td class="n">1975</td><td class="n good">1.000</td><td class="n">0</td><td class="n">0.998</td></tr>
+        <tr><td class="name">NC_002021</td><td>Orthomyxoviridae PB1</td><td class="n">1934</td><td class="n good">1.000</td><td class="n">0</td><td class="n">0.985</td></tr>
+        <tr><td class="name">NC_014397</td><td>Phenuiviridae L</td><td class="n">1954</td><td class="n good">1.000</td><td class="n">0</td><td class="n">0.998</td></tr>
+        <tr><td class="name">NC_004291</td><td>Arenaviridae L</td><td class="n">1989</td><td class="n good">1.000</td><td class="n">0</td><td class="n">0.999</td></tr>
+        <tr><td class="name">NC_001498</td><td>Morbillivirus L</td><td class="n">759</td><td class="n good">1.000</td><td class="n">0</td><td class="n">0.998</td></tr>
+        <tr><td class="name">NC_001547</td><td>Togaviridae nsP4</td><td class="n">257</td><td class="n good">1.000</td><td class="n">0</td><td class="n">0.983</td></tr>
+        <tr class="dim"><td class="name">NC_045512</td><td>SARS-CoV-2 nsp12 — not modelled</td><td class="n">150</td><td class="n bad">0.000</td><td class="n">0</td><td class="n">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <p>That ρ column is the point of the whole exercise. Profile column tracks genome coordinate at 0.983–0.999, which means a recruited read arrives carrying a coordinate you can tile on. The master row of each PSSM is gapless and exactly as long as the profile, so profile column <em>is</em> a residue position — the mapping is exact, not approximate.</p>
+    <p>The separation between signal and noise is close to total. Genuine RdRp reads align over a median <strong>49 of 50</strong> translated residues at a median <strong>116 bits</strong>. Chance matches cap out at 25 residues and 38 bits.</p>
+
+    <div class="spec">
+      <span class="hdr">Trimmed matched interval, Hantaviridae.L.1 columns 356–404 — translated back from the recruited read</span>
+      <span class="seq ok">RIQFKQTQNVREPGTFKLTSSMLRAESKAMLDLLKNHKSGEKHGAQIES</span>
+    </div>
+    <p>Against the profile's own master sequence at those columns — <code>…IKEPGTFKLTANTMRPESKIALDMISNHEPAVNKGKQIES…</code> — that is unmistakably hantavirus L, landing at exactly the reported columns. It is an independent check that the coordinate system, the translation, and the trimming are all correct at once.</p>
+
+    <h2>Overhanging reads</h2>
+    <p class="dek">A read that only clips the end of the gene is short, and short looks like noise.</p>
+    <p>This is a real tension rather than an oversight. A partial read aligns over fewer residues and therefore earns fewer bits, landing in the same range the null occupies. Lowering the primary cutoff to catch it would let the noise in with it. Two mechanisms keep those reads instead:</p>
+    <ul class="plain">
+      <li><strong>Mate rescue</strong> (<code>-B</code>) accepts a partial read at a score that would be meaningless alone, but only when its <em>mate</em> already cleared the strict cutoff — the mate's strong hit is the independent evidence the fragment is real. Measured contribution to the decoy: zero. Rescues rose from 8 to 94 once the length floor allowed short partials through.</li>
+      <li><strong>Trimming</strong> (<code>--trim</code>) writes just the matched interval, back-translated to nucleotide coordinates in the profile's orientation.</li>
+    </ul>
+    <div class="note warn">
+      <span class="lab">Assemble the full reads, not the trimmed ones</span>
+      <p>The overhang is the only sequence that can carry a contig past the end of the matched region. Trimming before assembly discards precisely the bases needed to extend. The trimmed output is for the profile-coordinate view — tiling, per-column pileups, direct consensus — where the non-matching tail is what you want gone.</p>
+      <p>A read needs roughly 50 nt inside the gene to clear 40 bits on its own merit, or about 30 nt with mate rescue. In practice 298 of 324 boundary-straddling pairs (92%) were already recruited without rescue, because the other mate usually sits inside.</p>
+    </div>
+
+    <h2>From scattered reads to a full-length gene</h2>
+    <p class="dek">The application is making genes, so the test that matters is a depth series.</p>
+    <p>A 10%-divergent Hantaan L, measles L and Sindbis nsP4 were spiked into two million real wastewater read pairs at a range of coverages, then recruited and assembled. Recovery is the fraction of each spiked template covered by its best contig, measured by blastn.</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <caption>All recoveries at ~90% nucleotide identity — correct, since the templates were diverged 10% before simulation, so the assembly recovered the diverged sequence rather than the reference. Note that <em>from spike</em> equals <em>recruited</em> at every depth.</caption>
+      <thead>
+        <tr><th class="n">Coverage</th><th class="n">Spiked pairs</th><th class="n">Recruited</th><th class="n">From spike</th><th class="n">Contigs</th><th class="n">Hantaan L</th><th class="n">Measles L</th><th class="n">Sindbis nsP4</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="n">2×</td><td class="n">99</td><td class="n">175</td><td class="n">175</td><td class="n">8</td><td class="n">30%</td><td class="n">26%</td><td class="n">38%</td></tr>
+        <tr><td class="n">5×</td><td class="n">248</td><td class="n">440</td><td class="n">440</td><td class="n">6</td><td class="n">58%</td><td class="n">73%</td><td class="n">77%</td></tr>
+        <tr class="hl"><td class="n">10×</td><td class="n">495</td><td class="n">878</td><td class="n">878</td><td class="n">3</td><td class="n good">99%</td><td class="n good">99%</td><td class="n good">97%</td></tr>
+        <tr><td class="n">20×</td><td class="n">990</td><td class="n">1732</td><td class="n">1732</td><td class="n">3</td><td class="n">100%</td><td class="n">99%</td><td class="n">97%</td></tr>
+        <tr><td class="n">50×</td><td class="n">2476</td><td class="n">4297</td><td class="n">4297</td><td class="n">3</td><td class="n">100%</td><td class="n">100%</td><td class="n">99%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="chart">
+    <p class="ct">Template recovered, by spiked coverage</p>
+    <p class="cs">Three spiked genes collapse to three near-complete contigs at 10×; above that nothing much improves.</p>
+    <svg class="csvg" viewBox="0 0 680 268" role="img" aria-label="Grouped bar chart of percentage of each spiked template recovered at 2x, 5x, 10x, 20x and 50x coverage. Recovery jumps from under 40 percent at 2x to 97-99 percent at 10x.">
+      <g font-family="IBM Plex Mono, monospace" font-size="10" fill="currentColor">
+        <text x="20" y="24" transform="rotate(-90 20 24)" text-anchor="end" font-size="9.5" fill="currentColor" opacity=".75">% of gene recovered</text>
+        <text x="50" y="223" text-anchor="end">0</text>
+        <text x="50" y="173" text-anchor="end">25</text>
+        <text x="50" y="123" text-anchor="end">50</text>
+        <text x="50" y="73" text-anchor="end">75</text>
+        <text x="50" y="23" text-anchor="end">100</text>
+      </g>
+      <g stroke="currentColor" opacity=".2">
+        <line x1="58" y1="220" x2="662" y2="220"></line>
+        <line x1="58" y1="170" x2="662" y2="170"></line>
+        <line x1="58" y1="120" x2="662" y2="120"></line>
+        <line x1="58" y1="70"  x2="662" y2="70"></line>
+        <line x1="58" y1="20"  x2="662" y2="20"></line>
+      </g>
+
+      <!-- 2x : 30 / 26 / 38 -->
+      <g><rect x="75"  y="160" width="26" height="60"  class="b1" opacity=".85"></rect>
+         <rect x="107" y="168" width="26" height="52"  class="b2" opacity=".85"></rect>
+         <rect x="139" y="144" width="26" height="76"  class="b3" opacity=".85"></rect></g>
+      <!-- 5x : 58 / 73 / 77 -->
+      <g><rect x="195" y="104" width="26" height="116" class="b1" opacity=".85"></rect>
+         <rect x="227" y="74"  width="26" height="146" class="b2" opacity=".85"></rect>
+         <rect x="259" y="66"  width="26" height="154" class="b3" opacity=".85"></rect></g>
+      <!-- 10x : 99 / 99 / 97 -->
+      <g><rect x="315" y="22"  width="26" height="198" class="b1"></rect>
+         <rect x="347" y="22"  width="26" height="198" class="b2"></rect>
+         <rect x="379" y="26"  width="26" height="194" class="b3"></rect></g>
+      <!-- 20x : 100 / 99 / 97 -->
+      <g><rect x="435" y="20"  width="26" height="200" class="b1" opacity=".85"></rect>
+         <rect x="467" y="22"  width="26" height="198" class="b2" opacity=".85"></rect>
+         <rect x="499" y="26"  width="26" height="194" class="b3" opacity=".85"></rect></g>
+      <!-- 50x : 100 / 100 / 99 -->
+      <g><rect x="555" y="20"  width="26" height="200" class="b1" opacity=".85"></rect>
+         <rect x="587" y="20"  width="26" height="200" class="b2" opacity=".85"></rect>
+         <rect x="619" y="22"  width="26" height="198" class="b3" opacity=".85"></rect></g>
+
+      <g stroke="currentColor" opacity=".45"><line x1="58" y1="220" x2="662" y2="220" stroke-width="1"></line></g>
+      <g font-family="IBM Plex Mono, monospace" font-size="11" fill="currentColor" text-anchor="middle">
+        <text x="120" y="240">2×</text>
+        <text x="240" y="240">5×</text>
+        <text x="360" y="240">10×</text>
+        <text x="480" y="240">20×</text>
+        <text x="600" y="240">50×</text>
+        <text x="360" y="260" font-size="9.5" opacity=".75">spiked coverage</text>
+      </g>
+    </svg>
+    <div class="legend">
+      <span><i class="sw1"></i>Hantaan L · 6456 nt</span>
+      <span><i class="sw2"></i>Measles L · 6552 nt</span>
+      <span><i class="sw3"></i>Sindbis nsP4 · 1851 nt</span>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p>All three contigs were confirmed independently by hmmsearch against HMMs built from the curated alignments, and cross-checked by blastn against the spiked truth — the two methods agree on every assignment:</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <caption>Stage 3 confirmation. hmmsearch and blastn were run independently and agree on all three contigs.</caption>
+      <thead><tr><th>Contig</th><th class="n">Length</th><th>hmmsearch best HMM</th><th class="n">E-value</th><th>blastn vs spiked truth</th></tr></thead>
+      <tbody>
+        <tr><td class="name">k21_1</td><td class="n">6521 nt</td><td class="name">Morbillivirus.Morbilli.L</td><td class="n">2.5e-180</td><td>Measles L, 99%</td></tr>
+        <tr><td class="name">k21_2</td><td class="n">6384 nt</td><td class="name">Hantaviridae.L.1</td><td class="n">2.3e-111</td><td>Hantaan L, 99%</td></tr>
+        <tr><td class="name">k21_0</td><td class="n">1790 nt</td><td class="name">Togaviridae.NSP4.4</td><td class="n">2.4e-76</td><td>Sindbis nsP4, 97%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <h2>Sensitivity to divergence</h2>
+    <p class="dek">The quantitative form of a caveat already in the LowVan docs.</p>
+    <p>The LowVan documentation notes that these profiles are clustered at ~80% identity and are not built for long-distance search. Here is what that costs. Divergence is random nucleotide substitution applied to the template before fragmenting — harsher than real evolution, since it makes non-conservative changes and stop codons, so treat these as pessimistic.</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <caption>Shipped configuration: 40 bits, <code>-L 20</code>, complexity filters on. False positives stayed at zero throughout.</caption>
+      <thead><tr><th class="n">Template divergence</th><th class="n">In-gene pairs</th><th class="n">Recruited</th><th class="n">Recall</th></tr></thead>
+      <tbody>
+        <tr><td class="n">0%</td><td class="n">8868</td><td class="n">8868</td><td class="n good">1.000</td></tr>
+        <tr><td class="n">10%</td><td class="n">3602</td><td class="n">3554</td><td class="n good">0.987</td></tr>
+        <tr><td class="n">15%</td><td class="n">3563</td><td class="n">2992</td><td class="n">0.840</td></tr>
+        <tr><td class="n">20%</td><td class="n">3579</td><td class="n">2118</td><td class="n bad">0.592</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <h2>Two RdRp genes out of a tick metagenome</h2>
+    <p class="dek">The positive control the wastewater run could not provide.</p>
+    <p>A DNA library was never going to contain an RNA virus polymerase, so the
+    pipeline needed a run that actually holds one. Serratus has already scanned
+    millions of SRA runs for RdRp and exposes per-family hits through an API, which
+    makes the search tractable: query the thirteen families these profiles cover,
+    then filter to paired Illumina runs, discard those whose sample organism is
+    itself a virus (isolate and amplicon runs, not metagenomes), keep palmprint
+    depth between 10x and 3000x, and join against ENA for download size. That left
+    157 genuine metagenomes with a covered RdRp.</p>
+    <p>The pick was <strong>SRR7479359</strong> — <em>Ixodes scapularis</em> shotgun
+    metagenome, PRJNA477560, <code>library_selection=RANDOM</code> so no viral
+    enrichment or PCR bias, 148 nt reads, 1,357,991 pairs, 0.21 GB.</p>
+
+  </div>
+
+    <div class="tw">
+      <table>
+        <caption>Same binary, same settings, same thresholds as every other run on this page. The decoy is the identical reads with their bases shuffled.</caption>
+        <thead><tr><th>Measurement</th><th class="n">Real</th><th class="n">Decoy</th></tr></thead>
+        <tbody>
+          <tr><td>Pairs scanned</td><td class="n">1,357,991</td><td class="n">1,357,991</td></tr>
+          <tr class="hl"><td>Reads at &ge; 40 bits</td><td class="n good">28,830</td><td class="n">0</td></tr>
+          <tr><td>Fraction of reads</td><td class="n">1.06 &times; 10<sup>-2</sup></td><td class="n">0</td></tr>
+          <tr><td>Pairs written for assembly</td><td class="n">16,784</td><td class="n">&mdash;</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  <div class="prose">
+    <p>Twenty-eight thousand hits against a null of zero. For contrast, the
+    wastewater run below scored 3 against a null of 2. The reads landed on two
+    distinct viruses — <code>Nairoviridae.L.2</code> (14,444 reads) and
+    <code>Nairoviridae.L.12</code> (13,108) splitting one ~12 kb L gene between
+    them, plus <code>Phenuiviridae.L.11</code> (1,252) for a second virus
+    entirely, and traces on seven other profiles.</p>
+
+    <p>megahit returned three contigs totalling 18,810 bp, N50 11,690, which
+    <code>extract_genes.py</code> then resolved to the genes on them. Identity is
+    the best BLAST hit by bitscore against published <em>Ixodes scapularis</em>
+    virus sequences; ORF length and model coverage come from the pipeline itself:</p>
+
+  </div>
+
+  <div class="tw">
+    <table>
+      <caption>Both confirmed independently by hmmsearch at E = 0; reads to genes in 17 s. Neither gene is complete. The nairovirus was checked against its actual reference protein (AII01810.1, 4536 aa): our 3876 residues begin at reference position 635 and end at 4510, so it is missing 634 residues at the 5' end and 26 at the 3' end. The phlebovirus starts on its Met but runs off the end of its contig.</caption>
+      <thead><tr><th>Gene</th><th class="n">Protein</th><th>Identification</th><th class="n">Identity</th><th class="n">Of real protein</th><th>Ends</th></tr></thead>
+      <tbody>
+        <tr><td class="name">k79_0_rdrp1</td><td class="n">3,876 aa</td><td><strong>South Bay virus</strong> L — Nairoviridae</td><td class="n">98.8%</td><td class="n">85%</td><td>5' and 3' partial</td></tr>
+        <tr><td class="name">k79_1_rdrp2</td><td class="n">2,181 aa</td><td><strong>Blacklegged tick virus 1</strong> L — Phenuiviridae</td><td class="n">98.5%</td><td class="n good">98% of model</td><td>5' complete, 3' partial</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <div class="note warn">
+      <span class="lab">What this run does and does not show</span>
+      <p>It shows the whole chain working on real data: 28,830 reads recruited from
+      a 0.21 GB metagenome against a null of zero, assembled into two RdRp genes of
+      3,876 and 2,181 residues, each independently confirmed and each matching a
+      real virus. Two viruses from one tick sample, one of which the Serratus screen
+      had not flagged for this run.</p>
+      <p>Neither gene is <em>complete</em>, and an earlier version of this page said
+      they were. Checked against the real South Bay virus L protein, the nairovirus
+      call covers 85% of it and is truncated at both ends -- including a stop codon
+      26 residues before the true one, which a naive "has a stop codon" test scored
+      as a finished 3' end. The tool now judges each end against how far the profile
+      alignment reaches, not against the presence of a Met or a stop.</p>
+      <p>It does <strong>not</strong> show recovery of a divergent virus. Both genes
+      sit at 98.5-98.8% nucleotide identity to published sequences — these are known
+      viruses, and an easy case. An earlier draft of this page claimed the
+      phlebovirus was a divergent variant at 83.5% identity; that was wrong. The
+      83.5% figure is its distance to <em>Blacklegged tick phlebovirus-2</em>, a
+      different species, picked up by ranking BLAST hits on alignment length instead
+      of bitscore. Against its own species the gene is 98.5% identical, and the two
+      reference species are only 84.0% identical to each other.</p>
+      <p>So the divergence question is still answered only by the simulated sweep
+      above — 0.987 recall at 10% and 0.592 at 20%. Finding a real metagenome with a
+      genuinely divergent target, and recovering its gene, is the obvious next test.</p>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h2>The negative control: SRR25779722</h2>
+    <p class="dek">A wastewater metagenome from Casper, Wyoming. No RdRp in it — and that is the correct answer.</p>
+    <p>Both FASTQs were verified against their ENA MD5s. The run is 57,280,905 pairs, 16.9 Gbp, ~147 nt reads on a NextSeq 2000. Scanned against a composition-matched decoy of the same 114,561,810 reads:</p>
+  </div>
+
+  <div class="tw">
+    <table>
+      <caption>The decoy shuffles each read's bases, preserving composition and destroying protein signal. In both configurations the null is as large as the signal; 3 against 2 is Poisson-indistinguishable.</caption>
+      <thead><tr><th>Configuration</th><th class="n">Real hits</th><th class="n">Decoy hits</th><th class="n">Verdict</th></tr></thead>
+      <tbody>
+        <tr><td>40 bits, no length or complexity filter</td><td class="n">4</td><td class="n">5</td><td class="n bad">null exceeds signal</td></tr>
+        <tr><td>40 bits, all filters — the shipped default</td><td class="n">3</td><td class="n">2</td><td class="n bad">indistinguishable</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <p>This was predictable from the metadata before a single read was scanned: <code>library_strategy=WGS</code>, <code>library_source=METAGENOMIC</code>. It is a <strong>DNA</strong> library, and RNA viruses have no DNA stage to be captured in one. The run is a good specificity test and an uninformative sensitivity test. For a real sensitivity test, pick a run with <code>library_source=TRANSCRIPTOMIC</code> — a total-RNA or virome-enriched wastewater run.</p>
+    <p>The surviving three "hits" are all 20–25 residues, all on mate 2, all minus strand, none with a supporting mate, and two of them are near-duplicate reads landing on the same profile at the same columns. A fourth, removed by the complexity filter, is worth showing because it is exactly what the filter exists for:</p>
+
+    <div class="spec">
+      <span class="hdr">SRR25779722.6372416 → Tospoviridae.L.5 columns 2909–2932 · 40.1 bits · removed by --max-res-frac</span>
+      <span class="seq no">KKKKPKKKKKKKNKKKKKKKKKNK</span>
+    </div>
+    <p>A poly-lysine run scoring 40.1 bits against a lysine-rich profile window. Across 18,226 genuine RdRp intervals the maximum single-residue fraction is 0.286 and the minimum distinct-residue count is 9; this one scores 0.875 and 3. Those two measurements set the filter thresholds, and they carry all of the specificity — which is why the length cutoff can stay low at <code>-L 20</code>, where it costs nothing and helps on divergent targets.</p>
+  </div>
+
+  <div class="chart">
+    <p class="ct">Recruitment funnel, full run</p>
+    <p class="cs">17.9 billion k-mer lookups reduce to 33,702 alignments. That ratio is what makes whole-run scanning affordable.</p>
+    <div class="funnel">
+      <div class="frow">
+        <div class="fl">Amino acids translated</div>
+        <div class="ftrack"><div class="fbar" style="width:95.6%"></div><div class="fval">33,120,010,354</div></div>
+      </div>
+      <div class="frow">
+        <div class="fl">k-mer lookups</div>
+        <div class="ftrack"><div class="fbar" style="width:93.2%"></div><div class="fval">17,864,592,657</div></div>
+      </div>
+      <div class="frow">
+        <div class="fl">Seed hits<br><span style="opacity:.7;font-size:11.5px">0.2342 per lookup</span></div>
+        <div class="ftrack"><div class="fbar" style="width:87.5%"></div><div class="fval">4,183,051,728</div></div>
+      </div>
+      <div class="frow">
+        <div class="fl">Diagonals promoted to extension</div>
+        <div class="ftrack"><div class="fbar" style="width:41.2%"></div><div class="fval">33,702</div></div>
+      </div>
+      <div class="frow last narrow">
+        <div class="fl">Reads at ≥ 40 bits</div>
+        <div class="ftrack"><div class="fbar" style="width:4.3%"></div><div class="fval" style="left:4.3%">3</div></div>
+      </div>
+    </div>
+    <div class="fscale">
+      <div></div>
+      <div class="fticks">
+        <span style="left:0%">10⁰</span>
+        <span style="left:27.3%">10³</span>
+        <span style="left:54.5%">10⁶</span>
+        <span style="left:81.8%">10⁹</span>
+      </div>
+    </div>
+    <div class="legend"><span>Bars are drawn on a log₁₀ scale, so each tick is a thousandfold.</span></div>
+  </div>
+
+  <div class="prose">
+    <h2>Four corrections</h2>
+    <p class="dek">Things stated early in this work that turned out to be wrong.</p>
+    <ol class="corr">
+      <li>
+        <b>MMseqs2 was the wrong recommendation</b>
+        <p>It was proposed as the "don't build it yourself" path. In fact it <em>rejects</em> a Profile query against a Nucleotide target outright, so the translation has to be materialised first via <code>extractorfs</code> and <code>translatenucs</code>. Worse, with profiles as queries, <code>--max-seqs</code> silently caps recall per profile — the control set gave 3,079 ORFs at the default and 12,664 when uncapped. Measured on 500,000 real reads: 134.7 s against 0.89 s, a factor of 151. MMseqs2 remains the right tool for profile-vs-protein search on assembled contigs; it is the wrong shape for streaming a whole run past 140 profiles.</p>
+      </li>
+      <li>
+        <b>A reduced alphabet would have made it worse, not more sensitive</b>
+        <p>Covered above. The PSSM neighborhood already supplies the substitution tolerance, so reducing the alphabet only multiplies seeds per key and drowns the diagonal vote.</p>
+      </li>
+      <li>
+        <b>The first threshold model was backwards</b>
+        <p>A fraction of each column's maximum score rewards uninformative columns with the largest word sets. The background-probability formulation inverts that correctly.</p>
+      </li>
+      <li>
+        <b>The default cutoff of 30 bits was almost pure noise</b>
+        <p>On a composition-matched decoy of real reads, 30 bits returned 79 hits with a maximum of 37.8. The default is now 40 bits, which retains 99.95% of true reads and takes the decoy to zero. Calibrate on your own data with <code>--decoy</code> rather than trusting the number.</p>
+      </li>
+    </ol>
+
+    <h2>What this says about the PSSM set</h2>
+    <p class="dek">Three findings about the profiles themselves, each of which produced silently wrong results before being caught.</p>
+
+    <h3>Coronavirus RdRp is not modelled</h3>
+    <p>The five coronavirus modules carry NSP1, NSP2, NSP4, NSP6–NSP11, NSP13–NSP16, PLPRO, MPRO and ORF1a — but no NSP12. No coronavirus RdRp can be recruited or called. The SARS-CoV-2 control confirms it at 0 of 150 in-gene pairs. If coronaviruses matter for this application, that module needs an NSP12 feature built.</p>
+
+    <h3><code>PSSM-Alignments</code> uses two directory layouts</h3>
+    <p>Alignments are stored both as <code>Hantaviridae/L/1.fa</code> and as <code>Morbillivirus/Morbilli.L.clean.fa</code>. Globbing only the nested form misses sixteen modules' L alignments, and it throws no error — it just means those profiles get no HMM, so their contigs are assigned to the nearest available relative. The observed symptom was a measles L contig matching <code>Orthomarburgvirus.L</code> at 5e-16 instead of <code>Morbillivirus.L</code> at 2.5e-180. One hundred and sixty-four orders of magnitude, from a glob pattern.</p>
+
+    <h3><code>NSP4</code> names two unrelated proteins</h3>
+    <p>It is the RdRp in Togaviridae and a membrane protein in the five coronavirus modules. Any unscoped <code>NSP4</code> feature selection pulls forty-plus irrelevant coronavirus profiles into the RdRp set. Both <code>build_index.py --feature</code> and <code>build_hmms.sh -f</code> therefore accept <code>Module/FEAT</code> scoping.</p>
+    <p>Current stage-3 coverage is 131 HMMs for 140 RdRp PSSMs. The shortfall is four module/feature pairs with no curated alignment at all — <strong>Metapneumovirus/L, Narmovirus/L, Orthopneumovirus/L, Orthopneumovirus_muris/L</strong>, covering 13 PSSM files. Those PSSMs recruit reads normally, since recruitment is built from the PSSM rather than the alignment, but their contigs cannot be confirmed against the right profile.</p>
+
+    <h2>Throughput</h2>
+  </div>
+
+  <div class="tw">
+    <table>
+      <caption>Apple Silicon, 10 cores, gzipped input. Single-thread scaling is sublinear because gzip decompression in the reader becomes the ceiling well before the seeding kernel does.</caption>
+      <thead><tr><th>Configuration</th><th class="n">Pairs/s</th><th class="n">57.28M pairs</th></tr></thead>
+      <tbody>
+        <tr><td>1 thread</td><td class="n">123,000</td><td class="n">~7.8 min</td></tr>
+        <tr><td>10 threads, cold cache</td><td class="n">406,000</td><td class="n">141 s</td></tr>
+        <tr class="hl"><td>10 threads, warm cache</td><td class="n">564,000</td><td class="n good">101.6 s</td></tr>
+        <tr class="dim"><td>MMseqs2 route, 10 threads</td><td class="n">1,860</td><td class="n">~8.6 h (extrapolated)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <h2>What ships</h2>
+  </div>
+
+  <div class="tw">
+    <table>
+      <caption>In <code>Hackathon/rdrp-nucleate/</code>. The scanner needs only clang and zlib; the rest of the pipeline needs mmseqs2, hmmer, seqkit, blast and megahit.</caption>
+      <thead><tr><th>File</th><th>Role</th></tr></thead>
+      <tbody>
+        <tr><td class="name">pssm_asn1.py</td><td>Reader for NCBI ASN.1-text PSSMs, with an orientation self-check</td></tr>
+        <tr><td class="name">build_index.py</td><td>Profile k-mer neighborhood index, thresholded on background probability</td></tr>
+        <tr><td class="name">rdrp_nucleate.c</td><td>The scanner — translate, seed, vote, extend, score</td></tr>
+        <tr><td class="name">build_hmms.sh</td><td>Stage-3 HMM database, handling both alignment layouts</td></tr>
+        <tr><td class="name">contigs_to_orfs.py</td><td>Six-frame translation split at stop codons, for hmmsearch</td></tr>
+        <tr><td class="name">extract_genes.py</td><td>Resolves contigs to RdRp genes; trimmed or untrimmed output</td></tr>
+        <tr><td class="name">run_pipeline.sh</td><td>Recruit → megahit → hmmsearch, end to end</td></tr>
+        <tr><td class="name">simulate_reads.py</td><td>Control read simulator with a divergence knob</td></tr>
+        <tr><td class="name">eval_control.py</td><td>Recall, false-positive rate and coordinate-fidelity scorer</td></tr>
+        <tr><td class="name">spike_experiment.sh</td><td>Spike-in depth series with assembly and blastn validation</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <div class="note">
+      <span class="lab">Environment note</span>
+      <p>megahit 1.2.9 has no working <code>osx-arm64</code> build — the bioconda binary segfaults in <code>count</code>, and <code>--no-hw-accel</code> does not help. Install the <code>osx-64</code> build and run it under Rosetta. That build is itself unstable above about two threads on small libraries, failing nondeterministically, so the scripts retry down a thread ladder. These assemblies take under a second; the lost parallelism costs nothing.</p>
+    </div>
+
+    <h3>Where to take it next</h3>
+    <ul class="plain">
+      <li>Build out the tick-metagenome result into a proper benchmark panel. The
+      Serratus screen left 157 candidate runs across twelve families — Phasmaviridae
+      49, Nairoviridae 45, Hantaviridae 17, Tospoviridae 12, Pneumoviridae 8,
+      Phenuiviridae 6, Arenaviridae 5, Orthomyxoviridae 5, Fimoviridae 4,
+      Peribunyaviridae 3, Paramyxoviridae 2, Filoviridae 1 — which is enough to
+      measure recall against divergence on real data rather than simulated.</li>
+      <li>Build the common coordinate system: align the 140 profile master sequences to each other once, so a divergent virus whose reads scatter across a dozen profiles still lands in one coordinate frame. Reads then sort into a layout, and two distinct nucleotide populations at the same master column become visible as co-infection rather than being silently collapsed by the assembler.</li>
+      <li>Find a real metagenome with a genuinely divergent target. Both viruses in
+      the tick run were within 1.5% of published references, so real-data recovery
+      below ~90% identity is still untested.</li>
+      <li>Fill the gaps — an NSP12 feature for the coronavirus modules, and curated alignments for the four L features that lack them.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <span>rdrp-nucleate</span>
+    <span>BV-BRC site visit · September 2026</span>
+    <span>SRR7479359 · SRR25779722</span>
+  </footer>
+
+</div>
+
+</body></html>

@@ -1,0 +1,319 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found]){display:none!important}</style></head><body>
+<title>Varicosavirus Protein Census</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:        #f9f9f7;
+    --surface:      #fcfcfb;
+    --ink:          #0b0b0b;
+    --ink-2:        #52514e;
+    --muted:        #898781;
+    --grid:         #e1e0d9;
+    --baseline:     #c3c2b7;
+    --hairline:     rgba(11,11,11,0.10);
+    --in-range:     #2a78d6;
+    --outlier:      #eb6834;
+    --serif: "IBM Plex Serif", Georgia, serif;
+    --sans:  "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono:  "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --plane:    #0d0d0d;
+      --surface:  #1a1a19;
+      --ink:      #ffffff;
+      --ink-2:    #c3c2b7;
+      --muted:    #898781;
+      --grid:     #2c2c2a;
+      --baseline: #383835;
+      --hairline: rgba(255,255,255,0.10);
+      --in-range: #3987e5;
+      --outlier:  #d95926;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:    #0d0d0d;
+    --surface:  #1a1a19;
+    --ink:      #ffffff;
+    --ink-2:    #c3c2b7;
+    --muted:    #898781;
+    --grid:     #2c2c2a;
+    --baseline: #383835;
+    --hairline: rgba(255,255,255,0.10);
+    --in-range: #3987e5;
+    --outlier:  #d95926;
+  }
+
+  body { background: var(--plane); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 44px 24px 72px; display: flex; flex-direction: column; gap: 34px; }
+
+  .eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: 34px; line-height: 1.15; margin: 8px 0 0; text-wrap: balance; }
+  h1 em { font-style: italic; }
+  .standfirst { max-width: 62ch; color: var(--ink-2); font-size: 16px; margin: 12px 0 0; }
+  .standfirst b { color: var(--ink); font-weight: 600; }
+
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 19px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; margin: 0 0 18px; }
+
+  /* ---- summary strip: three real figures, no card chrome ---- */
+  .figs { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 0; border-top: 1px solid var(--baseline); border-bottom: 1px solid var(--grid); }
+  .fig { padding: 14px 18px 14px 0; }
+  .fig + .fig { padding-left: 18px; border-left: 1px solid var(--grid); }
+  .fig .n { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 26px; font-weight: 500; letter-spacing: -.02em; display: block; }
+  .fig .k { font-size: 12.5px; color: var(--ink-2); }
+
+  /* ---- chart ---- */
+  .chart { background: var(--surface); border: 1px solid var(--hairline); border-radius: 4px; padding: 22px 22px 14px; }
+  .legend { display: flex; gap: 18px; align-items: center; margin: 0 0 20px; font-size: 12.5px; color: var(--ink-2); flex-wrap: wrap; }
+  .legend span { display: inline-flex; align-items: center; gap: 7px; }
+  .sw { width: 11px; height: 11px; border-radius: 2px; flex: none; }
+
+  .band { margin-bottom: 6px; }
+  .band-hd { display: flex; align-items: baseline; gap: 10px; padding: 0 0 8px; }
+  .band-hd .t { font-family: var(--mono); font-size: 11px; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-2); }
+  .band-hd .d { flex: 1; height: 1px; background: var(--grid); }
+  .band-hd .c { font-family: var(--mono); font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  .row { display: grid; grid-template-columns: 58px 1fr; align-items: center; gap: 12px; padding: 5px 0; }
+  .row .gene { font-family: var(--mono); font-size: 13px; font-weight: 500; text-align: right; color: var(--ink); }
+  .track { position: relative; height: 22px; }
+  .gl { position: absolute; top: -5px; bottom: -5px; width: 1px; background: var(--grid); }
+  .bars { position: absolute; inset: 0; display: flex; align-items: center; gap: 2px; }
+  .seg { height: 15px; min-width: 2px; border-radius: 0 4px 4px 0; }
+  .seg.a { background: var(--in-range); }
+  .seg.b { background: var(--outlier); }
+  .row:first-of-type .seg { border-radius: 0 4px 4px 0; }
+  .val { position: absolute; top: 0; height: 22px; display: flex; align-items: center; gap: 6px;
+         font-family: var(--mono); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .val .p { color: var(--ink); font-weight: 500; }
+  .val .q { color: var(--outlier); }
+  .val .z { color: var(--muted); }
+
+  .axis { position: relative; height: 26px; margin-left: 70px; border-top: 1px solid var(--baseline); margin-top: 8px; }
+  .axis i { position: absolute; top: 6px; transform: translateX(-50%); font-family: var(--mono); font-size: 11px;
+            color: var(--muted); font-variant-numeric: tabular-nums; font-style: normal; }
+  .axis-t { margin-left: 70px; font-size: 11.5px; color: var(--muted); }
+
+  /* ---- table ---- */
+  .tw { overflow-x: auto; border: 1px solid var(--hairline); border-radius: 4px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  caption { text-align: left; padding: 14px 16px 0; font-size: 12.5px; color: var(--muted); }
+  th, td { padding: 8px 14px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; font-family: var(--mono); font-weight: 500; }
+  thead th { font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  tbody td { font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+  tbody td:first-child { color: var(--ink); }
+  tbody tr:last-child td { border-bottom: 0; }
+  .ok  { color: var(--in-range); }
+  .few { color: var(--outlier); }
+
+  .note { border-left: 2px solid var(--baseline); padding: 2px 0 2px 16px; max-width: 66ch; color: var(--ink-2); font-size: 14.5px; }
+  .note h2 { margin-bottom: 6px; }
+  .note p { margin: 0 0 10px; }
+  .note p:last-child { margin-bottom: 0; }
+  .note code, .m { font-family: var(--mono); font-size: .93em; color: var(--ink); }
+
+  .src { font-size: 12px; color: var(--muted); border-top: 1px solid var(--grid); padding-top: 14px; }
+  .src span { font-family: var(--mono); }
+
+  [data-tip] { cursor: default; }
+  :focus-visible { outline: 2px solid var(--in-range); outline-offset: 2px; }
+  #tip { position: fixed; z-index: 9; pointer-events: none; opacity: 0; transition: opacity .1s;
+         background: var(--surface); color: var(--ink); border: 1px solid var(--hairline);
+         border-radius: 4px; padding: 7px 10px; font-size: 12px; font-family: var(--mono);
+         box-shadow: 0 4px 14px rgba(0,0,0,.14); max-width: 260px; }
+  @media (prefers-reduced-motion: reduce) { #tip { transition: none; } }
+  @media (max-width: 560px) {
+    h1 { font-size: 27px; }
+    .figs { grid-template-columns: 1fr; }
+    .fig + .fig { padding-left: 0; border-left: 0; border-top: 1px solid var(--grid); }
+    .row { grid-template-columns: 44px 1fr; }
+    .axis, .axis-t { margin-left: 56px; }
+  }
+</style>
+
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">Rhabdoviridae · LowVan collections · 3 Sep 2026</div>
+    <h1>Every protein BV-BRC holds for <em>Varicosavirus</em></h1>
+    <p class="standfirst">262 genomes in the dump yield just <b>73 in-range protein sequences</b> across six collections — and <b>73% of them are the coat protein</b>. The genus is bisegmented, and almost everything on disk is RNA 2. That asymmetry is why there is no usable L alignment.</p>
+  </header>
+
+  <div class="figs">
+    <div class="fig"><span class="n">262</span><span class="k">genomes in the dump</span></div>
+    <div class="fig"><span class="n">73</span><span class="k">in-range proteins, 6 collections</span></div>
+    <div class="fig"><span class="n">196</span><span class="k">genomes carrying exactly one protein</span></div>
+  </div>
+
+  <section>
+    <h2>Protein counts by RNA segment</h2>
+    <p class="sub">Bars are sequence counts after de-duplication. Length outliers are kept but held out of the alignment.</p>
+
+    <div class="chart">
+      <div class="legend">
+        <span><i class="sw" style="background:var(--in-range)"></i> In range — used for the alignment</span>
+        <span><i class="sw" style="background:var(--outlier)"></i> Length outlier — diverted to <code class="m">.outliers.fasta</code></span>
+      </div>
+      <div id="plot"></div>
+      <div class="axis" id="axis"></div>
+      <div class="axis-t">Sequences</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="tw">
+      <table>
+        <caption>All six collections, with observed lengths. <span class="m">ORF6</span> is declared in the module JSON but has no sequences.</caption>
+        <thead>
+          <tr><th>Protein</th><th>Segment</th><th>In range</th><th>Short</th><th>Min aa</th><th>Median aa</th><th>Max aa</th><th>Status</th></tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="note">
+    <h2>Why segment 1 is nearly empty</h2>
+    <p>Varicosavirus carries <span class="m">L</span> and <span class="m">ORF6</span> on RNA 1, and <span class="m">N</span>, <span class="m">MOV</span>, <span class="m">ORF2</span>, <span class="m">ORF4</span>, <span class="m">ORF5</span> on RNA 2. Of the 260 genomes with any protein feature, <b>196 carry exactly one</b> — overwhelmingly single-gene coat-protein submissions. The annotation census bears that out: <span class="m">coat protein</span> appears 132 times against just <b>four</b> L annotations in the entire dump.</p>
+    <p>Those four resolve to three distinct sequences, all <em>Lettuce big-vein associated virus</em>, all exactly 2040 aa. One of them — annotated <span class="m">L-protein</span> rather than <span class="m">L protein</span> — was invisible to the binning rules until hyphen normalisation was added, which is what moved L from 2 sequences to 3 and its status from <span class="few">too few</span> to <span class="ok">PSSM-ok</span>.</p>
+    <p>Three near-identical sequences from one virus still sit below the clustering minimum of <span class="m">-m 5</span>, so the pipeline builds no L PSSM regardless. Reaching one means pulling RNA 1 records from GenBank directly rather than BV-BRC.</p>
+  </section>
+
+  <div class="src">Source: <span>collections/report.tsv</span>, <span>synonyms.tsv</span>, <span>Rhabdoviridae_Viral_PSSM.json</span> · counts after ambiguous-residue and &lt;30 aa filtering</div>
+</div>
+
+<div id="tip" role="status" aria-live="polite"></div>
+
+<script>
+  var MAX = 90, TICKS = [0, 30, 60, 90];
+
+  var DATA = [
+    { seg: "Segment 1", note: "L, ORF6", rows: [
+      { g: "L",    a: 3,  b: 0,  min: 2040, med: 2040, max: 2040, st: "PSSM-ok" },
+      { g: "ORF6", a: 0,  b: 0,  min: null, med: null, max: null, st: "no sequences" }
+    ]},
+    { seg: "Segment 2", note: "N, MOV, ORF2, ORF4, ORF5", rows: [
+      { g: "N",    a: 53, b: 35, min: 336, med: 397, max: 501, st: "PSSM-ok" },
+      { g: "ORF2", a: 5,  b: 0,  min: 153, med: 333, max: 363, st: "PSSM-ok" },
+      { g: "ORF5", a: 5,  b: 0,  min: 103, med: 368, max: 368, st: "PSSM-ok" },
+      { g: "MOV",  a: 4,  b: 0,  min: 290, med: 290, max: 290, st: "PSSM-ok" },
+      { g: "ORF4", a: 3,  b: 0,  min: 164, med: 164, max: 164, st: "PSSM-ok" }
+    ]}
+  ];
+
+  var pct = function (v) { return (v / MAX * 100) + "%"; };
+  var plot = document.getElementById("plot");
+
+  DATA.forEach(function (band) {
+    var total = band.rows.reduce(function (s, r) { return s + r.a + r.b; }, 0);
+    var hd = document.createElement("div");
+    hd.className = "band-hd";
+    hd.innerHTML = '<span class="t">' + band.seg + '</span><span class="d"></span>'
+                 + '<span class="c">' + total + ' seq</span>';
+    plot.appendChild(hd);
+
+    var wrap = document.createElement("div");
+    wrap.className = "band";
+
+    band.rows.forEach(function (r) {
+      var row = document.createElement("div");
+      row.className = "row";
+
+      var lab = document.createElement("div");
+      lab.className = "gene";
+      lab.textContent = r.g;
+
+      var track = document.createElement("div");
+      track.className = "track";
+
+      TICKS.forEach(function (t) {
+        var gl = document.createElement("div");
+        gl.className = "gl";
+        gl.style.left = pct(t);
+        track.appendChild(gl);
+      });
+
+      var bars = document.createElement("div");
+      bars.className = "bars";
+      if (r.a > 0) {
+        var s1 = document.createElement("div");
+        s1.className = "seg a";
+        s1.style.width = pct(r.a);
+        s1.setAttribute("data-tip", r.g + " — " + r.a + " in range" + (r.med ? " · median " + r.med + " aa" : ""));
+        bars.appendChild(s1);
+      }
+      if (r.b > 0) {
+        var s2 = document.createElement("div");
+        s2.className = "seg b";
+        s2.style.width = pct(r.b);
+        s2.setAttribute("data-tip", r.g + " — " + r.b + " length outliers, held out of the alignment");
+        bars.appendChild(s2);
+      }
+      track.appendChild(bars);
+
+      var val = document.createElement("div");
+      val.className = "val";
+      val.style.left = "calc(" + pct(r.a + r.b) + " + 9px)";
+      if (r.a === 0 && r.b === 0) {
+        val.innerHTML = '<span class="z">0 — none in the dump</span>';
+        val.style.left = "9px";
+      } else {
+        val.innerHTML = '<span class="p">' + r.a + '</span>'
+          + (r.b ? '<span class="q">+' + r.b + ' short</span>' : '');
+      }
+      track.appendChild(val);
+
+      row.appendChild(lab);
+      row.appendChild(track);
+      wrap.appendChild(row);
+    });
+    plot.appendChild(wrap);
+  });
+
+  var axis = document.getElementById("axis");
+  TICKS.forEach(function (t) {
+    var i = document.createElement("i");
+    i.style.left = pct(t);
+    i.textContent = t;
+    axis.appendChild(i);
+  });
+
+  var tb = document.getElementById("tbody");
+  DATA.forEach(function (band) {
+    band.rows.forEach(function (r) {
+      var tr = document.createElement("tr");
+      var cls = r.st === "PSSM-ok" ? "ok" : "few";
+      tr.innerHTML = "<td>" + r.g + "</td><td>" + band.seg.replace("Segment ", "") + "</td>"
+        + "<td>" + r.a + "</td><td>" + (r.b || "—") + "</td>"
+        + "<td>" + (r.min == null ? "—" : r.min) + "</td>"
+        + "<td>" + (r.med == null ? "—" : r.med) + "</td>"
+        + "<td>" + (r.max == null ? "—" : r.max) + "</td>"
+        + '<td class="' + cls + '">' + r.st + "</td>";
+      tb.appendChild(tr);
+    });
+  });
+
+  var tip = document.getElementById("tip");
+  document.addEventListener("pointerover", function (e) {
+    var t = e.target.closest("[data-tip]");
+    if (!t) return;
+    tip.textContent = t.getAttribute("data-tip");
+    tip.style.opacity = "1";
+  });
+  document.addEventListener("pointermove", function (e) {
+    if (tip.style.opacity !== "1") return;
+    var x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 10);
+    tip.style.left = x + "px";
+    tip.style.top = (e.clientY + 16) + "px";
+  });
+  document.addEventListener("pointerout", function (e) {
+    if (e.target.closest("[data-tip]")) tip.style.opacity = "0";
+  });
+</script>
+
+</body></html>

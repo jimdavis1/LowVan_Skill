@@ -202,6 +202,21 @@ def main():
         #  it was restored by hand, and the next regeneration undid that.
         if t.endswith(" Genome Map"):
             return map_source(canonical(t[: -len(" Genome Map")]))
+        #  THE KIND IS SOMETIMES LOWER CASE. Thirteen pages went out titled
+        #  "<Taxon> -- coverage audit" / "-- PSSM registry" / "-- vocabulary
+        #  saturation" instead of Title Case, because a --display string was
+        #  passed where a title was expected. The exact-case tests above all
+        #  miss them, so each printed "-" in the source column and read as a
+        #  page with no file -- while the properly-titled page for the same
+        #  taxon sat two rows up, linked. Match the kind case-insensitively,
+        #  and drop a dangling gloss dash left behind by the split.
+        low = t.lower()
+        for kind, _l in KINDS:
+            if low.endswith(" " + kind.lower()):
+                head = t[: -len(kind) - 1].rstrip().rstrip("-—").strip()
+                alt = SIDX.get((canonical(head), kind))
+                if alt:
+                    return src[alt]
         return None
 
     def row(t):

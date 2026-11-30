@@ -1290,29 +1290,29 @@ Not made: genome map.
 | HIV2 — HIV-2 and simian immunodeficiency virus Coverage Audit | [open](https://claude.ai/artifact/9tzr7kovzhCR8WzHgBuiQN) | [source](reports/hiv2-coverage-audit.html) | 2026-11-17 |
 | Spumaretrovirinae — the foamy viruses Coverage Audit | [open](https://claude.ai/artifact/SsPLLYtdqDgPaDo6ZrstiU) | [source](reports/spumaretrovirinae-coverage-audit.html) | 2026-11-17 |
 | SRLV — small ruminant lentivirus Coverage Audit | [open](https://claude.ai/artifact/GJuFbu4oLdcUQeHyysoG71) | [source](reports/srlv-coverage-audit.html) | 2026-11-17 |
-| DensovirinaeMono — coverage audit | [open](https://claude.ai/artifact/Nx6tVfTiXDRPF2LrHdKKgV) | — | 2026-11-02 |
-| Hamaparvovirinae — coverage audit | [open](https://claude.ai/artifact/1UrnLiaRuZqyeyVTvAGmaj) | — | 2026-11-02 |
-| Dependoparvovirus — coverage audit | [open](https://claude.ai/artifact/DQHm1ikoc4QR8R74LLryKB) | — | 2026-11-02 |
-| Erythroparvovirus — coverage audit | [open](https://claude.ai/artifact/RZgn2R3Jjfwuk25Utfkbng) | — | 2026-11-02 |
-| Bocaparvovirus — coverage audit | [open](https://claude.ai/artifact/JqUwPr1jeg2Qexh1iGZXEh) | — | 2026-11-02 |
-| TetraCopiparvovirus — coverage audit | [open](https://claude.ai/artifact/AwAe6qNhui1fPRsezQY3Wd) | — | 2026-11-02 |
-| Amdoparvovirus — PSSM registry | [open](https://claude.ai/artifact/2MCUvk9r3nh4nkdJyxZHZK) | — | 2026-11-02 |
-| Amdoparvovirus — vocabulary saturation | [open](https://claude.ai/artifact/LX7z2otFsSkqAbif6qbLg1) | — | 2026-11-02 |
-| Amdoparvovirus — coverage audit | [open](https://claude.ai/artifact/DwDcB9syhWAQRbzMP5BB9o) | — | 2026-11-02 |
-| Protoparvovirus — coverage audit | [open](https://claude.ai/artifact/Wxh3ffuYKmHzqnFNxzMsfE) | — | 2026-11-02 |
-| DensovirinaeAmbi — coverage audit | [open](https://claude.ai/artifact/KwEMFuhTs1Q1CDnbfgHr8G) | — | 2026-11-02 |
-| Protoparvovirus — PSSM registry | [open](https://claude.ai/artifact/3CL39bSvHXb77PTA97TQqb) | — | 2026-11-01 |
-| Protoparvovirus — vocabulary saturation | [open](https://claude.ai/artifact/RyZUyegBVzQszWEbScCJFT) | — | 2026-11-01 |
-| DensovirinaeAmbi — PSSM registry | [open](https://claude.ai/artifact/7z5fcPPzDvUYKbweXHPbpM) | — | 2026-11-01 |
-| DensovirinaeAmbi — vocabulary saturation | [open](https://claude.ai/artifact/PxZVQJDvFiYqKpZcAqrrBq) | — | 2026-11-01 |
-| Viral_Annotation Repair Docket | [open](https://claude.ai/artifact/CGS3iqj85aeUi3TWUS86bd) | — | 2026-10-14 |
-| Alsuviricetes Module Coverage | [open](https://claude.ai/artifact/NMZcwHNR7xQRB8TAfJck8T) | — | 2026-09-18 |
+| DensovirinaeMono — coverage audit | [open](https://claude.ai/artifact/Nx6tVfTiXDRPF2LrHdKKgV) | [source](reports/densovirinaemono-coverage-audit.html) | 2026-11-02 |
+| Hamaparvovirinae — coverage audit | [open](https://claude.ai/artifact/1UrnLiaRuZqyeyVTvAGmaj) | [source](reports/hamaparvovirinae-coverage-audit.html) | 2026-11-02 |
+| Dependoparvovirus — coverage audit | [open](https://claude.ai/artifact/DQHm1ikoc4QR8R74LLryKB) | [source](reports/dependoparvovirus-coverage-audit.html) | 2026-11-02 |
+| Erythroparvovirus — coverage audit | [open](https://claude.ai/artifact/RZgn2R3Jjfwuk25Utfkbng) | [source](reports/erythroparvovirus-coverage-audit.html) | 2026-11-02 |
+| Bocaparvovirus — coverage audit | [open](https://claude.ai/artifact/JqUwPr1jeg2Qexh1iGZXEh) | [source](reports/bocaparvovirus-coverage-audit.html) | 2026-11-02 |
+| TetraCopiparvovirus — coverage audit | [open](https://claude.ai/artifact/AwAe6qNhui1fPRsezQY3Wd) | [source](reports/tetracopiparvovirus-coverage-audit.html) | 2026-11-02 |
+| Amdoparvovirus — PSSM registry | [open](https://claude.ai/artifact/2MCUvk9r3nh4nkdJyxZHZK) | [source](reports/amdoparvovirus-pssm-registry.html) | 2026-11-02 |
+| Amdoparvovirus — vocabulary saturation | [open](https://claude.ai/artifact/LX7z2otFsSkqAbif6qbLg1) | [source](reports/amdoparvovirus-vocabulary-saturation.html) | 2026-11-02 |
+| Amdoparvovirus — coverage audit | [open](https://claude.ai/artifact/DwDcB9syhWAQRbzMP5BB9o) | [source](reports/amdoparvovirus-coverage-audit.html) | 2026-11-02 |
+| Protoparvovirus — coverage audit | [open](https://claude.ai/artifact/Wxh3ffuYKmHzqnFNxzMsfE) | [source](reports/protoparvovirus-coverage-audit.html) | 2026-11-02 |
+| DensovirinaeAmbi — coverage audit | [open](https://claude.ai/artifact/KwEMFuhTs1Q1CDnbfgHr8G) | [source](reports/densovirinaeambi-coverage-audit.html) | 2026-11-02 |
+| Protoparvovirus — PSSM registry | [open](https://claude.ai/artifact/3CL39bSvHXb77PTA97TQqb) | [source](reports/protoparvovirus-pssm-registry.html) | 2026-11-01 |
+| Protoparvovirus — vocabulary saturation | [open](https://claude.ai/artifact/RyZUyegBVzQszWEbScCJFT) | [source](reports/protoparvovirus-vocabulary-saturation.html) | 2026-11-01 |
+| DensovirinaeAmbi — PSSM registry | [open](https://claude.ai/artifact/7z5fcPPzDvUYKbweXHPbpM) | [source](reports/densovirinaeambi-pssm-registry.html) | 2026-11-01 |
+| DensovirinaeAmbi — vocabulary saturation | [open](https://claude.ai/artifact/PxZVQJDvFiYqKpZcAqrrBq) | [source](reports/densovirinaeambi-vocabulary-saturation.html) | 2026-11-01 |
+| Viral_Annotation Repair Docket | [open](https://claude.ai/artifact/CGS3iqj85aeUi3TWUS86bd) | [source](reports/viral-annotation-repair-docket.html) | 2026-10-14 |
+| Alsuviricetes Module Coverage | [open](https://claude.ai/artifact/NMZcwHNR7xQRB8TAfJck8T) | [source](reports/alsuviricetes-module-coverage.html) | 2026-09-18 |
 | BV-BRC String Collapse | [open](https://claude.ai/artifact/M28Cagwm9zThGVqmCUYNhw) | [source](reports/bvbrc-string-collapse.html) | 2026-09-17 |
-| RdRp Read Nucleation | [open](https://claude.ai/artifact/D4L5hjJdBZqaE5DSsHUaXq) | — | 2026-09-17 |
+| RdRp Read Nucleation | [open](https://claude.ai/artifact/D4L5hjJdBZqaE5DSsHUaXq) | [source](reports/rdrp-read-nucleation.html) | 2026-09-17 |
 | Anatomy of a Module Build | [open](https://claude.ai/artifact/T9s2wjJ5e3z93ePrBEX4f7) | [source](reports/togaviridae-build-anatomy.html) | 2026-09-15 |
 | LowVan Module Handbook | [open](https://claude.ai/artifact/19YxBdyb57P7Ukc71EcjXs) | [source](reports/lowvan-module-handbook.html) | 2026-09-11 |
-| LowVan Build Status | [open](https://claude.ai/artifact/2CHoELvZ74fRA2X83Maqxx) | — | 2026-09-11 |
-| Varicosavirus Protein Census | [open](https://claude.ai/artifact/4Gqf7KTGXU86FCFwDcyzJ2) | — | 2026-09-03 |
+| LowVan Build Status | [open](https://claude.ai/artifact/2CHoELvZ74fRA2X83Maqxx) | [source](reports/lowvan-build-status.html) | 2026-09-11 |
+| Varicosavirus Protein Census | [open](https://claude.ai/artifact/4Gqf7KTGXU86FCFwDcyzJ2) | [source](reports/varicosavirus-protein-census.html) | 2026-09-03 |
 
 ## Superseded
 

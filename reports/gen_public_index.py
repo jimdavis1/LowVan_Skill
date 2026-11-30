@@ -76,8 +76,8 @@ def pages_base():
 
 
 ART = re.compile(r"\[(live|open)\]\(https://claude\.ai/artifact/([A-Za-z0-9]+)\)")
-SRC = re.compile(r"\[(source|src only)\]\(reports/([a-z0-9._-]+\.html)\)")
-ANY_SRC = re.compile(r"\[([^\]]+)\]\(reports/([a-z0-9._-]+\.html)\)")
+SRC = re.compile(r"\[(source|src only)\]\(reports/([A-Za-z0-9._-]+\.html)\)")
+ANY_SRC = re.compile(r"\[([^\]]+)\]\(reports/([A-Za-z0-9._-]+\.html)\)")
 
 
 def id_to_file(md):
@@ -262,7 +262,7 @@ def main():
     open(os.path.join(ROOT, "PUBLIC_ARTIFACTS.md"), "w").write(out_md)
     open(os.path.join(ROOT, "index.html"), "w").write(to_html(out_md, base))
 
-    files = set(re.findall(re.escape(base) + r"reports/([a-z0-9._-]+\.html)", out_md))
+    files = set(re.findall(re.escape(base) + r"reports/([A-Za-z0-9._-]+\.html)", out_md))
     missing = sorted(f for f in files if not os.path.exists(os.path.join(HERE, f)))
     print("PUBLIC_ARTIFACTS.md and index.html")
     print("  %d artifact link(s) rewritten to the public copy" % stats["linked"])

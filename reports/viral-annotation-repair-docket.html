@@ -1,0 +1,419 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Viral_Annotation Repair Docket</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+/* Layout: a repair docket -- status strip, numbered work items as ruled rows, evidence last. */
+:root{
+  --bg:#EFF3F2; --surface:#FFFFFF; --sunk:#E5EBEA;
+  --ink:#15201E; --muted:#566966; --rule:#C7D3D1;
+  --accent:#0C6660; --accent-soft:#D9EAE8;
+  --amber:#8A5B00; --amber-soft:#F7EAD4;
+  --red:#9A2F24; --red-soft:#F7E0DB;
+  --display:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;
+  --body:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0D1413; --surface:#161F1E; --sunk:#1F2B29;
+  --ink:#E2E9E7; --muted:#93A5A2; --rule:#2C3A38;
+  --accent:#4FB9AF; --accent-soft:#17312F;
+  --amber:#D9A24A; --amber-soft:#2F2611;
+  --red:#E08471; --red-soft:#331B17;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0D1413; --surface:#161F1E; --sunk:#1F2B29;
+  --ink:#E2E9E7; --muted:#93A5A2; --rule:#2C3A38;
+  --accent:#4FB9AF; --accent-soft:#17312F;
+  --amber:#D9A24A; --amber-soft:#2F2611;
+  --red:#E08471; --red-soft:#331B17;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);
+  font-size:16px;line-height:1.62;margin:0}
+.wrap{max-width:60rem;margin:0 auto;padding-inline:20px;padding-block:0 72px}
+h1,h2,h3,.eyebrow,th,.badge,.num{font-family:var(--display)}
+h1{font-size:clamp(1.9rem,5vw,2.9rem);font-weight:700;letter-spacing:-.022em;
+  line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.25rem,3vw,1.55rem);font-weight:600;letter-spacing:-.012em;
+  margin:0;text-wrap:balance}
+h3{font-size:1rem;font-weight:600;margin:0 0 .3rem;letter-spacing:-.005em}
+p{margin:0 0 1rem;max-width:66ch}
+code,.mono{font-family:var(--mono);font-size:.875em;
+  background:var(--sunk);padding:.1em .38em;border-radius:3px}
+.eyebrow{font-size:.7rem;font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent)}
+
+/* masthead */
+header{border-bottom:2px solid var(--ink);padding-block:40px 20px;margin-bottom:34px}
+.sub{font-family:var(--display);color:var(--muted);font-size:1.02rem;
+  margin:.7rem 0 0;max-width:62ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;
+  font-family:var(--mono);font-size:.76rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:500}
+
+.hold{display:flex;gap:14px;align-items:flex-start;background:var(--amber-soft);
+  border-left:4px solid var(--amber);border-radius:0 6px 6px 0;
+  padding:16px 18px;margin-bottom:38px}
+.hold p{margin:0;font-size:.94rem}
+.hold .k{font-family:var(--display);font-weight:600;color:var(--amber);
+  font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;
+  white-space:nowrap;padding-top:.22rem}
+
+section{margin-bottom:44px}
+.shead{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--rule);
+  padding-bottom:9px;margin-bottom:18px}
+.num{font-family:var(--mono);font-size:.82rem;font-weight:600;color:var(--accent);
+  background:var(--accent-soft);border-radius:4px;padding:.18em .5em;
+  flex:none;letter-spacing:.02em}
+.shead .tail{margin-left:auto;font-family:var(--mono);font-size:.74rem;
+  color:var(--muted);white-space:nowrap}
+
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 14px;
+  border:1px solid var(--rule);border-radius:7px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.84rem;
+  font-variant-numeric:tabular-nums}
+th{font-size:.7rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--muted);text-align:left;padding:10px 13px;
+  border-bottom:1px solid var(--rule);white-space:nowrap;background:var(--sunk)}
+td{padding:9px 13px;border-bottom:1px solid var(--rule);vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+td.m,th.m{font-family:var(--mono);font-size:.79rem;white-space:nowrap}
+td.set{font-family:var(--mono);font-size:.79rem;font-weight:600;color:var(--accent);
+  white-space:nowrap}
+td.jud{color:var(--amber)}
+.wide{min-width:30ch;white-space:normal}
+
+.badge{display:inline-block;font-size:.66rem;font-weight:600;letter-spacing:.07em;
+  text-transform:uppercase;padding:.2em .55em;border-radius:3px;white-space:nowrap}
+.b-fix{background:var(--accent-soft);color:var(--accent)}
+.b-jud{background:var(--amber-soft);color:var(--amber)}
+.b-ver{background:var(--sunk);color:var(--muted)}
+
+.note{background:var(--surface);border:1px solid var(--rule);border-radius:7px;
+  padding:16px 18px;margin:0 0 14px}
+.note p:last-child{margin-bottom:0}
+.note h3{color:var(--accent)}
+
+pre{font-family:var(--mono);font-size:.78rem;line-height:1.55;background:var(--sunk);
+  border-radius:6px;padding:14px 16px;overflow-x:auto;margin:0 0 14px;
+  color:var(--ink)}
+.chain{display:block;white-space:pre}
+
+ol.steps{margin:0;padding-left:0;list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:38px;
+  margin-bottom:13px;max-width:64ch}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:.12em;
+  font-family:var(--mono);font-size:.74rem;font-weight:600;color:var(--accent);
+  background:var(--accent-soft);border-radius:4px;padding:.14em .52em}
+
+.keep{border-left:4px solid var(--rule);padding:4px 0 4px 18px;margin:0 0 14px}
+.delta{color:var(--red);font-weight:600}
+.good{color:var(--accent);font-weight:600}
+footer{border-top:1px solid var(--rule);padding-top:18px;margin-top:10px;
+  font-family:var(--mono);font-size:.74rem;color:var(--muted)}
+@media (max-width:560px){
+  .shead{flex-wrap:wrap}
+  .shead .tail{margin-left:0;width:100%}
+}
+</style>
+
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">LowVan &middot; pending work</div>
+  <h1>Viral_Annotation Repair Docket</h1>
+  <p class="sub">Four items found while tracing the Norovirus mature-peptide
+  over-extension. Three are repairs to <span class="mono">Viral_PSSM.json</span>;
+  one is a re-measurement. None has been applied.</p>
+  <div class="meta">
+    <span>raised <b>14 October 2026</b></span>
+    <span>repo <b>~/Viral_Annotation</b></span>
+    <span>file <b>Viral_PSSM.json</b></span>
+    <span>modules <b>38</b></span>
+    <span>mat_peptides <b>129</b></span>
+  </div>
+</header>
+
+<div class="hold">
+  <div class="k">Hold</div>
+  <p>This repo is not to be touched in the current session, by instruction.
+  Nothing in it has been modified &mdash; the findings below were read out of it,
+  not written into it. The companion fixes to the build tooling are already
+  committed in the skill repo (<span class="mono">6e181023</span>); these four
+  items are what remains, on the runtime side.</p>
+</div>
+
+<section>
+  <div class="shead">
+    <span class="num">01</span>
+    <h2>Seven mature peptides with no explicit <span class="mono">upstream_ext</span></h2>
+    <span class="tail"><span class="badge b-fix">fix</span></span>
+  </div>
+
+  <p>These seven carry <strong>no <code>upstream_ext</code> key at all</strong>, and
+  no <code>downstream_ext</code>. Perl reads a missing key as <code>undef</code>,
+  which is falsy, so <code>scan_to_met_start</code> never fires and the calls are
+  correct today. They are right by accident rather than by declaration, and
+  nothing in the file records the intent.</p>
+
+  <p>Every other mature peptide in the file states both flags: <strong>100</strong>
+  at <code>upstream_ext: 0</code> and <strong>22</strong> at <code>1</code>, the
+  latter all leading products, where the hit already begins with Met and the scan
+  is a no-op.</p>
+
+  <div class="scroll"><table>
+    <thead><tr>
+      <th class="m">#</th><th class="m">Module</th><th class="m">Feature</th>
+      <th class="wide">Annotation</th><th class="wide">Chain position</th>
+      <th class="m">upstream_ext</th><th class="m">downstream_ext</th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="m">1</td><td class="m">Alphacoronavirus</td><td class="m">NSP12</td>
+        <td class="wide">RNA-dependent RNA polymerase</td>
+        <td class="wide">internal &mdash; NSP11 &rarr; <b>NSP12</b> &rarr; NSP13</td>
+        <td class="set">0</td><td class="set">0</td></tr>
+      <tr><td class="m">2</td><td class="m">Betacoronavirus</td><td class="m">NSP12</td>
+        <td class="wide">RNA-dependent RNA polymerase</td>
+        <td class="wide">internal &mdash; NSP11 &rarr; <b>NSP12</b> &rarr; NSP13</td>
+        <td class="set">0</td><td class="set">0</td></tr>
+      <tr><td class="m">3</td><td class="m">Deltacoronavirus</td><td class="m">NSP12</td>
+        <td class="wide">RNA-dependent RNA polymerase</td>
+        <td class="wide">internal &mdash; NSP11 &rarr; <b>NSP12</b> &rarr; NSP13</td>
+        <td class="set">0</td><td class="set">0</td></tr>
+      <tr><td class="m">4</td><td class="m">Gammacoronavirus</td><td class="m">NSP12</td>
+        <td class="wide">RNA-dependent RNA polymerase</td>
+        <td class="wide">internal &mdash; NSP11 &rarr; <b>NSP12</b> &rarr; NSP13</td>
+        <td class="set">0</td><td class="set">0</td></tr>
+      <tr><td class="m">5</td><td class="m">Arenaviridae</td><td class="m">GP1</td>
+        <td class="wide">Mature N-terminal envelope glycoprotein Gn</td>
+        <td class="wide">internal &mdash; SSP &rarr; <b>GP1</b> &rarr; GP2</td>
+        <td class="set">0</td><td class="set">0</td></tr>
+      <tr><td class="m">6</td><td class="m">Orthoebolavirus</td><td class="m">Gn</td>
+        <td class="wide">Mature N-terminal envelope glycoprotein Gn</td>
+        <td class="wide">internal &mdash; SP &rarr; <b>Gn</b> &rarr; Gc</td>
+        <td class="set">0</td><td class="set">0</td></tr>
+      <tr><td class="m">7</td><td class="m">Orthoebolavirus</td><td class="m">ssGP</td>
+        <td class="wide">Small soluble glycoprotein ssGP</td>
+        <td class="wide">C-terminal &mdash; see note</td>
+        <td class="set">0</td><td class="set jud">1</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="note">
+    <h3>NSP12 &mdash; deliberate, not copied</h3>
+    <p>NSP12 is the ribosomal-frameshift product spanning the ORF1a/ORF1b junction.
+    That does not change the N-terminal flag &mdash; the terminus is still an MPRO
+    cleavage site and not a Met &mdash; but it is the reason to set it on purpose
+    rather than copy NSP13&rsquo;s row.</p>
+  </div>
+
+  <div class="note">
+    <h3>ssGP &mdash; the one judgement call <span class="badge b-jud">curator</span></h3>
+    <p>Both other Orthoebolavirus chains terminate in a product that runs to the
+    stop, and both already carry <code>downstream_ext: 1</code>:</p>
+    <pre><span class="chain">GPC            -&gt; SP + Gn + Gc        Gc     down=1
+sGP_Precursor  -&gt; SP + sGP + Delta    Delta  down=1
+(edited)       -&gt; SP + ssGP ?         ssGP   down=?</span></pre>
+    <p>ssGP has no downstream partner declared in the module, so its C-terminus is
+    the protein&rsquo;s real end and <code>downstream_ext: 1</code> follows. Its
+    N-terminus sits after the signal peptide, matching <code>sGP</code>, which is
+    explicitly <code>0/0</code> and shares that terminus &mdash; hence
+    <code>upstream_ext: 0</code>. Confirm before applying.</p>
+  </div>
+</section>
+
+<section>
+  <div class="shead">
+    <span class="num">02</span>
+    <h2>Segment rename &mdash; Fimoviridae and Dichorhavirus</h2>
+    <span class="tail"><span class="badge b-fix">fix</span> 12 features</span>
+  </div>
+
+  <p>A segment is named for the major protein it encodes,
+  <code>&lt;PROTEIN&gt; Segment</code>, as the orthomyxovirus modules do. Where a
+  segment carries several genes it takes the name of the first and major one,
+  which is already how influenza&rsquo;s <code>M Segment</code> and
+  <code>NS1 Segment</code> work. These two modules are the last still numbered;
+  the other 66 follow the convention.</p>
+
+  <p>It is not cosmetic. <code>viral_genome_quality.pl</code> infers a
+  contig&rsquo;s segment from the features called on it, so the segment name is
+  what reaches the operator. <em>Contig is missing: NSP5 Segment</em> says what is
+  absent; <em>Contig is missing: Segment 11</em> makes the reader go and look it
+  up.</p>
+
+  <div class="scroll"><table>
+    <thead><tr>
+      <th class="m">Module</th><th class="m">From</th><th class="m">To</th>
+      <th class="wide">Carries</th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="m">Fimoviridae</td><td class="m">Segment 1</td><td class="set">L Segment</td>
+        <td class="wide">RNA-dependent RNA polymerase</td></tr>
+      <tr><td class="m">Fimoviridae</td><td class="m">Segment 2</td><td class="set">GPC Segment</td>
+        <td class="wide">Pre-glycoprotein polyprotein GP complex</td></tr>
+      <tr><td class="m">Fimoviridae</td><td class="m">Segment 3</td><td class="set">N Segment</td>
+        <td class="wide">Nucleocapsid protein</td></tr>
+      <tr><td class="m">Fimoviridae</td><td class="m">Segment 4</td><td class="set">MOV Segment</td>
+        <td class="wide">Movement protein</td></tr>
+      <tr><td class="m">Dichorhavirus</td><td class="m">Segment 1</td><td class="set">N Segment</td>
+        <td class="wide">N, P, MOV, M, G (+ G_MAT, G_SP) &mdash; rhabdovirus order, first/major rule</td></tr>
+      <tr><td class="m">Dichorhavirus</td><td class="m">Segment 2</td><td class="set">L Segment</td>
+        <td class="wide">L alone</td></tr>
+    </tbody>
+  </table></div>
+
+  <p>Fimoviridae <code>P7</code>, <code>P8</code> and the 15 <code>UNC*</code>
+  features sit on the variable RNA5&ndash;8 and carry no segment. Leave them
+  alone.</p>
+
+  <h3 style="margin-top:22px">Order of operations</h3>
+  <ol class="steps">
+    <li>Edit the <code>segments</code> dict <strong>keys</strong> and every
+      feature&rsquo;s <code>segment</code> value, both modules &mdash; 12 features
+      (4 Fimoviridae, 8 Dichorhavirus).</li>
+    <li>Flip the Segment column of the 4 Fimoviridae rows in
+      <code>LowVan_Skill/skill/assets/annotation-vocabulary.tsv</code>. They were
+      reverted to the numbered form on purpose so the vocabulary keeps describing
+      the modules as they ship; change them in the same commit or
+      <code>check_annotations.py</code> will disagree. Dichorhavirus is not in that
+      file.</li>
+    <li>Re-run <code>json_canon.py --write</code>.</li>
+    <li>Re-run the held-out panel for both modules. The quality tool embeds segment
+      names in its flags, so any published page quoting a flag goes stale. This is
+      why the Sedoreoviridae panels were re-run when their segments were renamed;
+      it is not optional where those modules have live pages.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="shead">
+    <span class="num">03</span>
+    <h2>Confirm <span class="mono">Gammainfluenzavirus P31</span></h2>
+    <span class="tail"><span class="badge b-ver">verify</span> 1 feature</span>
+  </div>
+  <p><code>P31</code> is annotated &ldquo;p31 cleavage product&rdquo; and carries
+  <code>upstream_ext: 1</code>. Of the 22 mature peptides holding that flag, it is
+  the only one not self-evidently a <em>leading</em> product &mdash; the others are
+  signal peptides (<code>SP</code>, <code>G_SP</code>, <code>HA-SP</code>,
+  <code>HEF-SP</code>, <code>SSP</code>) and coronavirus
+  <code>NSP1</code>/<code>NSP1-2</code>, whose N-terminus is the parent&rsquo;s
+  initiating Met.</p>
+  <p>If P31&rsquo;s N-terminus is a cleavage site rather than that Met, the flag
+  should be <code>0</code> and the feature is currently over-extending the same way
+  Norovirus did. Like <code>CM2</code> it has no <code>min_len</code> or
+  <code>max_len</code>, so nothing downstream would flag the drift. The test: call
+  it on a panel and check whether it shares a start coordinate with its parent.</p>
+</section>
+
+<section>
+  <div class="shead">
+    <span class="num">04</span>
+    <h2>Re-measure routing for the segmented modules</h2>
+    <span class="tail"><span class="badge b-ver">verify</span> no repair expected</span>
+  </div>
+  <p>The rep contigs for the segmented modules were selected before
+  <code>build_rep_contigs.py</code> gained <code>--segment-level</code>. The shipped
+  files are <strong>structurally sound</strong> &mdash; one FASTA record per segment,
+  not fused &mdash; so this is a measurement question, not a repair: the
+  concatenated-genome rule under-reported Orbivirus at 54.7% where the truth was
+  100%, so the routing figures quoted for these modules may be wrong in the same
+  direction.</p>
+  <div class="scroll"><table>
+    <thead><tr><th class="m">Module</th><th class="m">Rep files</th><th class="m">Records in first</th></tr></thead>
+    <tbody>
+      <tr><td class="m">Alphainfluenzavirus</td><td class="m">2</td><td class="m">8</td></tr>
+      <tr><td class="m">Betainfluenzavirus</td><td class="m">1</td><td class="m">8</td></tr>
+      <tr><td class="m">Gammainfluenzavirus</td><td class="m">1</td><td class="m">7</td></tr>
+      <tr><td class="m">Deltainfluenzavirus</td><td class="m">1</td><td class="m">7</td></tr>
+      <tr><td class="m">Isavirus</td><td class="m">1</td><td class="m">8</td></tr>
+      <tr><td class="m">Fimoviridae</td><td class="m">4</td><td class="m">8</td></tr>
+      <tr><td class="m">Hantaviridae</td><td class="m">3</td><td class="m">3</td></tr>
+      <tr><td class="m">Nairoviridae</td><td class="m">4</td><td class="m">3</td></tr>
+      <tr><td class="m">Peribunyaviridae</td><td class="m">5</td><td class="m">3</td></tr>
+      <tr><td class="m">Phenuiviridae</td><td class="m">14</td><td class="m">3</td></tr>
+      <tr><td class="m">Tospoviridae</td><td class="m">3</td><td class="m">3</td></tr>
+      <tr><td class="m">Arenaviridae</td><td class="m">6</td><td class="m">2</td></tr>
+    </tbody>
+  </table></div>
+  <p>Sedoreoviridae was already rebuilt against the new rule and is excluded.</p>
+</section>
+
+<section>
+  <div class="shead">
+    <span class="num">&mdash;</span>
+    <h2>What must <em>not</em> change</h2>
+  </div>
+  <div class="keep">
+    <p><strong>The 27 C-terminal mature peptides carrying
+    <code>downstream_ext: 1</code> are correct.</strong>
+    <code>S2</code>, <code>HA2</code>, <code>G_MAT</code>, <code>GP2</code>,
+    <code>Gc</code>, <code>F1</code>, <code>NSP11</code>, <code>NSP16</code>,
+    <code>HEF2</code>, <code>Delta</code>, <code>CM2</code> and the rest. A
+    C-terminal product should scan to the stop unless biology says it ends earlier;
+    without the scan its C-terminus is wherever the PSSM hit happened to stop, an
+    artefact of profile coverage rather than a boundary.</p>
+    <p>The schema reference previously stated the opposite &mdash; that every mature
+    peptide takes <code>downstream_ext: 0</code>. That text was wrong and has been
+    corrected in the skill repo. No change is needed here.</p>
+  </div>
+</section>
+
+<section>
+  <div class="shead">
+    <span class="num">&mdash;</span>
+    <h2>Why this came up</h2>
+    <span class="tail">the Norovirus defect</span>
+  </div>
+
+  <p><code>upstream_ext: 1</code> runs <code>scan_to_met_start</code>, which walks
+  <strong>left</strong> in 3-nucleotide steps until it meets a Met or a stop. An
+  internal mature peptide never begins with Met, so the scan fires on every call
+  &mdash; and inside a polyprotein ORF there is no stop to halt it, so it runs into
+  the upstream neighbour and halts at an arbitrary Met. The annotator&rsquo;s own
+  comment says <em>&ldquo;This must be turned off if there is a non-AUG
+  start&rdquo;</em>; a mature peptide has no start codon at all.</p>
+
+  <p>Norovirus declared six mature peptides in a row and shipped with the flag on
+  all six, putting that scan in front of five cleaved N-termini at once. Measured
+  across a 40-genome panel:</p>
+
+  <div class="scroll"><table>
+    <thead><tr>
+      <th class="wide">Measure</th><th class="m">up=1</th><th class="m">up=0</th>
+      <th class="m">Literature</th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="wide">NS6, aa</td><td class="m delta">345</td><td class="m good">180</td><td class="m">181</td></tr>
+      <tr><td class="wide">NS7, aa</td><td class="m delta">561</td><td class="m good">510</td><td class="m">510</td></tr>
+      <tr><td class="wide">Junctions overlapping</td><td class="m delta">200 / 200</td><td class="m good">2 / 200</td><td class="m">0</td></tr>
+      <tr><td class="wide">sum(peptides) &minus; polyprotein</td><td class="m delta">+371 aa</td><td class="m good">&minus;4 aa</td><td class="m">0</td></tr>
+    </tbody>
+  </table></div>
+
+  <p>Nothing errored, every profile self-recalled, and the spot checks looked fine
+  &mdash; the peptides simply ran into each other. Picornaviridae, built by the
+  other generator, which had the rule right, tiles exactly over 531 annotated
+  genomes and 5,186 adjacent pairs: median gap 0, median
+  sum-minus-polyprotein 0.</p>
+
+  <div class="note">
+    <h3>The cheap test, worth copying into any polyprotein module</h3>
+    <p>Sum a precursor&rsquo;s products across every panel genome and subtract the
+    precursor. It should be about zero. For Norovirus it was <span class="delta">+371</span>.
+    This is now a gate in the skill&rsquo;s step 14, not a diagnostic.</p>
+  </div>
+</section>
+
+<footer>
+  LowVan &middot; raised 14 October 2026 &middot; findings read from
+  ~/Viral_Annotation, which was not modified &middot; tooling fixes committed
+  separately as 6e181023
+</footer>
+
+</div>
+
+</body></html>
