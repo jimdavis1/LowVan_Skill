@@ -271,6 +271,63 @@ row as a controlled-vocabulary string, so this two-feature module reported three
 It reaches **every circular taxon** -- Kolmioviridae and Hepadnaviridae so far.
 Fixed by skipping non-feature rows.
 
+### Checked and ruled out -- no large antigen in the non-HDV kolmioviruses
+
+`Deltavirus` declares two antigen forms and `Kolmioviridae` one, so the obvious
+missing feature is a kolmiovirus equivalent of `L-HDAg`. **It does not exist.**
+Measured 27 Nov 2026 by reading through the `DAg` terminator in all 41 genomes:
+
+- extension lengths past the stop scatter across 1, 2, 3, 4, 5, 7, 9, 18, 21,
+  27, 28, 36 and 39 aa, with **no convergence on the 19-20 aa** that defines
+  the HDV extension;
+- **no CXXQ-like prenylation box in any of the 41** (HDV ends at Cys211 CRPQ);
+- the `DAg` collection is unimodal, 172-229 aa, with no S/L length split.
+
+The one shared extension -- 18 aa, `GNLEAKGEPPPT[SP]RKIPE`, in the eleven
+`2751480` deposits -- is eleven deposits of ONE virus and carries no box.
+So there is no second antigen feature to build, and no `transl_except` is
+needed on this module. Do not re-open this without new experimental evidence.
+
+### ORF2b -- junction FOUND, but the protein is not made by the virus (27 Nov 2026)
+
+**The junction is no longer the blocker. The evidence for the protein is.**
+
+bioRxiv stopped rate-limiting. The v1 PDF's figure text extracts cleanly
+(figure labels are vector text, not raster), giving what no version states in
+prose. From v1 Fig. 3B and 3F, on a 1,672 nt genome:
+
+| item | value | source |
+|---|---|---|
+| ORF2 ORF | **83-490** (408 nt = 135 aa + stop) | v1 Fig. 3B label |
+| "ORF3" | 496-164 | v1 Fig. 3B label (v3 drops ORF3 entirely) |
+| splice donor / acceptor | **375 and 468** | v1 Fig. 3F gray numbers |
+| intron | ~93-94 nt, GU-AG, polypyrimidine tract upstream of the acceptor | v1 Fig. 3F |
+| conserved across | genotypes 1, 2, 3 (SRR10526804 / SRR10526851 / SRR13480240) | v1 Fig. 3F |
+
+**THREE CAVEATS, any one of which would stop a build on its own:**
+
+1. The legend says *"nucleotide position in **alignment** of full-genome
+   sequences"*. These are ALIGNMENT columns, not coordinates on any genome.
+2. They are **v1** numbering. v3 renamed things -- v1 has an ORF2 *and* an
+   ORF3; v3 mentions only ORF2 -- and v3 states no coordinates at all, so the
+   two cannot be reconciled from the papers.
+3. **No scKoV genome is in this module** (BV-BRC holds only the 761 nt partial
+   BR001664), so there is nothing to anchor the alignment columns onto.
+
+**And the reason not to build it anyway.** In scKoV-replicating QT6 cells the
+authors' own western blot shows one ORF2 band at ORF2a's size with
+*"no band corresponding to ORF2b (16.4 kDa) was observed (Fig. 2B)"*. They
+attribute this to *"splicing of the ORF2 transcript occurs at low efficiency"*.
+ORF2b protein appears **only** from a plasmid built to express ORF2b directly
+(Results 2.4, Fig. 3B), which demonstrates the ORF is translatable, not that the
+virus makes it. The 149-150 aa length is from Supplementary Table S3 and is a
+PREDICTED size; v3's main text never states ORF2b's length.
+
+So ORF2b is a proven **transcript** and an unproven **protein**. The standing
+rule for this project is that a feature is a protein proven in the literature.
+**Recommend: do not build ORF2b.** Revisit if ORF2b protein is ever shown in
+replicating virus or in infected tissue.
+
 ### Still not built
 
 - **The spliced ORF2b isoform.** Junctions appear only in figures of the preprint
