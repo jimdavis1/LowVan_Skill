@@ -170,7 +170,7 @@ Not made: genome map.
 | Alphanodavirus — the insect nodaviruses String Collapse | [open](https://claude.ai/artifact/RRRLhkxDkY8memkCXySMXT) | [source](reports/alphanodavirus-string-collapse.html) | 2026-11-22 |
 | Alphanodavirus — the insect nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/CUEET93DRQ9C28b4VFxgZp) | [source](reports/alphanodavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/alphanodavirus-genome-map.html).
 
 ### Alphapapillomavirus
 
@@ -192,7 +192,7 @@ Not made: genome map.
 | Alpharetrovirus String Collapse | [open](https://claude.ai/artifact/CfpgXESRmcejTpMaqkga2H) | [source](reports/alpharetrovirus-string-collapse.html) | 2026-10-28 |
 | Alpharetrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/2se3RSaF9Cbv1brCHo3uxp) | [source](reports/alpharetrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/alpharetrovirus-genome-map.html).
 
 ### Amdoparvovirus
 
@@ -201,8 +201,7 @@ Not made: genome map.
 | Amdoparvovirus Coverage Audit | [open](https://claude.ai/artifact/DwDcB9syhWAQRbzMP5BB9o) | [source](reports/amdoparvovirus-coverage-audit.html) | 2026-11-17 |
 | Amdoparvovirus String Collapse | [open](https://claude.ai/artifact/PxHeyoB1J2JS6gzPKkpeX7) | [source](reports/amdoparvovirus-string-collapse.html) | 2026-11-02 |
 
-Built but never published, source is here: [PSSM registry](reports/amdoparvovirus-pssm-registry.html), [vocabulary saturation](reports/amdoparvovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](reports/amdoparvovirus-pssm-registry.html), [vocabulary saturation](reports/amdoparvovirus-vocabulary-saturation.html), [genome map](reports/amdoparvovirus-genome-map.html).
 
 ### Ampelovirus
 
@@ -235,7 +234,7 @@ Not made: genome map.
 | Arteriviridae String Collapse | [open](https://claude.ai/artifact/9L9ihMnmNdeis1FfyGhb3A) | [source](reports/arteriviridae-string-collapse.html) | 2026-11-21 |
 | Arteriviridae Vocabulary Saturation | [open](https://claude.ai/artifact/DWKLpXVvF5uWNo9vWiKtZe) | [source](reports/arteriviridae-vocabulary-saturation.html) | 2026-11-21 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/arteriviridae-genome-map.html).
 
 ### Avastrovirus
 
@@ -254,8 +253,7 @@ Not made: genome map.
 |---|---|---|---|
 | Aviadenovirus Coverage Audit | [open](https://claude.ai/artifact/9h1S1c4RPid8rcPjHucwtk) | [source](reports/aviadenovirus-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](reports/aviadenovirus-pssm-registry.html), [string collapse](reports/aviadenovirus-string-collapse.html), [vocabulary saturation](reports/aviadenovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](reports/aviadenovirus-pssm-registry.html), [string collapse](reports/aviadenovirus-string-collapse.html), [vocabulary saturation](reports/aviadenovirus-vocabulary-saturation.html), [genome map](reports/aviadenovirus-genome-map.html).
 
 ### Avian Orthoreovirus
 
@@ -296,8 +294,7 @@ Not made: genome map.
 |---|---|---|---|
 | Barthadenovirus Coverage Audit | [open](https://claude.ai/artifact/9shXBryhfpqZGUzPBsDjJR) | [source](reports/barthadenovirus-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](reports/barthadenovirus-pssm-registry.html), [string collapse](reports/barthadenovirus-string-collapse.html), [vocabulary saturation](reports/barthadenovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](reports/barthadenovirus-pssm-registry.html), [string collapse](reports/barthadenovirus-string-collapse.html), [vocabulary saturation](reports/barthadenovirus-vocabulary-saturation.html), [genome map](reports/barthadenovirus-genome-map.html).
 
 ### Bavovirus
 
@@ -319,7 +316,7 @@ Not made: genome map.
 | Betanodavirus — the fish nervous necrosis viruses String Collapse | [open](https://claude.ai/artifact/NqwBHL2Ne4NTjHhi2TUWXR) | [source](reports/betanodavirus-string-collapse.html) | 2026-11-22 |
 | Betanodavirus — the fish nervous necrosis viruses Vocabulary Saturation | [open](https://claude.ai/artifact/WkqJy9BUfEiPXjLbp9RDSq) | [source](reports/betanodavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/betanodavirus-genome-map.html).
 
 ### Betapapillomavirus
 
@@ -341,7 +338,7 @@ Not made: genome map.
 | Betaretrovirus String Collapse | [open](https://claude.ai/artifact/QmBMhMeySeeWx1xSEGB7b2) | [source](reports/betaretrovirus-string-collapse.html) | 2026-10-28 |
 | Betaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/XPJL3x1kDK7NtrULEvg7wi) | [source](reports/betaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/betaretrovirus-genome-map.html).
 
 ### Birnaviridae
 
@@ -363,7 +360,7 @@ Not made: genome map.
 | Bocaparvovirus String Collapse | [open](https://claude.ai/artifact/VZJSrH8RoyZhd6DRXLvCSR) | [source](reports/bocaparvovirus-string-collapse.html) | 2026-10-29 |
 | Bocaparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RRhZe9QT2uziPZDKQSqcZP) | [source](reports/bocaparvovirus-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/bocaparvovirus-genome-map.html).
 
 ### Bornaviridae
 
@@ -483,7 +480,7 @@ Not made: genome map.
 | Deltaretrovirus String Collapse | [open](https://claude.ai/artifact/Mvm31NpChCPQJmGEM6RNNy) | [source](reports/deltaretrovirus-string-collapse.html) | 2026-10-28 |
 | Deltaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/1cZ4bd5xSjkYD11d2R2eJA) | [source](reports/deltaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/deltaretrovirus-genome-map.html).
 
 ### Deltavirus
 
@@ -502,8 +499,7 @@ Not made: genome map.
 | DensovirinaeAmbi Coverage Audit | [open](https://claude.ai/artifact/KwEMFuhTs1Q1CDnbfgHr8G) | [source](reports/densovirinaeambi-coverage-audit.html) | 2026-11-17 |
 | DensovirinaeAmbi String Collapse | [open](https://claude.ai/artifact/L3dvqYNFMgpgMCYdGNBHLw) | [source](reports/densovirinaeambi-string-collapse.html) | 2026-10-29 |
 
-Built but never published, source is here: [PSSM registry](reports/densovirinaeambi-pssm-registry.html), [vocabulary saturation](reports/densovirinaeambi-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](reports/densovirinaeambi-pssm-registry.html), [vocabulary saturation](reports/densovirinaeambi-vocabulary-saturation.html), [genome map](reports/densovirinaeambi-genome-map.html).
 
 ### DensovirinaeMono
 
@@ -514,7 +510,7 @@ Not made: genome map.
 | DensovirinaeMono String Collapse | [open](https://claude.ai/artifact/W8KtrAP7RKtxyPFnc7b8f6) | [source](reports/densovirinaemono-string-collapse.html) | 2026-10-29 |
 | DensovirinaeMono Vocabulary Saturation | [open](https://claude.ai/artifact/Kz2VW7uAUBXqhrzbUWVG5c) | [source](reports/densovirinaemono-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/densovirinaemono-genome-map.html).
 
 ### Dependoparvovirus
 
@@ -525,7 +521,7 @@ Not made: genome map.
 | Dependoparvovirus String Collapse | [open](https://claude.ai/artifact/2yjAcCjsvQdjp7BYYsw7by) | [source](reports/dependoparvovirus-string-collapse.html) | 2026-10-29 |
 | Dependoparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/H8oTo9CBskJLahQgv7EUC9) | [source](reports/dependoparvovirus-vocabulary-saturation.html) | 2026-11-02 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/dependoparvovirus-genome-map.html).
 
 ### Dyoiotapapillomavirus
 
@@ -547,7 +543,7 @@ Not made: genome map.
 | EIAV String Collapse | [open](https://claude.ai/artifact/DQXCqiqr1tfpqnk8XL4GNP) | [source](reports/eiav-string-collapse.html) | 2026-10-27 |
 | EIAV Vocabulary Saturation | [open](https://claude.ai/artifact/Y7TcE3b757coYzcJbXyVbc) | [source](reports/eiav-vocabulary-saturation.html) | 2026-10-27 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/eiav-genome-map.html).
 
 ### Enterovirus
 
@@ -569,7 +565,7 @@ Not made: genome map.
 | Erythroparvovirus String Collapse | [open](https://claude.ai/artifact/3MvexZCs6HE9mQQpADMAyd) | [source](reports/erythroparvovirus-string-collapse.html) | 2026-10-29 |
 | Erythroparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/CmWhNFFMrSNrwfu7QLvRUQ) | [source](reports/erythroparvovirus-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/erythroparvovirus-genome-map.html).
 
 ### FIV
 
@@ -580,7 +576,7 @@ Not made: genome map.
 | FIV String Collapse | [open](https://claude.ai/artifact/3WRzchSem6DgBohmYFQMmL) | [source](reports/fiv-string-collapse.html) | 2026-10-27 |
 | FIV Vocabulary Saturation | [open](https://claude.ai/artifact/QsKfmM4MTshtERZAeNqZHJ) | [source](reports/fiv-vocabulary-saturation.html) | 2026-10-27 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/fiv-genome-map.html).
 
 ### Gammapapillomavirus
 
@@ -602,7 +598,7 @@ Not made: genome map.
 | Gammaretrovirus String Collapse | [open](https://claude.ai/artifact/Q8bws2vKjuyKBb4ZAuCCAF) | [source](reports/gammaretrovirus-string-collapse.html) | 2026-10-28 |
 | Gammaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/SnWBfiMoMut4R5Ykff8GEg) | [source](reports/gammaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/gammaretrovirus-genome-map.html).
 
 ### Hamaparvovirinae
 
@@ -613,7 +609,7 @@ Not made: genome map.
 | Hamaparvovirinae String Collapse | [open](https://claude.ai/artifact/5EfjTxcX3VK5VJtJZRHebN) | [source](reports/hamaparvovirinae-string-collapse.html) | 2026-10-29 |
 | Hamaparvovirinae Vocabulary Saturation | [open](https://claude.ai/artifact/XqSG3kZMFmgbRmsKuGhvGd) | [source](reports/hamaparvovirinae-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/hamaparvovirinae-genome-map.html).
 
 ### Hepaciviridae
 
@@ -657,7 +653,7 @@ Not made: genome map.
 | HIV-1 String Collapse | [open](https://claude.ai/artifact/4MYTtF1b6CK2zVFcffChS2) | [source](reports/hiv1-string-collapse.html) | 2026-10-28 |
 | HIV-1 Vocabulary Saturation | [open](https://claude.ai/artifact/1Cix57VHwBNRs6qCbf6Apm) | [source](reports/hiv1-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/hiv1-genome-map.html).
 
 ### HIV2
 
@@ -668,7 +664,7 @@ Not made: genome map.
 | HIV2 String Collapse | [open](https://claude.ai/artifact/KbGvBwhAtTVTCawuggMUx9) | [source](reports/hiv2-string-collapse.html) | 2026-10-27 |
 | HIV2 Vocabulary Saturation | [open](https://claude.ai/artifact/P7XMfPgbeAKkVBSRsrLNQL) | [source](reports/hiv2-vocabulary-saturation.html) | 2026-10-27 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/hiv2-genome-map.html).
 
 ### Kobuvirus
 
@@ -722,7 +718,7 @@ Not made: genome map.
 | Le Blanc nodavirus — the Caenorhabditis nodaviruses String Collapse | [open](https://claude.ai/artifact/S5HSfuke1vRjptjSJboMEv) | [source](reports/le-blanc-nodavirus-string-collapse.html) | 2026-11-22 |
 | Le Blanc nodavirus — the Caenorhabditis nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/R6dwynrfa9tiHbBHqDzB7L) | [source](reports/le-blanc-nodavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/le-blanc-nodavirus-genome-map.html).
 
 ### Macrobrachium rosenbergii nodavirus
 
@@ -733,7 +729,7 @@ Not made: genome map.
 | Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses String Collapse | [open](https://claude.ai/artifact/KiMLNvA2iHYMkzEzaecv93) | [source](reports/macrobrachium-rosenbergii-nodavirus-string-collapse.html) | 2026-11-22 |
 | Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/SYJmXqc79owHWhvBMrFpva) | [source](reports/macrobrachium-rosenbergii-nodavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/macrobrachium-rosenbergii-nodavirus-genome-map.html).
 
 ### Mamastrovirus
 
@@ -774,8 +770,7 @@ Not made: genome map.
 |---|---|---|---|
 | Mastadenovirus Coverage Audit | [open](https://claude.ai/artifact/EHrMKkokxNXYtdSVtAChZJ) | [source](reports/mastadenovirus-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](reports/mastadenovirus-pssm-registry.html), [string collapse](reports/mastadenovirus-string-collapse.html), [vocabulary saturation](reports/mastadenovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](reports/mastadenovirus-pssm-registry.html), [string collapse](reports/mastadenovirus-string-collapse.html), [vocabulary saturation](reports/mastadenovirus-vocabulary-saturation.html), [genome map](reports/mastadenovirus-genome-map.html).
 
 ### Mastadenovirus_MultiFiber
 
@@ -783,8 +778,7 @@ Not made: genome map.
 |---|---|---|---|
 | Mastadenovirus MultiFiber Coverage Audit | [open](https://claude.ai/artifact/A1Ls5wqAxTfgTfH8zqtZa7) | [source](reports/mastadenovirus-multifiber-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](reports/mastadenovirus-multifiber-pssm-registry.html), [string collapse](reports/mastadenovirus-multifiber-string-collapse.html), [vocabulary saturation](reports/mastadenovirus-multifiber-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](reports/mastadenovirus-multifiber-pssm-registry.html), [string collapse](reports/mastadenovirus-multifiber-string-collapse.html), [vocabulary saturation](reports/mastadenovirus-multifiber-vocabulary-saturation.html), [genome map](reports/mastadenovirus-multifiber-genome-map.html).
 
 ### Matonaviridae
 
@@ -817,7 +811,7 @@ Not made: genome map.
 | Nimanivirus String Collapse | [open](https://claude.ai/artifact/YU11Sb1gMRB2HVYKZEdq3q) | [source](reports/nimanivirus-string-collapse.html) | 2026-11-22 |
 | Nimanivirus Vocabulary Saturation | [open](https://claude.ai/artifact/X92kGPhWcnMyuTBPTRjS7A) | [source](reports/nimanivirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/nimanivirus-genome-map.html).
 
 ### Norovirus
 
@@ -839,7 +833,7 @@ Not made: genome map.
 | Okavirus String Collapse | [open](https://claude.ai/artifact/RKNvVrHuJyqtL63buXY65s) | [source](reports/okavirus-string-collapse.html) | 2026-11-22 |
 | Okavirus Vocabulary Saturation | [open](https://claude.ai/artifact/HwqTaFW2dhYuVJcvGQXq1U) | [source](reports/okavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/okavirus-genome-map.html).
 
 ### Orbivirus
 
@@ -998,8 +992,7 @@ Not made: genome map.
 | Protoparvovirus Coverage Audit | [open](https://claude.ai/artifact/Wxh3ffuYKmHzqnFNxzMsfE) | [source](reports/protoparvovirus-coverage-audit.html) | 2026-11-17 |
 | Protoparvovirus String Collapse | [open](https://claude.ai/artifact/KBU1KeEYqBDGco27VKRx1T) | [source](reports/protoparvovirus-string-collapse.html) | 2026-10-29 |
 
-Built but never published, source is here: [PSSM registry](reports/protoparvovirus-pssm-registry.html), [vocabulary saturation](reports/protoparvovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](reports/protoparvovirus-pssm-registry.html), [vocabulary saturation](reports/protoparvovirus-vocabulary-saturation.html), [genome map](reports/protoparvovirus-genome-map.html).
 
 ### Pteropine Orthoreovirus
 
@@ -1109,8 +1102,7 @@ Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
 |---|---|---|---|
 | Siadenovirus Coverage Audit | [open](https://claude.ai/artifact/UTYPduDXNR14X5MbdYzww4) | [source](reports/siadenovirus-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](reports/siadenovirus-pssm-registry.html), [string collapse](reports/siadenovirus-string-collapse.html), [vocabulary saturation](reports/siadenovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](reports/siadenovirus-pssm-registry.html), [string collapse](reports/siadenovirus-string-collapse.html), [vocabulary saturation](reports/siadenovirus-vocabulary-saturation.html), [genome map](reports/siadenovirus-genome-map.html).
 
 ### Simarterivirinae
 
@@ -1121,7 +1113,7 @@ Not made: genome map.
 | Simarterivirinae -- the simian arteriviruses String Collapse | [open](https://claude.ai/artifact/VjzDv9qYihqYz11JF7kHDM) | [source](reports/simarterivirinae-string-collapse.html) | 2026-11-21 |
 | Simarterivirinae -- the simian arteriviruses Vocabulary Saturation | [open](https://claude.ai/artifact/3s5Vk73ZD8ZPQJyv25Jf8U) | [source](reports/simarterivirinae-vocabulary-saturation.html) | 2026-11-21 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/simarterivirinae-genome-map.html).
 
 ### Spumaretrovirinae
 
@@ -1132,7 +1124,7 @@ Not made: genome map.
 | Spumaretrovirinae String Collapse | [open](https://claude.ai/artifact/PY1Bk6CcSTSjPRPeamnCRE) | [source](reports/spumaretrovirinae-string-collapse.html) | 2026-10-28 |
 | Spumaretrovirinae Vocabulary Saturation | [open](https://claude.ai/artifact/85pk6ypS9YZ9Gy3iQXidRM) | [source](reports/spumaretrovirinae-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/spumaretrovirinae-genome-map.html).
 
 ### SRLV
 
@@ -1143,7 +1135,7 @@ Not made: genome map.
 | SRLV String Collapse | [open](https://claude.ai/artifact/Pr3iQ2LZY6i9cAaiWAGRkr) | [source](reports/srlv-string-collapse.html) | 2026-10-27 |
 | SRLV Vocabulary Saturation | [open](https://claude.ai/artifact/Y4AoZKWNjBFUMeYy5B65Dz) | [source](reports/srlv-vocabulary-saturation.html) | 2026-10-27 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/srlv-genome-map.html).
 
 ### Taupapillomavirus
 
@@ -1176,7 +1168,7 @@ Not made: genome map.
 | TetraCopiparvovirus String Collapse | [open](https://claude.ai/artifact/FDA8eW1GAFMUnaQRTB6eoq) | [source](reports/tetracopiparvovirus-string-collapse.html) | 2026-10-29 |
 | TetraCopiparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/B2b8bZqe2en9vgBipMsTDY) | [source](reports/tetracopiparvovirus-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/tetracopiparvovirus-genome-map.html).
 
 ### Tilapinevirus
 
@@ -1187,7 +1179,7 @@ Not made: genome map.
 | Tilapinevirus String Collapse | [open](https://claude.ai/artifact/BT5naKVWviKf3vt8MWhtTF) | [source](reports/tilapinevirus-string-collapse.html) | 2026-11-22 |
 | Tilapinevirus Vocabulary Saturation | [open](https://claude.ai/artifact/W75q6rDPezN6PMAaESs8Qj) | [source](reports/tilapinevirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](reports/tilapinevirus-genome-map.html).
 
 ### Tobamovirus
 

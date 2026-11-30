@@ -174,7 +174,7 @@ Not made: genome map.
 | Alphanodavirus — the insect nodaviruses String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/alphanodavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/alphanodavirus-string-collapse.html) | 2026-11-22 |
 | Alphanodavirus — the insect nodaviruses Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/alphanodavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/alphanodavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/alphanodavirus-genome-map.html).
 
 ### Alphapapillomavirus
 
@@ -196,7 +196,7 @@ Not made: genome map.
 | Alpharetrovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-string-collapse.html) | 2026-10-28 |
 | Alpharetrovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-genome-map.html).
 
 ### Amdoparvovirus
 
@@ -205,8 +205,7 @@ Not made: genome map.
 | Amdoparvovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-coverage-audit.html) | 2026-11-17 |
 | Amdoparvovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-string-collapse.html) | 2026-11-02 |
 
-Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-pssm-registry.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-pssm-registry.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/amdoparvovirus-genome-map.html).
 
 ### Ampelovirus
 
@@ -239,7 +238,7 @@ Not made: genome map.
 | Arteriviridae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/arteriviridae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/arteriviridae-string-collapse.html) | 2026-11-21 |
 | Arteriviridae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/arteriviridae-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/arteriviridae-vocabulary-saturation.html) | 2026-11-21 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/arteriviridae-genome-map.html).
 
 ### Avastrovirus
 
@@ -258,8 +257,7 @@ Not made: genome map.
 |---|---|---|---|
 | Aviadenovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/aviadenovirus-genome-map.html).
 
 ### Avian Orthoreovirus
 
@@ -300,8 +298,7 @@ Not made: genome map.
 |---|---|---|---|
 | Barthadenovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/barthadenovirus-genome-map.html).
 
 ### Bavovirus
 
@@ -323,7 +320,7 @@ Not made: genome map.
 | Betanodavirus — the fish nervous necrosis viruses String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/betanodavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/betanodavirus-string-collapse.html) | 2026-11-22 |
 | Betanodavirus — the fish nervous necrosis viruses Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/betanodavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/betanodavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/betanodavirus-genome-map.html).
 
 ### Betapapillomavirus
 
@@ -345,7 +342,7 @@ Not made: genome map.
 | Betaretrovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-string-collapse.html) | 2026-10-28 |
 | Betaretrovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-genome-map.html).
 
 ### Birnaviridae
 
@@ -367,7 +364,7 @@ Not made: genome map.
 | Bocaparvovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-string-collapse.html) | 2026-10-29 |
 | Bocaparvovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-genome-map.html).
 
 ### Bornaviridae
 
@@ -487,7 +484,7 @@ Not made: genome map.
 | Deltaretrovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-string-collapse.html) | 2026-10-28 |
 | Deltaretrovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-genome-map.html).
 
 ### Deltavirus
 
@@ -506,8 +503,7 @@ Not made: genome map.
 | DensovirinaeAmbi Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-coverage-audit.html) | 2026-11-17 |
 | DensovirinaeAmbi String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-string-collapse.html) | 2026-10-29 |
 
-Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-pssm-registry.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-pssm-registry.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-genome-map.html).
 
 ### DensovirinaeMono
 
@@ -518,7 +514,7 @@ Not made: genome map.
 | DensovirinaeMono String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-string-collapse.html) | 2026-10-29 |
 | DensovirinaeMono Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-genome-map.html).
 
 ### Dependoparvovirus
 
@@ -529,7 +525,7 @@ Not made: genome map.
 | Dependoparvovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-string-collapse.html) | 2026-10-29 |
 | Dependoparvovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-vocabulary-saturation.html) | 2026-11-02 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-genome-map.html).
 
 ### Dyoiotapapillomavirus
 
@@ -551,7 +547,7 @@ Not made: genome map.
 | EIAV String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-string-collapse.html) | 2026-10-27 |
 | EIAV Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-vocabulary-saturation.html) | 2026-10-27 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-genome-map.html).
 
 ### Enterovirus
 
@@ -573,7 +569,7 @@ Not made: genome map.
 | Erythroparvovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/erythroparvovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/erythroparvovirus-string-collapse.html) | 2026-10-29 |
 | Erythroparvovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/erythroparvovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/erythroparvovirus-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/erythroparvovirus-genome-map.html).
 
 ### FIV
 
@@ -584,7 +580,7 @@ Not made: genome map.
 | FIV String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/fiv-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/fiv-string-collapse.html) | 2026-10-27 |
 | FIV Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/fiv-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/fiv-vocabulary-saturation.html) | 2026-10-27 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/fiv-genome-map.html).
 
 ### Gammapapillomavirus
 
@@ -606,7 +602,7 @@ Not made: genome map.
 | Gammaretrovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-string-collapse.html) | 2026-10-28 |
 | Gammaretrovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-genome-map.html).
 
 ### Hamaparvovirinae
 
@@ -617,7 +613,7 @@ Not made: genome map.
 | Hamaparvovirinae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-string-collapse.html) | 2026-10-29 |
 | Hamaparvovirinae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-genome-map.html).
 
 ### Hepaciviridae
 
@@ -661,7 +657,7 @@ Not made: genome map.
 | HIV-1 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-string-collapse.html) | 2026-10-28 |
 | HIV-1 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-genome-map.html).
 
 ### HIV2
 
@@ -672,7 +668,7 @@ Not made: genome map.
 | HIV2 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-string-collapse.html) | 2026-10-27 |
 | HIV2 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-vocabulary-saturation.html) | 2026-10-27 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-genome-map.html).
 
 ### Kobuvirus
 
@@ -726,7 +722,7 @@ Not made: genome map.
 | Le Blanc nodavirus — the Caenorhabditis nodaviruses String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-string-collapse.html) | 2026-11-22 |
 | Le Blanc nodavirus — the Caenorhabditis nodaviruses Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-genome-map.html).
 
 ### Macrobrachium rosenbergii nodavirus
 
@@ -737,7 +733,7 @@ Not made: genome map.
 | Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-string-collapse.html) | 2026-11-22 |
 | Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-genome-map.html).
 
 ### Mamastrovirus
 
@@ -778,8 +774,7 @@ Not made: genome map.
 |---|---|---|---|
 | Mastadenovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-genome-map.html).
 
 ### Mastadenovirus_MultiFiber
 
@@ -787,8 +782,7 @@ Not made: genome map.
 |---|---|---|---|
 | Mastadenovirus MultiFiber Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-genome-map.html).
 
 ### Matonaviridae
 
@@ -821,7 +815,7 @@ Not made: genome map.
 | Nimanivirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/nimanivirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/nimanivirus-string-collapse.html) | 2026-11-22 |
 | Nimanivirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/nimanivirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/nimanivirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/nimanivirus-genome-map.html).
 
 ### Norovirus
 
@@ -843,7 +837,7 @@ Not made: genome map.
 | Okavirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-string-collapse.html) | 2026-11-22 |
 | Okavirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-genome-map.html).
 
 ### Orbivirus
 
@@ -1002,8 +996,7 @@ Not made: genome map.
 | Protoparvovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-coverage-audit.html) | 2026-11-17 |
 | Protoparvovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-string-collapse.html) | 2026-10-29 |
 
-Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-pssm-registry.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-pssm-registry.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-genome-map.html).
 
 ### Pteropine Orthoreovirus
 
@@ -1113,8 +1106,7 @@ Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
 |---|---|---|---|
 | Siadenovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-coverage-audit.html) | 2026-11-16 |
 
-Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-vocabulary-saturation.html).
-Not made: genome map.
+Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-genome-map.html).
 
 ### Simarterivirinae
 
@@ -1125,7 +1117,7 @@ Not made: genome map.
 | Simarterivirinae -- the simian arteriviruses String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/simarterivirinae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/simarterivirinae-string-collapse.html) | 2026-11-21 |
 | Simarterivirinae -- the simian arteriviruses Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/simarterivirinae-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/simarterivirinae-vocabulary-saturation.html) | 2026-11-21 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/simarterivirinae-genome-map.html).
 
 ### Spumaretrovirinae
 
@@ -1136,7 +1128,7 @@ Not made: genome map.
 | Spumaretrovirinae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/spumaretrovirinae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/spumaretrovirinae-string-collapse.html) | 2026-10-28 |
 | Spumaretrovirinae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/spumaretrovirinae-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/spumaretrovirinae-vocabulary-saturation.html) | 2026-10-28 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/spumaretrovirinae-genome-map.html).
 
 ### SRLV
 
@@ -1147,7 +1139,7 @@ Not made: genome map.
 | SRLV String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/srlv-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/srlv-string-collapse.html) | 2026-10-27 |
 | SRLV Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/srlv-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/srlv-vocabulary-saturation.html) | 2026-10-27 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/srlv-genome-map.html).
 
 ### Taupapillomavirus
 
@@ -1180,7 +1172,7 @@ Not made: genome map.
 | TetraCopiparvovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/tetracopiparvovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/tetracopiparvovirus-string-collapse.html) | 2026-10-29 |
 | TetraCopiparvovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/tetracopiparvovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/tetracopiparvovirus-vocabulary-saturation.html) | 2026-10-31 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/tetracopiparvovirus-genome-map.html).
 
 ### Tilapinevirus
 
@@ -1191,7 +1183,7 @@ Not made: genome map.
 | Tilapinevirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/tilapinevirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/tilapinevirus-string-collapse.html) | 2026-11-22 |
 | Tilapinevirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/tilapinevirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/tilapinevirus-vocabulary-saturation.html) | 2026-11-22 |
 
-Not made: genome map.
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/tilapinevirus-genome-map.html).
 
 ### Tobamovirus
 

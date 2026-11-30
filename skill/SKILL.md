@@ -2028,6 +2028,47 @@ python3 scripts/ship_module.py --module <M> --workdir . --panel <panel>
 git -C $LOWVAN_KIT add -A modules/<M> && git -C $LOWVAN_KIT commit && git push
 ```
 
+**Then sync the indexes. Every time, not when you remember.**
+
+```bash
+python3 scripts/sync_indexes.py --record     # after EVERY publish or republish
+```
+
+This regenerates `ARTIFACTS.md`, `PUBLIC_ARTIFACTS.md` and `index.html`
+together, and reports whether the repository copy of each page still matches
+what was published.
+
+**`PUBLIC_ARTIFACTS.md` is not a second copy of the index for tidiness. It is
+the only index anyone else can use.** Every `claude.ai/artifact/...` link in
+`ARTIFACTS.md` is private: this organization has public artifact links turned
+off, so those URLs cannot be opened from outside it and cannot be made public,
+whatever the Share menu suggests. The repository copy served by GitHub Pages
+at `https://jimdavis1.github.io/LowVan_Skill/reports/<page>.html` is the only
+public one. A page republished on claude.ai and not re-committed here is, for
+every reader but you, still the old page.
+
+So the two must mirror each other, and that is a three-part obligation:
+
+1. **Publish the page AND write the same HTML into `reports/`.** Not a
+   regenerated near-copy -- the file you published. `Artifact read` with
+   `path: index.html` saves the published page if you need to recover it.
+2. **Refresh `reports/published.tsv`** from an `Artifact list` call whenever a
+   page is published or republished. It is the only record of what exists and
+   it is maintained by hand, so it drifts silently.
+3. **`--record` the hashes** right after, while the two are known to agree.
+   `sync_indexes.py` compares `reports/mirror.sha256` on every later run and
+   reports anything that has drifted apart since.
+
+`sync_indexes.py` **refuses to regenerate `ARTIFACTS.md` if doing so would
+lose anything** -- a date moving backwards, or a source link disappearing --
+and keeps the committed file instead. That guard is not hypothetical: on
+30 Nov 2026 regenerating rolled five Kolmioviridae dates back a day and
+dropped a source link, because that day's republishes had never been pasted
+into `published.tsv`. Without the guard that regression would have been
+committed as routine housekeeping. When it refuses, refresh `published.tsv`
+and run it again; do not edit `ARTIFACTS.md` by hand to paper over it, because
+the next regeneration undoes the edit.
+
 `--check` reports the three placements — kit alignments, Box working copy,
 runtime JSON — and exits non-zero while any is missing, so it can gate a loop.
 It deliberately does **not** try to detect git state: `git` invoked from a

@@ -192,6 +192,16 @@ def main():
                 alt = SIDX.get((canonical(t[: -len(kind) - 1]), kind))
                 if alt and alt != t:
                     return src[alt]
+        #  GENOME MAPS CARRY NO <title>. They are <figure> fragments written
+        #  for embedding in the coverage audit, so sources() -- which indexes
+        #  on the title -- cannot see them, and a map published as its own
+        #  page printed "-" in the source column with the file sitting right
+        #  there. map_source() already matches those on filename for the
+        #  matrix; use it here too, or the per-taxon table contradicts the
+        #  matrix one screen above it. Kolmioviridae lost its link this way,
+        #  it was restored by hand, and the next regeneration undid that.
+        if t.endswith(" Genome Map"):
+            return map_source(canonical(t[: -len(" Genome Map")]))
         return None
 
     def row(t):
