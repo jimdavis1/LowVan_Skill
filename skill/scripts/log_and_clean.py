@@ -68,6 +68,18 @@ def main():
                     help="comma-separated extra directories to treat as bulk, "
                          "for panels named outside the built-in list")
     ap.add_argument("--write", action="store_true")
+    #  RECORDING AND DELETING ARE NOT THE SAME DECISION, and tying them
+    #  together meant the manifest could only be had by destroying what it
+    #  describes. On Circoviridae the whole GTO tree was copied to Box in
+    #  full, so there was nothing to reclaim and therefore -- without this --
+    #  no way to write down WHICH genomes were analysed. That is precisely the
+    #  thing this file's docstring calls unreproducible in principle rather
+    #  than merely expensive to redo.
+    #
+    #  It is also the safe ORDER for a run that will be cleaned: record,
+    #  check the manifest arrived where you meant it to, then --write.
+    ap.add_argument("--manifest-only", action="store_true",
+                    help="write the manifest and delete nothing")
     a = ap.parse_args()
     W = os.path.abspath(a.workdir)
     box = os.path.abspath(a.box) if a.box else W
@@ -177,7 +189,7 @@ def main():
         manifest["panels"][d].pop("ids", None)
 
     lpath = os.path.join(box, "ANALYSED_GENOMES.%s.txt" % a.module)
-    if a.write:
+    if a.write or a.manifest_only:
         with open(mpath, "w") as fh:
             json.dump(manifest, fh, indent=1)
         #  a flat list too, because that is what anyone actually greps
@@ -202,6 +214,9 @@ def main():
         print("\nnot touched, and not on the KEEP list: %s" % ", ".join(unseen))
         print("check whether any of those is annotator output before you stop.")
 
+    if a.manifest_only:
+        print("\nmanifest written; nothing deleted (--manifest-only)")
+        return 0
     if not a.write:
         print("\nnothing deleted (rerun with --write)")
         return 0
