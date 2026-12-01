@@ -48,9 +48,11 @@ Treat them as leads, not references.
 | **Cardiovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-coverage-audit.html) | — |
 | **Carlavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carlavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carlavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carlavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carlavirus-coverage-audit.html) | — |
 | **Chipapillomavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/chipapillomavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/chipapillomavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/chipapillomavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/chipapillomavirus-coverage-audit.html) | — |
+| **Circovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-genome-map.html) |
 | **Closterovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/closterovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/closterovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/closterovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/closterovirus-coverage-audit.html) | — |
 | **Coltivirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/coltivirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/coltivirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/coltivirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/coltivirus-coverage-audit.html) | — |
 | **Crinivirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/crinivirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/crinivirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/crinivirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/crinivirus-coverage-audit.html) | — |
+| **Cyclovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-genome-map.html) |
 | **Deltapapillomavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltapapillomavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltapapillomavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltapapillomavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltapapillomavirus-coverage-audit.html) | — |
 | **Deltaretrovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-genome-map.html) |
 | **Deltavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltavirus-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/deltavirus-genome-map.html) |
@@ -431,6 +433,16 @@ Not made: genome map.
 
 Not made: genome map.
 
+### Circovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Circovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-coverage-audit.html) | 2026-12-01 |
+| Circovirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-pssm-registry.html) | 2026-12-01 |
+| Circovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-string-collapse.html) | 2026-12-01 |
+| Circovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-vocabulary-saturation.html) | 2026-12-01 |
+| Circovirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-genome-map.html) | 2026-12-01 |
+
 ### Closterovirus
 
 | page | live | source | updated |
@@ -463,6 +475,16 @@ Not made: genome map.
 | Crinivirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/crinivirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/crinivirus-vocabulary-saturation.html) | 2026-09-29 |
 
 Not made: genome map.
+
+### Cyclovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Cyclovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-coverage-audit.html) | 2026-12-01 |
+| Cyclovirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-pssm-registry.html) | 2026-12-01 |
+| Cyclovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-string-collapse.html) | 2026-12-01 |
+| Cyclovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-vocabulary-saturation.html) | 2026-12-01 |
+| Cyclovirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyclovirus-genome-map.html) | 2026-12-01 |
 
 ### Deltapapillomavirus
 

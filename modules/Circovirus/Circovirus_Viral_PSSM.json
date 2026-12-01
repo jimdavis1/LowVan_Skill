@@ -1,0 +1,267 @@
+{
+   "Circovirus": {
+      "close_genomes": {
+         "Circovirus.1.dna": {
+            "genome_ids": "2979743.3.con.0001",
+            "genome_name": "Pangolin circovirus A3"
+         },
+         "Circovirus.10.dna": {
+            "genome_ids": "46221.253.con.0001",
+            "genome_name": "Porcine circovirus"
+         },
+         "Circovirus.11.dna": {
+            "genome_ids": "2305270.10.con.0001",
+            "genome_name": "Bamboo rat circovirus GXLA"
+         },
+         "Circovirus.12.dna": {
+            "genome_ids": "2486204.16.con.0001",
+            "genome_name": "Bat associated circovirus BatACV/BtVm/Switzerland/2019"
+         },
+         "Circovirus.13.dna": {
+            "genome_ids": "400121.14.con.0001",
+            "genome_name": "Gull circovirus GCV/106"
+         },
+         "Circovirus.14.dna": {
+            "genome_ids": "1329650.7.con.0001",
+            "genome_name": "Bat circovirus BtPspp.-CV/GD2012"
+         },
+         "Circovirus.15.dna": {
+            "genome_ids": "2873951.10.con.0001",
+            "genome_name": "WigFec circovirus 1 VBirdW9_657"
+         },
+         "Circovirus.16.dna": {
+            "genome_ids": "2682467.10.con.0001",
+            "genome_name": "Werosea circovirus WCV/9"
+         },
+         "Circovirus.17.dna": {
+            "genome_ids": "1642515.17.con.0001",
+            "genome_name": "Zebra finch circovirus 32469"
+         },
+         "Circovirus.18.dna": {
+            "genome_ids": "2676049.10.con.0001",
+            "genome_name": "Penguin circovirus Croz_chick"
+         },
+         "Circovirus.19.dna": {
+            "genome_ids": "2951261.3.con.0001",
+            "genome_name": "Calfel virus LSF45_cir359"
+         },
+         "Circovirus.2.dna": {
+            "genome_ids": "1868221.587.con.0001",
+            "genome_name": "Porcine circovirus 3 PCV3/MEX/EDOMEX/01/2017"
+         },
+         "Circovirus.20.dna": {
+            "genome_ids": "3298505.3.con.0001",
+            "genome_name": "Human circovirus Liestal"
+         },
+         "Circovirus.21.dna": {
+            "genome_ids": "2294094.3.con.0001",
+            "genome_name": "Paguma larvata circovirus Pl-CV9"
+         },
+         "Circovirus.22.dna": {
+            "genome_ids": "2771380.3.con.0001",
+            "genome_name": "Sonfela circovirus 1 ICG_39-S_UoA16"
+         },
+         "Circovirus.23.dna": {
+            "genome_ids": "2911955.3.con.0001",
+            "genome_name": "Tadarida brasiliensis associated circovirus 1 MAVG-09"
+         },
+         "Circovirus.24.dna": {
+            "genome_ids": "1572236.3.con.0001",
+            "genome_name": "Bat circovirus POA/2012/I cluster I"
+         },
+         "Circovirus.25.dna": {
+            "genome_ids": "1844928.3.con.0001",
+            "genome_name": "Avian-like circovirus A1"
+         },
+         "Circovirus.3.dna": {
+            "genome_ids": "1414603.502.con.0001",
+            "genome_name": "Pigeon circovirus BIII_3a_C3"
+         },
+         "Circovirus.4.dna": {
+            "genome_ids": "77856.1772.con.0001",
+            "genome_name": "Beak and feather disease virus C23N5/AU"
+         },
+         "Circovirus.5.dna": {
+            "genome_ids": "232802.4.con.0001",
+            "genome_name": "Mulard duck circovirus"
+         },
+         "Circovirus.6.dna": {
+            "genome_ids": "1194757.334.con.0001",
+            "genome_name": "Canine circovirus ITA/2021/cat/99.95"
+         },
+         "Circovirus.7.dna": {
+            "genome_ids": "146032.121.con.0001",
+            "genome_name": "Goose circovirus GoCV/616/GD/2018"
+         },
+         "Circovirus.8.dna": {
+            "genome_ids": "77856.1452.con.0001",
+            "genome_name": "Beak and feather disease virus BFDV/S10/AUS"
+         },
+         "Circovirus.9.dna": {
+            "genome_ids": "2686039.10.con.0001",
+            "genome_name": "Porcine circovirus 4 PCV4/GX2020/FCG49"
+         }
+      },
+      "features": {
+         "CAP": {
+            "PMID_claude_generated": {
+               "function": [
+                  "10950986",
+                  "16809327",
+                  "27698405"
+               ]
+            },
+            "anno": "Capsid protein",
+            "bit_cutoff": 60,
+            "bit_cutoff_note": "Measured, not generated: half the lowest genuine panel call (121.0 bits, 71/71 called). Previous value 30.",
+            "copy_num": 1,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "Cap",
+            "kmers": 1,
+            "max_len": 343,
+            "min_len": 169,
+            "segment": "Single DNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "ORF3": {
+            "PMID_claude_generated": {
+               "coordinates": [
+                  "15956572",
+                  "20810737",
+                  "22537707"
+               ],
+               "function": [
+                  "15956572",
+                  "16641298",
+                  "20810737",
+                  "22537707",
+                  "29408028"
+               ]
+            },
+            "anno": "Proapoptotic ORF3 protein",
+            "bit_cutoff": 123,
+            "bit_cutoff_note": "Measured, not generated: half the lowest call in the GENUINE mode. The 22 panel calls are sharply bimodal: PCV1/PCV2 at 246-429 bits and duck/zebrafinch/PCV3/PCV4 at 30-47, a fivefold gap with nothing in between. The low mode is exactly the set of species the literature does NOT support an ORF3 in (there is no PCV3 or PCV4 ORF3 in any paper), so applying half-the-lowest to the pooled distribution would have entrenched those extrapolations at a cutoff of 15. Previous value 30.",
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "ORF3",
+            "kmers": 1,
+            "max_len": 234,
+            "min_len": 89,
+            "segment": "Single DNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "ORF4": {
+            "PMID_claude_generated": {
+               "coordinates": [
+                  "23152517"
+               ],
+               "function": [
+                  "23152517",
+                  "26333394",
+                  "27030984",
+                  "29491154"
+               ]
+            },
+            "anno": "Antiapoptotic ORF4 protein",
+            "bit_cutoff": 53,
+            "bit_cutoff_note": "Measured, not generated: half the lowest genuine panel call (105.1 bits). All 15 calls fall in 105-132 and every one is PCV1/PCV2; the best non-PCV score anywhere in the panel is 44. Previous value 25.",
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "ORF4",
+            "kmers": 1,
+            "max_len": 62,
+            "min_len": 47,
+            "segment": "Single DNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "ORF5": {
+            "PMID_claude_generated": {
+               "coordinates": [
+                  "26035722"
+               ],
+               "function": [
+                  "26035722",
+                  "30389043",
+                  "32184774"
+               ]
+            },
+            "anno": "Uncharacterized lineage-specific ORF5 protein",
+            "bit_cutoff": 66,
+            "bit_cutoff_note": "Measured, not generated: half the lowest call in the GENUINE mode (131.2 bits). Same bimodality as ORF3: PCV2 at 131-132 against mink, canine and PCV4 at 29-36. ORF5 is a PCV2 ORF whose only functional evidence is GFP-fusion overexpression, so a call in mink circovirus is an extrapolation twice over and is cut here. Previous value 25.",
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "ORF5",
+            "kmers": 1,
+            "max_len": 71,
+            "min_len": 52,
+            "segment": "Single DNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "REP": {
+            "PMID_claude_generated": {
+               "coordinates": [
+                  "12504550"
+               ],
+               "function": [
+                  "11162799",
+                  "11878884",
+                  "12954212"
+               ]
+            },
+            "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+            "bit_cutoff": 203,
+            "bit_cutoff_note": "Measured, not generated: half the lowest genuine panel call (406.4 bits, 71/71 genomes called). The generated floor of 400 sat ABOVE the whole distribution bar one call -- a divergent Rep at 405 would have been missed. Previous value 400.",
+            "copy_num": 1,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "Rep",
+            "kmers": 1,
+            "max_len": 395,
+            "min_len": 227,
+            "segment": "Single DNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "REP_PRIME": {
+            "PMID_claude_generated": {
+               "coordinates": [
+                  "11162799",
+                  "12388810",
+                  "12504550"
+               ],
+               "function": [
+                  "11162799",
+                  "11878884",
+                  "16168452"
+               ]
+            },
+            "anno": "Replication initiator protein Rep-prime (HUH endonuclease)",
+            "comment": "The spliced product of the rep gene: Rep exon 1 joined across a 383 nt intron to a short exon read in a different frame, so it keeps Rep's endonuclease N-terminus and lacks the helicase domain. Rep and Rep-prime are BOTH required for replication (Mankertz 2001, PMID 11162799: cDNA, Northern, antibody and mutagenesis) and both bind the origin (PMID 11878884). PCV1 U49186 join(47..403,787..936) = 168 aa; the 'intron 1176-1558' quoted in Mankertz 2001 is this same intron in a numbering offset +772 from U49186, and NC_001792 is a further +8, giving join(55..411,795..944). PCV2 NC_005148 join(51..416,800..970) = 178 aa: that junction was located by aligning the PCV1 donor and acceptor onto PCV2 and it reproduces the published 178 aa exactly -- Cheung 2003's own coordinate table (PMID 12504550) is paywalled and could not be read, so this coordinate pair is DERIVED, not quoted. Demonstrated in PCV1 and PCV2 only; references are built only where the donor and acceptor align to those anchors, and no other circovirus species is claimed.",
+            "feature_type": "CDS",
+            "gene_symbol": "Rep'",
+            "max_len": 200,
+            "min_len": 150,
+            "segment": "Single DNA Segment",
+            "special": "splice",
+            "type": "CDS"
+         }
+      },
+      "segments": {
+         "Single DNA Segment": {
+            "max_len": 2200,
+            "min_len": 1650,
+            "replicon_geometry": "circular"
+         }
+      }
+   }
+}

@@ -99,20 +99,62 @@ def main():
     ap.add_argument("--fix", action="store_true",
                     help="move every NEW bare PMID into PMID_claude_generated "
                          "and repair stringified blocks")
+    #  AUDIT THE MODULE BEING SHIPPED, NOT ONLY THE ONES ALREADY SHIPPED.
+    #  This looked under <kit>/modules/ alone, which is where a module lands
+    #  AFTER ship_module.py puts it there. So for a module shipping for the
+    #  first time the glob matched nothing, this exited 1, and the gate in
+    #  ship_module.py refused it with the message "carries a citation in the
+    #  curated `PMID` field that is not in git HEAD" -- the opposite of the
+    #  truth, pointing the curator at `--fix` for a module with no bare PMID
+    #  anywhere in it. Measured on Circoviridae, 1 Dec 2026: both modules
+    #  blocked, neither carrying a single bare PMID.
+    #
+    #  That made the gate unreachable at precisely the moment it is worth
+    #  having. A first ship is when model-written citations are most likely
+    #  to be sitting in `PMID`, and it was the one case the check could not
+    #  see.
+    ap.add_argument("--workdir",
+                    help="also audit the module under construction here "
+                         "(<workdir>/<Module>_Viral_PSSM.json), which is not "
+                         "yet under <kit>/modules. A module shipping for the "
+                         "first time lives ONLY here.")
     a = ap.parse_args()
 
     kit = os.path.abspath(a.kit)
     pat = os.path.join(kit, "modules",
                        a.module if a.module else "*", "*_Viral_PSSM.json")
     paths = sorted(glob.glob(pat))
+    if a.workdir:
+        paths += sorted(glob.glob(os.path.join(
+            a.workdir, "%s_Viral_PSSM.json" % a.module if a.module
+            else "*_Viral_PSSM.json")))
     if not paths:
-        raise SystemExit("no module JSON found under %s/modules" % kit)
+        #  Not an error. A module with nothing to audit has no bad citation
+        #  in it, and failing here fails every first ship. Say what happened
+        #  and succeed; --strict still fails on anything actually found.
+        print("no module JSON found under %s/modules%s -- nothing to audit"
+              % (kit, " or %s" % a.workdir if a.workdir else ""))
+        return 0
 
     n_new = n_curated = n_shape = 0
     for path in paths:
         rel = os.path.relpath(path, kit)
         doc = json.load(open(path))
-        head = git_show(kit, rel)
+        #  A --workdir module is not in the kit and not in git, so there is no
+        #  HEAD to compare against and `rel` is a ../.. path whose second
+        #  component is not a module name. Both have to be handled explicitly
+        #  or the report is labelled with a directory fragment and git_show
+        #  is asked for a path the repository has never heard of.
+        in_kit = not rel.startswith(os.pardir + os.sep)
+        if in_kit:
+            label = rel.split(os.sep)[1]
+            head = git_show(kit, rel)
+        else:
+            #  Nothing is curated yet in a module that has never shipped, so
+            #  EVERY bare PMID here is new and must be reported. That is the
+            #  strictest reading and the right one for a first ship.
+            label = os.path.basename(path).replace("_Viral_PSSM.json", "")
+            head = {}
         head_pmids = {}
         for _, name, feat in features_of(head):
             if "PMID" in feat:
@@ -124,7 +166,7 @@ def main():
             if bad is not None:
                 n_shape += 1
                 print("  SHAPE    %-28s %-14s PMID_claude_generated is a Python "
-                      "repr in a string" % (rel.split("/")[1], name))
+                      "repr in a string" % (label, name))
                 if a.fix:
                     feat["PMID_claude_generated"] = bad
                     dirty = True
@@ -139,7 +181,7 @@ def main():
             #  a model wrote it.
             n_new += 1
             print("  NEW PMID %-28s %-14s %s%s"
-                  % (rel.split("/")[1], name, feat["PMID"],
+                  % (label, name, feat["PMID"],
                      "   (was %s)" % was if was is not None else ""))
             if a.fix:
                 bare = feat.pop("PMID")

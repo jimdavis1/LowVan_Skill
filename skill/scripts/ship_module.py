@@ -45,9 +45,14 @@ def main():
     #  cannot be shipped past it, rather than only written down. The audit
     #  compares against git HEAD, so a citation Jim curated and committed is
     #  left alone and only a NEW one fails.
+    #  Pass the WORKDIR too. A module shipping for the first time is not yet
+    #  under <kit>/modules, so without this the audit found no JSON at all,
+    #  exited 1, and this gate refused every first ship with the message
+    #  below -- which named the one defect the module did not have. The check
+    #  matters most on a first ship, and that was the case it could not see.
     pm = subprocess.run([sys.executable,
                          os.path.join(KIT, "skill/scripts/audit_pmids.py"),
-                         "--module", M, "--strict"],
+                         "--module", M, "--workdir", W, "--strict"],
                         capture_output=True, text=True)
     if pm.returncode != 0:
         print(pm.stdout)

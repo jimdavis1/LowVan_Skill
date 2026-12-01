@@ -44,9 +44,11 @@ per-taxon tables below carry the dates and the source paths.
 | **Cardiovirus** | [live](https://claude.ai/artifact/44d26MFMAYpvzfoKyDjqS7) | [live](https://claude.ai/artifact/WuCYigqaWqd7yeoyQ4PMN5) | [live](https://claude.ai/artifact/SiYcBoWrvoLUSpYcuBk47P) | [live](https://claude.ai/artifact/CWpYjvdg3sbjLaRp68LFti) | — |
 | **Carlavirus** | [live](https://claude.ai/artifact/DMcy8JVZfFPimPkWsXTMQ1) | [live](https://claude.ai/artifact/8X8vzYkkKzKaGhL5Z35kgd) | [live](https://claude.ai/artifact/CanGWVzZ16524CDkMgP3P3) | [live](https://claude.ai/artifact/NmFkgdqungA9QQqwo4vnxk) | — |
 | **Chipapillomavirus** | [live](https://claude.ai/artifact/CNnhBFv8gMRM7iG9nKNnRQ) | [live](https://claude.ai/artifact/E9poUxiDWn7aWoAHcbxRhy) | [live](https://claude.ai/artifact/FUwqY13TNRqeTkqqvVbE5g) | [live](https://claude.ai/artifact/JXuLQ9yHgnMw2xz9WnPu6a) | — |
+| **Circovirus** | [live](https://claude.ai/artifact/3F3Gk2mNYZLYqQy6mFQ3QR) | [live](https://claude.ai/artifact/67pEKLuoifqcbdyNyL6mp7) | [live](https://claude.ai/artifact/6f9edkkZJGCSbNAtRK5YZX) | [live](https://claude.ai/artifact/DArYdkRhvq5JoSUMhdSd4t) | [live](https://claude.ai/artifact/VaHMykD6D24xk5gmEoHAjQ) |
 | **Closterovirus** | [live](https://claude.ai/artifact/R7s4HEWxG7uE5rUVP45bFE) | [live](https://claude.ai/artifact/6ZfGY1KaXuL3cYbY8fuMUN) | [live](https://claude.ai/artifact/8yJX7hSR2qhznPkQYXq4pj) | [live](https://claude.ai/artifact/Ab6k6zYW9YHdrXhhk893kc) | — |
 | **Coltivirus** | [live](https://claude.ai/artifact/Hin8atCqQSiVD4jULeJpYm) | [live](https://claude.ai/artifact/1CpdzQZ1oXpXoCzP2Nmf8p) | [live](https://claude.ai/artifact/F1uth59wRRvzMvXdY4LAp2) | [live](https://claude.ai/artifact/NkZzioHk36fSX3H8dq1L6j) | — |
 | **Crinivirus** | [live](https://claude.ai/artifact/9vSCiWfRo6gZzrfYcvWzYQ) | [live](https://claude.ai/artifact/NvZDJv9BTWvY2B4dz1F1dQ) | [live](https://claude.ai/artifact/FNs7pvEmyyGY3KjHdooNV1) | [live](https://claude.ai/artifact/8sUQEueUJmA6CkFU4nziGF) | — |
+| **Cyclovirus** | [live](https://claude.ai/artifact/GpqetyKGgaDZwrXhkKCjwu) | [live](https://claude.ai/artifact/J8G91Ny4VC74HDVtf39S7i) | [live](https://claude.ai/artifact/83CX8ymhveWaBXuw4rv2Fd) | [live](https://claude.ai/artifact/WMG6D5DmyhFxwNe9kWXbxV) | [live](https://claude.ai/artifact/K8duaQ4X5M4VH7LPrwrUZV) |
 | **Deltapapillomavirus** | [live](https://claude.ai/artifact/QGWtAfjoDwPXE2S55vdunD) | [live](https://claude.ai/artifact/JcBYKmDtnMMfX7c25oRYAa) | [live](https://claude.ai/artifact/RkKPFa1QM4z5xsxzCBpbHp) | [live](https://claude.ai/artifact/9FS6gDAqbYa9ZJ3pWfqdTC) | — |
 | **Deltaretrovirus** | [live](https://claude.ai/artifact/Mvm31NpChCPQJmGEM6RNNy) | [live](https://claude.ai/artifact/HjGXwXK9GgvjyZx11y5jtt) | [live](https://claude.ai/artifact/1cZ4bd5xSjkYD11d2R2eJA) | [live](https://claude.ai/artifact/2tWi5E9gm5KWRKspYdJgDA) | [src only](reports/deltaretrovirus-genome-map.html) |
 | **Deltavirus** | [live](https://claude.ai/artifact/A8Rwo4SrxNHQKHdbRnD1fk) | [live](https://claude.ai/artifact/EFo8RCXTkAgpAg1fr2ZsQE) | [live](https://claude.ai/artifact/P8uFw2rgy8F5v3LVFz8Vdj) | [live](https://claude.ai/artifact/JFSuzM48dHLyjEfsRtiN9S) | [live](https://claude.ai/artifact/3BxAaADGQ6oVcyBrzuq1y8) |
@@ -427,6 +429,16 @@ Not made: genome map.
 
 Not made: genome map.
 
+### Circovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Circovirus Coverage Audit | [open](https://claude.ai/artifact/DArYdkRhvq5JoSUMhdSd4t) | [source](reports/circovirus-coverage-audit.html) | 2026-12-01 |
+| Circovirus PSSM Registry | [open](https://claude.ai/artifact/67pEKLuoifqcbdyNyL6mp7) | [source](reports/circovirus-pssm-registry.html) | 2026-12-01 |
+| Circovirus String Collapse | [open](https://claude.ai/artifact/3F3Gk2mNYZLYqQy6mFQ3QR) | [source](reports/circovirus-string-collapse.html) | 2026-12-01 |
+| Circovirus Vocabulary Saturation | [open](https://claude.ai/artifact/6f9edkkZJGCSbNAtRK5YZX) | [source](reports/circovirus-vocabulary-saturation.html) | 2026-12-01 |
+| Circovirus Genome Map | [open](https://claude.ai/artifact/VaHMykD6D24xk5gmEoHAjQ) | [source](reports/circovirus-genome-map.html) | 2026-12-01 |
+
 ### Closterovirus
 
 | page | live | source | updated |
@@ -459,6 +471,16 @@ Not made: genome map.
 | Crinivirus Vocabulary Saturation | [open](https://claude.ai/artifact/FNs7pvEmyyGY3KjHdooNV1) | [source](reports/crinivirus-vocabulary-saturation.html) | 2026-09-29 |
 
 Not made: genome map.
+
+### Cyclovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Cyclovirus Coverage Audit | [open](https://claude.ai/artifact/WMG6D5DmyhFxwNe9kWXbxV) | [source](reports/cyclovirus-coverage-audit.html) | 2026-12-01 |
+| Cyclovirus PSSM Registry | [open](https://claude.ai/artifact/J8G91Ny4VC74HDVtf39S7i) | [source](reports/cyclovirus-pssm-registry.html) | 2026-12-01 |
+| Cyclovirus String Collapse | [open](https://claude.ai/artifact/GpqetyKGgaDZwrXhkKCjwu) | [source](reports/cyclovirus-string-collapse.html) | 2026-12-01 |
+| Cyclovirus Vocabulary Saturation | [open](https://claude.ai/artifact/83CX8ymhveWaBXuw4rv2Fd) | [source](reports/cyclovirus-vocabulary-saturation.html) | 2026-12-01 |
+| Cyclovirus Genome Map | [open](https://claude.ai/artifact/K8duaQ4X5M4VH7LPrwrUZV) | [source](reports/cyclovirus-genome-map.html) | 2026-12-01 |
 
 ### Deltapapillomavirus
 

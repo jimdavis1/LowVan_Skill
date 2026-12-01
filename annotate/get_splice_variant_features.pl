@@ -78,7 +78,17 @@ my $dir = $opt->dir;
 
 my $genome_in = GenomeTypeObject->create_from_file($opt->input);
 $genome_in or die "Error reading and parsing input";
-$genome_in->{features}->[0] or die "No features in GTO\n"; 
+#  See the matching note in get_transcript_edited_features.pl. A GTO with no
+#  features is a genome that routed and matched no profile, not an error:
+#  there is nothing to splice, so pass it through untouched. Dying here takes
+#  annotate_viral_genome.pl down with exit 255 and leaves a ZERO-BYTE output,
+#  which makes a correctly-routed genome look unrouted.
+unless ($genome_in->{features}->[0])
+{
+	print STDERR "No features in GTO; nothing to splice, passing it through\n";
+	$genome_in->destroy_to_file($opt->output);
+	exit 0;
+}
 
 my $base = getcwd;
 

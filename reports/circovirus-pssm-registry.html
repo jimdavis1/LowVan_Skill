@@ -1,0 +1,169 @@
+<title>Circovirus — the porcine, avian, canine and fish circoviruses PSSM Registry</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:1120px; margin:0 auto; padding:40px 22px 72px; display:flex; flex-direction:column; gap:30px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  .stand { max-width:70ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .stand b { color:var(--ink); font-weight:600; }
+
+  .figs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border-top:1px solid var(--base); border-bottom:1px solid var(--grid); }
+  .fig { padding:13px 16px 13px 0; }
+  .fig+.fig { padding-left:16px; border-left:1px solid var(--grid); }
+  .fig .n { font-family:var(--mono); font-variant-numeric:tabular-nums; font-size:23px; font-weight:500; display:block; letter-spacing:-.02em; }
+  .fig .k { font-size:12px; color:var(--ink2); }
+
+  .bar { display:flex; height:10px; border-radius:2px; overflow:hidden; gap:2px; background:transparent; }
+  .bar i,.bar b { display:block; height:10px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--ink2); align-items:center; }
+  .legend span { display:inline-flex; gap:6px; align-items:center; }
+  .sw { width:10px; height:10px; border-radius:2px; }
+
+  .ctrl { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+  .ctrl button { font-family:var(--sans); font-size:12.5px; padding:5px 11px; border-radius:3px;
+    border:1px solid var(--hair); background:var(--surface); color:var(--ink2); cursor:pointer; }
+  .ctrl button[aria-pressed="true"] { background:var(--ink); color:var(--plane); border-color:var(--ink); }
+  .ctrl button:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+
+  .tax { display:flex; flex-direction:column; gap:9px; }
+  .taxhd { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; border-bottom:1px solid var(--base); padding-bottom:7px; }
+  .taxhd h2 { font-family:var(--serif); font-weight:600; font-size:20px; margin:0; }
+  .taxmeta { display:flex; gap:14px; font-family:var(--mono); font-size:11.5px; color:var(--muted); flex-wrap:wrap; }
+  .taxmeta b { color:var(--ink2); font-weight:500; }
+  .taxnote { margin:0; font-size:13.5px; color:var(--ink2); max-width:82ch; }
+
+  .tw { overflow-x:auto; border:1px solid var(--hair); border-radius:4px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th,td { padding:7px 11px; text-align:left; border-bottom:1px solid var(--grid); vertical-align:top; }
+  thead th { font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted);
+    font-weight:500; white-space:nowrap; position:sticky; top:0; background:var(--surface); }
+  tbody tr:last-child td { border-bottom:0; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.anno { min-width:19ch; }
+  td.anno .why { display:block; margin-top:3px; font-size:12.5px;
+                 line-height:1.45; color:var(--muted); max-width:62ch; }
+  td.m { font-family:var(--mono); color:var(--ink2); white-space:nowrap; }
+  td.ty { font-size:11.5px; color:var(--muted); }
+  .num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  td.pss code { font-family:var(--mono); font-size:11px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .dash { color:var(--muted); }
+  .nd { color:var(--missed); font-size:13px; }
+
+  .covcell { white-space:nowrap; min-width:110px; }
+  .cov { display:inline-flex; width:74px; height:9px; border-radius:2px; overflow:hidden; gap:2px; vertical-align:middle; }
+  .cov i { background:var(--built); } .cov b { background:var(--missed); }
+  .covn { font-family:var(--mono); font-size:11px; color:var(--ink2); margin-left:7px; font-variant-numeric:tabular-nums; }
+
+  .chip { font-family:var(--mono); font-size:10.5px; padding:2px 7px; border-radius:9px; white-space:nowrap;
+    border:1px solid var(--hair); color:var(--ink2); }
+  .chip.s-built { border-color:var(--built); color:var(--built); }
+  .chip.s-derived { border-color:var(--base); color:var(--ink2); }
+  .chip.s-too-few { border-color:var(--missed); color:var(--missed); }
+  .chip.s-no-collection { color:var(--muted); }
+
+  .gap { border-left:2px solid var(--missed); padding:3px 0 3px 15px; max-width:84ch; }
+  .gap h2 { font-family:var(--serif); font-size:19px; margin:0 0 5px; }
+  .gap p { margin:0 0 10px; font-size:14px; color:var(--ink2); }
+  .gap p:last-of-type { margin-bottom:14px; }
+  .keys code { font-family:var(--mono); font-size:10.5px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .src { font-size:12px; color:var(--muted); border-top:1px solid var(--grid); padding-top:13px; }
+  .src code { font-family:var(--mono); }
+  @media (max-width:760px) { .figs { grid-template-columns:repeat(2,1fr); } h1 { font-size:25px; } }
+</style>
+<div class="wrap">
+ <header>
+  <div class="eyebrow">LowVan &middot; Circovirus — the porcine, avian, canine and fish circoviruses module &middot; 1 Dec 2026</div>
+  <h1>Circovirus — the porcine, avian, canine and fish circoviruses</h1>
+  <h2 style="margin:8px 0 0;font-weight:500;font-size:20px;color:var(--ink2)">Annotation strings and the PSSMs that call them</h2>
+  <p class="stand">The genus <i>Circovirus</i> holds the most-sequenced animal virus genome nobody can see without a microscope: a circle of about 2,000 nucleotides carrying two genes that face each other across two origins. This module declares <b>six features</b> on that circle, and three of them are proteins no database reliably deposits &mdash; they were cut from the genomes at coordinates the literature publishes, not collected from annotation strings. One is not a contiguous reading frame at all.</p>
+ </header>
+ <div class="figs">
+  <div class="fig"><span class="n">89</span><span class="k">PSSMs built</span></div>
+  <div class="fig"><span class="n">5/6</span><span class="k">features with a profile</span></div>
+  <div class="fig"><span class="n">5</span><span class="k">of 6 annotation strings reachable</span></div>
+  <div class="fig"><span class="n">100%</span><span class="k">median per-feature call rate</span></div>
+  <div class="fig"><span class="n">0</span><span class="k">features unsatisfiable</span></div>
+ </div>
+ <div class="legend">
+  <span><i class="sw" style="background:var(--built)"></i> callable by its own module</span>
+  <span><i class="sw" style="background:var(--missed)"></i> in the collection but not called</span>
+  <span><i class="nd">&#9702;</i> non-default build parameters (0)</span>
+ </div>
+ <div class="ctrl"><span class="eyebrow" style="margin-right:4px">show</span>
+  <button aria-pressed="true" data-f="all">all 6</button>
+  <button aria-pressed="false" data-f="built">built (5)</button>
+  <button aria-pressed="false" data-f="gap">gaps (0)</button>
+  <button aria-pressed="false" data-f="derived">derived (1)</button>
+ </div>
+<section class="tax">
+ <div class="taxhd"><h2>Circovirus</h2><span class="taxmeta">5 of 6 features built &middot; 89 PSSMs &middot; 97% callable</span></div>
+<p class="taxnote"><b>Rep</b> (ORF1, virion strand) and <b>Cap</b> (ORF2, complementary strand) are the two genes every member encodes, and between them they account for 26,634 of the deposited records this module was built from. Nested inside and antisense to <i>rep</i> sit three small accessory proteins described in porcine circovirus and nowhere else: <b>ORF3</b> (proapoptotic, 104 aa in PCV2 and 206 aa in PCV1), <b>ORF4</b> (antiapoptotic, 59 aa) and <b>ORF5</b> (59 aa, kept uncharacterized on purpose). The sixth feature is <b>Rep&prime;</b>, the spliced product of the <i>rep</i> gene: exon 1 of Rep joined across a 383 nt intron to a short exon read in a different frame, so it keeps the HUH endonuclease N-terminus and loses the SF3 helicase. Rep and Rep&prime; are both required for replication (Mankertz 2001, PMID 11162799) and both bind the origin, so a module that called only Rep would be reporting half the replication machinery.</p>
+ <div class="tw"><table><thead><tr><th>Key</th><th>Annotation string</th><th>Gene</th><th>Type</th><th class="num">Bit</th><th class="num">Length</th><th class="num">Seqs</th><th>PSSMs</th><th>Callable</th><th>Status</th></tr></thead>
+ <tbody><tr data-status="built"><td class="k">CAP</td><td class="anno">Capsid protein<span class="why">The sole structural protein, with an arginine-rich N-terminal arm that binds the genome and carries the NLS. The CDS is collinear even though the capsid mRNA is spliced in its 5&prime; leader (PMID 28549855), so a PSSM calls it correctly and no splice reference is needed. Two start-codon anomalies are real and unexplained in the literature and are recorded rather than smoothed over: BFDV Cap deposits write Met over a genomic CTG or TCT, and pigeon circovirus over ATA, where NC_002361 records <code>/transl_except</code> with the note &lsquo;alternative start codon&rsquo; &mdash; not a join. No transcript map exists for either virus, so there is no evidence for a spliced Cap mRNA in either.</span></td><td class="m">Cap</td><td class="m ty">CDS</td><td class="m num">60</td><td class="m num">169&ndash;343</td><td class="m num">5749</td><td class="pss"><code>1</code> <code>11</code> <code>13</code> <code>14</code> <code>15</code> <code>16</code> <code>17</code> <code>19</code> <code>2</code> <code>20</code> <code>21</code> <code>22</code> <code>23</code> <code>24</code> <code>25</code> <code>26</code> <code>27</code> <code>28</code> <code>29</code> <code>3</code> <code>30</code> <code>31</code> <code>32</code> <code>33</code> <code>34</code> <code>35</code> <code>36</code> <code>37</code> <code>38</code> <code>39</code> <code>4</code> <code>40</code> <code>41</code> <code>42</code> <code>43</code> <code>5</code> <code>6</code> <code>7</code> <code>9</code></td><td class="covcell"><div class="cov" title="5116 of 5133 in-range sequences callable; 5695 of 5749 including length-outliers"><i style="width:99.67%"></i><b style="width:0.33%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">ORF3</td><td class="anno">Proapoptotic ORF3 protein<span class="why">Modelled for <b>PCV1 and PCV2 only</b>, and that limit is measured. The two forms share an N-terminal death domain; the PCV1 form carries a C-terminal extension that makes it more cytotoxic, so they are one gene in two length classes rather than two genes, and both are kept in one collection with the clustering separating them into their own profiles.</span></td><td class="m">ORF3</td><td class="m ty">CDS</td><td class="m num">123</td><td class="m num">89&ndash;234</td><td class="m num">1047</td><td class="pss"><code>1</code> <code>2</code></td><td class="covcell"><div class="cov" title="1047 of 1047 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">ORF4</td><td class="anno">Antiapoptotic ORF4 protein<span class="why">PCV2 only: 59 aa, complement(386..565) on NC_005148, nested inside ORF3 and read in the same leftward direction. Identified by Northern blot of a ~180 bp RNA plus two monoclonal antibodies against the epitope KSSASPR, detected in infected cells and in mice, dispensable for replication, and antiapoptotic through ferritin heavy chain. Carries <b>no <code>copy_num</code></b>: it is a genus-specific accessory, and marking it essential would flag every circovirus that is not PCV2 as defective.</span></td><td class="m">ORF4</td><td class="m ty">CDS</td><td class="m num">53</td><td class="m num">47&ndash;62</td><td class="m num">358</td><td class="pss"><code>1</code></td><td class="covcell"><div class="cov" title="358 of 358 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">ORF5</td><td class="anno">Uncharacterized lineage-specific ORF5 protein<span class="why"><b>Kept as uncharacterized on purpose.</b> The transcript is real &mdash; Lv 2015 (PMID 26035722) shows it by Northern blot &mdash; but every functional claim made for it, interferon dampening, ER stress and autophagy, rests on GFP-fusion overexpression, and Lv's own paper cautions that native expression still needs confirming. Naming a function here would be the module asserting something its sources do not. The annotation will be upgraded when the protein is shown in infected cells.</span></td><td class="m">ORF5</td><td class="m ty">CDS</td><td class="m num">66</td><td class="m num">52&ndash;71</td><td class="m num">370</td><td class="pss"><code>1</code></td><td class="covcell"><div class="cov" title="370 of 370 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">REP</td><td class="anno">Replication initiator protein Rep (HUH endonuclease and SF3 helicase)<span class="why">Collinear with the genome in every species measured here. The deposits that look spliced are genes spanning the contig origin, which the circular fold resolves &mdash; this is a circular replicon and the module annotates a doubled contig, then folds the coordinates back. <code>require_met_start</code> is deliberately <b>off</b>: PCV3 deposits are universally the partial CDS &lt;216..1106, and the BFDV ORF at 108..1007 has its first in-frame Met at residue 79. No initiation mechanism for either is published, so demanding a Met would discard two real species to enforce a rule the literature does not support.</span></td><td class="m">Rep</td><td class="m ty">CDS</td><td class="m num">203</td><td class="m num">227&ndash;395</td><td class="m num">4014</td><td class="pss"><code>1</code> <code>10</code> <code>11</code> <code>12</code> <code>13</code> <code>14</code> <code>15</code> <code>16</code> <code>17</code> <code>18</code> <code>19</code> <code>20</code> <code>21</code> <code>22</code> <code>23</code> <code>24</code> <code>25</code> <code>26</code> <code>27</code> <code>28</code> <code>29</code> <code>2_1</code> <code>2_2</code> <code>2_3</code> <code>2_4</code> <code>2_5</code> <code>3</code> <code>30</code> <code>31</code> <code>32</code> <code>33</code> <code>34</code> <code>35</code> <code>36</code> <code>37</code> <code>38</code> <code>39</code> <code>4</code> <code>40</code> <code>41</code> <code>42</code> <code>43</code> <code>5</code> <code>6</code> <code>7</code> <code>9</code></td><td class="covcell"><div class="cov" title="3029 of 3054 in-range sequences callable; 3752 of 4014 including length-outliers"><i style="width:99.18%"></i><b style="width:0.82%"></b></div><span class="covn">99%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="special"><td class="k">REP_PRIME</td><td class="anno">Replication initiator protein Rep-prime (HUH endonuclease)<span class="why">Declared <code>special: splice</code>, so it is called from a reference set of genomic regions <b>including the intron</b> and carries no PSSM. Building those references exposed three separate ways to be plausibly wrong, and the first version reproduced 6 junctions of 79 before they were found: the donor and acceptor were being placed in different copies of the tripled genome for genes crossing the origin; exon 1 was being stepped a codon at a time when an intron of phase 1 or 2 splits a codon; and the reference was the spliced product, which made the round-trip test vacuously true. Fixed, the same procedure reproduces <b>76 of 79</b>.</span></td><td class="m">Rep&#x27;</td><td class="m ty">CDS</td><td class="m num">&mdash;</td><td class="m num">150&ndash;200</td><td class="m num"><span class="dash">&mdash;</span></td><td class="pss"><span class="dash">&mdash;</span></td><td class="covcell"><span class="dash">&mdash;</span></td><td><span class="chip s-special">external</span></td></tr></tbody></table></div>
+</section>
+ <section class="gap">
+  <h2>What was missed, and why</h2>
+  <p><b>Duck circovirus ORF3 is deliberately absent, and the exclusion is measured rather than assumed.</b> The protein is real &mdash; Xiang 2012 (PMID 22537707) expressed it and showed it is recognised by sera from infected ducks &mdash; but its published coordinates do not transfer. complement(423..827) on NC_007220 translates cleanly to 134 aa there, and of the <b>406 duck circovirus genomes in this dump not one carries ATG at the homologous position</b>: the codon reads AAG, CAA, CAG or GAG, with an in-frame stop immediately upstream. Exactly one deposit in the entire family matches that protein. One genome cannot train a profile and a start codon nothing else carries cannot be projected, so this is recorded as a gap instead of guessed at.<br><br>Three further things the literature names are <b>not modelled because they are not proteins</b>: Rep3a, Rep3b and Rep3c, and the NS0, NS515 and NS672 species, are transcripts. ORF6 is left out for a duller reason &mdash; its coordinates are behind a paywall and could not be read, and this module does not infer coordinates it cannot check.<br><br>The ORFs that BFDV, goose and pigeon circoviruses carry under the names ORF3 and ORFC2 have <b>no expression evidence of any kind</b> and are not bound here. The same positional label means a different gene in a different genus, which is exactly why this module binds proteins by name and homology and never by reading frame number.</p>
+  <div class="tw"><table><thead><tr><th>Module</th><th class="num">Features</th><th>Keys with no collection</th></tr></thead>
+  <tbody><tr><td colspan="3" class="dash">none</td></tr></tbody></table></div>
+  <p style="margin-top:14px"><b>0 features have a collection too small to profile.</b></p>
+  <div class="tw"><table><thead><tr><th>Module</th><th>Feature</th><th class="num">Seqs</th><th>Why not buildable</th></tr></thead>
+  <tbody><tr><td colspan="4" class="dash">none</td></tr></tbody></table></div>
+  <div style="margin-top:14px"><b>Three of the six collections were cut from genomes, not collected from deposits.</b> ORF3, ORF4 and ORF5 are essentially never deposited under a usable name &mdash; ORF4 appears nine times in 26,634 records &mdash; so each was extracted at the coordinates its paper publishes and then screened for frameshift chimeras before any profile was built. That screen earned its place: three chimeric sequences among 4,607 were enough to build an ORF4 profile that read as a partial of ORF3.<br><br><b>The PCV2 Rep&prime; junction is derived, and is labelled as such.</b> Cheung 2003 (PMID 12504550) tabulates it, but that table is paywalled and could not be read. The coordinates used here &mdash; join(51..416,800..970) on NC_005148, giving 178 aa &mdash; were located by aligning PCV1's donor and acceptor onto PCV2, and they reproduce the published length exactly. That is corroboration, not a quotation, and the module records the difference. Rep&prime; is claimed for <b>PCV1 and PCV2 only</b>: references were built only where the donor and acceptor align to those anchors, and no other species is asserted.</div>
+ </section>
+ <div class="src">Generated from <code>Circovirus_Viral_PSSM.json</code> and the built
+ <code>Alignments/&lt;Module&gt;/&lt;Feature&gt;/pssms/</code> trees by <code>collect_registry.py</code> and
+ <code>gen_registry.py</code>. Callable measured by running each feature&rsquo;s own PSSMs back against its own
+ collection with <code>psiblast -in_pssm</code> and testing every sequence against that feature&rsquo;s
+ <code>bit_cutoff</code> &mdash; self-recall, a floor rather than a validation. PSSM labels are cluster ids;
+ files are <code>&lt;Module&gt;.&lt;Feature&gt;.&lt;cluster&gt;.pssm</code>.</div>
+</div>
+<script>
+ var btns=[].slice.call(document.querySelectorAll('.ctrl button'));
+ btns.forEach(function(b){
+   b.addEventListener('click',function(){
+     btns.forEach(function(x){x.setAttribute('aria-pressed', x===b ? 'true':'false');});
+     var f=b.getAttribute('data-f');
+     document.querySelectorAll('tbody tr').forEach(function(tr){
+       var s=tr.getAttribute('data-status'), show;
+       if(f==='all') show=true;
+       else if(f==='gap') show=(s==='no-collection'||s==='too-few');
+       else show=(s===f);
+       tr.hidden=!show;
+     });
+     document.querySelectorAll('section.tax').forEach(function(sec){
+       var any=[].slice.call(sec.querySelectorAll('tbody tr')).some(function(t){return !t.hidden;});
+       sec.hidden=!any;
+     });
+   });
+ });
+</script>

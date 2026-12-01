@@ -1,0 +1,37 @@
+{
+ "REP": {
+  "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+  "gene_symbol": "Rep",
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "PMID_claude_generated": {
+   "function": ["28155197", "20007276"],
+   "coordinates": ["34834961"]
+  },
+  "note": "The INTRONLESS form of cyclovirus Rep, and the profiles are built only from deposits measured to be collinear with their own genome, so the profile is never trained across a junction. Measured on this dump: 116 of 202 Rep deposits are collinear and carry RCR motif I at about residue 10, i.e. they are full length, not mis-called; the rest are spliced and are handled by REP_SPLICED. The split tracks species rather than individual genomes. Independently, 22 of 40 Cyclovirus RefSeqs carry a one-exon rep."
+ },
+ "REP_SPLICED": {
+  "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+  "gene_symbol": "Rep",
+  "special": "splice",
+  "feature_type": "CDS",
+  "type": "CDS",
+  "min_len": 240,
+  "max_len": 360,
+  "PMID_claude_generated": {
+   "function": ["28155197"],
+   "coordinates": ["34834961", "41036540"]
+  },
+  "comment": "The SPLICED form of cyclovirus Rep: a first exon of 49-55 codons joined to the body of the gene. It carries the same annotation string as REP on purpose -- it is the same protein made from an interrupted gene, and sharing the string lets get_splice_variant_features.pl retire the single-exon fragment the REP profile leaves behind on a spliced genome (the same mechanism as Merhavirus L). EVIDENCE IS PREDICTION ONLY, AND THAT MUST BE SAID: Gainor 2021 (PMID 34834961) states the spliced Reps were found with ExPASy and BLASTX and calls the intron 'putative' (CN9E nt 1563-1508, 292 aa); Pei 2025 (PMID 41036540) reports 166 bp and 98 bp introns, also predicted. No cDNA, RT-PCR or RNA-seq evidence exists for any cyclovirus junction, because no cyclovirus has been cultured. What IS measured here, on the deposits themselves: 81 of 202 Rep deposits are spliced with a first exon of 54-55 aa, the junction is GT..AG in 73 of them, and the intron is 98-240 nt (modes 185, 240, 166, 98). Verified on sequence: KF031466 join(55..218,385..1099) 292 aa; NC_135457, NC_077206 and NC_077034 likewise; NC_077208 is collinear. Note that the RefSeq join on NC_021568 is non-canonical (AG at the donor) and the real junction is join(61..221,321..993), 277 aa -- cyclovirus RefSeq joins can be a few nt out, so none was used as an anchor without re-checking it on the sequence."
+ },
+ "CAP": {
+  "anno": "Capsid protein",
+  "gene_symbol": "Cap",
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "PMID_claude_generated": {
+   "function": ["28155197", "20007276"]
+  },
+  "note": "The sole structural protein; collinear, 222-234 aa in the reference genomes (KF031466 222, NC_021568 234, NC_077208 223, NC_135457 230). No cyclovirus capsid has been expressed or structurally characterised -- the assignment rests on homology to the circovirus capsid and on the genus description (Rosario 2017, PMID 28155197). No accessory ORF is supported anywhere in the genus."
+ }
+}

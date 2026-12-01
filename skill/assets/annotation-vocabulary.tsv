@@ -767,3 +767,11 @@ Nimanivirus	Nucleocapsid protein	N	CDS	Single RNA Segment	1
 Nimanivirus	Glycoprotein precursor polyprotein	ORF3	CDS	Single RNA Segment	1	
 Nimanivirus	Replicase polyprotein 1a	PP1A	CDS	Single RNA Segment	1	
 Nimanivirus	Replicase polyprotein 1ab	PP1AB	CDS	Single RNA Segment	0	
+Circovirus	Replication initiator protein Rep (HUH endonuclease and SF3 helicase)	Rep	CDS	Single DNA Segment	1	
+Circovirus	Replication initiator protein Rep-prime (HUH endonuclease)	Rep'	CDS	Single DNA Segment	0	
+Circovirus	Capsid protein	Cap	CDS	Single DNA Segment	1	
+Circovirus	Proapoptotic ORF3 protein	ORF3	CDS	Single DNA Segment	0	
+Circovirus	Antiapoptotic ORF4 protein	ORF4	CDS	Single DNA Segment	0	
+Circovirus	Uncharacterized lineage-specific ORF5 protein	ORF5	CDS	Single DNA Segment	0	
+Cyclovirus	Replication initiator protein Rep (HUH endonuclease and SF3 helicase)	Rep	CDS	Single DNA Segment	0	
+Cyclovirus	Capsid protein	Cap	CDS	Single DNA Segment	1	

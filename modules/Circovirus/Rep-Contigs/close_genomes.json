@@ -1,0 +1,102 @@
+{
+ "Circovirus.1.dna": {
+  "genome_ids": "2979743.3.con.0001",
+  "genome_name": "Pangolin circovirus A3"
+ },
+ "Circovirus.10.dna": {
+  "genome_ids": "46221.253.con.0001",
+  "genome_name": "Porcine circovirus"
+ },
+ "Circovirus.11.dna": {
+  "genome_ids": "2305270.10.con.0001",
+  "genome_name": "Bamboo rat circovirus GXLA"
+ },
+ "Circovirus.12.dna": {
+  "genome_ids": "2486204.16.con.0001",
+  "genome_name": "Bat associated circovirus BatACV/BtVm/Switzerland/2019"
+ },
+ "Circovirus.13.dna": {
+  "genome_ids": "400121.14.con.0001",
+  "genome_name": "Gull circovirus GCV/106"
+ },
+ "Circovirus.14.dna": {
+  "genome_ids": "1329650.7.con.0001",
+  "genome_name": "Bat circovirus BtPspp.-CV/GD2012"
+ },
+ "Circovirus.15.dna": {
+  "genome_ids": "2873951.10.con.0001",
+  "genome_name": "WigFec circovirus 1 VBirdW9_657"
+ },
+ "Circovirus.16.dna": {
+  "genome_ids": "2682467.10.con.0001",
+  "genome_name": "Werosea circovirus WCV/9"
+ },
+ "Circovirus.17.dna": {
+  "genome_ids": "1642515.17.con.0001",
+  "genome_name": "Zebra finch circovirus 32469"
+ },
+ "Circovirus.18.dna": {
+  "genome_ids": "2676049.10.con.0001",
+  "genome_name": "Penguin circovirus Croz_chick"
+ },
+ "Circovirus.19.dna": {
+  "genome_ids": "2951261.3.con.0001",
+  "genome_name": "Calfel virus LSF45_cir359"
+ },
+ "Circovirus.2.dna": {
+  "genome_ids": "1868221.587.con.0001",
+  "genome_name": "Porcine circovirus 3 PCV3/MEX/EDOMEX/01/2017"
+ },
+ "Circovirus.20.dna": {
+  "genome_ids": "3298505.3.con.0001",
+  "genome_name": "Human circovirus Liestal"
+ },
+ "Circovirus.21.dna": {
+  "genome_ids": "2294094.3.con.0001",
+  "genome_name": "Paguma larvata circovirus Pl-CV9"
+ },
+ "Circovirus.22.dna": {
+  "genome_ids": "2771380.3.con.0001",
+  "genome_name": "Sonfela circovirus 1 ICG_39-S_UoA16"
+ },
+ "Circovirus.23.dna": {
+  "genome_ids": "2911955.3.con.0001",
+  "genome_name": "Tadarida brasiliensis associated circovirus 1 MAVG-09"
+ },
+ "Circovirus.24.dna": {
+  "genome_ids": "1572236.3.con.0001",
+  "genome_name": "Bat circovirus POA/2012/I cluster I"
+ },
+ "Circovirus.25.dna": {
+  "genome_ids": "1844928.3.con.0001",
+  "genome_name": "Avian-like circovirus A1"
+ },
+ "Circovirus.3.dna": {
+  "genome_ids": "1414603.502.con.0001",
+  "genome_name": "Pigeon circovirus BIII_3a_C3"
+ },
+ "Circovirus.4.dna": {
+  "genome_ids": "77856.1772.con.0001",
+  "genome_name": "Beak and feather disease virus C23N5/AU"
+ },
+ "Circovirus.5.dna": {
+  "genome_ids": "232802.4.con.0001",
+  "genome_name": "Mulard duck circovirus"
+ },
+ "Circovirus.6.dna": {
+  "genome_ids": "1194757.334.con.0001",
+  "genome_name": "Canine circovirus ITA/2021/cat/99.95"
+ },
+ "Circovirus.7.dna": {
+  "genome_ids": "146032.121.con.0001",
+  "genome_name": "Goose circovirus GoCV/616/GD/2018"
+ },
+ "Circovirus.8.dna": {
+  "genome_ids": "77856.1452.con.0001",
+  "genome_name": "Beak and feather disease virus BFDV/S10/AUS"
+ },
+ "Circovirus.9.dna": {
+  "genome_ids": "2686039.10.con.0001",
+  "genome_name": "Porcine circovirus 4 PCV4/GX2020/FCG49"
+ }
+}

@@ -96,7 +96,24 @@ my $dir = $opt->dir;
 
 my $genome_in = GenomeTypeObject->create_from_file($opt->input);
 $genome_in or die "Error reading and parsing input";
-$genome_in->{features}->[0] or die "No features in GTO\n"; 
+#  A GTO with no features is not an error here: it is a genome that routed to a
+#  module and then matched none of its profiles. There is nothing to edit, so
+#  the right answer is to pass the GTO through untouched -- which is exactly
+#  what every other "nothing found" branch at the foot of this script does.
+#
+#  Dying instead takes annotate_viral_genome.pl down with exit 255 and leaves a
+#  ZERO-BYTE output, so a genome that ROUTED CORRECTLY becomes indistinguishable
+#  from one that never routed at all. Measured on Circoviridae: 2 of 983
+#  exemplars sat in the unrouted count that way, one of them a reference contig
+#  matching itself at 2834 bits. viral_genome_quality.pl already handles this
+#  case ("No features in GTO; scoring it as a genome that called nothing");
+#  these two middle stages were the ones left behind.
+unless ($genome_in->{features}->[0])
+{
+	print STDERR "No features in GTO; nothing to transcript-edit, passing it through\n";
+	$genome_in->destroy_to_file($opt->output);
+	exit 0;
+}
 
 my $base = getcwd;
 

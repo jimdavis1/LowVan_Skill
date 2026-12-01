@@ -115,13 +115,37 @@ ORDER = [k.strip() for k in _order] if _order else \
 keys = sorted(feats, key=lambda k: (ORDER.index(k) if k in ORDER else 99, k))
 
 # 01 -- the dump
-gen_ids = [l.split("\t")[0] for l in open(os.path.join(F, "G.id_name_gs"))]
+#  THE DUMP STEM IS NOT "G". These three paths were written as the literal
+#  string "G.id_name_gs", which is the Picornaviridae convention and nothing
+#  else's: Kolmioviridae's dump is Kolmio.*, Circoviridae's is Circovirus.*
+#  and Cyclovirus.*. A literal stem makes this script a FileNotFoundError on
+#  every taxon that did not happen to name its dump that way, at the last step
+#  of the build, after the whole coverage pass has been paid for.
+#
+#  Resolve it instead: the module's own name first (the common case), then the
+#  old literal, then the only *.id_md5 in the directory. Refuse rather than
+#  guess when there are several -- picking the wrong dump would report another
+#  module's protein counts under this one's name, and nothing downstream could
+#  tell.
+def dump_stem(d):
+    for cand in (G, "G"):
+        if os.path.exists(os.path.join(d, cand + ".id_md5")):
+            return cand
+    found = sorted(glob.glob(os.path.join(d, "*.id_md5")))
+    if len(found) == 1:
+        return os.path.basename(found[0])[:-len(".id_md5")]
+    raise SystemExit(
+        "cannot identify the dump stem in %s: no %s.id_md5 and %d candidates"
+        % (d, G, len(found)))
+
+ST = dump_stem(F)
+gen_ids = [l.split("\t")[0] for l in open(os.path.join(F, ST + ".id_name_gs"))]
 species = {l.rstrip("\n").split("\t")[a.meta_species_col]
            for l in open(a.meta or os.path.join(S, "Picorna.full.tsv"))
            if len(l.split("\t")) > a.meta_species_col
            and l.split("\t")[a.meta_genus_col] == G}
-n_feat = sum(1 for _ in open(os.path.join(F, "G.id_md5")))
-n_uniq = sum(1 for _ in open(os.path.join(F, "G.uniq.md5")))
+n_feat = sum(1 for _ in open(os.path.join(F, ST + ".id_md5")))
+n_uniq = sum(1 for _ in open(os.path.join(F, ST + ".uniq.md5")))
 n_contig = len(glob.glob(os.path.join(a.contigs or os.path.join(S, "Contigs.%s" % G), "*.fna")))
 
 # 02 -- departures from the documented defaults
@@ -176,8 +200,17 @@ routed = len(rows)
 #  silently became "how many distinct quality flags fired" -- and published
 #  "of which 0 were used" for Protoparvovirus and "of which 1" for
 #  DensovirinaeAmbi. evaluate_coverage.py now measures it directly.
+#  AND IT IS PER MODULE. One coverage pass can evaluate a whole family:
+#  Circoviridae runs Circovirus and Cyclovirus through a single pass, and the
+#  summary `own` collapses to whichever module won the most rows. Published on
+#  the other module's page it is simply another module's number -- Cyclovirus
+#  would have reported Circovirus's 25 of 49. Prefer this taxon's own entry.
 _ru = cov.get("refs_used")
-refs_used = _ru.get("own") if isinstance(_ru, dict) else _ru
+if isinstance(_ru, dict):
+    _bm = (_ru.get("by_module") or {}).get(G)
+    refs_used = (_bm or _ru).get("own")
+else:
+    refs_used = _ru
 if refs_used is None:
     raise SystemExit(
         "coverage json has no 'refs_used': regenerate it with the current "
@@ -211,9 +244,29 @@ core = [k for k in keys if k not in NOTU]
 full = sum(1 for r in rows
            if all((k in r["calls"]) or (sym[k] in r["calls"]) for k in core))
 n_empty = len(empty)
-bars = [[sym[k], "%.1f" % (100.0 * pres[k] / routed if routed else 0),
-         round(100.0 * pres[k] / routed, 1) if routed else 0, "%d of %d routed exemplars" % (pres[k], routed)]
-        for k in keys]
+#  ONE BAR PER GENE SYMBOL, not per key. Two features may share a symbol on
+#  purpose: Cyclovirus declares REP and REP_SPLICED with the same annotation
+#  string and the same symbol, so that where the splice caller finds the
+#  joined product it retires the collinear fragment instead of reporting one
+#  gene twice. The coverage table records the symbol, so `pres` is already the
+#  union -- and emitting a bar per key printed that identical union twice,
+#  under the same label, which reads as two independent measurements that
+#  happen to agree. Fold them, and name the keys in the caption so the reader
+#  knows the bar covers both.
+_bykey = collections.defaultdict(list)
+for k in keys:
+    _bykey[sym[k]].append(k)
+bars = []
+for k in keys:
+    s = sym[k]
+    if bars and any(b[0] == s for b in bars):
+        continue
+    share = _bykey[s]
+    cap = "%d of %d routed exemplars" % (pres[k], routed)
+    if len(share) > 1:
+        cap += " (%s together; they share one annotation string)" % " and ".join(share)
+    bars.append([s, "%.1f" % (100.0 * pres[k] / routed if routed else 0),
+                 round(100.0 * pres[k] / routed, 1) if routed else 0, cap])
 cmp_ = [k for k in core if k != "POLY"]
 best = max((pres[k] for k in cmp_), default=0)
 #  name them the way the bars above do -- the table reports the gene

@@ -1497,6 +1497,31 @@ python3 scripts/evaluate_coverage.py --contigs Contigs \
 
 #### Route against the FAMILY's rep contigs — not the whole repository, and not one module
 
+**First, make the routing repo SHARE the module file.** A routing repo is a
+separate checkout, so it keeps whatever module was installed in it first —
+old generated bit cutoffs, no `copy_num` — and a run against it **completes
+cleanly and reports plausible numbers**. Measured on Circoviridae, 1 Dec 2026:
+`VA_circo_route` still read `ORF4: 25, ORF5: 25, REP: 400` where the installed
+module said `53 / 66 / 203`, and two PCV2-only accessory proteins were firing
+across half the family at ~300 calls each. Nothing announced it; it surfaced
+only by tracing one over-length call back to its stderr and reading `bit 25`.
+
+Do not fix that by remembering to re-install. Make the file impossible to
+fork:
+
+```bash
+#  the routing repo holds the SAME module definition, not a copy of it
+ln -s ../$(basename $LOWVAN_DATA_DIR)/Viral_PSSM.json <route-repo>/Viral_PSSM.json
+```
+
+What legitimately differs between the two is `Viral-Rep-Contigs/`: the routing
+repo carries the family's other modules' references so a misrouting genome has
+somewhere to go instead of being absorbed. That is a different directory.
+**The JSON is the thing that must not fork; the rep contigs are the thing that
+must.** Where the two repos cannot share the file, diff
+`{k: v['bit_cutoff']}` and the `copy_num` list on both sides before launching,
+and treat any difference as a stop.
+
 **Curator's rule.** `--repo` must point at a repository whose
 `Viral-Rep-Contigs/` holds the rep contigs of **the taxon's family**, and
 nothing wider or narrower. For Parvoviridae that is `VA_parvo_route`: **176

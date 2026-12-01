@@ -1,0 +1,70 @@
+{
+ "REP": {
+  "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+  "gene_symbol": "Rep",
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "PMID_claude_generated": {
+   "function": ["11162799", "11878884", "12954212"],
+   "coordinates": ["12504550"]
+  },
+  "note": "Rolling-circle replication initiator encoded by ORF1 on the virion strand: HUH endonuclease motifs I-III in the N-terminal half, SF3 helicase Walker A/B and motif C in the C-terminal half. Collinear with the genome in every species measured here -- the deposits that look spliced are genes spanning the contig origin, which the circular fold resolves. PCV1 312 aa, PCV2 314 aa (NC_005148 51..995), PCV3 296, PCV4 296, BFDV 299, pigeon 317, goose 293, duck 292, canine 303. PCV3 and BFDV Rep carry no AUG at the deposited start (PCV3 deposits are universally the partial CDS <216..1106; the BFDV ORF 108..1007 has its first in-frame Met at residue 79), and no initiation mechanism for either is published -- so require_met_start must stay off for this feature."
+ },
+ "REP_PRIME": {
+  "anno": "Replication initiator protein Rep-prime (HUH endonuclease)",
+  "gene_symbol": "Rep'",
+  "special": "splice",
+  "feature_type": "CDS",
+  "type": "CDS",
+  "min_len": 150,
+  "max_len": 200,
+  "PMID_claude_generated": {
+   "function": ["11162799", "11878884", "16168452"],
+   "coordinates": ["11162799", "12388810", "12504550"]
+  },
+  "comment": "The spliced product of the rep gene: Rep exon 1 joined across a 383 nt intron to a short exon read in a different frame, so it keeps Rep's endonuclease N-terminus and lacks the helicase domain. Rep and Rep-prime are BOTH required for replication (Mankertz 2001, PMID 11162799: cDNA, Northern, antibody and mutagenesis) and both bind the origin (PMID 11878884). PCV1 U49186 join(47..403,787..936) = 168 aa; the 'intron 1176-1558' quoted in Mankertz 2001 is this same intron in a numbering offset +772 from U49186, and NC_001792 is a further +8, giving join(55..411,795..944). PCV2 NC_005148 join(51..416,800..970) = 178 aa: that junction was located by aligning the PCV1 donor and acceptor onto PCV2 and it reproduces the published 178 aa exactly -- Cheung 2003's own coordinate table (PMID 12504550) is paywalled and could not be read, so this coordinate pair is DERIVED, not quoted. Demonstrated in PCV1 and PCV2 only; references are built only where the donor and acceptor align to those anchors, and no other circovirus species is claimed."
+ },
+ "CAP": {
+  "anno": "Capsid protein",
+  "gene_symbol": "Cap",
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "PMID_claude_generated": {
+   "function": ["10950986", "16809327", "27698405"]
+  },
+  "note": "The sole structural protein, encoded by ORF2 on the complementary strand, with an arginine-rich N-terminal arm that binds the genome and carries the NLS. The CDS is collinear even though the capsid mRNA is spliced in its 5' leader (PMID 28549855), so a PSSM calls it correctly. Two start-codon anomalies are real and unexplained in the literature: BFDV Cap deposits write Met over a genomic CTG or TCT codon (NC_001944 complement(1240..1992), first in-frame Met at residue 108), and pigeon/columbid circovirus Cap over ATA (NC_002361 records /transl_except with the note 'alternative start codon', not a join). No BFDV or pigeon circovirus transcript map of any kind exists, so there is no evidence for a spliced Cap mRNA in either."
+ },
+ "ORF3": {
+  "anno": "Proapoptotic ORF3 protein",
+  "gene_symbol": "ORF3",
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "PMID_claude_generated": {
+   "function": ["15956572", "16641298", "20810737", "22537707", "29408028"],
+   "coordinates": ["15956572", "20810737", "22537707"]
+  },
+  "note": "Antisense ORF nested within rep; dispensable for replication but attenuating in vivo, and apoptotic through Pirh2/p53. MODELLED FOR PCV1 AND PCV2 ONLY, and that limit is measured, not assumed. The two forms it does cover are PCV2 104 aa, complement(357..671) on NC_005148 (Liu 2005, PMID 15956572), and PCV1 206 aa, complement(38..658) on U49186 -- the same death domain plus a PCV1-specific C-terminal extension (Chaiyakul 2010, PMID 20810737; Hough 2015, PMID 25381055). DUCK CIRCOVIRUS ORF3 IS DELIBERATELY NOT HERE. The protein is real (Xiang 2012, PMID 22537707, expressed and recognised by sera from infected ducks), but its published coordinates do not transfer: complement(423..827) on NC_007220 translates cleanly to 134 aa there, and of 406 duck circovirus genomes in this dump not one carries ATG at the homologous position -- the codon is AAG, CAA, CAG or GAG, with an in-frame stop immediately upstream -- while exactly one deposit in the whole family matches that protein (fig|324685.172.peg.3, 100% over 134 aa). One genome cannot train a profile and a start codon nothing else carries cannot be projected, so this is recorded as a gap in the coverage audit instead. The BFDV, goose and pigeon ORFs named ORF3 or ORFC2 have no expression evidence at all and are likewise not bound here."
+ },
+ "ORF4": {
+  "anno": "Antiapoptotic ORF4 protein",
+  "gene_symbol": "ORF4",
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "PMID_claude_generated": {
+   "function": ["23152517", "26333394", "27030984", "29491154"],
+   "coordinates": ["23152517"]
+  },
+  "note": "PCV2 only: 59 aa, complement(386..565) on NC_005148, nested inside ORF3 and read in the same leftward direction. Identified by Northern blot of a ~180 bp RNA plus two monoclonal antibodies against the epitope KSSASPR, detected in infected cells and in mice, dispensable for replication, and antiapoptotic through ferritin heavy chain (He 2013, PMID 23152517; Lv 2015/2016, PMID 26333394, 27030984). Essentially never deposited under a usable name, so this collection is extracted from the genomes at the published coordinates."
+ },
+ "ORF5": {
+  "anno": "Uncharacterized lineage-specific ORF5 protein",
+  "gene_symbol": "ORF5",
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "PMID_claude_generated": {
+   "function": ["26035722", "30389043", "32184774"],
+   "coordinates": ["26035722"]
+  },
+  "note": "PCV2 only: 59 aa, 553..732 on NC_005148, overlapping rep in the same direction and containing the NS0 coding region. Kept as UNCHARACTERIZED on purpose. The transcript is real (Northern, Lv 2015, PMID 26035722) but every functional claim -- interferon dampening, ER stress, autophagy -- rests on GFP-fusion overexpression, and Lv's own paper cautions that native expression still needs confirming. The annotation will be upgraded when the protein is shown in infected cells."
+ }
+}

@@ -392,6 +392,13 @@ def scan_refs(tbldirs):
     were used", which cannot be true of anything.
     """
     reps, mods = set(), collections.Counter()
+    #  PER-MODULE TOO, because one coverage pass can evaluate several modules.
+    #  The summary below collapses to the single module that won the most
+    #  rows, which is right for a one-module family and wrong for every other:
+    #  Circoviridae runs Circovirus and Cyclovirus through one pass, and the
+    #  Cyclovirus audit would have published Circovirus's 25-of-49 as its own.
+    #  gen_facts prefers by_module[<its taxon>] and falls back to the summary.
+    per = collections.defaultdict(set)
     for d in tbldirs:
         #  The GTO path writes no *.feature.tbl at all -- the annotator's
         #  per-genome stdout IS the feature table, saved as <genome>.stdout.txt
@@ -413,13 +420,18 @@ def scan_refs(tbldirs):
                 reps.add(rep)
                 if mod:
                     mods[mod] += 1
+                    per[mod].add(rep)
     #  "Own" means this module's rep contigs, so it has to be measured against
     #  the module under evaluation -- not against each row's own module, which
     #  is self-consistent by construction and would call every rep "own".
     #  The module under evaluation is the one most rows routed to.
     me = mods.most_common(1)[0][0] if mods else None
     own = {r for r in reps if me and r.split(".")[0] == me}
-    return {"module": me, "own": len(own), "all": len(reps)}
+    by_module = {m: {"own": len({r for r in rs if r.split(".")[0] == m}),
+                     "all": len(rs)}
+                 for m, rs in per.items()}
+    return {"module": me, "own": len(own), "all": len(reps),
+            "by_module": by_module}
 
 
 def report_gto(ex, seqs, work, out):
@@ -437,7 +449,7 @@ def report_gto(ex, seqs, work, out):
     """
     annod = os.path.join(work, "Anno_GTOs")
     quald = os.path.join(work, "Quality_GTOs")
-    unrouted, no_calls = [], []
+    unrouted, no_calls, not_annotated = [], [], []
     per_mod = collections.Counter()
     feats, flags = collections.Counter(), collections.Counter()
     per_mod_feat = collections.defaultdict(collections.Counter)
@@ -505,6 +517,53 @@ def report_gto(ex, seqs, work, out):
         #  merging the two hides a profile problem inside a routing number.
         #  Only gto_for() returning nothing is unrouted -- see the flat path.
         if not calls:
+            #  A FEATURE-LESS GTO IS NOT EVIDENCE OF ROUTING. The comment
+            #  above was written when the only way to reach this branch was a
+            #  genome that routed and scored nothing: an unrouted genome used
+            #  to leave a ZERO-BYTE GTO, because the transcript-edit and
+            #  splice stages treated a feature-less genome as fatal and took
+            #  the chain down with exit 255. Both stages now pass such a
+            #  genome through untouched (the right fix: a routed genome with
+            #  nothing above threshold must not be indistinguishable from an
+            #  unrouted one), and the side effect is that EVERY unrouted
+            #  genome now arrives here with a parsable, empty GTO.
+            #
+            #  Measured on Circoviridae, 1 Dec 2026: this reported 0 unrouted
+            #  and 290 "routed, nothing called" where the truth is 283
+            #  unrouted, 6 routed with nothing above threshold, and 1 never
+            #  offered to routing at all -- a 1,803 nt contig refused on the
+            #  300-35000 length gate. A 29.5% routing miss had been reported
+            #  as a 0% one. The module name is useless as a discriminator
+            #  here because it is read off the family assignments, which a
+            #  feature-less GTO does not have.
+            #
+            #  The annotator's own stderr is what separates them, exactly as
+            #  on the flat path: "No matching reference contigs" is a real
+            #  routing miss, the no_features_called sentinel line is a profile
+            #  result, and anything else never reached routing.
+            why = ""
+            for cand in (os.path.join(annod, g + ".stderr.txt"),
+                         os.path.join(quald, g + ".stderr.txt"),
+                         os.path.join(annod, g + ".NOCALL")):
+                if os.path.exists(cand):
+                    why = open(cand, errors="replace").read()
+                    break
+            if "No matching reference contigs" in why:
+                unrouted.append(g)
+                continue
+            if "No features called" not in why:
+                not_annotated.append(
+                    (g, why.strip().splitlines()[-1].strip()
+                     if why.strip() else "no stderr captured"))
+                continue
+            #  The sentinel line names the module it routed to, and that is
+            #  the only place it survives: the genome has no feature to carry
+            #  a family assignment, so `mod` is None and the genome would be
+            #  filed under "(none)" beside the unrouted ones it is not.
+            if mod is None:
+                m = re.search(r"recorded the (\S+) match", why)
+                if m:
+                    mod = m.group(1)
             no_calls.append(g)
             per_mod[mod or "(none)"] += 1
             rows.append({"genome": g, "len": sum(map(len, seqs[g])),
@@ -535,6 +594,7 @@ def report_gto(ex, seqs, work, out):
                 flags[fl] += 1
 
     res = {"exemplars": len(ex), "unrouted": unrouted,
+           "not_annotated": [{"genome": g, "stderr": w} for g, w in not_annotated],
            "routed_no_calls": no_calls, "per_module": dict(per_mod),
            "features": dict(feats),
            "per_module_features": {k: dict(v) for k, v in per_mod_feat.items()},
@@ -553,9 +613,18 @@ def report_gto(ex, seqs, work, out):
            "calls_by_program": dict(by_caller),
            "source": "GTO pipeline -- special features included"}
     json.dump(res, open(out, "w"), indent=1)
-    print("\n  %d exemplars | %d routed | %d UNROUTED (%.1f%%)"
-          % (len(ex), len(ex) - len(unrouted), len(unrouted),
-             100.0 * len(unrouted) / max(len(ex), 1)))
+    #  The denominator is the SCORED exemplars, not all of them. A genome the
+    #  annotator never offered to routing cannot be a routing miss either way,
+    #  and leaving it in the bottom of the fraction makes the module look
+    #  better than it is.
+    scored = len(ex) - len(not_annotated)
+    print("\n  %d exemplars | %d routed | %d UNROUTED (%.1f%% of %d scored)"
+          % (len(ex), scored - len(unrouted), len(unrouted),
+             100.0 * len(unrouted) / max(scored, 1), scored))
+    if not_annotated:
+        print("  %d NOT ANNOTATED -- never reached routing:" % len(not_annotated))
+        for g, w in not_annotated[:8]:
+            print("    %-16s %s" % (g, w))
     if no_calls:
         print("  %d routed but called NOTHING: %s"
               % (len(no_calls), ", ".join(no_calls[:8])

@@ -1,0 +1,4 @@
+feature_id	binned_as	action	length	evidence
+fig|77856.1449.peg.1	CAP	DROP	234 aa	BFDV_REP 95.3% 463 bits (outside REP window 240-380: a partial of REP)
+fig|77856.1451.peg.1|Circovirus|14770468204d747be72862371fc463c2	CAP	DROP	235 aa	BFDV_REP 95.7% 469 bits (outside REP window 240-380: a partial of REP)
+fig|77856.1603.peg.1|Circovirus|4114e5ef8bde4127ac9f55290d186430	CAP	DROP	210 aa	BFDV_REP 95.7% 419 bits (outside REP window 240-380: a partial of REP)
