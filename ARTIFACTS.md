@@ -21,6 +21,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Alphaflexiviridae** | [live](https://claude.ai/artifact/1opeHxTHrAVEx7nsy8DMc1) | [live](https://claude.ai/artifact/TseN29Pu2NS87fMCJRTP1a) | [live](https://claude.ai/artifact/DrNtpzKawMfnQvEFgdvJCP) | [live](https://claude.ai/artifact/MzC77du44ZP2iBnPogQPx1) | — |
 | **Alphanodavirus** | [live](https://claude.ai/artifact/RRRLhkxDkY8memkCXySMXT) | [live](https://claude.ai/artifact/RadMW8PEM1n1xhZNGgCY6R) | [live](https://claude.ai/artifact/CUEET93DRQ9C28b4VFxgZp) | [live](https://claude.ai/artifact/YPAxLhtGVXR1tHevRTGf6Z) | [src only](reports/alphanodavirus-genome-map.html) |
 | **Alphapapillomavirus** | [live](https://claude.ai/artifact/QEBHcHDvwF2s79mj72CNaW) | [live](https://claude.ai/artifact/X3fAnbWvPPSLcLMXPsNxAn) | [live](https://claude.ai/artifact/PezbpvPjwBABYxN82aF2k4) | [live](https://claude.ai/artifact/YSTzZAtP8EvHYa6NEsnzMH) | — |
+| **Alphapolyomavirus** | [live](https://claude.ai/artifact/MJy1hrpSB7CnnWmFDrRS7v) | [live](https://claude.ai/artifact/47JC1yKci7fGgE1iJ9wHwV) | [live](https://claude.ai/artifact/SZjtb97pSvbHMJZHa9h4aL) | [live](https://claude.ai/artifact/K6uXFdydyZw9gWPJFiTxLW) | [live](https://claude.ai/artifact/SArjXHRhCNeVRV1eVpi29i) |
 | **Alpharetrovirus** | [live](https://claude.ai/artifact/CfpgXESRmcejTpMaqkga2H) | [live](https://claude.ai/artifact/79W5AL2FdcGK8mJaEzXVeZ) | [live](https://claude.ai/artifact/2se3RSaF9Cbv1brCHo3uxp) | [live](https://claude.ai/artifact/AnobFFvUDqjQfPHECo2bPp) | [src only](reports/alpharetrovirus-genome-map.html) |
 | **Amdoparvovirus** | [live](https://claude.ai/artifact/PxHeyoB1J2JS6gzPKkpeX7) | [src only](reports/amdoparvovirus-pssm-registry.html) | [src only](reports/amdoparvovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/DwDcB9syhWAQRbzMP5BB9o) | [src only](reports/amdoparvovirus-genome-map.html) |
 | **Ampelovirus** | [live](https://claude.ai/artifact/V77bT21KMdY3A773D7cujf) | [live](https://claude.ai/artifact/PrU3CcqcRtYUGq4Jb8ej8H) | [live](https://claude.ai/artifact/MZUpPrD6pMqZv896inLPdm) | [live](https://claude.ai/artifact/WmyppgnifhqgPwp1Fd11KL) | — |
@@ -35,6 +36,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Bavovirus** | [live](https://claude.ai/artifact/VRpn8EkqAkz2sMjzYFEDS9) | [live](https://claude.ai/artifact/RqkxTXZnGNWALpiyXz7t9d) | [live](https://claude.ai/artifact/RqWLqqQPpCtJC7ZHpPxPxZ) | [live](https://claude.ai/artifact/88JpWMU5nBSfQXczr3X2ZX) | — |
 | **Betanodavirus** | [live](https://claude.ai/artifact/NqwBHL2Ne4NTjHhi2TUWXR) | [live](https://claude.ai/artifact/QgLtUWKCLfex2v9rMvmwey) | [live](https://claude.ai/artifact/WkqJy9BUfEiPXjLbp9RDSq) | [live](https://claude.ai/artifact/7X5Vphm7iMdNTbnqnxyJKb) | [src only](reports/betanodavirus-genome-map.html) |
 | **Betapapillomavirus** | [live](https://claude.ai/artifact/J6z2kaud9djfE7LD6BerDJ) | [live](https://claude.ai/artifact/K7RqnU94mFe9n6gkvW4HeH) | [live](https://claude.ai/artifact/Kdxn4zBARasmKL1rNfLdw2) | [live](https://claude.ai/artifact/EnNWJNbcjGBPuMaDtqpRyv) | — |
+| **Betapolyomavirus** | [live](https://claude.ai/artifact/SJLuxL58iBcvWrQeiXpS41) | [live](https://claude.ai/artifact/JYTY3jLq3YkjwGRYGNLHrV) | [live](https://claude.ai/artifact/6eGCMbSwhM5RvRFCvqkqZz) | [live](https://claude.ai/artifact/ExbKEDpkjUjVL1VLr6Z9KN) | [live](https://claude.ai/artifact/X3wzsr4nxv5rBGLXEQuJE2) |
 | **Betaretrovirus** | [live](https://claude.ai/artifact/QmBMhMeySeeWx1xSEGB7b2) | [live](https://claude.ai/artifact/NWA1P4R6gtTixbvjjPva4h) | [live](https://claude.ai/artifact/XPJL3x1kDK7NtrULEvg7wi) | [live](https://claude.ai/artifact/WG4UHp5QzR5NqYy5RFvStr) | [src only](reports/betaretrovirus-genome-map.html) |
 | **Birnaviridae** | [live](https://claude.ai/artifact/8W9HxHEESReTX6UEgs9xxR) | [live](https://claude.ai/artifact/FCfWq6RENeLKAcbUfCqfk1) | [live](https://claude.ai/artifact/MLswZUSWg1DGQbxeHojGc1) | [live](https://claude.ai/artifact/GbGRjHVFoXRoHK3d97DRq2) | — |
 | **Bocaparvovirus** | [live](https://claude.ai/artifact/VZJSrH8RoyZhd6DRXLvCSR) | [live](https://claude.ai/artifact/Gu41kvU6WiQRrQQGfQS2iq) | [live](https://claude.ai/artifact/RRhZe9QT2uziPZDKQSqcZP) | [live](https://claude.ai/artifact/JqUwPr1jeg2Qexh1iGZXEh) | [src only](reports/bocaparvovirus-genome-map.html) |
@@ -50,6 +52,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Crinivirus** | [live](https://claude.ai/artifact/9vSCiWfRo6gZzrfYcvWzYQ) | [live](https://claude.ai/artifact/NvZDJv9BTWvY2B4dz1F1dQ) | [live](https://claude.ai/artifact/FNs7pvEmyyGY3KjHdooNV1) | [live](https://claude.ai/artifact/8sUQEueUJmA6CkFU4nziGF) | — |
 | **Cyclovirus** | [live](https://claude.ai/artifact/GpqetyKGgaDZwrXhkKCjwu) | [live](https://claude.ai/artifact/J8G91Ny4VC74HDVtf39S7i) | [live](https://claude.ai/artifact/83CX8ymhveWaBXuw4rv2Fd) | [live](https://claude.ai/artifact/WMG6D5DmyhFxwNe9kWXbxV) | [live](https://claude.ai/artifact/K8duaQ4X5M4VH7LPrwrUZV) |
 | **Deltapapillomavirus** | [live](https://claude.ai/artifact/QGWtAfjoDwPXE2S55vdunD) | [live](https://claude.ai/artifact/JcBYKmDtnMMfX7c25oRYAa) | [live](https://claude.ai/artifact/RkKPFa1QM4z5xsxzCBpbHp) | [live](https://claude.ai/artifact/9FS6gDAqbYa9ZJ3pWfqdTC) | — |
+| **Deltapolyomavirus** | [live](https://claude.ai/artifact/MWqM22auBzDkPhzCd54ozE) | [live](https://claude.ai/artifact/JrDdrkht1JGZaeuATJnaD6) | [live](https://claude.ai/artifact/PaNQZmMqabwg67sSmZ4mTd) | [live](https://claude.ai/artifact/6i73YKWrxppX2U3K3NLqBG) | [live](https://claude.ai/artifact/NZkTzadLfGMTzDQD2cuSRc) |
 | **Deltaretrovirus** | [live](https://claude.ai/artifact/Mvm31NpChCPQJmGEM6RNNy) | [live](https://claude.ai/artifact/HjGXwXK9GgvjyZx11y5jtt) | [live](https://claude.ai/artifact/1cZ4bd5xSjkYD11d2R2eJA) | [live](https://claude.ai/artifact/2tWi5E9gm5KWRKspYdJgDA) | [src only](reports/deltaretrovirus-genome-map.html) |
 | **Deltavirus** | [live](https://claude.ai/artifact/A8Rwo4SrxNHQKHdbRnD1fk) | [live](https://claude.ai/artifact/EFo8RCXTkAgpAg1fr2ZsQE) | [live](https://claude.ai/artifact/P8uFw2rgy8F5v3LVFz8Vdj) | [live](https://claude.ai/artifact/JFSuzM48dHLyjEfsRtiN9S) | [live](https://claude.ai/artifact/3BxAaADGQ6oVcyBrzuq1y8) |
 | **DensovirinaeAmbi** | [live](https://claude.ai/artifact/L3dvqYNFMgpgMCYdGNBHLw) | [src only](reports/densovirinaeambi-pssm-registry.html) | [src only](reports/densovirinaeambi-vocabulary-saturation.html) | [live](https://claude.ai/artifact/KwEMFuhTs1Q1CDnbfgHr8G) | [src only](reports/densovirinaeambi-genome-map.html) |
@@ -58,9 +61,11 @@ per-taxon tables below carry the dates and the source paths.
 | **Dyoiotapapillomavirus** | [live](https://claude.ai/artifact/Jk3G6d7LRqkzwkcTPrJ3Yn) | [live](https://claude.ai/artifact/DcFdWiDpbpMB6R7NtjsfJZ) | [live](https://claude.ai/artifact/Sk28TPZM24tMA24Ea5VWgg) | [live](https://claude.ai/artifact/4qVHzGWc18reheha6TAbmA) | — |
 | **EIAV** | [live](https://claude.ai/artifact/DQXCqiqr1tfpqnk8XL4GNP) | [live](https://claude.ai/artifact/XLLxyNv5KE6HYkH5cZxby6) | [live](https://claude.ai/artifact/Y7TcE3b757coYzcJbXyVbc) | [live](https://claude.ai/artifact/7yuZ1wHaM3ksJTmMcePeUU) | [src only](reports/eiav-genome-map.html) |
 | **Enterovirus** | [live](https://claude.ai/artifact/6iXjyobG19rthE7t53XumV) | [live](https://claude.ai/artifact/U5iDzUcPAhDqpGXnv1qEiQ) | [live](https://claude.ai/artifact/MwEpMLxryNdhDAyzvpvyC2) | [live](https://claude.ai/artifact/ABCfyDMkAY9UscvKzVQBkk) | — |
+| **Epsilonpolyomavirus** | [live](https://claude.ai/artifact/EszuDSW3j5foe3UmD1Vs4P) | [live](https://claude.ai/artifact/RJMcGpQ714LHTMHUQvPQQL) | [live](https://claude.ai/artifact/Q2TAib8VoLewESjow6dGvx) | [live](https://claude.ai/artifact/J58PzPHoW2GtHm49MDkaks) | [live](https://claude.ai/artifact/V8RVGLUWucpeFA3acuT9pB) |
 | **Erythroparvovirus** | [live](https://claude.ai/artifact/3MvexZCs6HE9mQQpADMAyd) | [live](https://claude.ai/artifact/WDMKiEgje5D3zPZFQnKVkL) | [live](https://claude.ai/artifact/CmWhNFFMrSNrwfu7QLvRUQ) | [live](https://claude.ai/artifact/RZgn2R3Jjfwuk25Utfkbng) | [src only](reports/erythroparvovirus-genome-map.html) |
 | **FIV** | [live](https://claude.ai/artifact/3WRzchSem6DgBohmYFQMmL) | [live](https://claude.ai/artifact/AWyo7NzappF7JBEySanNcS) | [live](https://claude.ai/artifact/QsKfmM4MTshtERZAeNqZHJ) | [live](https://claude.ai/artifact/TJB72xxwVzDbucGM97yN6A) | [src only](reports/fiv-genome-map.html) |
 | **Gammapapillomavirus** | [live](https://claude.ai/artifact/Bvuy9bkdm44E8QYZ8MMsLj) | [live](https://claude.ai/artifact/WtSHwspwu13yx7XumkFjWD) | [live](https://claude.ai/artifact/3NF7N6Tz2N3s1AHoVPB6xA) | [live](https://claude.ai/artifact/LYE3bn9dxoQyWXzZHg6ju6) | — |
+| **Gammapolyomavirus** | [live](https://claude.ai/artifact/Pcw7GGP1Cpy7wkHzJaGnag) | [live](https://claude.ai/artifact/18pLPCuhEXufKkitEz1MCd) | [live](https://claude.ai/artifact/DyU2YHhsbgvtur8NpjL3BZ) | [live](https://claude.ai/artifact/N8XEgw8e19bv6v1xqRKLF8) | [live](https://claude.ai/artifact/Unk81XDo2U2oxWhCZrFvWL) |
 | **Gammaretrovirus** | [live](https://claude.ai/artifact/Q8bws2vKjuyKBb4ZAuCCAF) | [live](https://claude.ai/artifact/3WcJXhsNk1fqU74ftQ6Stu) | [live](https://claude.ai/artifact/SnWBfiMoMut4R5Ykff8GEg) | [live](https://claude.ai/artifact/ELrfaFZbTYfUnVupig7Uxq) | [src only](reports/gammaretrovirus-genome-map.html) |
 | **Hamaparvovirinae** | [live](https://claude.ai/artifact/5EfjTxcX3VK5VJtJZRHebN) | [live](https://claude.ai/artifact/CtjGdJYec31tJVRsbtAtEW) | [live](https://claude.ai/artifact/XqSG3kZMFmgbRmsKuGhvGd) | [live](https://claude.ai/artifact/1UrnLiaRuZqyeyVTvAGmaj) | [src only](reports/hamaparvovirinae-genome-map.html) |
 | **Hepaciviridae** | [live](https://claude.ai/artifact/SuSzzD4Lgid5Nqh4wsAUsw) | [live](https://claude.ai/artifact/G2CDRQ1g7bPZQwJCAeVCNR) | [live](https://claude.ai/artifact/PFSG6T5FP4Pdv82KTtpRb3) | [live](https://claude.ai/artifact/8vMTNVAXKjhCEqmbsUBcry) | — |
@@ -184,6 +189,16 @@ Built but never published, source is here: [genome map](reports/alphanodavirus-g
 | Alphapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/PezbpvPjwBABYxN82aF2k4) | [source](reports/alphapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
 
 Not made: genome map.
+
+### Alphapolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Alphapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/K6uXFdydyZw9gWPJFiTxLW) | [source](reports/alphapolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Alphapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/47JC1yKci7fGgE1iJ9wHwV) | [source](reports/alphapolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Alphapolyomavirus String Collapse | [open](https://claude.ai/artifact/MJy1hrpSB7CnnWmFDrRS7v) | [source](reports/alphapolyomavirus-string-collapse.html) | 2026-12-01 |
+| Alphapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/SZjtb97pSvbHMJZHa9h4aL) | [source](reports/alphapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Alphapolyomavirus Genome Map | [open](https://claude.ai/artifact/SArjXHRhCNeVRV1eVpi29i) | [source](reports/alphapolyomavirus-genome-map.html) | 2026-12-01 |
 
 ### Alpharetrovirus
 
@@ -330,6 +345,16 @@ Built but never published, source is here: [genome map](reports/betanodavirus-ge
 | Betapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/Kdxn4zBARasmKL1rNfLdw2) | [source](reports/betapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
 
 Not made: genome map.
+
+### Betapolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Betapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/ExbKEDpkjUjVL1VLr6Z9KN) | [source](reports/betapolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Betapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/JYTY3jLq3YkjwGRYGNLHrV) | [source](reports/betapolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Betapolyomavirus String Collapse | [open](https://claude.ai/artifact/SJLuxL58iBcvWrQeiXpS41) | [source](reports/betapolyomavirus-string-collapse.html) | 2026-12-01 |
+| Betapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/6eGCMbSwhM5RvRFCvqkqZz) | [source](reports/betapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Betapolyomavirus Genome Map | [open](https://claude.ai/artifact/X3wzsr4nxv5rBGLXEQuJE2) | [source](reports/betapolyomavirus-genome-map.html) | 2026-12-01 |
 
 ### Betaretrovirus
 
@@ -493,6 +518,16 @@ Not made: genome map.
 
 Not made: genome map.
 
+### Deltapolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Deltapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/6i73YKWrxppX2U3K3NLqBG) | [source](reports/deltapolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Deltapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/JrDdrkht1JGZaeuATJnaD6) | [source](reports/deltapolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Deltapolyomavirus String Collapse | [open](https://claude.ai/artifact/MWqM22auBzDkPhzCd54ozE) | [source](reports/deltapolyomavirus-string-collapse.html) | 2026-12-01 |
+| Deltapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/PaNQZmMqabwg67sSmZ4mTd) | [source](reports/deltapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Deltapolyomavirus Genome Map | [open](https://claude.ai/artifact/NZkTzadLfGMTzDQD2cuSRc) | [source](reports/deltapolyomavirus-genome-map.html) | 2026-12-01 |
+
 ### Deltaretrovirus
 
 | page | live | source | updated |
@@ -578,6 +613,16 @@ Built but never published, source is here: [genome map](reports/eiav-genome-map.
 
 Not made: genome map.
 
+### Epsilonpolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Epsilonpolyomavirus Coverage Audit | [open](https://claude.ai/artifact/J58PzPHoW2GtHm49MDkaks) | [source](reports/epsilonpolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Epsilonpolyomavirus PSSM Registry | [open](https://claude.ai/artifact/RJMcGpQ714LHTMHUQvPQQL) | [source](reports/epsilonpolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Epsilonpolyomavirus String Collapse | [open](https://claude.ai/artifact/EszuDSW3j5foe3UmD1Vs4P) | [source](reports/epsilonpolyomavirus-string-collapse.html) | 2026-12-01 |
+| Epsilonpolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/Q2TAib8VoLewESjow6dGvx) | [source](reports/epsilonpolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Epsilonpolyomavirus Genome Map | [open](https://claude.ai/artifact/V8RVGLUWucpeFA3acuT9pB) | [source](reports/epsilonpolyomavirus-genome-map.html) | 2026-12-01 |
+
 ### Erythroparvovirus
 
 | page | live | source | updated |
@@ -610,6 +655,16 @@ Built but never published, source is here: [genome map](reports/fiv-genome-map.h
 | Gammapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/3NF7N6Tz2N3s1AHoVPB6xA) | [source](reports/gammapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
 
 Not made: genome map.
+
+### Gammapolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Gammapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/N8XEgw8e19bv6v1xqRKLF8) | [source](reports/gammapolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Gammapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/18pLPCuhEXufKkitEz1MCd) | [source](reports/gammapolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Gammapolyomavirus String Collapse | [open](https://claude.ai/artifact/Pcw7GGP1Cpy7wkHzJaGnag) | [source](reports/gammapolyomavirus-string-collapse.html) | 2026-12-01 |
+| Gammapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/DyU2YHhsbgvtur8NpjL3BZ) | [source](reports/gammapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Gammapolyomavirus Genome Map | [open](https://claude.ai/artifact/Unk81XDo2U2oxWhCZrFvWL) | [source](reports/gammapolyomavirus-genome-map.html) | 2026-12-01 |
 
 ### Gammaretrovirus
 

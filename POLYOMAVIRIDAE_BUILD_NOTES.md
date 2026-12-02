@@ -297,3 +297,28 @@ made the low-occupancy trim cut the alignment back past the initiator. Called
 VP1 then began at an internal Met: MCPyV 361 vs 423 aa, chimpanzee PyV 313 vs
 396. Remedy (`lib/drop_suffix_forms.py`): drop any member that is an exact
 C-terminal substring of a longer Met-initiated member of the same species.
+
+## 15. Misfiled Epsilon genome, bisulfite records, and an origin-crossing test
+
+**1891754.36 ("Epsilonpolyomavirus bovis A-0V-1-A") is a Betapolyomavirus**:
+96.7% nt over 3.6 kb to Polyomavirus bos5168 (3117295.3, LT 68% to Beta), no
+blastn hit to BPyV-1. As `Epsilonpolyomavirus.3.dna` it captured bos5168 at
+5,105 bits and called nothing on either genome -- a dead slot. Relabelled; the
+Epsilon references rebuilt without it (2 references, 20/20), old set kept in
+`Rep-Contigs.replaced/` with a README.
+
+**Eight BK/JC records contain no cytosine** (10632.1353/54/56/57,
+1891762.707/710/713/714; FV accessions): bisulfite-converted patent
+sequences. They routed and called nothing. Dropped at intake (C or G < 2%).
+
+**Multi-intron call across the circular origin.** SV40 1891767.210 rotated so
+position 1 falls inside 17kT exon 2, then run through the whole pipeline
+(double, annotate, splice, fold, quality). Expected in the new numbering
+664..419 + 72..1/5243..5169 + 4423..4409; called exactly that (exon 2 as two
+pieces, 72 + 75 nt), 135 aa + stop, identical to the unrotated genome; LT on the
+same genome 708 aa with exon 2 split across the origin; genome Good, no flags.
+The fold writes some coordinates as strings beside integers -- pre-existing
+fold behaviour, not touched here.
+
+The coverage audit waited behind a voucher gate (`run_step11.sh`: below 250k)
+while another session's run held 330-375k; it launched at 139,833.

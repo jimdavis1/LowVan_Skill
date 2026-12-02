@@ -1,0 +1,148 @@
+<title>Gammapolyomavirus Genome Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+
+.lvmap{--orf0:#2a78d6;--orf1:#eb6834;--orf2:#1baf7a;--orf3:#c3c2b7}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}}:root[data-theme="dark"] .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}
+
+  body { padding-block: 28px;
+         padding-left: max(16px, env(safe-area-inset-left, 0px));
+         padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  figure { margin: 0 auto; max-width: 1000px; }
+  figure svg { width: 100%; height: auto; max-width: 100%; }
+</style>
+<figure class="lvmap"><style>.lvmap{--orf0:#2a78d6;--orf1:#eb6834;--orf2:#1baf7a;--orf3:#c3c2b7}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}}:root[data-theme="dark"] .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}</style><svg viewBox="0 0 790 707" role="img" aria-label="Gammapolyomavirus avis 19AD045 (1891747.303, 4,981 nt) as the Gammapolyomavirus module annotates it: 9 features (4 essential, 0 mature peptides)."><rect x="4" y="11" width="15" height="11" rx="2" style="fill:var(--orf0)"/><text x="25" y="20" font-size="12" fill="currentColor">VP2/VP3</text><rect x="367" y="11" width="15" height="11" rx="2" style="fill:var(--orf1)"/><text x="388" y="20" font-size="12" fill="currentColor">LT</text><rect x="4" y="31" width="15" height="11" rx="2" style="fill:var(--orf2)"/><text x="25" y="40" font-size="12" fill="currentColor">VP1</text><rect x="367" y="31" width="15" height="11" rx="2" style="fill:var(--orf3)"/><text x="388" y="40" font-size="12" fill="currentColor">VP4</text><rect x="4" y="51" width="15" height="11" rx="2" style="fill:var(--orf3)"/><text x="25" y="60" font-size="12" fill="currentColor">sT</text><rect x="367" y="51" width="15" height="11" rx="2" style="fill:var(--orf3)"/><text x="388" y="60" font-size="12" fill="currentColor">VP4D</text><rect x="4" y="71" width="15" height="11" rx="2" style="fill:var(--orf3)"/><text x="25" y="80" font-size="12" fill="currentColor">Agno-2a</text><rect x="367" y="71" width="15" height="11" rx="2" style="fill:var(--orf3)"/><text x="388" y="80" font-size="12" fill="currentColor">Agno-2b</text><text x="4" y="96" font-size="11" fill="currentColor" opacity="0.7">one colour per reading frame &middot; outside the ring = forward strand</text><circle cx="395" cy="408" r="186" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.4"/><line x1="395.0" y1="227.0" x2="395.0" y2="217.0" stroke="currentColor" opacity="0.4"/><line x1="501.6" y1="261.7" x2="507.4" y2="253.6" stroke="currentColor" opacity="0.4"/><text x="494.5" y="271.4" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">0.5</text><line x1="567.3" y1="352.7" x2="576.9" y2="349.6" stroke="currentColor" opacity="0.4"/><text x="555.9" y="356.3" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">1.0</text><line x1="566.8" y1="465.0" x2="576.3" y2="468.1" stroke="currentColor" opacity="0.4"/><text x="555.4" y="461.2" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">1.5</text><line x1="500.2" y1="555.3" x2="506.0" y2="563.5" stroke="currentColor" opacity="0.4"/><text x="493.2" y="545.5" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">2.0</text><line x1="393.1" y1="589.0" x2="393.0" y2="599.0" stroke="currentColor" opacity="0.4"/><text x="393.2" y="577.0" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">2.5</text><line x1="286.7" y1="553.0" x2="280.7" y2="561.0" stroke="currentColor" opacity="0.4"/><text x="293.9" y="543.4" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">3.0</text><line x1="222.0" y1="461.3" x2="212.5" y2="464.2" stroke="currentColor" opacity="0.4"/><text x="233.5" y="457.7" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">3.5</text><line x1="223.9" y1="349.0" x2="214.4" y2="345.7" stroke="currentColor" opacity="0.4"/><text x="235.2" y="352.9" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">4.0</text><line x1="291.6" y1="259.4" x2="285.9" y2="251.2" stroke="currentColor" opacity="0.4"/><text x="298.5" y="269.3" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">4.5</text><line x1="395" y1="113.0" x2="395" y2="234.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="395" y="107.0" text-anchor="middle" font-size="12" fill="currentColor">origin &middot; nt 1</text><path d="M537.1,561.3 A209.0,209.0 0 0 1 285.0,585.7 L293.9,571.2 A192.0,192.0 0 0 0 525.5,548.8 Z" style="fill:var(--orf2)"/><line x1="295.5" y1="568.7" x2="283.4" y2="588.2" stroke="var(--orf2)" stroke-width="2.5"/><path d="M469.5,212.7 A209.0,209.0 0 0 1 479.8,217.0 L472.9,232.5 A192.0,192.0 0 0 0 463.5,228.6 Z" style="fill:var(--orf3)"/><path d="M497.6,225.9 A209.0,209.0 0 0 1 532.5,250.6 L521.3,263.4 A192.0,192.0 0 0 0 489.3,240.8 Z" style="fill:var(--orf3)"/><path d="M544.7,262.2 A209.0,209.0 0 0 1 590.6,334.4 L574.7,340.4 A192.0,192.0 0 0 0 532.5,274.0 Z" style="fill:var(--orf3)"/><path d="M476.1,224.6 A200.5,200.5 0 0 1 493.5,233.3" fill="none" stroke="var(--orf3)" stroke-width="1.2"/><path d="M526.7,256.8 A200.5,200.5 0 0 1 538.6,268.1" fill="none" stroke="var(--orf3)" stroke-width="1.2"/><line x1="557.5" y1="311.4" x2="577.2" y2="299.7" stroke="var(--orf3)" stroke-width="2.5"/><path d="M612.8,331.0 A231.0,231.0 0 0 1 528.5,596.5 L518.7,582.6 A214.0,214.0 0 0 0 596.8,336.7 Z" style="fill:var(--orf0)"/><line x1="516.9" y1="580.2" x2="530.2" y2="599.0" stroke="var(--orf0)" stroke-width="2.5"/><path d="M477.4,192.2 A231.0,231.0 0 0 1 488.7,196.8 L481.8,212.4 A214.0,214.0 0 0 0 471.3,208.1 Z" style="fill:var(--orf3)"/><path d="M508.5,206.8 A231.0,231.0 0 0 1 546.9,234.0 L535.7,246.8 A214.0,214.0 0 0 0 500.1,221.6 Z" style="fill:var(--orf3)"/><path d="M594.3,291.2 A231.0,231.0 0 0 1 611.2,326.7 L595.3,332.6 A214.0,214.0 0 0 0 579.6,299.8 Z" style="fill:var(--orf3)"/><path d="M485.0,204.5 A222.5,222.5 0 0 1 504.3,214.2" fill="none" stroke="var(--orf3)" stroke-width="1.2"/><path d="M541.1,240.2 A222.5,222.5 0 0 1 587.0,295.5" fill="none" stroke="var(--orf3)" stroke-width="1.2"/><line x1="545.2" y1="259.8" x2="561.6" y2="243.7" stroke="var(--orf3)" stroke-width="2.5"/><path d="M647.5,423.5 A253.0,253.0 0 0 1 541.2,614.5 L531.4,600.6 A236.0,236.0 0 0 0 630.6,422.5 Z" style="fill:var(--orf0)"/><line x1="529.7" y1="598.1" x2="543.0" y2="616.9" stroke="var(--orf0)" stroke-width="2.5"/><path d="M511.1,183.2 A253.0,253.0 0 0 1 561.4,217.4 L550.2,230.2 A236.0,236.0 0 0 0 503.3,198.3 Z" style="fill:var(--orf3)"/><path d="M613.3,280.1 A253.0,253.0 0 0 1 632.2,320.1 L616.3,326.0 A236.0,236.0 0 0 0 598.6,288.7 Z" style="fill:var(--orf3)"/><path d="M555.6,223.6 A244.5,244.5 0 0 1 605.9,284.4" fill="none" stroke="var(--orf3)" stroke-width="1.2"/><line x1="576.5" y1="261.9" x2="594.4" y2="247.5" stroke="var(--orf3)" stroke-width="2.5"/><path d="M521.2,163.7 A275.0,275.0 0 0 1 575.9,200.8 L564.7,213.7 A258.0,258.0 0 0 0 513.4,178.8 Z" style="fill:var(--orf3)"/><path d="M592.0,216.1 A275.0,275.0 0 0 1 603.5,228.6 L590.6,239.7 A258.0,258.0 0 0 0 579.8,228.0 Z" style="fill:var(--orf3)"/><path d="M570.0,207.0 A266.5,266.5 0 0 1 585.9,222.0" fill="none" stroke="var(--orf3)" stroke-width="1.2"/><line x1="574.3" y1="226.6" x2="590.4" y2="210.3" stroke="var(--orf3)" stroke-width="2.5"/><path d="M289.7,554.0 A180.0,180.0 0 0 1 299.4,255.5 L308.4,269.9 A163.0,163.0 0 0 0 299.6,540.2 Z" style="fill:var(--orf1)"/><path d="M339.4,236.8 A180.0,180.0 0 0 1 395.0,228.0 L395.0,245.0 A163.0,163.0 0 0 0 344.6,253.0 Z" style="fill:var(--orf1)"/><path d="M303.7,262.8 A171.5,171.5 0 0 1 342.0,244.9" fill="none" stroke="var(--orf1)" stroke-width="1.2"/><line x1="301.4" y1="537.8" x2="287.9" y2="556.4" stroke="var(--orf1)" stroke-width="2.5"/><path d="M312.1,273.5 A158.0,158.0 0 0 1 395.0,250.0 L395.0,267.0 A141.0,141.0 0 0 0 321.0,288.0 Z" style="fill:var(--orf3)"/><line x1="322.6" y1="290.5" x2="310.5" y2="271.0" stroke="var(--orf3)" stroke-width="2.5"/><polyline points="415.4,619.0 422.7,694.7 713.0,590.0" fill="none" stroke="var(--orf2)" stroke-width="1.4" opacity="0.9"/><circle cx="415.4" cy="619.0" r="2.8" fill="var(--orf2)"/><text x="720.0" y="590.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">VP1</text><text x="720.0" y="590.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">343 aa</text><polyline points="531.5,245.8 580.4,187.6 713.0,226.0" fill="none" stroke="var(--orf3)" stroke-width="1.4" opacity="0.9"/><circle cx="531.5" cy="245.8" r="2.8" fill="var(--orf3)"/><text x="720.0" y="226.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">VP4</text><text x="720.0" y="226.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">176 aa</text><polyline points="618.0,478.8 669.5,495.2 713.0,497.0" fill="none" stroke="var(--orf0)" stroke-width="1.4" opacity="0.9"/><circle cx="618.0" cy="478.8" r="2.8" fill="var(--orf0)"/><text x="720.0" y="497.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">VP2</text><text x="720.0" y="497.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">341 aa</text><polyline points="522.9,212.1 552.4,166.8 713.0,264.0" fill="none" stroke="var(--orf3)" stroke-width="1.4" opacity="0.9"/><circle cx="522.9" cy="212.1" r="2.8" fill="var(--orf3)"/><text x="720.0" y="264.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">VP4D</text><text x="720.0" y="264.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">112 aa</text><polyline points="618.7,532.5 646.6,548.1 713.0,551.0" fill="none" stroke="var(--orf0)" stroke-width="1.4" opacity="0.9"/><circle cx="618.7" cy="532.5" r="2.8" fill="var(--orf0)"/><text x="720.0" y="551.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">VP3</text><text x="720.0" y="551.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">235 aa</text><polyline points="557.0,209.7 577.2,185.0 713.0,302.0" fill="none" stroke="var(--orf3)" stroke-width="1.4" opacity="0.9"/><circle cx="557.0" cy="209.7" r="2.8" fill="var(--orf3)"/><text x="720.0" y="302.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">Agno-2a</text><text x="720.0" y="302.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">109 aa</text><polyline points="558.4,183.1 564.3,175.0 713.0,340.0" fill="none" stroke="var(--orf3)" stroke-width="1.4" opacity="0.9"/><circle cx="558.4" cy="183.1" r="2.8" fill="var(--orf3)"/><text x="720.0" y="340.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">Agno-2b</text><text x="720.0" y="340.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">79 aa</text><polyline points="232.0,376.7 112.2,353.7 77.0,352.6" fill="none" stroke="var(--orf1)" stroke-width="1.4" opacity="0.9"/><circle cx="232.0" cy="376.7" r="2.8" fill="var(--orf1)"/><text x="70.0" y="352.6" dy="-3" text-anchor="end" font-size="13.5" font-weight="600" fill="currentColor">LT</text><text x="70.0" y="352.6" dy="15" text-anchor="end" font-size="10.5" fill="currentColor" opacity="0.65">599 aa</text><polyline points="355.7,269.5 316.4,130.9 77.0,226.0" fill="none" stroke="var(--orf3)" stroke-width="1.4" opacity="0.9"/><circle cx="355.7" cy="269.5" r="2.8" fill="var(--orf3)"/><text x="70.0" y="226.0" dy="-3" text-anchor="end" font-size="13.5" font-weight="600" fill="currentColor">sT</text><text x="70.0" y="226.0" dy="15" text-anchor="end" font-size="10.5" fill="currentColor" opacity="0.65">145 aa</text><text x="395" y="406" text-anchor="middle" font-size="15" font-weight="600" fill="currentColor">4,981 nt</text><text x="395" y="424" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.7">circular</text></svg><figcaption>Gammapolyomavirus avis 19AD045 (1891747.303, 4,981 nt) as the Gammapolyomavirus module annotates it: 9 features (4 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes outside the ring, reverse-strand inside, a tick at each 3&prime; end. Colour marks the reading frame, not the gene &mdash; genes sharing a stop codon share a hue, so the nested forms are visible as one frame. The origin is not biology: it is wherever the submitter cut the circle.</figcaption></figure>

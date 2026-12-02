@@ -1,0 +1,174 @@
+<title>Betapolyomavirus PSSM Registry</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:1120px; margin:0 auto; padding:40px 22px 72px; display:flex; flex-direction:column; gap:30px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  .stand { max-width:70ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .stand b { color:var(--ink); font-weight:600; }
+
+  .figs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border-top:1px solid var(--base); border-bottom:1px solid var(--grid); }
+  .fig { padding:13px 16px 13px 0; }
+  .fig+.fig { padding-left:16px; border-left:1px solid var(--grid); }
+  .fig .n { font-family:var(--mono); font-variant-numeric:tabular-nums; font-size:23px; font-weight:500; display:block; letter-spacing:-.02em; }
+  .fig .k { font-size:12px; color:var(--ink2); }
+
+  .bar { display:flex; height:10px; border-radius:2px; overflow:hidden; gap:2px; background:transparent; }
+  .bar i,.bar b { display:block; height:10px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--ink2); align-items:center; }
+  .legend span { display:inline-flex; gap:6px; align-items:center; }
+  .sw { width:10px; height:10px; border-radius:2px; }
+
+  .ctrl { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+  .ctrl button { font-family:var(--sans); font-size:12.5px; padding:5px 11px; border-radius:3px;
+    border:1px solid var(--hair); background:var(--surface); color:var(--ink2); cursor:pointer; }
+  .ctrl button[aria-pressed="true"] { background:var(--ink); color:var(--plane); border-color:var(--ink); }
+  .ctrl button:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+
+  .tax { display:flex; flex-direction:column; gap:9px; }
+  .taxhd { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; border-bottom:1px solid var(--base); padding-bottom:7px; }
+  .taxhd h2 { font-family:var(--serif); font-weight:600; font-size:20px; margin:0; }
+  .taxmeta { display:flex; gap:14px; font-family:var(--mono); font-size:11.5px; color:var(--muted); flex-wrap:wrap; }
+  .taxmeta b { color:var(--ink2); font-weight:500; }
+  .taxnote { margin:0; font-size:13.5px; color:var(--ink2); max-width:82ch; }
+
+  .tw { overflow-x:auto; border:1px solid var(--hair); border-radius:4px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th,td { padding:7px 11px; text-align:left; border-bottom:1px solid var(--grid); vertical-align:top; }
+  thead th { font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted);
+    font-weight:500; white-space:nowrap; position:sticky; top:0; background:var(--surface); }
+  tbody tr:last-child td { border-bottom:0; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.anno { min-width:19ch; }
+  td.anno .why { display:block; margin-top:3px; font-size:12.5px;
+                 line-height:1.45; color:var(--muted); max-width:62ch; }
+  td.m { font-family:var(--mono); color:var(--ink2); white-space:nowrap; }
+  td.ty { font-size:11.5px; color:var(--muted); }
+  .num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  td.pss code { font-family:var(--mono); font-size:11px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .dash { color:var(--muted); }
+  .nd { color:var(--missed); font-size:13px; }
+
+  .covcell { white-space:nowrap; min-width:110px; }
+  .cov { display:inline-flex; width:74px; height:9px; border-radius:2px; overflow:hidden; gap:2px; vertical-align:middle; }
+  .cov i { background:var(--built); } .cov b { background:var(--missed); }
+  .covn { font-family:var(--mono); font-size:11px; color:var(--ink2); margin-left:7px; font-variant-numeric:tabular-nums; }
+
+  .chip { font-family:var(--mono); font-size:10.5px; padding:2px 7px; border-radius:9px; white-space:nowrap;
+    border:1px solid var(--hair); color:var(--ink2); }
+  .chip.s-built { border-color:var(--built); color:var(--built); }
+  .chip.s-derived { border-color:var(--base); color:var(--ink2); }
+  .chip.s-too-few { border-color:var(--missed); color:var(--missed); }
+  .chip.s-no-collection { color:var(--muted); }
+
+  .gap { border-left:2px solid var(--missed); padding:3px 0 3px 15px; max-width:84ch; }
+  .gap h2 { font-family:var(--serif); font-size:19px; margin:0 0 5px; }
+  .gap p { margin:0 0 10px; font-size:14px; color:var(--ink2); }
+  .gap p:last-of-type { margin-bottom:14px; }
+  .keys code { font-family:var(--mono); font-size:10.5px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .src { font-size:12px; color:var(--muted); border-top:1px solid var(--grid); padding-top:13px; }
+  .src code { font-family:var(--mono); }
+  @media (max-width:760px) { .figs { grid-template-columns:repeat(2,1fr); } h1 { font-size:25px; } }
+</style>
+<div class="wrap">
+ <header>
+  <div class="eyebrow">LowVan &middot; Betapolyomavirus module &middot; 1 December 2026</div>
+  <h1>Betapolyomavirus</h1>
+  <h2 style="margin:8px 0 0;font-weight:500;font-size:20px;color:var(--ink2)">Annotation strings and the PSSMs that call them</h2>
+  <p class="stand">BK, JC and SV40 dominate the deposits &mdash; 13,004 genomes, most of them BK and JC genotyping records &mdash; and they are the three species in which every early isoform has been mapped. Eleven features: five profiles and six spliced products.</p>
+ </header>
+ <div class="figs">
+  <div class="fig"><span class="n">102</span><span class="k">PSSMs built</span></div>
+  <div class="fig"><span class="n">5/11</span><span class="k">features with a profile</span></div>
+  <div class="fig"><span class="n">5</span><span class="k">of 11 annotation strings reachable</span></div>
+  <div class="fig"><span class="n">100%</span><span class="k">median per-feature call rate</span></div>
+  <div class="fig"><span class="n">0</span><span class="k">features unsatisfiable</span></div>
+ </div>
+ <div class="legend">
+  <span><i class="sw" style="background:var(--built)"></i> callable by its own module</span>
+  <span><i class="sw" style="background:var(--missed)"></i> in the collection but not called</span>
+  <span><i class="nd">&#9702;</i> non-default build parameters (0)</span>
+ </div>
+ <div class="ctrl"><span class="eyebrow" style="margin-right:4px">show</span>
+  <button aria-pressed="true" data-f="all">all 11</button>
+  <button aria-pressed="false" data-f="built">built (5)</button>
+  <button aria-pressed="false" data-f="gap">gaps (0)</button>
+  <button aria-pressed="false" data-f="derived">derived (6)</button>
+ </div>
+<section class="tax">
+ <div class="taxhd"><h2>Betapolyomavirus</h2><span class="taxmeta">5 of 11 features built &middot; 102 PSSMs &middot; 81% callable</span></div>
+<p class="taxnote">Besides LT and sT: <b>17kT</b> (SV40), <b>T'135, T'136, T'165</b> (JCPyV) and <b>truncTAg</b> (BKPyV), each a three-exon product the splice caller can now model, and each restricted to the species it is demonstrated in. <b>Agnoprotein</b> is established for SV40, BKPyV and JCPyV only, and its cutoff (110) sits in the measured gap above the homologous ORFs of SV12, baboon and chimpanzee polyomaviruses (98-100.5).</p>
+ <div class="tw"><table><thead><tr><th>Key</th><th>Annotation string</th><th>Gene</th><th>Type</th><th class="num">Bit</th><th class="num">Length</th><th class="num">Seqs</th><th>PSSMs</th><th>Callable</th><th>Status</th></tr></thead>
+ <tbody><tr data-status="built"><td class="k">AGNO</td><td class="anno">Agnoprotein<span class="why">SV40 62, BKPyV 66, JCPyV 71 aa; collection restricted to those species.</span></td><td class="m">Agno</td><td class="m ty">CDS</td><td class="m num">110</td><td class="m num">52&ndash;78</td><td class="m num">230</td><td class="pss"><code>1</code> <code>2</code> <code>3</code> <code>4</code> <code>5</code></td><td class="covcell"><div class="cov" title="179 of 181 in-range sequences callable; 179 of 230 including length-outliers"><i style="width:98.90%"></i><b style="width:1.10%"></b></div><span class="covn">99%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="special"><td class="k">LT</td><td class="anno">Large T antigen, replication initiator and SF3 helicase<span class="why">Spliced; called from literature-anchored junction references, never a profile. A genome no literature anchor reaches by alignment gets no LT call -- the junction is not invented.</span></td><td class="m">LT</td><td class="m ty">CDS</td><td class="m num">&mdash;</td><td class="m num">577&ndash;849</td><td class="m num">861</td><td class="pss"><span class="dash">&mdash;</span></td><td class="covcell"><span class="dash">&mdash;</span></td><td><span class="chip s-special">external</span></td></tr>
+  <tr data-status="built"><td class="k">ST</td><td class="anno">Small T antigen (PP2A-binding)<span class="why">Collinear: the sT stop lies upstream of the LT donor, so the unspliced early mRNA encodes it.</span></td><td class="m">sT</td><td class="m ty">CDS</td><td class="m num">98.2</td><td class="m num">121&ndash;230</td><td class="m num">264</td><td class="pss"><code>1</code> <code>10</code> <code>11</code> <code>12</code> <code>13</code> <code>14</code> <code>15</code> <code>16</code> <code>17</code> <code>18</code> <code>2</code> <code>3</code> <code>4</code> <code>5</code> <code>6</code> <code>7</code> <code>8</code> <code>9</code></td><td class="covcell"><div class="cov" title="229 of 229 in-range sequences callable; 258 of 264 including length-outliers"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="special"><td class="k">T135</td><td class="anno">T&#x27;135 antigen, alternatively spliced large T isoform<span class="why">JCPyV; common donor 4274, acceptor 2918 (PMID 9222358). Three exons.</span></td><td class="m">T&#x27;135</td><td class="m ty">CDS</td><td class="m num">&mdash;</td><td class="m num">125&ndash;145</td><td class="m num"><span class="dash">&mdash;</span></td><td class="pss"><span class="dash">&mdash;</span></td><td class="covcell"><span class="dash">&mdash;</span></td><td><span class="chip s-special">external</span></td></tr>
+  <tr data-status="special"><td class="k">T136</td><td class="anno">T&#x27;136 antigen, alternatively spliced large T isoform<span class="why">JCPyV; acceptor 2777 (PMID 9222358). Three exons.</span></td><td class="m">T&#x27;136</td><td class="m ty">CDS</td><td class="m num">&mdash;</td><td class="m num">126&ndash;146</td><td class="m num"><span class="dash">&mdash;</span></td><td class="pss"><span class="dash">&mdash;</span></td><td class="covcell"><span class="dash">&mdash;</span></td><td><span class="chip s-special">external</span></td></tr>
+  <tr data-status="special"><td class="k">T165</td><td class="anno">T&#x27;165 antigen, alternatively spliced large T isoform<span class="why">JCPyV; acceptor 2704 (PMID 9222358). Three exons.</span></td><td class="m">T&#x27;165</td><td class="m ty">CDS</td><td class="m num">&mdash;</td><td class="m num">155&ndash;175</td><td class="m num"><span class="dash">&mdash;</span></td><td class="pss"><span class="dash">&mdash;</span></td><td class="covcell"><span class="dash">&mdash;</span></td><td><span class="chip s-special">external</span></td></tr>
+  <tr data-status="special"><td class="k">T17K</td><td class="anno">17kT antigen, alternatively spliced large T isoform<span class="why">SV40; donor 4425, acceptor 3679 (PMID 8223482). Three exons.</span></td><td class="m">17kT</td><td class="m ty">CDS</td><td class="m num">&mdash;</td><td class="m num">125&ndash;145</td><td class="m num"><span class="dash">&mdash;</span></td><td class="pss"><span class="dash">&mdash;</span></td><td class="covcell"><span class="dash">&mdash;</span></td><td><span class="chip s-special">external</span></td></tr>
+  <tr data-status="special"><td class="k">TRUNCT</td><td class="anno">Truncated T antigen truncTAg, alternatively spliced large T isoform<span class="why">BKPyV; second intron excised from the TAg mRNA (PMID 19264611). Three exons.</span></td><td class="m">truncTAg</td><td class="m ty">CDS</td><td class="m num">&mdash;</td><td class="m num">126&ndash;146</td><td class="m num"><span class="dash">&mdash;</span></td><td class="pss"><span class="dash">&mdash;</span></td><td class="covcell"><span class="dash">&mdash;</span></td><td><span class="chip s-special">external</span></td></tr>
+  <tr data-status="built"><td class="k">VP1</td><td class="anno">Major capsid protein VP1<span class="why">Pentameric major capsid protein.</span></td><td class="m">VP1</td><td class="m ty">CDS</td><td class="m num">204.2</td><td class="m num">318&ndash;420</td><td class="m num">1580</td><td class="pss"><code>1</code> <code>10</code> <code>11</code> <code>12</code> <code>13</code> <code>14</code> <code>15</code> <code>16</code> <code>2</code> <code>3</code> <code>4</code> <code>5</code> <code>6</code> <code>7</code> <code>8</code> <code>9</code></td><td class="covcell"><div class="cov" title="715 of 715 in-range sequences callable; 1163 of 1580 including length-outliers"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">VP2</td><td class="anno">Minor capsid protein VP2<span class="why">N-myristoylated minor capsid protein; require_met_start keeps it off VP3's start. 42 single-sequence leftover profiles for divergent singletons.</span></td><td class="m">VP2</td><td class="m ty">CDS</td><td class="m num">257.1</td><td class="m num">283&ndash;465</td><td class="m num">407</td><td class="pss"><code>1</code> <code>10</code> <code>11</code> <code>12</code> <code>13</code> <code>14</code> <code>15</code> <code>16</code> <code>17</code> <code>18</code> <code>19</code> <code>2</code> <code>20</code> <code>21</code> <code>22</code> <code>23</code> <code>24</code> <code>25</code> <code>26</code> <code>27</code> <code>28</code> <code>29</code> <code>3</code> <code>30</code> <code>31</code> <code>32</code> <code>33</code> <code>34</code> <code>35</code> <code>36</code> <code>37</code> <code>38</code> <code>39</code> <code>4</code> <code>40</code> <code>41</code> <code>42</code> <code>43</code> <code>44</code> <code>45</code> <code>46</code> <code>47</code> <code>5</code> <code>6</code> <code>7</code> <code>8</code> <code>9</code></td><td class="covcell"><div class="cov" title="349 of 349 in-range sequences callable; 372 of 407 including length-outliers"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">VP3</td><td class="anno">Minor capsid protein VP3<span class="why">Internal in-frame start of the VP2 ORF, sharing VP2's stop. Protected pair with VP2.</span></td><td class="m">VP3</td><td class="m ty">CDS</td><td class="m num">77.2</td><td class="m num">188&ndash;310</td><td class="m num">269</td><td class="pss"><code>1</code> <code>10</code> <code>11</code> <code>12</code> <code>13</code> <code>14</code> <code>15</code> <code>16</code> <code>2</code> <code>3</code> <code>4</code> <code>5</code> <code>6</code> <code>7</code> <code>8</code> <code>9</code></td><td class="covcell"><div class="cov" title="246 of 246 in-range sequences callable; 258 of 269 including length-outliers"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr></tbody></table></div>
+</section>
+ <section class="gap">
+  <h2>What was missed, and why</h2>
+  <p><b>LT is called on 2,082 of 2,800 complete genomes.</b> WU, KI and the non-primate betas lie beyond alignment reach of the SV40, BKPyV and JCPyV junctions. VP2 is missed on squirrel, hare and one bat genome set whose VP2 frame is interrupted (the submitters' own VP2 deposits are not collinear with their genomes); those genomes are correctly flagged.</p>
+  <div class="tw"><table><thead><tr><th>Module</th><th class="num">Features</th><th>Keys with no collection</th></tr></thead>
+  <tbody><tr><td colspan="3" class="dash">none</td></tr></tbody></table></div>
+  <p style="margin-top:14px"><b>0 features have a collection too small to profile.</b></p>
+  <div class="tw"><table><thead><tr><th>Module</th><th>Feature</th><th class="num">Seqs</th><th>Why not buildable</th></tr></thead>
+  <tbody><tr><td colspan="4" class="dash">none</td></tr></tbody></table></div>
+  
+ </section>
+ <div class="src">Generated from <code>Betapolyomavirus_Viral_PSSM.json</code> and the built
+ <code>Alignments/&lt;Module&gt;/&lt;Feature&gt;/pssms/</code> trees by <code>collect_registry.py</code> and
+ <code>gen_registry.py</code>. Callable measured by running each feature&rsquo;s own PSSMs back against its own
+ collection with <code>psiblast -in_pssm</code> and testing every sequence against that feature&rsquo;s
+ <code>bit_cutoff</code> &mdash; self-recall, a floor rather than a validation. PSSM labels are cluster ids;
+ files are <code>&lt;Module&gt;.&lt;Feature&gt;.&lt;cluster&gt;.pssm</code>.</div>
+</div>
+<script>
+ var btns=[].slice.call(document.querySelectorAll('.ctrl button'));
+ btns.forEach(function(b){
+   b.addEventListener('click',function(){
+     btns.forEach(function(x){x.setAttribute('aria-pressed', x===b ? 'true':'false');});
+     var f=b.getAttribute('data-f');
+     document.querySelectorAll('tbody tr').forEach(function(tr){
+       var s=tr.getAttribute('data-status'), show;
+       if(f==='all') show=true;
+       else if(f==='gap') show=(s==='no-collection'||s==='too-few');
+       else show=(s===f);
+       tr.hidden=!show;
+     });
+     document.querySelectorAll('section.tax').forEach(function(sec){
+       var any=[].slice.call(sec.querySelectorAll('tbody tr')).some(function(t){return !t.hidden;});
+       sec.hidden=!any;
+     });
+   });
+ });
+</script>
