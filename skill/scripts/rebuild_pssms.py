@@ -115,7 +115,12 @@ def main():
     if not os.path.isdir(root):
         sys.exit("no Alignments/ under %s -- pass --workdir" % args.workdir)
 
-    tmp = os.path.join(HERE, ".rebuild_tmp")
+    #  A FIXED TEMP PATH INSIDE THE SCRIPT DIRECTORY IS NOT PARALLEL-SAFE.
+    #  It is shared by every concurrent run, so nine modules rebuilt at once
+    #  race on the same raw.pssm and eight of them die with a
+    #  FileNotFoundError that names a path in the KIT, not in any module --
+    #  which reads as a broken install rather than a collision. Per-process.
+    tmp = os.path.join(HERE, ".rebuild_tmp.%d" % os.getpid())
     os.makedirs(tmp, exist_ok=True)
     ok, stale, failed = 0, [], []
     for tax, feat, num, p, src in jobs(root):

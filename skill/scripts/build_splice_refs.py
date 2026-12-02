@@ -93,6 +93,13 @@ def product_is_homologous(prot, qfile, qlen, tmpd, min_id=30.0, min_cov=0.60):
     while every genuine reference scores 273-1030 bits at 35.8-99.8%. There
     is nothing in between, so the floors below sit in open space rather than
     on top of the distribution.
+
+    THAT GAP IS A PROPERTY OF THE TAXON, NOT OF THIS FUNCTION, which is why
+    the floors are now options. Measured in Anelloviridae on 30 Nov 2026, two
+    genera's ORF1 -- the capsid, an undisputed orthologue, over ~600 aligned
+    residues -- agree at a median of 26.0-29.1%. A 30% floor there does not
+    sit in open space; it sits ON TOP of the distribution. Before lowering it,
+    measure the null for the taxon being built and say what it is.
     """
     pf = os.path.join(tmpd, "prod.faa")
     open(pf, "w").write(">p\n%s\n" % prot)
@@ -138,7 +145,16 @@ def main():
     p.add_argument("--contigs", required=True, help="dir of <genome_id>.fna")
     p.add_argument("--out", required=True)
     p.add_argument("--name", required=True, help="feature key, for the report")
-    p.add_argument("--min-contig", type=int, default=3000)
+    p.add_argument("--min-contig", type=int, default=3000,
+                   help="skip contigs shorter than this as assembly fragments "
+                        "(default 3000). THE DEFAULT IS SIZED FOR LARGER "
+                        "GENOMES AND IS WRONG FOR SMALL FAMILIES. Complete "
+                        "anellovirus genomes are 2.0-3.3 kb, so it silently "
+                        "discarded 2,472 of 2,474 Betatorquevirus exemplars "
+                        "and every Eta, IotaKappa, Lambda and Gyrovirus one "
+                        "BEFORE tblastn ran. Measure the pool's length "
+                        "distribution and set this below the shortest "
+                        "complete genome.")
     p.add_argument("--len-tol", type=float, default=0.10,
                    help="fractional length window around the query (default 0.10)")
     p.add_argument("--max-pairs", type=int, default=6,
@@ -162,6 +178,18 @@ def main():
                         "sits a few codons short of the true donor; +/-3 was too "
                         "tight and silently lost most foamy virus genomes. The "
                         "translation check below, not this window, is the guard.")
+    p.add_argument("--min-id", type=float, default=30.0,
+                   help="minimum percent identity of the spliced product to "
+                        "the query. The default is calibrated on foamy virus, "
+                        "where artefacts scored 20-27%% and genuine references "
+                        "35.8-99.8%%, so 30 sat in open space. It is NOT "
+                        "universal: in Anelloviridae two genera's capsids "
+                        "agree at 26-29%%, so 30 sits ON TOP of the "
+                        "distribution and rejected 202 of 250 Betatorquevirus "
+                        "genomes whose products were the right protein. "
+                        "Measure the taxon's own null before changing it.")
+    p.add_argument("--min-cov", type=float, default=0.60,
+                   help="minimum aligned length as a fraction of the query")
     a = p.parse_args()
 
     #  --out is a FILE path. A directory there is only noticed by the open()
@@ -171,15 +199,32 @@ def main():
         raise SystemExit("--out is a FILE path and %r is a directory; "
                          "try %s/%s.fasta" % (a.out, a.out.rstrip("/"), a.name))
 
+    #  ONE SEQUENCE MEANS ONE SEQUENCE. This used to concatenate every record
+    #  in the file, silently. A three-record query of 252 + 232 + 200 aa gave
+    #  qlen = 684, so the length window and the min_cov * qlen coverage floor
+    #  were both computed against a protein that does not exist: no ~230 aa
+    #  product could ever reach 0.60 * 684 = 410 aligned residues, and all 250
+    #  Betatorquevirus genomes were reported as "not homologous enough to the
+    #  query" when the query was the thing that was wrong. Fail loudly instead.
+    nq = sum(1 for l in open(a.query) if l.startswith(">"))
+    if nq > 1:
+        raise SystemExit(
+            "--query takes ONE sequence and %s holds %d. Concatenating them "
+            "silently corrupts qlen, which sets both the length window and "
+            "the coverage floor. Run the queries separately and merge the "
+            "reference sets afterwards." % (a.query, nq))
     qseq = "".join(l.strip() for l in open(a.query) if not l.startswith(">"))
     qlen = len(qseq)
     tmpd = tempfile.mkdtemp(prefix="splicerefs.")
     refs = []
     stats = {"no2hsp": 0, "nojunction": 0, "stop": 0, "len": 0, "nterm": 0}
-    for fa in sorted(glob.glob(os.path.join(a.contigs, "*.fna"))):
+    short = []
+    pool = sorted(glob.glob(os.path.join(a.contigs, "*.fna")))
+    for fa in pool:
         gid = os.path.basename(fa)[:-4]
         seq = "".join(l.strip() for l in open(fa) if not l.startswith(">")).upper()
         if len(seq) < a.min_contig:
+            short.append(len(seq))
             continue
         plus = sorted([x for x in tblastn(a.query, fa, 1e-5) if x[3] > x[2]],
                       key=lambda x: x[0])
@@ -317,7 +362,8 @@ def main():
         #  candidate and falls through to the next if it fails.
         hit = None
         for _k, cand_hit, prot in sorted(hits, key=lambda t: t[0]):
-            if product_is_homologous(prot, a.query, qlen, tmpd):
+            if product_is_homologous(prot, a.query, qlen, tmpd,
+                                     min_id=a.min_id, min_cov=a.min_cov):
                 hit = cand_hit; break
             why = "nterm"
         if hit is None:
@@ -331,6 +377,21 @@ def main():
             #  reference and subject -- that is the conservation check.
             fh.write(">%s SD:%d-%d;%d SA:%d-%d;%d\n%s\n"
                      % (gid, sd - 2, sd + 8, sd, sa - 12, sa + 1, sa, ref))
+    #  SAY SO WHEN THE LENGTH FLOOR ATE THE POOL. --min-contig is applied
+    #  before tblastn, so a floor set for larger genomes removes candidates
+    #  with no trace: the drop counters below all read zero and the result
+    #  looks like a biological negative. That is exactly how the Anelloviridae
+    #  first pass reported 0 references for five features -- 2,472 of 2,474
+    #  Betatorquevirus genomes and every Eta, IotaKappa and Lambda one were
+    #  never blasted. Zero references AND zero drops is the signature.
+    if short and len(short) >= 0.2 * len(pool):
+        short.sort()
+        print("  WARNING: --min-contig %d skipped %d of %d contigs before "
+              "blasting (skipped lengths min %d med %d max %d). They are not "
+              "counted as drops below. If these are complete genomes rather "
+              "than assembly fragments, lower --min-contig and re-run."
+              % (a.min_contig, len(short), len(pool),
+                 short[0], short[len(short) // 2], short[-1]))
     print("  %s references: %d written -> %s" % (a.name, len(refs), a.out))
     print("  dropped: %d without two usable HSPs, %d without a canonical "
           "junction, %d with an internal stop, %d out of length range, "

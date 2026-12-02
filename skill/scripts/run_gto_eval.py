@@ -454,8 +454,24 @@ def main():
     flags = collections.Counter()
     ffl = collections.Counter()
     rows = []
+    #  Score the GTOs THIS RUN WAS GIVEN, not everything sitting in --out.
+    #
+    #  Globbing --out made the report describe the output DIRECTORY rather
+    #  than the panel, so --gto-dir had no effect on any number. The failure
+    #  is silent and self-reinforcing: re-point --gto-dir at a corrected
+    #  panel, re-run into the same --out, and the resume reuses the old
+    #  annotations and then scores every one of them again -- the run looks
+    #  like a clean re-measurement and reproduces the contaminated figure
+    #  exactly, which is how it survived being checked.
+    #
+    #  Measured on Anelloviridae, 30 Nov 2026: a 60-genome held-out panel
+    #  reported "86 routed genome(s)" because 58 strays from an earlier panel
+    #  were still in --out. See make_panel.py, which only ever adds files.
+    want = {os.path.basename(g)[:-4] for g in gtos}
     for q in sorted(glob.glob(os.path.join(args.out, "*.qual.gto"))):
         b = os.path.basename(q)[:-9]
+        if b not in want:
+            continue
         try:
             d = json.load(open(q))
         except Exception:
@@ -501,7 +517,8 @@ def main():
     try:
         blk = json.load(open(os.path.join(R, "Viral_PSSM.json")))
         fam = None
-        for q in sorted(glob.glob(os.path.join(args.out, "*.qual.gto")))[:1]:
+        for q in sorted(q for q in glob.glob(os.path.join(args.out, "*.qual.gto"))
+                        if os.path.basename(q)[:-9] in want)[:1]:
             fam = (json.load(open(q)).get("viral_family") or [None])[0] \
                   if isinstance(json.load(open(q)).get("viral_family"), list) \
                   else json.load(open(q)).get("viral_family")
@@ -509,6 +526,11 @@ def main():
         if feats:
             called = collections.Counter(); nrt = 0
             for q in sorted(glob.glob(os.path.join(args.out, "*.qual.gto"))):
+                #  Same restriction as the tabulation above: these call
+                #  rates decide copy_num, so scoring strays from an earlier
+                #  panel marks a feature essential on evidence that was
+                #  never part of the held-out measurement.
+                if os.path.basename(q)[:-9] not in want: continue
                 d = json.load(open(q))
                 if not d.get("features"): continue
                 nrt += 1
@@ -569,8 +591,11 @@ def main():
         print("\n  feature-level flags:")
         for k, v in ffl.most_common(10):
             print("    %5d  %s" % (v, k))
-    fails = len(glob.glob(os.path.join(args.out, "*.FAIL")))
-    qfails = len(glob.glob(os.path.join(args.out, "*.QFAIL")))
+    #  Restricted to this run's panel for the same reason as the tabulation.
+    fails = len([f for f in glob.glob(os.path.join(args.out, "*.FAIL"))
+                 if os.path.basename(f)[:-5] in want])
+    qfails = len([f for f in glob.glob(os.path.join(args.out, "*.QFAIL"))
+                  if os.path.basename(f)[:-6] in want])
     if fails or qfails:
         print("\n  %d annotation failure(s), %d quality failure(s)" % (fails, qfails))
 

@@ -227,6 +227,48 @@ def validate(workdir, mod_json):
                   "the profiles,\n       or drop `special` if the PSSMs are "
                   "the intended caller.")
             problems.append((module, "special-has-pssms", stale))
+
+        #  The mirror-image failure, and a SILENT one. A `special` feature is
+        #  called from <kind>/<Module>/<FEAT>.fasta, not from a PSSM. Declare
+        #  it without staging that file and it can never fire: the install
+        #  copies nothing and says nothing, and at runtime
+        #  get_splice_variant_features.pl / get_transcript_edited_features.pl
+        #  warn on stderr and exit 0. Merhavirus L_SPLICED sat in exactly that
+        #  state for the life of the Alpharhabdovirinae module.
+        #
+        #  The usual cause is not a missing file but a staged one the install
+        #  never looks at. The sets are commonly written to
+        #  <build root>/Splice-Variants/<Module>/ while --workdir points at
+        #  the module's own subdirectory, so the path does not exist and the
+        #  copy loop is skipped without comment. Both layouts are accepted
+        #  here, exactly as the installer accepts them.
+        SPECIAL_KIND = {"splice": "Splice-Variants",
+                        "transcript_edit": "Transcript-Editing"}
+        norefs = []
+        for f in sorted(special):
+            kind = SPECIAL_KIND.get(
+                (block["features"][f] or {}).get("special"))
+            if not kind:
+                continue
+            found = False
+            for cand in (os.path.join(workdir, kind, module),
+                         os.path.join(workdir, kind)):
+                if os.path.exists(os.path.join(cand, f + ".fasta")):
+                    found = True; break
+            if not found:
+                norefs.append((f, kind))
+        if norefs:
+            print("  REFUSING: %d special feature(s) have NO reference set "
+                  "and can never be called:" % len(norefs))
+            for f, kind in norefs:
+                print("       %-16s expected %s/%s/%s.fasta"
+                      % (f, os.path.join(workdir, kind), module, f))
+            print("       Nothing else reports this. The install copies "
+                  "nothing silently and\n       the annotator warns on stderr "
+                  "and exits 0, so the feature is simply\n       never called "
+                  "for the life of the module.")
+            problems.append((module, "special-no-refs",
+                             [f for f, _ in norefs]))
         if derived:
             print("       %2d derived from a neighbour's PSSM (no PSSM expected): %s"
                   % (len(derived), ", ".join(sorted(derived))))
@@ -433,8 +475,14 @@ def validate(workdir, mod_json):
 #  peptides that will not cluster at -mi 0.8), and the four grouped
 #  Picornaviridae modules all shipped POLY the same way. In both cases the
 #  warning was on screen and scrolled past.
-FATAL = {"unbuilt", "special-has-pssms", "segments-missing", "no-bit-cutoff",
-         "no-length-audit", "length-audit-unresolved", "length-audit-stale"}
+#  `special-no-refs` is `unbuilt` for the features that have no PSSM by
+#  design. A spliced or transcript-edited feature is called from its
+#  reference set, so a declared one with no set behind it is in precisely the
+#  state the paragraph above describes -- never called, silent at runtime --
+#  and it must fail the same way rather than print and scroll past.
+FATAL = {"unbuilt", "special-has-pssms", "special-no-refs", "segments-missing",
+         "no-bit-cutoff", "no-length-audit", "length-audit-unresolved",
+         "length-audit-stale"}
 
 
 

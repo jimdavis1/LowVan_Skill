@@ -37,6 +37,11 @@ ap.add_argument("--module", required=True)
 ap.add_argument("--margin", type=float, default=50.0,
                 help="bits the winner must beat the incumbent by (default 50)")
 ap.add_argument("--write", action="store_true")
+ap.add_argument("--plan-tsv",
+                help="write every proposed move, named and scored, to this "
+                     "TSV. --write edits collections in place and leaves no "
+                     "record of what moved, so keep the plan beside the "
+                     "build.")
 a = ap.parse_args()
 
 A = os.path.join(a.workdir, "Alignments", a.module)
@@ -135,7 +140,7 @@ with open(tmp + "/ref.faa", "w") as r:
 #  VP2, whose members run 870-1300, on a 51-bit hit that was noise -- it had
 #  scored ZERO against every VP4 cluster, so anything at all beat its
 #  incumbent. Identity alone cannot catch that; length can.
-span, qlen = {}, {}
+span, qlen, qhdr = {}, {}, {}
 n_q = 0
 with open(tmp + "/q.faa", "w") as q:
     for k in keys:
@@ -150,6 +155,10 @@ with open(tmp + "/q.faa", "w") as q:
         for i, (h, s) in enumerate(recs):
             q.write(">%s@@%d\n%s\n" % (k, i, s)); n_q += 1
         qlen[k] = [len(x[1]) for x in recs]
+        #  keep the headers so a proposed move can be reported by identity.
+        #  fig| is part of the BV-BRC id, so split on whitespace only.
+        qhdr[k] = [x[0][1:].split()[0] if x[0].startswith(">")
+                   else x[0].split()[0] for x in recs]
 subprocess.run(["makeblastdb", "-in", tmp + "/ref.faa", "-dbtype", "prot",
                 "-out", tmp + "/ref"], check=True, capture_output=True)
 r = subprocess.run(["blastp", "-query", tmp + "/q.faa", "-db", tmp + "/ref",
@@ -166,6 +175,13 @@ move = collections.Counter(); blocked = collections.Counter()
 isoform = collections.Counter()
 parent = collections.Counter(); nohit = 0
 plan = collections.defaultdict(dict)
+#  Every proposed move, named. --write edits collections in place, so without
+#  this the curator is asked to accept moves they cannot see, and afterwards
+#  cannot say which sequences changed feature or why. Counts alone are not
+#  reviewable: in a mixed-genus module a 50-bit margin can be real homology or
+#  it can be architecture shared across a divergent pool, and only the
+#  identity of the sequence and the two scores distinguish them.
+detail = []
 for qid, d in best.items():
     k, i = qid.split("@@"); i = int(i)
     top = max(d.items(), key=lambda x: x[1])
@@ -178,8 +194,12 @@ for qid, d in best.items():
         isoform[(k, top[0])] += 1; continue
     lo, hi = span.get(top[0], (0, 10 ** 9))
     if not (lo <= qlen[k][i] <= hi):
-        blocked[(k, top[0])] += 1; continue
+        blocked[(k, top[0])] += 1
+        detail.append((k, i, top[0], d.get(k, 0.0), top[1], qlen[k][i],
+                       "BLOCKED on length for %s (%d-%d)" % (top[0], lo, hi)))
+        continue
     move[(k, top[0])] += 1; plan[k][i] = top[0]
+    detail.append((k, i, top[0], d.get(k, 0.0), top[1], qlen[k][i], "move"))
 print("  %d sequences tested against %d cluster references across %d features"
       % (n_q, nref, len(keys)))
 if not move:
@@ -199,6 +219,23 @@ if blocked:
     print("  %d further hit the margin but were BLOCKED on length: %s"
           % (sum(blocked.values()),
              ", ".join("%s->%s %d" % (a_, b_, n) for (a_, b_), n in blocked.most_common(6))))
+if detail:
+    detail.sort(key=lambda r: (r[6] != "move", r[0], -(r[4] - r[3])))
+    print("\n  %-28s %-6s    %-6s %8s %8s %6s  %s"
+          % ("sequence", "from", "to", "own", "best", "len", "verdict"))
+    for k, i, t, own, bst, L, why in detail:
+        print("  %-28s %-6s -> %-6s %8.1f %8.1f %6d  %s"
+              % (qhdr.get(k, [""] * (i + 1))[i], k, t, own, bst, L, why))
+    if a.plan_tsv:
+        with open(a.plan_tsv, "w") as f:
+            f.write("sequence\tfrom\tto\town_bits\tbest_bits\tmargin\taa_len"
+                    "\tverdict\n")
+            for k, i, t, own, bst, L, why in detail:
+                f.write("%s\t%s\t%s\t%.1f\t%.1f\t%.1f\t%d\t%s\n"
+                        % (qhdr.get(k, [""] * (i + 1))[i], k, t, own, bst,
+                           bst - own, L, why))
+        print("\n  plan written to %s" % a.plan_tsv)
+
 if not a.write:
     print("  (report only -- rerun with --write)"); raise SystemExit(0)
 add = collections.defaultdict(list)

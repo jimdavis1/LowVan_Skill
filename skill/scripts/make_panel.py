@@ -30,7 +30,14 @@ time and is blocked on the network throughout.
 import argparse, collections, json, os, random, shutil, sys
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--contigs", required=True, help="directory of <genome_id>.fna")
+ap.add_argument("--contigs", required=True,
+                help="directory of <genome_id>.fna (or .fa/.fasta/.contigs)")
+ap.add_argument("--exclude-ids",
+                help="file of genome ids to hold out IN ADDITION to "
+                     "--close-genomes: the genomes any reference set was "
+                     "extracted from (splice, transcript-edit, second "
+                     "acceptor). Leaving them in scores the module against "
+                     "its own training material.")
 ap.add_argument("--metadata", required=True,
                 help="Contigs.metadata from fetch_contigs.py: genome_id, name, "
                      "family, genus, species, length, accession")
@@ -72,12 +79,56 @@ if a.close_genomes:
         if g:
             refacc.add(g); refgid.add(g); refgid.add(_gid(g))
 
+def _src(gid):
+    """Locate a genome's contig file.
+
+    fetch_contigs.py writes `<genome_id>.contigs`, which is the kit's own
+    convention, so looking only for `.fna` matches nothing and the script
+    exits on "every genome was excluded -- check --close-genomes". That
+    message sends you to the wrong file: the panel was empty because no
+    contig was ever found, not because the exclusion list was too broad.
+    """
+    for ext in (".fna", ".fa", ".fasta", ".contigs"):
+        p = os.path.join(a.contigs, gid + ext)
+        if os.path.exists(p):
+            return p
+    return None
+
+
+#  Reference genomes of ANY kind must be held out, not just the rep contigs.
+#  Splice, transcript-edit and second-acceptor reference sets are extracted
+#  FROM genomes in the dump, so a panel containing them scores the module
+#  against its own training material -- self-recall wearing different clothes,
+#  which is how the closterovirid transcript-edit sets were measured wrong.
+#  --exclude-ids takes those genome ids; Splice-Variants/<M>/<FEAT>.fasta
+#  headers begin with one.
+skipped_extra = 0
+exclude = set()
+if a.exclude_ids:
+    for line in open(a.exclude_ids):
+        s = line.strip()
+        if s and not s.startswith("#"):
+            exclude.add(s.split()[0])
+    #  Guard the ID FORM, not the count. A module with no special features
+    #  legitimately excludes nothing, so "0 held out" is not by itself an
+    #  error -- but an exclusion file whose ids match no contig ANYWHERE is
+    #  a failed join, and then every reference genome silently stays in the
+    #  panel and the recall number means nothing.
+    if exclude and not any(_src(g) for g in list(exclude)[:200]):
+        sys.exit("--exclude-ids: none of the %d ids in %s name a contig in "
+                 "%s. This is a failed join, not an empty exclusion -- every "
+                 "reference genome is still in the panel. Check the id form "
+                 "before trusting any recall number from it."
+                 % (len(exclude), a.exclude_ids, a.contigs))
+
 pool = collections.defaultdict(list)
 skipped_ref = 0
 for gid, m in meta.items():
-    if not os.path.exists(os.path.join(a.contigs, gid + ".fna")): continue
+    if _src(gid) is None: continue
     if m["accession"] in refacc or gid in refgid:
         skipped_ref += 1; continue
+    if gid in exclude:
+        skipped_extra += 1; continue
     if a.min_len and m["length"] < a.min_len: continue
     pool[m["species"]].append(gid)
 
@@ -89,16 +140,42 @@ for sp in sorted(pool, key=lambda s: -len(pool[s])):
     picked += random.sample(pool[sp], min(a.per_species, len(pool[sp])))
 picked = picked[:a.max]
 
+#  --out MUST be empty. This script copies the picks in and never removes
+#  anything, so a re-run with different parameters leaves the previous panel
+#  sitting beside the new one and make_gto.py reads the DIRECTORY, not the
+#  TSV. The printed "panel: 60 genome(s)" then describes the picks while the
+#  scored panel is the union of every panel ever written there.
+#
+#  That is not merely a bigger panel. The exclusions are re-derived each run,
+#  so genomes held out NOW can still be present from a run made BEFORE the
+#  reference sets existed -- which is exactly the self-recall contamination
+#  the rest of this file exists to prevent. Measured on Anelloviridae,
+#  30 Nov 2026: the minor pool scored 117 genomes against a 60-genome panel
+#  and 5 of the strays were the splice references the module was built from.
+if os.path.isdir(a.out):
+    stale = [f for f in os.listdir(a.out)
+             if f.endswith((".fna", ".fa", ".fasta", ".contigs"))]
+    if stale:
+        sys.exit("--out %s already holds %d sequence file(s).\n"
+                 "  This script only ADDS, and make_gto.py reads the "
+                 "directory rather than %s, so the\n  scored panel would be "
+                 "this run's picks PLUS whatever is already there -- "
+                 "including\n  genomes a previous run was not holding out. "
+                 "Move or remove the directory and re-run."
+                 % (a.out, len(stale), a.tsv))
+
 os.makedirs(a.out, exist_ok=True)
 rows = []
 for gid in picked:
-    shutil.copy(os.path.join(a.contigs, gid + ".fna"),
-                os.path.join(a.out, gid + ".fna"))
+    shutil.copy(_src(gid), os.path.join(a.out, gid + ".fna"))
     rows.append("%s.fna\t%s\t%s" % (gid, meta[gid]["name"], gid.split(".")[0]))
 open(a.tsv, "w").write("\n".join(rows) + "\n")
 
 print("panel: %d genome(s) across %d species, drawn from %d available"
       % (len(picked), len({meta[g]["species"] for g in picked}), sum(map(len, pool.values()))))
+if a.exclude_ids:
+    print("held out %d genome(s) named in %s (reference sets)"
+          % (skipped_extra, a.exclude_ids))
 if a.close_genomes:
     #  A zero here is never good news. It means the join failed, not that the
     #  references happen to be absent -- the references were CHOSEN from this

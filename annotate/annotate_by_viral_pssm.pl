@@ -240,6 +240,63 @@ closedir(DIR);
 my $best_contig_bit = 0;
 my $best_virus_match;
 my $best_rep;
+
+#  ---- batch routing -------------------------------------------------------
+#
+#  Routing below runs ONE blastn per reference file per genome. With 161
+#  references that is 161 process launches to pick one module, and over a
+#  coverage audit of 7,916 genomes it is 1.27 million launches for a step that
+#  compares the same 161 sequences against each genome. Measured on a 10-core
+#  Mac, 30 Nov 2026, mid-audit: routing and feature-calling split wall time
+#  about 50/50 at load 18, with 30% of all CPU in the kernel -- fork and
+#  teardown, not alignment.
+#
+#  If the reference directory holds .routing_batch.fasta -- every reference
+#  sequence renamed to the FILE it came from -- the same comparison is one
+#  blastn. The winner is unchanged, and not approximately: a bit score is a
+#  property of one query-subject alignment and does not depend on what else is
+#  in the query file, and blastn computes each query's e-value from that
+#  query's own length, so the -evalue 0.5 cut falls in the same place too. The
+#  only thing that changes is how many processes it takes to learn it.
+#
+#  $best_rep must stay a FILENAME: it is reported in the feature table and is
+#  the key into close_genomes. That is why the batch file carries filenames as
+#  sequence ids rather than the reference's own accession.
+#
+#  Absent the batch file this is skipped entirely and the per-file loop runs,
+#  so an un-migrated repo behaves exactly as before.
+my $batch_q = "$cdir/.routing_batch.fasta";
+if (-s $batch_q)
+{
+	open (IN, "blastn -query $batch_q -subject $s_file -evalue 0.5 -reward 2 -penalty -3 -word_size 11 -outfmt '6 qseqid bitscore' -soft_masking false -num_threads $threads 2>/dev/null |") or die "Could not run batch blastn: $!";
+	my %bit;
+	while (<IN>)
+	{
+		chomp;
+		my ($q, $b) = split /\t/;
+		next unless defined $b;
+		$bit{$q} = $b if !exists $bit{$q} || $b > $bit{$q};
+	}
+	close IN;
+
+	#  Walk @reps rather than %bit so ties break on the same sorted filename
+	#  order the per-file loop uses, and so a reference with no hit is simply
+	#  absent instead of scoring zero.
+	foreach my $rep (@reps)
+	{
+		next unless exists $bit{$rep};
+		unless ($bit{$rep} < $best_contig_bit)
+		{
+			$best_contig_bit  = $bit{$rep};
+			$best_rep         = $rep;
+			$best_virus_match = $rep;
+			$best_virus_match =~ s/\..+//g;
+		}
+	}
+	@reps = ();   # the per-file loop below has nothing left to do
+}
+#  --------------------------------------------------------------------------
+
 foreach (@reps)
 {
 	my $rep = $_;

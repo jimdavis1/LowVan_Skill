@@ -49,7 +49,11 @@ gseq, gacc, grecs = {}, {}, {}
 corrupt = []
 for f in sorted(glob.glob(os.path.join(a.contigs, "*"))):
     g = os.path.basename(f)
-    for ext in (".fna", ".fa", ".fasta"):
+    #  ".contigs" is the kit's OWN convention -- fetch_contigs.py writes
+    #  Contigs/<genome_id>.contigs -- and it was not in this list, so every
+    #  id kept the suffix and matched nothing in the metadata. The module then
+    #  reported zero usable genomes, which reads as a missing download.
+    for ext in (".fna", ".fa", ".fasta", ".contigs"):
         if g.endswith(ext):
             g = g[: -len(ext)]
             break

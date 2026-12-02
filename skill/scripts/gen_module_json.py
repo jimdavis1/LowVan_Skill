@@ -128,11 +128,16 @@ def main():
         #  path that is simply somewhere else.
         cd = a.contigs or os.path.join(W, "Contigs")
         L = []
-        for f in glob.glob(os.path.join(cd, "*.fna")):
+        #  The kit's own fetch_contigs.py writes <genome_id>.contigs, so a
+        #  *.fna-only glob finds nothing in a store this very kit built and
+        #  reports it as a missing download. Accept both.
+        cfiles = (glob.glob(os.path.join(cd, "*.fna"))
+                  + glob.glob(os.path.join(cd, "*.contigs")))
+        for f in cfiles:
             n = sum(len(x.strip()) for x in open(f) if not x.startswith(">"))
             if n: L.append(n)
         if not L:
-            sys.exit("no *.fna with sequence under %s -- pass --contigs <dir> "
+            sys.exit("no *.fna or *.contigs with sequence under %s -- pass --contigs <dir> "
                      "or --segments '<json>'" % cd)
         L.sort()
         segments = {"Single RNA Segment": {

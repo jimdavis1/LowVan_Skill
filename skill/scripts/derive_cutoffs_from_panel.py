@@ -200,6 +200,18 @@ def main():
 
     print("## %s -- %d co-located locus(es), %d resolved, %d tie(s)"
           % (mod, loci, sum(blame.values()), len(ties)))
+    #  NAME the ties. The docstring promises a pair that cannot be separated
+    #  by score is "reported for a curator to look at", but only the COUNT was
+    #  ever printed, so the report said "1 tie(s)" and nothing identified it.
+    #  A tie is the one outcome here that needs a human, and it was the one
+    #  outcome with no actionable output.
+    if ties:
+        tc = collections.Counter(ties)
+        print("  TIES -- co-located and NOT separable by score. Raising a "
+              "cutoff would cost real\n  calls, so these need a curator, "
+              "not a number:")
+        for (w, l), n in tc.most_common():
+            print("    %-14s beats %-14s at %d locus(es)" % (w, l, n))
     print("  %-14s %10s %10s %10s %8s %10s  %s"
           % ("feature", "cur_cut", "foreign", "self_obs", "sampled",
              "proposed", "false calls for"))
