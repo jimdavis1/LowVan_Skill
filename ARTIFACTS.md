@@ -17,6 +17,7 @@ per-taxon tables below carry the dates and the source paths.
 
 | taxon | collapse | registry | saturation | audit | map |
 |---|---|---|---|---|---|
+| **Aglavirus** | [live](https://claude.ai/artifact/LkmRra1NbRvXAa3dHdE8cF) | [live](https://claude.ai/artifact/ER7bNaYXgkb5naSmyNVuJs) | [live](https://claude.ai/artifact/AHjhfFbRJdohtBjcmuKY35) | [live](https://claude.ai/artifact/HDXbKZvjxFTnx8URjPsBRM) | [live](https://claude.ai/artifact/CiCUpGt3jF5JZMMSfWwB4g) |
 | **Allexivirus** | [live](https://claude.ai/artifact/Nod4NnVCU3arrmBqiTPh1J) | [live](https://claude.ai/artifact/PR148JCFeHCx5rsiqSPe8d) | [live](https://claude.ai/artifact/S5H57Gg1N2DECvutD8JBTS) | [live](https://claude.ai/artifact/KAyMy13QTKUsFASLRsoTwo) | — |
 | **Alphaflexiviridae** | [live](https://claude.ai/artifact/1opeHxTHrAVEx7nsy8DMc1) | [live](https://claude.ai/artifact/TseN29Pu2NS87fMCJRTP1a) | [live](https://claude.ai/artifact/DrNtpzKawMfnQvEFgdvJCP) | [live](https://claude.ai/artifact/MzC77du44ZP2iBnPogQPx1) | — |
 | **Alphanodavirus** | [live](https://claude.ai/artifact/RRRLhkxDkY8memkCXySMXT) | [live](https://claude.ai/artifact/RadMW8PEM1n1xhZNGgCY6R) | [live](https://claude.ai/artifact/CUEET93DRQ9C28b4VFxgZp) | [live](https://claude.ai/artifact/YPAxLhtGVXR1tHevRTGf6Z) | [src only](reports/alphanodavirus-genome-map.html) |
@@ -85,6 +86,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Mastadenovirus** | [src only](reports/mastadenovirus-string-collapse.html) | [src only](reports/mastadenovirus-pssm-registry.html) | [src only](reports/mastadenovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/EHrMKkokxNXYtdSVtAChZJ) | [src only](reports/mastadenovirus-genome-map.html) |
 | **Mastadenovirus_MultiFiber** | [src only](reports/mastadenovirus-multifiber-string-collapse.html) | [src only](reports/mastadenovirus-multifiber-pssm-registry.html) | [src only](reports/mastadenovirus-multifiber-vocabulary-saturation.html) | [live](https://claude.ai/artifact/A1Ls5wqAxTfgTfH8zqtZa7) | [src only](reports/mastadenovirus-multifiber-genome-map.html) |
 | **Matonaviridae** | [src only](reports/matonaviridae-string-collapse.html) | [live](https://claude.ai/artifact/Pg9oPLPEMsSJwVX1cNaZkj) | [live](https://claude.ai/artifact/Py71icixnS8G7aHoRekJ4B) | [live](https://claude.ai/artifact/AxuNuwq21AAiGws5JvQoWo) | — |
+| **Melianvirus** | [live](https://claude.ai/artifact/DGYY6bVV9rwCyCGNa5ToEB) | [live](https://claude.ai/artifact/8av8aHD28mZot8Bpe6UDxc) | [live](https://claude.ai/artifact/8PEgAspxvpfgAMqzSA2wB9) | [live](https://claude.ai/artifact/CSC6G3awCvCKnjag6JnMVL) | [live](https://claude.ai/artifact/7oodnB7o4HhqDpnwTVf34X) |
 | **Nebovirus** | [live](https://claude.ai/artifact/UM2uLTVXGZJimoJhruyBsz) | [live](https://claude.ai/artifact/1bdXnM1rCLsXkbtxWZggJ5) | [live](https://claude.ai/artifact/FFj8ghLrhRcUrA6StNwJXA) | [live](https://claude.ai/artifact/DFYiHRbbnEhBn5ASPREF4Z) | — |
 | **Nimanivirus** | [live](https://claude.ai/artifact/YU11Sb1gMRB2HVYKZEdq3q) | [live](https://claude.ai/artifact/My8KGt3TRWj3bcaysQXDtz) | [live](https://claude.ai/artifact/X92kGPhWcnMyuTBPTRjS7A) | [live](https://claude.ai/artifact/1tXfu2bE7AKJYnDWjrRY72) | [src only](reports/nimanivirus-genome-map.html) |
 | **Norovirus** | [live](https://claude.ai/artifact/644emf4jt3fEr5S4zeSbjX) | [live](https://claude.ai/artifact/8JJCLLLQTgcKBBZLu1ebYT) | [live](https://claude.ai/artifact/RedVLm5rXTmTJ3aRyrnbJy) | [live](https://claude.ai/artifact/DE433uyrZxsw1yNkeyCE3H) | — |
@@ -106,6 +108,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Protoparvovirus** | [live](https://claude.ai/artifact/KBU1KeEYqBDGco27VKRx1T) | [src only](reports/protoparvovirus-pssm-registry.html) | [src only](reports/protoparvovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/Wxh3ffuYKmHzqnFNxzMsfE) | [src only](reports/protoparvovirus-genome-map.html) |
 | **Pteropine Orthoreovirus** | [live](https://claude.ai/artifact/5MK26D2zL5em7CigKff9Fx) | [live](https://claude.ai/artifact/KT8pmXT9wJTehrpq2vPWoz) | [live](https://claude.ai/artifact/GLg3LzpvhMzbiecgUMpWoQ) | [live](https://claude.ai/artifact/V4NNnwaPbfJsdDRhDfyKHw) | — |
 | **Quinvirinae** | [live](https://claude.ai/artifact/3GYxPLmVMGeYv2WAb6zcr5) | [live](https://claude.ai/artifact/R2vquKmsHW3TWas4nusqCA) | [live](https://claude.ai/artifact/1FanUaaNSbUPHjMJxhoEwg) | [live](https://claude.ai/artifact/HxQ2k5YorrH6NJ6kuAKW9p) | — |
+| **Redondoviridae** | [live](https://claude.ai/artifact/P7LT8g3wU2DrbvqVEkaQPh) | [live](https://claude.ai/artifact/TobpXPzSKpy4KFygncLiiV) | [live](https://claude.ai/artifact/LFhwX9imS1xzxRD5YzsQZU) | [live](https://claude.ai/artifact/TDmibVap8Ayw5maJyhhmMh) | [live](https://claude.ai/artifact/Gch8DSR6izbuv9AjyTZtDa) |
 | **Remotovirinae** | — | — | — | — | [live](https://claude.ai/artifact/BxGL4sNd3mnU6vAPDv5nmS) |
 | **Rhabdoviridae** | — | [live](https://claude.ai/artifact/8NDdLrfq9Bbx4NV5rYLqzH) | — | [live](https://claude.ai/artifact/8VrGZtr14bqGFkqhJTPaY8) | — |
 | **Rotavirus** | [live](https://claude.ai/artifact/FdTKR7uwQR5XcGrCfxEzR6) | [live](https://claude.ai/artifact/EtkrQXYZs7E7vhcMmXLjmk) | [live](https://claude.ai/artifact/9cUHtecmAb91ck6yPe2Z86) | [live](https://claude.ai/artifact/WT969iLo1sBDk7HTbAYc7D) | — |
@@ -145,6 +148,16 @@ Most `map` cells read `src only` because genome maps are written as
 this repo without ever being published as pages of their own.
 
 ## Per taxon
+
+### Aglavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Aglavirus Coverage Audit | [open](https://claude.ai/artifact/HDXbKZvjxFTnx8URjPsBRM) | [source](reports/aglavirus-coverage-audit.html) | 2026-12-02 |
+| Aglavirus PSSM Registry | [open](https://claude.ai/artifact/ER7bNaYXgkb5naSmyNVuJs) | [source](reports/aglavirus-pssm-registry.html) | 2026-12-02 |
+| Aglavirus String Collapse | [open](https://claude.ai/artifact/LkmRra1NbRvXAa3dHdE8cF) | [source](reports/aglavirus-string-collapse.html) | 2026-12-02 |
+| Aglavirus Vocabulary Saturation | [open](https://claude.ai/artifact/AHjhfFbRJdohtBjcmuKY35) | [source](reports/aglavirus-vocabulary-saturation.html) | 2026-12-02 |
+| Aglavirus Genome Map | [open](https://claude.ai/artifact/CiCUpGt3jF5JZMMSfWwB4g) | [source](reports/aglavirus-genome-map.html) | 2026-12-02 |
 
 ### Allexivirus
 
@@ -868,6 +881,16 @@ Built but never published, source is here: [PSSM registry](reports/mastadenoviru
 Built but never published, source is here: [string collapse](reports/matonaviridae-string-collapse.html).
 Not made: genome map.
 
+### Melianvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Melianvirus Coverage Audit | [open](https://claude.ai/artifact/CSC6G3awCvCKnjag6JnMVL) | [source](reports/melianvirus-coverage-audit.html) | 2026-12-02 |
+| Melianvirus PSSM Registry | [open](https://claude.ai/artifact/8av8aHD28mZot8Bpe6UDxc) | [source](reports/melianvirus-pssm-registry.html) | 2026-12-02 |
+| Melianvirus String Collapse | [open](https://claude.ai/artifact/DGYY6bVV9rwCyCGNa5ToEB) | [source](reports/melianvirus-string-collapse.html) | 2026-12-02 |
+| Melianvirus Vocabulary Saturation | [open](https://claude.ai/artifact/8PEgAspxvpfgAMqzSA2wB9) | [source](reports/melianvirus-vocabulary-saturation.html) | 2026-12-02 |
+| Melianvirus Genome Map | [open](https://claude.ai/artifact/7oodnB7o4HhqDpnwTVf34X) | [source](reports/melianvirus-genome-map.html) | 2026-12-02 |
+
 ### Nebovirus
 
 | page | live | source | updated |
@@ -1092,6 +1115,16 @@ Not made: genome map.
 | Quinvirinae Vocabulary Saturation | [open](https://claude.ai/artifact/1FanUaaNSbUPHjMJxhoEwg) | [source](reports/quinvirinae-vocabulary-saturation.html) | 2026-09-29 |
 
 Not made: genome map.
+
+### Redondoviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Redondoviridae Coverage Audit | [open](https://claude.ai/artifact/TDmibVap8Ayw5maJyhhmMh) | [source](reports/redondoviridae-coverage-audit.html) | 2026-12-02 |
+| Redondoviridae PSSM Registry | [open](https://claude.ai/artifact/TobpXPzSKpy4KFygncLiiV) | [source](reports/redondoviridae-pssm-registry.html) | 2026-12-02 |
+| Redondoviridae String Collapse | [open](https://claude.ai/artifact/P7LT8g3wU2DrbvqVEkaQPh) | [source](reports/redondoviridae-string-collapse.html) | 2026-12-02 |
+| Redondoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/LFhwX9imS1xzxRD5YzsQZU) | [source](reports/redondoviridae-vocabulary-saturation.html) | 2026-12-02 |
+| Redondoviridae Genome Map | [open](https://claude.ai/artifact/Gch8DSR6izbuv9AjyTZtDa) | [source](reports/redondoviridae-genome-map.html) | 2026-12-02 |
 
 ### Remotovirinae
 
