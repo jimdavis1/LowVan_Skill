@@ -915,3 +915,53 @@ the index shows whichever was published last and silently drops the other
 three. Title each by its own module — `Torovirinae Genome Map`, not
 `Tobaniviridae Genome Map` — and the family's own four pages (collapse,
 registry, saturation, audit) keep the family name.
+
+## The circular fold deletes a protein that shares another's string
+
+`fold_circular_features.pl` groups calls by **function string** and drops any
+call lying wholly inside a longer call of the same group — the right way to
+remove the partial a wrapped gene leaves behind. It cannot tell that partial
+from a *different* protein that happens to carry the same string.
+
+Polyomaviridae, 1 Dec 2026. BFDV agnoprotein 2a, agnoprotein 2b and ORF-X were
+all declared "Uncharacterized lineage-specific protein". Agno-2b shares agno-2a's
+first exon and ends inside its span, so the splice caller emitted it and the fold
+then deleted it on **every** BFDV genome: 0 of 5 panel genomes, with a correct
+reference set, a matching splice trace ("Match found for SD and SA sites") and no
+warning. The fix was distinct strings, using the names the literature already
+uses ("Uncharacterized lineage-specific agnoprotein 2a"). **Two features in one
+module may share an annotation string only if they never overlap on a genome**
+(ST and ST_SPLICED do, deliberately: one protein, two gene structures, never on
+the same genome).
+
+## A derived length window parks the species that defines the feature
+
+A collection with no declared window gets one derived from its modal length.
+Alphapolyomavirus ALTO's mode sat among bat and rodent ALTOs of ~180 aa, so the
+248 aa **MCPyV** ALTO — the protein's defining species (Carter 2013) — went to
+`ALTO.outliers.fasta` with four others. The profiles were built without it and
+MCPyV ALTO scored 68-73 bits against 431 for bovine polyomavirus 2. Declare a
+literature window for every collection, accessory ones included.
+
+## A best-hit rescue puts a nested form in its parent
+
+`rescue_unassigned.py` adopts an unassigned deposit into whichever collection
+it hits best. For nested in-frame forms the best hit is the parent: a VP3 is a
+substring of VP2 and scores higher against the VP2 collection, so 9 of 15
+Gammapolyomavirus "putative VP3" deposits were adopted as VP2 in a dry run. When
+the deposit's own name is informative but unproven ("putative X"), adopt into
+the NAMED collection only, gated on its length window and identity to it.
+
+## A splice junction that translates and is homologous can still be wrong
+
+Polyomaviridae LT, 1 Dec 2026. `build_splice_refs.py` (tblastn HSP ends nudged
+onto GT..AG) produced clean, Met-started, stop-terminated, homologous large-T
+products for divergent Alphapolyomavirus genomes, and **130 of 136 disagreed with
+the genome's own deposit**, by up to 131 residues: tblastn starts the exon-2 HSP
+after a divergent low-complexity stretch and the nudge lands on a downstream AG.
+Choosing the acceptor by pyrimidine-tract strength reproduced the
+literature-extended junction in 19 of 53 genomes where it was known. Every
+internal check passed in both cases; only comparing the product with each
+genome's own deposit showed it. Carry literature sites by aligning the donor and
+acceptor windows instead, and check every reference set against the deposits
+before installing it.

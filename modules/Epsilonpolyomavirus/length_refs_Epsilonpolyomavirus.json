@@ -1,0 +1,32 @@
+{
+ "LT": {
+  "min": 500,
+  "max": 800,
+  "pmid": "1279101",
+  "note": "BPyV NC_001442 619 aa, two introns"
+ },
+ "ST": {
+  "min": 45,
+  "max": 160,
+  "pmid": "1279101",
+  "note": "BPyV NC_001442 124 aa, spliced"
+ },
+ "VP1": {
+  "min": 350,
+  "max": 375,
+  "pmid": "1279101",
+  "note": "BPyV 365 aa"
+ },
+ "VP2": {
+  "min": 345,
+  "max": 365,
+  "pmid": "1279101",
+  "note": "BPyV 353 aa"
+ },
+ "VP3": {
+  "min": 220,
+  "max": 240,
+  "pmid": "1279101",
+  "note": "BPyV 232 aa"
+ }
+}

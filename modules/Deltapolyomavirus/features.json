@@ -1,0 +1,75 @@
+{
+ "LT": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "206891",
+    "22740408"
+   ],
+   "function": [
+    "206891",
+    "205802"
+   ]
+  },
+  "anno": "Large T antigen, replication initiator and SF3 helicase",
+  "comment": "Spliced: exon 1 is shared with small T, the intron removes sT's C-terminus, and exon 2 carries the origin-binding and helicase domains (S1 mapping, Berk & Sharp 1978, PMID 206891). Called from literature-anchored junction references only -- a profile cannot place the first exon, and spurious residues are never acceptable. Anchors: HPyV6 NC_014406 complement(join(2527..4293,4684..4926)) 669 aa; MWPyV NC_018102 complement(join(2566..4332,4688..4927)) 668 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "LT",
+  "max_len": 800,
+  "min_len": 600,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "ST": {
+  "PMID_claude_generated": {
+   "function": [
+    "206891",
+    "6321148"
+   ]
+  },
+  "anno": "Small T antigen (PP2A-binding)",
+  "comment": "Collinear. HPyV6 NC_014406 complement(4354..4926) 190 aa.",
+  "downstream_ext": 1,
+  "gene_symbol": "sT",
+  "upstream_ext": 1
+ },
+ "VP1": {
+  "PMID_claude_generated": {
+   "function": [
+    "205802",
+    "6251237"
+   ]
+  },
+  "anno": "Major capsid protein VP1",
+  "comment": "Pentameric major capsid protein; collinear.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP1",
+  "upstream_ext": 1
+ },
+ "VP2": {
+  "PMID_claude_generated": {
+   "function": [
+    "3031509",
+    "2166822"
+   ]
+  },
+  "anno": "Minor capsid protein VP2",
+  "comment": "N-myristoylated minor capsid protein (Gly2, after initiator-Met removal -- a lipid modification, not a cleavage). VP3 is its in-frame N-terminally truncated form from an internal ATG, sharing its stop; VP2's identity is its upstream ATG.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP2",
+  "require_met_start": 1,
+  "upstream_ext": 1
+ },
+ "VP3": {
+  "PMID_claude_generated": {
+   "function": [
+    "27093155",
+    "23990782"
+   ]
+  },
+  "anno": "Minor capsid protein VP3",
+  "comment": "Translated from an internal in-frame ATG of the VP2 ORF (SV40 J02400 916..1620, 234 aa), sharing VP2's C-terminus.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP3",
+  "upstream_ext": 0
+ }
+}

@@ -1,0 +1,307 @@
+{
+   "Alphapolyomavirus" : {
+      "close_genomes" : {
+         "Alphapolyomavirus.1.dna" : {
+            "genome_ids" : "493803.12.con.0001",
+            "genome_name" : "Merkel cell polyomavirus HB039C"
+         },
+         "Alphapolyomavirus.10.dna" : {
+            "genome_ids" : "1891730.23.con.0001",
+            "genome_name" : "Mus musculus polyomavirus 1 PTA"
+         },
+         "Alphapolyomavirus.11.dna" : {
+            "genome_ids" : "2447800.3.con.0001",
+            "genome_name" : "Aselliscus stoliczkanus polyomavirus 1 PyVG-NJ21C"
+         },
+         "Alphapolyomavirus.12.dna" : {
+            "genome_ids" : "2447809.3.con.0001",
+            "genome_name" : "Rhinolophus affinis polyomavirus 1 PyVB-FN02C"
+         },
+         "Alphapolyomavirus.13.dna" : {
+            "genome_ids" : "1497391.3.con.0001",
+            "genome_name" : "New Jersey polyomavirus-2013 NJ-PyV-2013"
+         },
+         "Alphapolyomavirus.14.dna" : {
+            "genome_ids" : "1604875.3.con.0001",
+            "genome_name" : "Sumatran orang-utan polyomavirus Pi"
+         },
+         "Alphapolyomavirus.15.dna" : {
+            "genome_ids" : "1606504.3.con.0001",
+            "genome_name" : "Molossus molossus polyomavirus 1 B1130"
+         },
+         "Alphapolyomavirus.16.dna" : {
+            "genome_ids" : "3117238.3.con.0001",
+            "genome_name" : "Polyomavirus mandrillus5246 Polyoma5246"
+         },
+         "Alphapolyomavirus.17.dna" : {
+            "genome_ids" : "3381499.3.con.0001",
+            "genome_name" : "Apodemus sylvaticus polyomavirus Alphapolyomavirus/Spa/MAVG3/2024"
+         },
+         "Alphapolyomavirus.18.dna" : {
+            "genome_ids" : "1606500.3.con.0001",
+            "genome_name" : "Sturnira lilium polyomavirus 1 B0454"
+         },
+         "Alphapolyomavirus.19.dna" : {
+            "genome_ids" : "2170402.3.con.0001",
+            "genome_name" : "Tupaia glis polyomavirus 1 4373 Thai 87"
+         },
+         "Alphapolyomavirus.2.dna" : {
+            "genome_ids" : "862909.15.con.0001",
+            "genome_name" : "Trichodysplasia spinulosa-associated polyomavirus TSV_Br"
+         },
+         "Alphapolyomavirus.20.dna" : {
+            "genome_ids" : "2721748.3.con.0001",
+            "genome_name" : "Callosciurus erythraeus polyomavirus 1 10239_CE449D"
+         },
+         "Alphapolyomavirus.21.dna" : {
+            "genome_ids" : "2758139.3.con.0001",
+            "genome_name" : "bat polyomavirus 5b1 5b-1"
+         },
+         "Alphapolyomavirus.22.dna" : {
+            "genome_ids" : "1219896.3.con.0001",
+            "genome_name" : "Raccoon polyomavirus Rac17"
+         },
+         "Alphapolyomavirus.23.dna" : {
+            "genome_ids" : "1221637.201.con.0001",
+            "genome_name" : "Bat polyomavirus"
+         },
+         "Alphapolyomavirus.24.dna" : {
+            "genome_ids" : "1236391.3.con.0001",
+            "genome_name" : "Ateles paniscus polyomavirus 1 1960"
+         },
+         "Alphapolyomavirus.25.dna" : {
+            "genome_ids" : "1236407.3.con.0001",
+            "genome_name" : "Piliocolobus rufomitratus polyomavirus 1 4601"
+         },
+         "Alphapolyomavirus.3.dna" : {
+            "genome_ids" : "1236398.3.con.0001",
+            "genome_name" : "Macaca fascicularis polyomavirus 1 2085"
+         },
+         "Alphapolyomavirus.4.dna" : {
+            "genome_ids" : "2560771.4.con.0001",
+            "genome_name" : "Sorex minutus polyomavirus 1 GER_7614_MU10/2252"
+         },
+         "Alphapolyomavirus.5.dna" : {
+            "genome_ids" : "2170408.7.con.0001",
+            "genome_name" : "Alphapolyomavirus aflavicollis GSYX10/5459"
+         },
+         "Alphapolyomavirus.6.dna" : {
+            "genome_ids" : "1891729.15.con.0001",
+            "genome_name" : "Mesocricetus auratus polyomavirus 1 Berlin-Buch"
+         },
+         "Alphapolyomavirus.7.dna" : {
+            "genome_ids" : "1891754.55.con.0001",
+            "genome_name" : "Epsilonpolyomavirus bovis JYNB/5244"
+         },
+         "Alphapolyomavirus.8.dna" : {
+            "genome_ids" : "1965344.3.con.0001",
+            "genome_name" : "LI polyomavirus LIPyV"
+         },
+         "Alphapolyomavirus.9.dna" : {
+            "genome_ids" : "2447828.3.con.0001",
+            "genome_name" : "Scotophilus kuhlii polyomavirus 3 PyV1-YSAC16"
+         }
+      },
+      "features" : {
+         "ALTO" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "23847207",
+                  "26136575",
+                  "39141346"
+               ]
+            },
+            "anno" : "Alternate frame of the large T open reading frame protein ALTO",
+            "bit_cutoff" : 98,
+            "comment" : "Overprinted in the +1 frame of LT exon 2 in the Almi clade; collinear, initiated at its own ATG (MCPyV HM355825 880..1626, 248 aa; start-codon knockout and immunoblot, Carter 2013 PMID 23847207; TSPyV 131 aa by mass spectrometry, PMID 26136575).",
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "ALTO",
+            "kmers" : 1,
+            "max_len" : 272,
+            "min_len" : 123,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 0
+         },
+         "LT" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "18812503",
+                  "6286820"
+               ],
+               "function" : [
+                  "206891",
+                  "205802"
+               ]
+            },
+            "anno" : "Large T antigen, replication initiator and SF3 helicase",
+            "comment" : "Spliced: exon 1 is shared with small T, the intron removes sT's C-terminus, and exon 2 carries the origin-binding and helicase domains (S1 mapping, Berk & Sharp 1978, PMID 206891). Called from literature-anchored junction references only -- a profile cannot place the first exon, and spurious residues are never acceptable. Anchors: MCPyV HM355825 join(196..429,861..3080) 817 aa; TSPyV GU989205 complement(join(2528..4381,4795..5034)) 697 aa; MuPyV J02288 join(175..411,797..2917) 785 aa; HaPyV NC_001663 join(191..421,831..2885) 761 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "LT",
+            "max_len" : 927,
+            "min_len" : 558,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "MT" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "6286820"
+               ],
+               "function" : [
+                  "6286820",
+                  "6265803",
+                  "2988942"
+               ]
+            },
+            "anno" : "Middle T antigen, membrane-anchored PP2A/Src-family scaffold",
+            "comment" : "MuPyV and HaPyV. Shares sT's donor, splices to an acceptor in the alternate frame (J02288 join(175..748,811..1502) 421 aa; NC_001663 join(191..771,831..1455) 401 aa). MT alone transforms (PMID 6265803).",
+            "feature_type" : "CDS",
+            "gene_symbol" : "MT",
+            "max_len" : 440,
+            "min_len" : 380,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "ST" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "206891",
+                  "6321148"
+               ]
+            },
+            "anno" : "Small T antigen (PP2A-binding)",
+            "bit_cutoff" : 105.5,
+            "comment" : "Collinear in most of the genus. MuPyV and HaPyV splice a 49-63 nt intron out of sT (J02288 join(175..748,797..810)), so in those two species sT is called by ST_SPLICED instead; this profile is built without their sT deposits.",
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "sT",
+            "kmers" : 1,
+            "max_len" : 268,
+            "min_len" : 127,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "ST_SPLICED" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "6286820"
+               ],
+               "function" : [
+                  "6286820",
+                  "6321148"
+               ]
+            },
+            "anno" : "Small T antigen (PP2A-binding)",
+            "comment" : "MuPyV and HaPyV sT: exon 1 shared with MT and LT, joined to a short exon by a 49-63 nt intron (Treisman 1981, PMID 6286820; Nilsson & Magnusson 1983, PMID 6321148). J02288 join(175..748,797..810) 195 aa; NC_001663 join(191..767,831..838) 194 aa. Same annotation as ST: one protein, two gene structures.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "sT",
+            "max_len" : 205,
+            "min_len" : 185,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "T57K" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "26218535"
+               ],
+               "function" : [
+                  "18812503",
+                  "23514892",
+                  "26218535"
+               ]
+            },
+            "anno" : "57kT antigen, alternatively spliced large T isoform",
+            "comment" : "MCPyV. HM355825 join(196..429,861..1622,2778..3080) 432 aa. The second junction is DERIVED: the primary papers (Shuda 2008, Cheng 2013) could not be read; it comes from UniProt D6QWE7 (VAR_SEQ 333-717 missing) and the acceptor at 2778 observed by Theiss 2015 (PMID 26218535), and reproduces a clean 432 aa product. ICTV quotes 532 aa; that disagreement is recorded, not resolved.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "57kT",
+            "max_len" : 455,
+            "min_len" : 410,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "VP1" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "205802",
+                  "6251237"
+               ]
+            },
+            "anno" : "Major capsid protein VP1",
+            "bit_cutoff" : 246.7,
+            "comment" : "Pentameric major capsid protein; collinear.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP1",
+            "kmers" : 1,
+            "max_len" : 572,
+            "min_len" : 320,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP2" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "3031509",
+                  "2166822"
+               ]
+            },
+            "anno" : "Minor capsid protein VP2",
+            "bit_cutoff" : 110.4,
+            "comment" : "N-myristoylated minor capsid protein (Gly2, after initiator-Met removal -- a lipid modification, not a cleavage). VP3 is its in-frame N-terminally truncated form from an internal ATG, sharing its stop; VP2's identity is its upstream ATG.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP2",
+            "kmers" : 1,
+            "max_len" : 379,
+            "min_len" : 188,
+            "require_met_start" : 1,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP3" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "27093155",
+                  "23990782"
+               ]
+            },
+            "anno" : "Minor capsid protein VP3",
+            "bit_cutoff" : 76.6,
+            "comment" : "Translated from an internal in-frame ATG of the VP2 ORF (SV40 J02400 916..1620, 234 aa), sharing VP2's C-terminus. MCPyV has none -- a proven negative (Schowalter & Buck 2013, PMID 23990782); its 'VP3' deposits are removed from the collection.",
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP3",
+            "kmers" : 1,
+            "max_len" : 298,
+            "min_len" : 153,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 0
+         }
+      },
+      "segments" : {
+         "Single DNA Segment" : {
+            "max_len" : 5805,
+            "min_len" : 4427,
+            "replicon_geometry" : "circular"
+         }
+      }
+   }
+}

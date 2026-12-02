@@ -1,0 +1,129 @@
+{
+   "Epsilonpolyomavirus" : {
+      "close_genomes" : {
+         "Epsilonpolyomavirus.1.dna" : {
+            "genome_ids" : "1561702.8.con.0001",
+            "genome_name" : "Bovine polyomavirus 1 H8"
+         },
+         "Epsilonpolyomavirus.2.dna" : {
+            "genome_ids" : "2170410.3.con.0001",
+            "genome_name" : "Potamochoerus porcus polyomavirus 1 9780 PI225"
+         }
+      },
+      "features" : {
+         "LT" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "1279101"
+               ],
+               "function" : [
+                  "206891",
+                  "205802"
+               ]
+            },
+            "anno" : "Large T antigen, replication initiator and SF3 helicase",
+            "comment" : "Spliced: exon 1 is shared with small T, the intron removes sT's C-terminus, and exon 2 carries the origin-binding and helicase domains (S1 mapping, Berk & Sharp 1978, PMID 206891). Called from literature-anchored junction references only -- a profile cannot place the first exon, and spurious residues are never acceptable. This genus is the family's one architectural exception: LT crosses TWO introns (Schuurman 1992, PMID 1279101). BPyV NC_001442 complement(join(2690..4345,4423..4502,4574..4697)) 619 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "LT",
+            "max_len" : 657,
+            "min_len" : 548,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "ST" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "1279101"
+               ],
+               "function" : [
+                  "1279101"
+               ]
+            },
+            "anno" : "Small T antigen (PP2A-binding)",
+            "comment" : "Spliced in this genus (PMID 1279101): NC_001442 complement(join(4252..4502,4574..4697)) 124 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "sT",
+            "max_len" : 156,
+            "min_len" : 116,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "VP1" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "205802",
+                  "6251237"
+               ]
+            },
+            "anno" : "Major capsid protein VP1",
+            "bit_cutoff" : 308.9,
+            "comment" : "Pentameric major capsid protein; collinear.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP1",
+            "kmers" : 1,
+            "max_len" : 386,
+            "min_len" : 337,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP2" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "3031509",
+                  "2166822"
+               ]
+            },
+            "anno" : "Minor capsid protein VP2",
+            "bit_cutoff" : 222.1,
+            "comment" : "N-myristoylated minor capsid protein (Gly2, after initiator-Met removal -- a lipid modification, not a cleavage). VP3 is its in-frame N-terminally truncated form from an internal ATG, sharing its stop; VP2's identity is its upstream ATG.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP2",
+            "kmers" : 1,
+            "max_len" : 380,
+            "min_len" : 329,
+            "require_met_start" : 1,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP3" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "27093155",
+                  "23990782"
+               ]
+            },
+            "anno" : "Minor capsid protein VP3",
+            "bit_cutoff" : 144.8,
+            "comment" : "Translated from an internal in-frame ATG of the VP2 ORF (SV40 J02400 916..1620, 234 aa), sharing VP2's C-terminus.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP3",
+            "kmers" : 1,
+            "max_len" : 245,
+            "min_len" : 213,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 0
+         }
+      },
+      "segments" : {
+         "Single DNA Segment" : {
+            "max_len" : 5382,
+            "min_len" : 4462,
+            "replicon_geometry" : "circular"
+         }
+      }
+   }
+}

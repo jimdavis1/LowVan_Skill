@@ -329,9 +329,17 @@ def main():
         #                       would emit the long antigen with a stop or an
         #                       X at residue 196, at correct coordinates,
         #                       with nothing reporting a problem.
+        #    splice_id / splice_cov  per-feature blastn identity and query
+        #                       coverage for get_splice_variant_features.pl.
+        #                       Dropped here, the caller falls back to 95/95,
+        #                       and a reference spanning a long intron cannot
+        #                       reach 95% query coverage in one HSP --
+        #                       Papillomaviridae re-applied them by hand after
+        #                       every regeneration (work/apply_splice_cov.py).
         for field in ("special", "internal_stop", "translate",
                       "non_pssm_partner", "begin", "end",
-                      "require_met_start", "transl_except"):
+                      "require_met_start", "transl_except",
+                      "splice_id", "splice_cov"):
             if spec.get(field) is not None:
                 d[field] = spec[field]
         #  A `special` feature has no PSSM, so the fields that only describe

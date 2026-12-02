@@ -1,0 +1,32 @@
+{
+ "LT": {
+  "min": 560,
+  "max": 700,
+  "pmid": "7844527",
+  "note": "BFDV NC_004764 599 aa, GHPV NC_004800 636"
+ },
+ "ST": {
+  "min": 140,
+  "max": 220,
+  "pmid": "7844527",
+  "note": "BFDV 145 aa, GHPV 160"
+ },
+ "VP1": {
+  "min": 330,
+  "max": 370,
+  "pmid": "7844527",
+  "note": "BFDV 343 aa, GHPV 353"
+ },
+ "VP2": {
+  "min": 300,
+  "max": 380,
+  "pmid": "7844527",
+  "note": "BFDV 341 aa, GHPV 326"
+ },
+ "VP3": {
+  "min": 190,
+  "max": 255,
+  "pmid": "7844527",
+  "note": "BFDV 235 aa, GHPV 217"
+ }
+}

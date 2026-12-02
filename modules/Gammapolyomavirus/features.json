@@ -1,0 +1,173 @@
+{
+ "AGNO2A": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "7844527"
+   ],
+   "function": [
+    "7844527",
+    "10595409"
+   ]
+  },
+  "anno": "Uncharacterized lineage-specific agnoprotein 2a",
+  "comment": "BFDV agnoprotein 2a: transcript mapped in infected cells (PMID 7844527), protein shown only by recombinant expression; no function. NC_004764 join(379..569,826..964) 109 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "Agno-2a",
+  "max_len": 118,
+  "min_len": 100,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "AGNO2B": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "7844527"
+   ],
+   "function": [
+    "7844527",
+    "10595409"
+   ]
+  },
+  "anno": "Uncharacterized lineage-specific agnoprotein 2b",
+  "comment": "BFDV agnoprotein 2b: as 2a, intron-2a splice. NC_004764 join(379..569,634..682) 79 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "Agno-2b",
+  "max_len": 86,
+  "min_len": 72,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "LT": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "7844527",
+    "12706079"
+   ],
+   "function": [
+    "206891",
+    "205802"
+   ]
+  },
+  "anno": "Large T antigen, replication initiator and SF3 helicase",
+  "comment": "Spliced: exon 1 is shared with small T, the intron removes sT's C-terminus, and exon 2 carries the origin-binding and helicase domains (S1 mapping, Berk & Sharp 1978, PMID 206891). Called from literature-anchored junction references only -- a profile cannot place the first exon, and spurious residues are never acceptable. Anchors: BFDV NC_004764 complement(join(2987..4537,4733..4981)) 599 aa; GHPV NC_004800 complement(join(3154..4767,4960..5256)) 636 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "LT",
+  "max_len": 700,
+  "min_len": 560,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "ORFX": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "12706079",
+    "16537620"
+   ],
+   "function": [
+    "12706079",
+    "16537620",
+    "34545745"
+   ]
+  },
+  "anno": "Uncharacterized lineage-specific ORF-X protein",
+  "comment": "Spliced late ORF of goose, crow and finch polyomaviruses; mRNA detected during infection (Kaszab 2021, PMID 34545745), no protein shown, no function. GHPV NC_004800 join(349..426,500..931) 169 aa; CrPyV NC_007922 3 exons 150 aa; FPyV NC_007923 3 exons 205 aa (first exon 9 nt).",
+  "feature_type": "CDS",
+  "gene_symbol": "ORF-X",
+  "max_len": 215,
+  "min_len": 140,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "ST": {
+  "PMID_claude_generated": {
+   "function": [
+    "206891",
+    "6321148"
+   ]
+  },
+  "anno": "Small T antigen (PP2A-binding)",
+  "comment": "Collinear. BFDV NC_004764 complement(4544..4981) 145 aa.",
+  "downstream_ext": 1,
+  "gene_symbol": "sT",
+  "upstream_ext": 1
+ },
+ "VP1": {
+  "PMID_claude_generated": {
+   "function": [
+    "205802",
+    "6251237"
+   ]
+  },
+  "anno": "Major capsid protein VP1",
+  "comment": "Pentameric major capsid protein; collinear.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP1",
+  "upstream_ext": 1
+ },
+ "VP2": {
+  "PMID_claude_generated": {
+   "function": [
+    "3031509",
+    "2166822"
+   ]
+  },
+  "anno": "Minor capsid protein VP2",
+  "comment": "N-myristoylated minor capsid protein (Gly2, after initiator-Met removal -- a lipid modification, not a cleavage). VP3 is its in-frame N-terminally truncated form from an internal ATG, sharing its stop; VP2's identity is its upstream ATG.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP2",
+  "require_met_start": 1,
+  "upstream_ext": 1
+ },
+ "VP3": {
+  "PMID_claude_generated": {
+   "function": [
+    "27093155",
+    "23990782"
+   ]
+  },
+  "anno": "Minor capsid protein VP3",
+  "comment": "Translated from an internal in-frame ATG of the VP2 ORF (SV40 J02400 916..1620, 234 aa), sharing VP2's C-terminus.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP3",
+  "upstream_ext": 0
+ },
+ "VP4": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "7844527"
+   ],
+   "function": [
+    "7844527",
+    "11257197",
+    "10644834"
+   ]
+  },
+  "anno": "Avian polyomavirus VP4 (agnoprotein 1a)",
+  "comment": "Three-exon late protein of budgerigar fledgling disease virus, unrelated to SV40 VP4 and to mammalian agnoprotein. Transcript map Luo 1995 (PMID 7844527); NC_004764 join(290..331,408..569,634..960) 176 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "VP4",
+  "max_len": 190,
+  "min_len": 165,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "VP4D": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "7844527"
+   ],
+   "function": [
+    "7844527",
+    "10769059"
+   ]
+  },
+  "anno": "Avian polyomavirus VP4-delta (agnoprotein 1b)",
+  "comment": "Alternative intron-2b splice of the VP4 transcript (PMID 7844527). NC_004764 join(290..331,408..569,826..960) 112 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "VP4D",
+  "max_len": 120,
+  "min_len": 105,
+  "special": "splice",
+  "type": "CDS"
+ }
+}

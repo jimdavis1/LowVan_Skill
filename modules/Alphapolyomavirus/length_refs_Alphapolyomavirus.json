@@ -1,0 +1,38 @@
+{
+ "LT": {
+  "min": 560,
+  "max": 900,
+  "pmid": "206891",
+  "note": "MCPyV HM355825 817 aa, TSPyV GU989205 697, MuPyV J02288 785, HaPyV NC_001663 761 (lit_ref_coords.tsv)"
+ },
+ "ST": {
+  "min": 130,
+  "max": 320,
+  "pmid": "206891",
+  "note": "MCPyV 186 aa, TSPyV 198, MuPyV 195 (spliced), HaPyV 194"
+ },
+ "VP1": {
+  "min": 340,
+  "max": 560,
+  "pmid": "6251237",
+  "note": "MCPyV 423 aa, TSPyV 375, MuPyV 383, HaPyV 388"
+ },
+ "VP2": {
+  "min": 195,
+  "max": 370,
+  "pmid": "3031509",
+  "note": "MCPyV 241 aa, TSPyV 312, MuPyV 319, HaPyV 345"
+ },
+ "VP3": {
+  "min": 150,
+  "max": 290,
+  "pmid": "27093155",
+  "note": "TSPyV 194 aa, MuPyV 204, HaPyV 221; MCPyV has none (PMID 23990782)"
+ },
+ "ALTO": {
+  "min": 90,
+  "max": 300,
+  "pmid": "23847207",
+  "note": "MCPyV HM355825 880..1626 = 248 aa; TSPyV 131 aa (PMID 26136575)"
+ }
+}

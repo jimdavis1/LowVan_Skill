@@ -232,7 +232,7 @@ if (scalar @to_analyze)
 		#Create a hash of valid Sequence Donor and Sequence Acceptor sites. 
 		open (IN, "<$name.fasta") or die "cannot open query sequence file to find valid SDs and SAs.\n";
 		my @refs = &gjoseqlib::read_fasta(\*IN);
-		my (%SDs, %SAs);
+		my (%SDs, %SAs, @mSD, @mSA);
 		for my $i (0..$#refs)
 		{
 			my ($sd_s, $sd_e, $sd_l, $sa_s, $sa_e, $sa_f) = $refs[$i][1] =~ /SD:(\d+)-(\d+);(\d+) SA:(\d+)-(\d+);(\d+)/;			
@@ -240,6 +240,18 @@ if (scalar @to_analyze)
 			my $SA = uc(substr($refs[$i][2], ($sa_s - 1), ($sa_e - $sa_s)+1));
 			$SDs{$SD} = 1;
 			$SAs{$SA} = 1;
+
+			#  Second and later junctions of a MULTI-INTRON reference (see
+			#  multi_splice below). Windows are pooled per junction INDEX, so
+			#  junction 2 of one reference is only ever compared with
+			#  junction 2 of another. A one-intron reference adds nothing here.
+			my @pp = $refs[$i][1] =~ /SD:(\d+)-(\d+);(\d+) SA:(\d+)-(\d+);(\d+)/g;
+			for (my $j = 6; $j + 5 <= $#pp; $j += 6)
+			{
+				my $k = $j / 6;
+				$mSD[$k]{uc(substr($refs[$i][2], $pp[$j] - 1, $pp[$j+1] - $pp[$j] + 1))} = 1;
+				$mSA[$k]{uc(substr($refs[$i][2], $pp[$j+3] - 1, $pp[$j+4] - $pp[$j+3] + 1))} = 1;
+			}
 		}
 		
 		foreach (keys %$matches)
@@ -273,6 +285,31 @@ if (scalar @to_analyze)
 				
 				if ( ($pid >= $f_id) && ($qcov >= $f_cov) )
 				{
+					#  A reference carrying MORE THAN ONE SD/SA pair describes a
+					#  CDS with several introns (polyomavirus 17kT, T'135, truncT,
+					#  57kT, Epsilonpolyomavirus LT; avian polyomavirus VP4). Those
+					#  go to multi_splice(). A one-pair reference never enters it,
+					#  so every existing reference set is called exactly as before.
+					my @pairs = $qtitle =~ /SD:(\d+)-(\d+);(\d+) SA:(\d+)-(\d+);(\d+)/g;
+					if (@pairs > 6)
+					{
+						my $m = multi_splice(\@pairs, $qseq, $sseq, $qfrom, $from, $to, $ali_len,
+						                     $sid, $is_reverse, $strand, \%SDs, \%SAs, \@mSD, \@mSA, $name, $opt->seqs);
+						if ($m)
+						{
+							push(@{$features{$ft}}, {
+								type        => $ft,
+								contig      => $sid,
+								aa_sequence => $m->{aa},
+								location    => $m->{loc},
+								product     => $anno,
+								symbol      => $symbol,
+								pssm        => ([["LOWVAN", "$fam.$name", $anno, "LowVan Splice Variant Feature $tool_version"]]),
+							});
+						}
+						next;
+					}
+
 				
 					# Parse splice site coordinates from query title
 					my ($sd_start, $sd_end, $sd_last, $sa_start, $sa_end, $sa_first) = $qtitle =~ /SD:(\d+)-(\d+);(\d+) SA:(\d+)-(\d+);(\d+)/;
@@ -578,6 +615,87 @@ if (scalar @to_analyze)
 
 
 
+
+##########################sub multi_splice##############
+#  A CDS with N introns, from a reference whose header carries N SD/SA pairs in
+#  5'->3' order:   >id SD:a-b;c SA:d-e;f SD:g-h;i SA:j-k;l ...
+#  The same conservation test as the one-intron path, applied at every
+#  junction: each subject window must exactly match a reference window AT THE
+#  SAME JUNCTION INDEX (IUPAC resolution as above). Exons are cut from the
+#  alignment by column, so query gaps before a junction cannot shift a cut.
+#  The product must run to a stop that lies in the LAST exon -- the N-intron
+#  form of the one-intron rule that the 5' exon may carry no stop. Location is
+#  one tuple per exon, the last one cropped at the stop codon.
+#  Returns { aa => ..., loc => [...] } or undef.
+sub multi_splice
+{
+	my ($pairs, $qseq, $sseq, $qfrom, $from, $to, $ali_len, $sid, $is_reverse, $strand,
+	    $SDs, $SAs, $mSD, $mSA, $name, $dump) = @_;
+	my @qcol;
+	{
+		my $qp = $qfrom - 1; my @qc = split //, $qseq;
+		for my $c (0 .. $#qc) { if ($qc[$c] ne '-') { $qp++; $qcol[$qp] = $c; } }
+	}
+	my $map = sub { my $p = shift; return undef if $p < $qfrom || $p > $#qcol; return $qcol[$p]; };
+	my $njunc = scalar(@$pairs) / 6;
+	my (@cut_l, @cut_r);     # alignment column of each donor's last nt / acceptor's first nt
+	for my $k (0 .. $njunc - 1)
+	{
+		my ($sds, $sde, $sdl, $sas, $sae, $saf) = @$pairs[6*$k .. 6*$k+5];
+		my @c = map { $map->($_) } ($sds, $sde, $sdl, $sas, $sae, $saf);
+		if (grep { !defined } @c)
+		{
+			print STDERR "Splice site ".($k+1)." falls outside the aligned region for $name, skipping.\n";
+			return undef;
+		}
+		my $wsd = uc(substr($sseq, $c[0], $c[1] - $c[0] + 1)); $wsd =~ s/-//g;
+		my $wsa = uc(substr($sseq, $c[3], $c[4] - $c[3] + 1)); $wsa =~ s/-//g;
+		my ($hsd, $hsa) = $k == 0 ? ($SDs, $SAs) : ($mSD->[$k] || {}, $mSA->[$k] || {});
+		$wsd = resolve_iupac($wsd, $hsd) // $wsd unless exists $hsd->{$wsd};
+		$wsa = resolve_iupac($wsa, $hsa) // $wsa unless exists $hsa->{$wsa};
+		unless (exists $hsd->{$wsd} && exists $hsa->{$wsa})
+		{
+			print STDERR "Junction ".($k+1)." of $name: SD/SA windows do not match a reference, skipping.\n";
+			return undef;
+		}
+		push @cut_l, $c[2]; push @cut_r, $c[5];
+	}
+	#  exon column ranges
+	my @rng = ([0, $cut_l[0]]);
+	for my $k (1 .. $njunc - 1) { push @rng, [$cut_r[$k-1], $cut_l[$k]]; }
+	push @rng, [$cut_r[-1], length($sseq) - 1];
+	for my $r (@rng) { return undef if $r->[1] < $r->[0]; }
+	my (@exon, @off);
+	for my $r (@rng)
+	{
+		my $before = substr($sseq, 0, $r->[0]); $before =~ s/-//g;
+		my $e = substr($sseq, $r->[0], $r->[1] - $r->[0] + 1); $e =~ s/-//g;
+		push @exon, $e; push @off, length($before);
+	}
+	my $dna = join("", @exon);
+	my $aa  = &gjoseqlib::translate_seq($dna);
+	my $head = 0; $head += length($exon[$_]) for 0 .. $#exon - 1;
+	my $stop = index($aa, '*');
+	if ($stop >= 0 && 3 * $stop < $head)
+	{
+		warn "Stop codon before the last exon of $name, skipping.\n";
+		return undef;
+	}
+	$aa =~ s/(\*)(.+)/$1/g;
+	my $total = length($aa) * 3;
+	my @loc; my $used = 0;
+	for my $i (0 .. $#exon)
+	{
+		my $len = $i < $#exon ? length($exon[$i]) : $total - $used;
+		return undef if $len <= 0;
+		my $pos = $is_reverse ? $from - $off[$i] : $from + $off[$i];
+		push @loc, [$sid, $pos, $strand, $len];
+		$used += $len;
+	}
+	print STDERR "Match found for all $njunc junctions of $name\n";
+	print STDERR "$aa\n" if $dump;
+	return { aa => $aa, loc => \@loc };
+}
 
 ##########################sub best_blastn_match_by_loc##############
 # Find the best blast match(s) for a blastn json

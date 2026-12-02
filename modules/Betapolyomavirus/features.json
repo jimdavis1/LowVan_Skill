@@ -1,0 +1,183 @@
+{
+ "AGNO": {
+  "PMID_claude_generated": {
+   "function": [
+    "6262654",
+    "15573377",
+    "22726243"
+   ]
+  },
+  "anno": "Agnoprotein",
+  "comment": "Late leader-region protein, established for SV40 (62 aa), BKPyV (66) and JCPyV (71) only; the ICTV report and Gerits & Moens 2012 state it is not family-wide. The collection is restricted to those three species; deposits from other species are predictions with no protein shown.",
+  "downstream_ext": 1,
+  "gene_symbol": "Agno",
+  "upstream_ext": 1
+ },
+ "LT": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "206891",
+    "9222358",
+    "19264611"
+   ],
+   "function": [
+    "206891",
+    "205802"
+   ]
+  },
+  "anno": "Large T antigen, replication initiator and SF3 helicase",
+  "comment": "Spliced: exon 1 is shared with small T, the intron removes sT's C-terminus, and exon 2 carries the origin-binding and helicase domains (S1 mapping, Berk & Sharp 1978, PMID 206891). Called from literature-anchored junction references only -- a profile cannot place the first exon, and spurious residues are never acceptable. Anchors: SV40 J02400 complement(join(2691..4571,4918..5163)) 708 aa; BKPyV V01108 complement(join(2722..4566,4911..5153)) 695 aa; JCPyV J02226 complement(join(2603..4426,4771..5013)) 688 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "LT",
+  "max_len": 820,
+  "min_len": 600,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "ST": {
+  "PMID_claude_generated": {
+   "function": [
+    "206891",
+    "6321148"
+   ]
+  },
+  "anno": "Small T antigen (PP2A-binding)",
+  "comment": "Collinear in this genus: the sT stop lies upstream of the LT donor, so the unspliced early mRNA encodes it. SV40 J02400 complement(4639..5163) 174 aa.",
+  "downstream_ext": 1,
+  "gene_symbol": "sT",
+  "upstream_ext": 1
+ },
+ "T135": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "9222358"
+   ],
+   "function": [
+    "9222358",
+    "11517399"
+   ]
+  },
+  "anno": "T'135 antigen, alternatively spliced large T isoform",
+  "comment": "JCPyV; common donor 4274, acceptor 2918 (Trowbridge & Frisque 1995, PMID 9222358). J02226 complement(join(2907..2918,4274..4426,4771..5013)) 135 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "T'135",
+  "max_len": 145,
+  "min_len": 125,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "T136": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "9222358"
+   ],
+   "function": [
+    "9222358",
+    "11517399"
+   ]
+  },
+  "anno": "T'136 antigen, alternatively spliced large T isoform",
+  "comment": "JCPyV; donor 4274, acceptor 2777 (PMID 9222358). J02226 complement(join(2763..2777,4274..4426,4771..5013)) 136 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "T'136",
+  "max_len": 146,
+  "min_len": 126,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "T165": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "9222358"
+   ],
+   "function": [
+    "9222358",
+    "11517399"
+   ]
+  },
+  "anno": "T'165 antigen, alternatively spliced large T isoform",
+  "comment": "JCPyV; donor 4274, acceptor 2704 (PMID 9222358). J02226 complement(join(2603..2704,4274..4426,4771..5013)) 165 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "T'165",
+  "max_len": 175,
+  "min_len": 155,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "T17K": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "8223482"
+   ],
+   "function": [
+    "8223482"
+   ]
+  },
+  "anno": "17kT antigen, alternatively spliced large T isoform",
+  "comment": "Three-exon product of a third early mRNA (Zerrahn 1993, PMID 8223482: donor 4425, acceptor 3679): 131 residues of the LT N-terminus and 4 unique residues in another frame. SV40 J02400 complement(join(3665..3679,4425..4571,4918..5163)) 135 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "17kT",
+  "max_len": 145,
+  "min_len": 125,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "TRUNCT": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "19264611"
+   ],
+   "function": [
+    "19264611"
+   ]
+  },
+  "anno": "Truncated T antigen truncTAg, alternatively spliced large T isoform",
+  "comment": "BKPyV; second intron excised from the TAg mRNA, cDNA cloned and sequenced, protein detected (Abend 2009, PMID 19264611). V01108 complement(join(2951..2962,4411..4566,4911..5153)) 136 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "truncTAg",
+  "max_len": 146,
+  "min_len": 126,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "VP1": {
+  "PMID_claude_generated": {
+   "function": [
+    "205802",
+    "6251237"
+   ]
+  },
+  "anno": "Major capsid protein VP1",
+  "comment": "Pentameric major capsid protein; collinear.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP1",
+  "upstream_ext": 1
+ },
+ "VP2": {
+  "PMID_claude_generated": {
+   "function": [
+    "3031509",
+    "2166822"
+   ]
+  },
+  "anno": "Minor capsid protein VP2",
+  "comment": "N-myristoylated minor capsid protein (Gly2, after initiator-Met removal -- a lipid modification, not a cleavage). VP3 is its in-frame N-terminally truncated form from an internal ATG, sharing its stop; VP2's identity is its upstream ATG.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP2",
+  "require_met_start": 1,
+  "upstream_ext": 1
+ },
+ "VP3": {
+  "PMID_claude_generated": {
+   "function": [
+    "27093155",
+    "23990782"
+   ]
+  },
+  "anno": "Minor capsid protein VP3",
+  "comment": "Translated from an internal in-frame ATG of the VP2 ORF (SV40 J02400 916..1620, 234 aa), sharing VP2's C-terminus.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP3",
+  "upstream_ext": 0
+ }
+}

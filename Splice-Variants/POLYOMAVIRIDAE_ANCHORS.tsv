@@ -1,0 +1,86 @@
+product	virus	accession	coordinates	strand	aa	checks	verdict	pmids	note
+LT	SV40	J02400	complement(join(2691..4571,4918..5163))	-	708	ATG,stop,no_internal_stop,len_ok|GT^AG@4917/4572	PASS	206891;205802	
+sT	SV40	J02400	complement(4639..5163)	-	174	ATG,stop,no_internal_stop,len_ok|-	PASS	206891;205802	collinear; reads into LT intron
+17kT	SV40	J02400	complement(join(3665..3679,4425..4571,4918..5163))	-	135	ATG,stop,no_internal_stop,len_ok|GT^AG@4424/3680;GT^AG@4917/4572	PASS	8223482	paper: donor 4425 acceptor 3679
+agnoprotein	SV40	J02400	335..523	+	62	ATG,stop,no_internal_stop,len_ok|-	PASS	6262654;15573377;22726243	
+VP2	SV40	J02400	562..1620	+	352	ATG,stop,no_internal_stop,len_ok|-	PASS	205802;3031509	
+VP3	SV40	J02400	916..1620	+	234	ATG,stop,no_internal_stop,len_ok|-	PASS	205802	internal Met119 of VP2, +354 nt
+VP4	SV40	J02400	1243..1620	+	125	ATG,stop,no_internal_stop,len_ok|-	PASS	17658947;21738474;27630227	internal Met228 of VP2, +681 nt; contested
+VP1	SV40	J02400	1499..2593	+	364	ATG,stop,no_internal_stop,len_ok|-	PASS	205802	
+LT	BKPyV	V01108	complement(join(2722..4566,4911..5153))	-	695	ATG,stop,no_internal_stop,len_ok|GT^AG@4910/4567	PASS	228391	
+sT	BKPyV	V01108	complement(4635..5153)	-	172	ATG,stop,no_internal_stop,len_ok|-	PASS	228391	
+truncT	BKPyV	V01108	complement(join(2951..2962,4411..4566,4911..5153))	-	136	ATG,stop,no_internal_stop,len_ok|GT^AG@4410/2963;GT^AG@4910/4567	PASS	19264611	paper flanks 4413-4405 / 2977-2962
+agnoprotein	BKPyV	V01108	388..588	+	66	ATG,stop,no_internal_stop,len_ok|-	PASS	22726243;15573377	
+VP2	BKPyV	V01108	624..1679	+	351	ATG,stop,no_internal_stop,len_ok|-	PASS	228391	
+VP3	BKPyV	V01108	981..1679	+	232	ATG,stop,no_internal_stop,len_ok|-	PASS	228391	internal Met120 of VP2, +357 nt
+VP4	BKPyV	V01108	1308..1679	+	123	ATG,stop,no_internal_stop,len_ok|-	PASS	27630227	predicted only; Met229
+VP1	BKPyV	V01108	1564..2652	+	362	ATG,stop,no_internal_stop,len_ok|-	PASS	228391	
+LT	JCPyV	J02226	complement(join(2603..4426,4771..5013))	-	688	ATG,stop,no_internal_stop,len_ok|GT^AG@4770/4427	PASS	9222358	
+sT	JCPyV	J02226	complement(4495..5013)	-	172	ATG,stop,no_internal_stop,len_ok|-	PASS	9222358	
+T'135	JCPyV	J02226	complement(join(2907..2918,4274..4426,4771..5013))	-	135	ATG,stop,no_internal_stop,len_ok|GT^AG@4273/2919;GT^AG@4770/4427	PASS	9222358	donor 4274 acceptor 2918
+T'136	JCPyV	J02226	complement(join(2763..2777,4274..4426,4771..5013))	-	136	ATG,stop,no_internal_stop,len_ok|GT^AG@4273/2778;GT^AG@4770/4427	PASS	9222358	donor 4274 acceptor 2777
+T'165	JCPyV	J02226	complement(join(2603..2704,4274..4426,4771..5013))	-	165	ATG,stop,no_internal_stop,len_ok|GT^AG@4273/2705;GT^AG@4770/4427	PASS	9222358	donor 4274 acceptor 2704; shares LT stop
+agnoprotein	JCPyV	J02226	277..492	+	71	ATG,stop,no_internal_stop,len_ok|-	PASS	22726243;15573377	
+VP2	JCPyV	J02226	526..1560	+	344	ATG,stop,no_internal_stop,len_ok|-	PASS		
+VP3	JCPyV	J02226	883..1560	+	225	ATG,stop,no_internal_stop,len_ok|-	PASS		internal Met120 of VP2, +357 nt
+VP1	JCPyV	J02226	1469..2533	+	354	ATG,stop,no_internal_stop,len_ok|-	PASS		
+LT	MCPyV	HM355825	join(196..429,861..3080)	+	817	ATG,stop,no_internal_stop,len_ok|GT^AG@430/860	PASS	18812503;23514892	d429/a861
+sT	MCPyV	HM355825	196..756	+	186	ATG,stop,no_internal_stop,len_ok|-	PASS	18812503	
+57kT	MCPyV	HM355825	join(196..429,861..1622,2778..3080)	+	432	ATG,stop,no_internal_stop,len_ok|GT^AG@430/860;GT^AG@1623/2777	PASS	18812503;23514892	2nd intron DERIVED (UniProt VAR_SEQ 333-717); a2778 seen by Theiss PMID 26218535
+ALTO	MCPyV	HM355825	880..1626	+	248	ATG,stop,no_internal_stop,len_ok|-	PASS	23847207;39141346;33999949	collinear, +1 frame of LT exon2; ATG at 880
+VP2	MCPyV	HM355825	complement(4393..5118)	-	241	ATG,stop,no_internal_stop,len_ok|-	PASS	23990782	
+VP1	MCPyV	HM355825	complement(3156..4427)	-	423	ATG,stop,no_internal_stop,len_ok|-	PASS	23990782	
+LT	MCPyV	NC_010277	complement(join(2503..4722,5154..5387))	-	817	ATG,stop,no_internal_stop,len_ok|GT^AG@5153/4723	PASS	18812503	early region on MINUS strand in this deposit
+LT	TSPyV	GU989205	complement(join(2528..4381,4795..5034))	-	697	ATG,stop,no_internal_stop,len_ok|GT^AG@4794/4382	PASS	26136575	
+sT	TSPyV	GU989205	complement(4438..5034)	-	198	ATG,stop,no_internal_stop,len_ok|-	PASS	26136575	
+ALTO	TSPyV	GU989205	complement(3985..4380)	-	131	ATG,stop,no_internal_stop,len_ok|-	PASS	26136575;33999949;28640744	collinear, +1 frame of LT exon2; length matches ICTV 131 aa
+VP2	TSPyV	GU989205	407..1345	+	312	ATG,stop,no_internal_stop,len_ok|-	PASS		
+VP3	TSPyV	GU989205	761..1345	+	194	ATG,stop,no_internal_stop,len_ok|-	PASS		internal Met of VP2, +354 nt
+VP1	TSPyV	GU989205	1311..2438	+	375	ATG,stop,no_internal_stop,len_ok|-	PASS		
+LT	MuPyV	J02288	join(175..411,797..2917)	+	785	ATG,stop,no_internal_stop,len_ok|GT^AG@412/796	PASS	6286820;6321148;6243401	d411/a797
+MT	MuPyV	J02288	join(175..748,811..1502)	+	421	ATG,stop,no_internal_stop,len_ok|GT^AG@749/810	PASS	6286820;6265803;6328036	d748/a811
+sT	MuPyV	J02288	join(175..748,797..810)	+	195	ATG,stop,no_internal_stop,len_ok|GT^AG@749/796	PASS	6286820;6328036	d748/a797
+VP1	MuPyV	J02288	complement(2925..4076)	-	383	ATG,stop,no_internal_stop,len_ok|-	PASS	6251237	
+VP2	MuPyV	J02288	complement(4045..5004)	-	319	ATG,stop,no_internal_stop,len_ok|-	PASS	2166822;3031509	
+VP3	MuPyV	J02288	complement(4045..4659)	-	204	ATG,stop,no_internal_stop,len_ok|-	PASS	6251237	internal Met of VP2, +345 nt
+LT	HaPyV	NC_001663	join(191..421,831..2885)	+	761	ATG,stop,no_internal_stop,len_ok|GT^AG@422/830	PASS	2988942	
+MT	HaPyV	NC_001663	join(191..771,831..1455)	+	401	ATG,stop,no_internal_stop,len_ok|GT^AG@772/830	PASS	2988942	
+sT	HaPyV	NC_001663	join(191..767,831..838)	+	194	ATG,stop,no_internal_stop,len_ok|GT^AG@768/830	PASS	2988942	
+VP1	HaPyV	NC_001663	complement(2927..4093)	-	388	ATG,stop,no_internal_stop,len_ok|-	PASS	2988942	
+VP2	HaPyV	NC_001663	complement(4047..5084)	-	345	ATG,stop,no_internal_stop,len_ok|-	PASS	2988942	
+VP3	HaPyV	NC_001663	complement(4047..4712)	-	221	ATG,stop,no_internal_stop,len_ok|-	PASS	2988942	
+LT	BPyV	NC_001442	complement(join(2690..4345,4423..4502,4574..4697))	-	619	ATG,stop,no_internal_stop,len_ok|GT^AG@4422/4346;GT^AG@4573/4503	PASS	1279101;2167926	TWO introns - genus-specific
+sT	BPyV	NC_001442	complement(join(4252..4502,4574..4697))	-	124	ATG,stop,no_internal_stop,len_ok|GT^AG@4573/4503	PASS	1279101;2167926	sT is SPLICED in Epsilonpolyomavirus
+agnoprotein	BPyV	NC_001442	220..576	+	118	ATG,stop,no_internal_stop,len_ok|-	PASS	2167926	deposit annotation; no protein shown
+VP2	BPyV	NC_001442	618..1679	+	353	ATG,stop,no_internal_stop,len_ok|-	PASS	2167926	
+VP3	BPyV	NC_001442	981..1679	+	232	ATG,stop,no_internal_stop,len_ok|-	PASS	2167926	
+VP1	BPyV	NC_001442	1540..2637	+	365	ATG,stop,no_internal_stop,len_ok|-	PASS	2167926	
+LT	BFDV	NC_004764	complement(join(2987..4537,4733..4981))	-	599	ATG,stop,no_internal_stop,len_ok|GT^AG@4732/4538	PASS	7844527;2838972	195 nt early intron
+sT	BFDV	NC_004764	complement(4544..4981)	-	145	ATG,stop,no_internal_stop,len_ok|-	PASS	7844527;2838972	
+VP4_agno1a	BFDV	NC_004764	join(290..331,408..569,634..960)	+	176	ATG,stop,no_internal_stop,len_ok|GT^AG@332/407;GT^AG@570/633	PASS	7844527;11257197;10769059;10644834	3 exons; structural VP4
+VP4D_agno1b	BFDV	NC_004764	join(290..331,408..569,826..960)	+	112	ATG,stop,no_internal_stop,len_ok|GT^AG@332/407;GT^AG@570/825	PASS	7844527;10769059	
+agno2a	BFDV	NC_004764	join(379..569,826..964)	+	109	ATG,stop,no_internal_stop,len_ok|GT^AG@570/825	PASS	7844527;10595409	
+agno2b	BFDV	NC_004764	join(379..569,634..682)	+	79	ATG,stop,no_internal_stop,len_ok|GT^AG@570/633	PASS	7844527;10595409	
+VP2	BFDV	NC_004764	977..2002	+	341	ATG,stop,no_internal_stop,len_ok|-	PASS	2838972	
+VP3	BFDV	NC_004764	1295..2002	+	235	ATG,stop,no_internal_stop,len_ok|-	PASS	2838972	
+VP1	BFDV	NC_004764	1899..2930	+	343	ATG,stop,no_internal_stop,len_ok|-	PASS	2838972	
+ORF-X	GHPV	NC_004800	join(349..426,500..931)	+	169	ATG,stop,no_internal_stop,len_ok|GT^AG@427/499	PASS	12706079;34545745	spliced; transcript detected by qPCR
+LT	GHPV	NC_004800	complement(join(3154..4767,4960..5256))	-	636	ATG,stop,no_internal_stop,len_ok|GT^AG@4959/4768	PASS	12706079	
+sT	GHPV	NC_004800	complement(4774..5256)	-	160	ATG,stop,no_internal_stop,len_ok|-	PASS	12706079	
+VP2	GHPV	NC_004800	1085..2065	+	326	ATG,stop,no_internal_stop,len_ok|-	PASS	12706079	
+VP3	GHPV	NC_004800	1412..2065	+	217	ATG,stop,no_internal_stop,len_ok|-	PASS	12706079	
+VP1	GHPV	NC_004800	1965..3026	+	353	ATG,stop,no_internal_stop,len_ok|-	PASS	12706079	
+ORF-X	CrPyV	NC_007922	join(283..405,476..718,803..889)	+	150	ATG,stop,no_internal_stop,len_ok|GT^AG@406/475;GT^AG@719/802	PASS	16537620	3 exons
+ORF-X	FPyV	NC_007923	join(360..368,436..588,659..1114)	+	205	ATG,stop,no_internal_stop,len_ok|GT^AG@369/435;GT^AG@589/658	PASS	16537620	first exon only 9 nt
+LT	HPyV6	NC_014406	complement(join(2527..4293,4684..4926))	-	669	ATG,stop,no_internal_stop,len_ok|GT^AG@4683/4294	PASS		
+sT	HPyV6	NC_014406	complement(4354..4926)	-	190	ATG,stop,no_internal_stop,len_ok|-	PASS		
+VP2	HPyV6	NC_014406	374..1384	+	336	ATG,stop,no_internal_stop,len_ok|-	PASS		
+VP3	HPyV6	NC_014406	737..1384	+	215	ATG,stop,no_internal_stop,len_ok|-	PASS		
+VP1	HPyV6	NC_014406	1287..2450	+	387	ATG,stop,no_internal_stop,len_ok|-	PASS		
+LT	MWPyV	NC_018102	complement(join(2566..4332,4688..4927))	-	668	ATG,stop,no_internal_stop,len_ok|GT^AG@4687/4333	PASS	22740408	
+sT	MWPyV	NC_018102	complement(4328..4927)	-	199	ATG,stop,no_internal_stop,len_ok|-	PASS	22740408	
+LT	GfPyV1	NC_026244	complement(2169..3962)	-	597	ATG,stop,no_internal_stop,len_ok|-	PASS	27093155	UNSPLICED in the deposit
+sT	GfPyV1	NC_026244	complement(1970..2194)	-	74	ATG,stop,no_internal_stop,len_ok|-	PASS	27093155	
+VP2	GfPyV1	NC_026244	441..1169	+	242	ATG,stop,no_internal_stop,len_ok|-	PASS	27093155	no VP3 start
+VP1	GfPyV1	NC_026244	1108..1941	+	277	ATG,stop,no_internal_stop,len_ok|-	PASS	27093155	
+LT	BsbPyV1	NC_025790	complement(5018..7369)	-	783	ATG,stop,no_internal_stop,len_ok|-	PASS	27093155	

@@ -1,0 +1,66 @@
+{
+ "Gammapolyomavirus.1.dna": {
+  "genome_ids": "1891747.20.con.0001",
+  "genome_name": "Aves polyomavirus 1"
+ },
+ "Gammapolyomavirus.10.dna": {
+  "genome_ids": "2896467.4.con.0001",
+  "genome_name": "cormorant polyomavirus 1 CoPyV1"
+ },
+ "Gammapolyomavirus.11.dna": {
+  "genome_ids": "3074466.3.con.0001",
+  "genome_name": "kestrel polyomavirus 1 KesPyV1"
+ },
+ "Gammapolyomavirus.12.dna": {
+  "genome_ids": "3117231.3.con.0001",
+  "genome_name": "Polyomavirus erythrura5362 Polyoma5362"
+ },
+ "Gammapolyomavirus.13.dna": {
+  "genome_ids": "3117261.3.con.0001",
+  "genome_name": "Polyomavirus odontophorus5057 Polyoma5057"
+ },
+ "Gammapolyomavirus.14.dna": {
+  "genome_ids": "3117276.3.con.0001",
+  "genome_name": "Polyomavirus pteridophora5384 Polyoma5384"
+ },
+ "Gammapolyomavirus.15.dna": {
+  "genome_ids": "3117279.3.con.0001",
+  "genome_name": "Polyomavirus saxicola5252a Polyoma5252a"
+ },
+ "Gammapolyomavirus.16.dna": {
+  "genome_ids": "3117280.3.con.0001",
+  "genome_name": "Polyomavirus sericulus5319 Polyoma5319"
+ },
+ "Gammapolyomavirus.2.dna": {
+  "genome_ids": "208491.25.con.0001",
+  "genome_name": "Goose hemorrhagic polyomavirus Germany 2001"
+ },
+ "Gammapolyomavirus.3.dna": {
+  "genome_ids": "1590650.3.con.0001",
+  "genome_name": "Adelie penguin polyomavirus AdPyV_Crozier_2012"
+ },
+ "Gammapolyomavirus.4.dna": {
+  "genome_ids": "2169904.3.con.0001",
+  "genome_name": "Lonchura maja polyomavirus 1 14534/2011"
+ },
+ "Gammapolyomavirus.5.dna": {
+  "genome_ids": "2070023.17.con.0001",
+  "genome_name": "Serinus canaria polyomavirus 37770"
+ },
+ "Gammapolyomavirus.6.dna": {
+  "genome_ids": "3396465.3.con.0001",
+  "genome_name": "penguin polyomavirus 2 PyV_c_2223_r21"
+ },
+ "Gammapolyomavirus.7.dna": {
+  "genome_ids": "2169903.3.con.0001",
+  "genome_name": "Erythrura gouldiae polyomavirus 1 1209"
+ },
+ "Gammapolyomavirus.8.dna": {
+  "genome_ids": "1394033.3.con.0001",
+  "genome_name": "Butcherbird polyomavirus AWH19840"
+ },
+ "Gammapolyomavirus.9.dna": {
+  "genome_ids": "1891748.3.con.0001",
+  "genome_name": "Corvus monedula polyomavirus 1"
+ }
+}

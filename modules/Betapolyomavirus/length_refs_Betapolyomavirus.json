@@ -1,0 +1,38 @@
+{
+ "LT": {
+  "min": 600,
+  "max": 820,
+  "pmid": "206891",
+  "note": "SV40 J02400 708 aa, BKPyV V01108 695, JCPyV J02226 688"
+ },
+ "ST": {
+  "min": 120,
+  "max": 230,
+  "pmid": "206891",
+  "note": "SV40 174 aa, BKPyV 172, JCPyV 172"
+ },
+ "VP1": {
+  "min": 330,
+  "max": 420,
+  "pmid": "205802",
+  "note": "SV40 364 aa, BKPyV 362, JCPyV 354"
+ },
+ "VP2": {
+  "min": 300,
+  "max": 450,
+  "pmid": "3031509",
+  "note": "SV40 352 aa, BKPyV 351, JCPyV 344"
+ },
+ "VP3": {
+  "min": 195,
+  "max": 300,
+  "pmid": "27093155",
+  "note": "SV40 234 aa, BKPyV 232, JCPyV 225"
+ },
+ "AGNO": {
+  "min": 55,
+  "max": 80,
+  "pmid": "6262654",
+  "note": "SV40 J02400 335..523 = 62 aa, BKPyV 66, JCPyV 71"
+ }
+}

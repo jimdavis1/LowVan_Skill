@@ -1,0 +1,22 @@
+{
+ "AGNO": {
+  "bit_cutoff": 110.0,
+  "why": "agnoprotein is established for SV40/BKPyV/JCPyV only (PMID 6262654, 22726243); those score 119.8-141.8, primate relatives (SV12, baboon, chimp, cercopithecine) 98-100.5, sea otter 35"
+ },
+ "ST": {
+  "bit_cutoff": 98.2,
+  "why": "half the lowest genuine panel score (196.3, n=78), cap 500"
+ },
+ "VP1": {
+  "bit_cutoff": 204.2,
+  "why": "half the lowest genuine panel score (408.3, n=78), cap 500"
+ },
+ "VP2": {
+  "bit_cutoff": 257.1,
+  "why": "half the lowest genuine panel score (514.2, n=68), cap 500"
+ },
+ "VP3": {
+  "bit_cutoff": 77.2,
+  "why": "half the lowest genuine panel score (154.5, n=78), cap 500"
+ }
+}

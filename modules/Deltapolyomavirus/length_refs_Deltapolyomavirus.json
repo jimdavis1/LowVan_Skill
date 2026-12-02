@@ -1,0 +1,32 @@
+{
+ "LT": {
+  "min": 600,
+  "max": 800,
+  "pmid": "206891",
+  "note": "HPyV6 NC_014406 669 aa, MWPyV NC_018102 668"
+ },
+ "ST": {
+  "min": 180,
+  "max": 230,
+  "pmid": "206891",
+  "note": "HPyV6 190 aa, MWPyV 199"
+ },
+ "VP1": {
+  "min": 355,
+  "max": 490,
+  "pmid": "205802",
+  "note": "HPyV6 NC_014406 387 aa"
+ },
+ "VP2": {
+  "min": 295,
+  "max": 345,
+  "pmid": "3031509",
+  "note": "HPyV6 336 aa"
+ },
+ "VP3": {
+  "min": 185,
+  "max": 245,
+  "pmid": "27093155",
+  "note": "HPyV6 215 aa"
+ }
+}

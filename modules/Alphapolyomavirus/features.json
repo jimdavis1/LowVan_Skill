@@ -1,0 +1,151 @@
+{
+ "ALTO": {
+  "PMID_claude_generated": {
+   "function": [
+    "23847207",
+    "26136575",
+    "39141346"
+   ]
+  },
+  "anno": "Alternate frame of the large T open reading frame protein ALTO",
+  "comment": "Overprinted in the +1 frame of LT exon 2 in the Almi clade; collinear, initiated at its own ATG (MCPyV HM355825 880..1626, 248 aa; start-codon knockout and immunoblot, Carter 2013 PMID 23847207; TSPyV 131 aa by mass spectrometry, PMID 26136575).",
+  "downstream_ext": 1,
+  "gene_symbol": "ALTO",
+  "params": {
+   "-m": 2
+  },
+  "upstream_ext": 0
+ },
+ "LT": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "18812503",
+    "6286820"
+   ],
+   "function": [
+    "206891",
+    "205802"
+   ]
+  },
+  "anno": "Large T antigen, replication initiator and SF3 helicase",
+  "comment": "Spliced: exon 1 is shared with small T, the intron removes sT's C-terminus, and exon 2 carries the origin-binding and helicase domains (S1 mapping, Berk & Sharp 1978, PMID 206891). Called from literature-anchored junction references only -- a profile cannot place the first exon, and spurious residues are never acceptable. Anchors: MCPyV HM355825 join(196..429,861..3080) 817 aa; TSPyV GU989205 complement(join(2528..4381,4795..5034)) 697 aa; MuPyV J02288 join(175..411,797..2917) 785 aa; HaPyV NC_001663 join(191..421,831..2885) 761 aa.",
+  "feature_type": "CDS",
+  "gene_symbol": "LT",
+  "max_len": 900,
+  "min_len": 560,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "MT": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "6286820"
+   ],
+   "function": [
+    "6286820",
+    "6265803",
+    "2988942"
+   ]
+  },
+  "anno": "Middle T antigen, membrane-anchored PP2A/Src-family scaffold",
+  "comment": "MuPyV and HaPyV. Shares sT's donor, splices to an acceptor in the alternate frame (J02288 join(175..748,811..1502) 421 aa; NC_001663 join(191..771,831..1455) 401 aa). MT alone transforms (PMID 6265803).",
+  "feature_type": "CDS",
+  "gene_symbol": "MT",
+  "max_len": 440,
+  "min_len": 380,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "ST": {
+  "PMID_claude_generated": {
+   "function": [
+    "206891",
+    "6321148"
+   ]
+  },
+  "anno": "Small T antigen (PP2A-binding)",
+  "comment": "Collinear in most of the genus. MuPyV and HaPyV splice a 49-63 nt intron out of sT (J02288 join(175..748,797..810)), so in those two species sT is called by ST_SPLICED instead; this profile is built without their sT deposits.",
+  "downstream_ext": 1,
+  "gene_symbol": "sT",
+  "upstream_ext": 1
+ },
+ "ST_SPLICED": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "6286820"
+   ],
+   "function": [
+    "6286820",
+    "6321148"
+   ]
+  },
+  "anno": "Small T antigen (PP2A-binding)",
+  "comment": "MuPyV and HaPyV sT: exon 1 shared with MT and LT, joined to a short exon by a 49-63 nt intron (Treisman 1981, PMID 6286820; Nilsson & Magnusson 1983, PMID 6321148). J02288 join(175..748,797..810) 195 aa; NC_001663 join(191..767,831..838) 194 aa. Same annotation as ST: one protein, two gene structures.",
+  "feature_type": "CDS",
+  "gene_symbol": "sT",
+  "max_len": 205,
+  "min_len": 185,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "T57K": {
+  "PMID_claude_generated": {
+   "coordinates": [
+    "26218535"
+   ],
+   "function": [
+    "18812503",
+    "23514892",
+    "26218535"
+   ]
+  },
+  "anno": "57kT antigen, alternatively spliced large T isoform",
+  "comment": "MCPyV. HM355825 join(196..429,861..1622,2778..3080) 432 aa. The second junction is DERIVED: the primary papers (Shuda 2008, Cheng 2013) could not be read; it comes from UniProt D6QWE7 (VAR_SEQ 333-717 missing) and the acceptor at 2778 observed by Theiss 2015 (PMID 26218535), and reproduces a clean 432 aa product. ICTV quotes 532 aa; that disagreement is recorded, not resolved.",
+  "feature_type": "CDS",
+  "gene_symbol": "57kT",
+  "max_len": 455,
+  "min_len": 410,
+  "special": "splice",
+  "type": "CDS"
+ },
+ "VP1": {
+  "PMID_claude_generated": {
+   "function": [
+    "205802",
+    "6251237"
+   ]
+  },
+  "anno": "Major capsid protein VP1",
+  "comment": "Pentameric major capsid protein; collinear.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP1",
+  "upstream_ext": 1
+ },
+ "VP2": {
+  "PMID_claude_generated": {
+   "function": [
+    "3031509",
+    "2166822"
+   ]
+  },
+  "anno": "Minor capsid protein VP2",
+  "comment": "N-myristoylated minor capsid protein (Gly2, after initiator-Met removal -- a lipid modification, not a cleavage). VP3 is its in-frame N-terminally truncated form from an internal ATG, sharing its stop; VP2's identity is its upstream ATG.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP2",
+  "require_met_start": 1,
+  "upstream_ext": 1
+ },
+ "VP3": {
+  "PMID_claude_generated": {
+   "function": [
+    "27093155",
+    "23990782"
+   ]
+  },
+  "anno": "Minor capsid protein VP3",
+  "comment": "Translated from an internal in-frame ATG of the VP2 ORF (SV40 J02400 916..1620, 234 aa), sharing VP2's C-terminus. MCPyV has none -- a proven negative (Schowalter & Buck 2013, PMID 23990782); its 'VP3' deposits are removed from the collection.",
+  "downstream_ext": 1,
+  "gene_symbol": "VP3",
+  "upstream_ext": 0
+ }
+}

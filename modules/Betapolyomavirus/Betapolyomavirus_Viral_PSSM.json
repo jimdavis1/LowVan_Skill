@@ -1,0 +1,346 @@
+{
+   "Betapolyomavirus" : {
+      "close_genomes" : {
+         "Betapolyomavirus.1.dna" : {
+            "genome_ids" : "1891762.2280.con.0001",
+            "genome_name" : "Human polyomavirus 1 MT clone 29"
+         },
+         "Betapolyomavirus.10.dna" : {
+            "genome_ids" : "1221637.4.con.0001",
+            "genome_name" : "Bat polyomavirus BtRp-PyV/GD2012"
+         },
+         "Betapolyomavirus.11.dna" : {
+            "genome_ids" : "3125938.5.con.0001",
+            "genome_name" : "Pipistrellus bat polyomavirus JX2020_ 163_18299"
+         },
+         "Betapolyomavirus.12.dna" : {
+            "genome_ids" : "563775.4.con.0001",
+            "genome_name" : "Myotis polyomavirus VM-2008 14"
+         },
+         "Betapolyomavirus.13.dna" : {
+            "genome_ids" : "1623689.3.con.0001",
+            "genome_name" : "Bat polyomavirus 6b"
+         },
+         "Betapolyomavirus.14.dna" : {
+            "genome_ids" : "1891773.3.con.0001",
+            "genome_name" : "Pteronotus davyi polyomavirus 1 GTM203"
+         },
+         "Betapolyomavirus.15.dna" : {
+            "genome_ids" : "1919247.4.con.0001",
+            "genome_name" : "Rattus norvegicus polyomavirus 2 1014-2016-2"
+         },
+         "Betapolyomavirus.16.dna" : {
+            "genome_ids" : "2126099.17.con.0001",
+            "genome_name" : "Porcine polyomavirus P3"
+         },
+         "Betapolyomavirus.17.dna" : {
+            "genome_ids" : "2721749.3.con.0001",
+            "genome_name" : "Callosciurus prevostii polyomavirus 1 10295_BH122/15"
+         },
+         "Betapolyomavirus.18.dna" : {
+            "genome_ids" : "2721750.3.con.0001",
+            "genome_name" : "Sciurus carolinensis polyomavirus 1 9982_KS18/1716"
+         },
+         "Betapolyomavirus.19.dna" : {
+            "genome_ids" : "2998240.3.con.0001",
+            "genome_name" : "Bofec polyomavirus LSFL22 Bofec_LSFL22"
+         },
+         "Betapolyomavirus.2.dna" : {
+            "genome_ids" : "10632.2335.con.0001",
+            "genome_name" : "JC polyomavirus"
+         },
+         "Betapolyomavirus.20.dna" : {
+            "genome_ids" : "1608323.4.con.0001",
+            "genome_name" : "Meles meles polyomavirus 1 French"
+         },
+         "Betapolyomavirus.21.dna" : {
+            "genome_ids" : "1623686.3.con.0001",
+            "genome_name" : "Bat polyomavirus 6d 6d-1"
+         },
+         "Betapolyomavirus.22.dna" : {
+            "genome_ids" : "1634381.3.con.0001",
+            "genome_name" : "Sheep polyomavirus 1 VH4-S14"
+         },
+         "Betapolyomavirus.23.dna" : {
+            "genome_ids" : "1925019.3.con.0001",
+            "genome_name" : "Leptonychotes weddellii polyomavirus 1 WSK37"
+         },
+         "Betapolyomavirus.24.dna" : {
+            "genome_ids" : "2170405.3.con.0001",
+            "genome_name" : "Panthera leo polyomavirus 1 3887"
+         },
+         "Betapolyomavirus.25.dna" : {
+            "genome_ids" : "2447802.3.con.0001",
+            "genome_name" : "Miniopterus schreibersi polyomavirus 3 PyV15-NMC25"
+         },
+         "Betapolyomavirus.3.dna" : {
+            "genome_ids" : "1891765.7.con.0001",
+            "genome_name" : "Betapolyomavirus quartihominis 2022/BE1"
+         },
+         "Betapolyomavirus.4.dna" : {
+            "genome_ids" : "1891767.407.con.0001",
+            "genome_name" : "Macaca mulatta polyomavirus 1 777"
+         },
+         "Betapolyomavirus.5.dna" : {
+            "genome_ids" : "1891764.160.con.0001",
+            "genome_name" : "Betapolyomavirus tertihominis KI PyV"
+         },
+         "Betapolyomavirus.6.dna" : {
+            "genome_ids" : "2447823.3.con.0001",
+            "genome_name" : "Rhinolophus thomasi polyomavirus 2 PyVL-MS05C"
+         },
+         "Betapolyomavirus.7.dna" : {
+            "genome_ids" : "1737522.3.con.0001",
+            "genome_name" : "Bank vole polyomavirus KS/14/289"
+         },
+         "Betapolyomavirus.8.dna" : {
+            "genome_ids" : "1891770.26.con.0001",
+            "genome_name" : "Betapolyomavirus secumuris YNMIX-YNSP116"
+         },
+         "Betapolyomavirus.9.dna" : {
+            "genome_ids" : "452475.53.con.0001",
+            "genome_name" : "Squirrel monkey polyomavirus SBB72"
+         }
+      },
+      "features" : {
+         "AGNO" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "6262654",
+                  "15573377",
+                  "22726243"
+               ]
+            },
+            "anno" : "Agnoprotein",
+            "bit_cutoff" : 110,
+            "comment" : "Late leader-region protein, established for SV40 (62 aa), BKPyV (66) and JCPyV (71) only; the ICTV report and Gerits & Moens 2012 state it is not family-wide. The collection is restricted to those three species; deposits from other species are predictions with no protein shown.",
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "Agno",
+            "kmers" : 1,
+            "max_len" : 78,
+            "min_len" : 52,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "LT" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "206891",
+                  "9222358",
+                  "19264611"
+               ],
+               "function" : [
+                  "206891",
+                  "205802"
+               ]
+            },
+            "anno" : "Large T antigen, replication initiator and SF3 helicase",
+            "comment" : "Spliced: exon 1 is shared with small T, the intron removes sT's C-terminus, and exon 2 carries the origin-binding and helicase domains (S1 mapping, Berk & Sharp 1978, PMID 206891). Called from literature-anchored junction references only -- a profile cannot place the first exon, and spurious residues are never acceptable. Anchors: SV40 J02400 complement(join(2691..4571,4918..5163)) 708 aa; BKPyV V01108 complement(join(2722..4566,4911..5153)) 695 aa; JCPyV J02226 complement(join(2603..4426,4771..5013)) 688 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "LT",
+            "max_len" : 849,
+            "min_len" : 577,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "ST" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "206891",
+                  "6321148"
+               ]
+            },
+            "anno" : "Small T antigen (PP2A-binding)",
+            "bit_cutoff" : 98.2,
+            "comment" : "Collinear in this genus: the sT stop lies upstream of the LT donor, so the unspliced early mRNA encodes it. SV40 J02400 complement(4639..5163) 174 aa.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "sT",
+            "kmers" : 1,
+            "max_len" : 230,
+            "min_len" : 121,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "T135" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "9222358"
+               ],
+               "function" : [
+                  "9222358",
+                  "11517399"
+               ]
+            },
+            "anno" : "T'135 antigen, alternatively spliced large T isoform",
+            "comment" : "JCPyV; common donor 4274, acceptor 2918 (Trowbridge & Frisque 1995, PMID 9222358). J02226 complement(join(2907..2918,4274..4426,4771..5013)) 135 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "T'135",
+            "max_len" : 145,
+            "min_len" : 125,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "T136" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "9222358"
+               ],
+               "function" : [
+                  "9222358",
+                  "11517399"
+               ]
+            },
+            "anno" : "T'136 antigen, alternatively spliced large T isoform",
+            "comment" : "JCPyV; donor 4274, acceptor 2777 (PMID 9222358). J02226 complement(join(2763..2777,4274..4426,4771..5013)) 136 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "T'136",
+            "max_len" : 146,
+            "min_len" : 126,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "T165" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "9222358"
+               ],
+               "function" : [
+                  "9222358",
+                  "11517399"
+               ]
+            },
+            "anno" : "T'165 antigen, alternatively spliced large T isoform",
+            "comment" : "JCPyV; donor 4274, acceptor 2704 (PMID 9222358). J02226 complement(join(2603..2704,4274..4426,4771..5013)) 165 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "T'165",
+            "max_len" : 175,
+            "min_len" : 155,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "T17K" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "8223482"
+               ],
+               "function" : [
+                  "8223482"
+               ]
+            },
+            "anno" : "17kT antigen, alternatively spliced large T isoform",
+            "comment" : "Three-exon product of a third early mRNA (Zerrahn 1993, PMID 8223482: donor 4425, acceptor 3679): 131 residues of the LT N-terminus and 4 unique residues in another frame. SV40 J02400 complement(join(3665..3679,4425..4571,4918..5163)) 135 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "17kT",
+            "max_len" : 145,
+            "min_len" : 125,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "TRUNCT" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "19264611"
+               ],
+               "function" : [
+                  "19264611"
+               ]
+            },
+            "anno" : "Truncated T antigen truncTAg, alternatively spliced large T isoform",
+            "comment" : "BKPyV; second intron excised from the TAg mRNA, cDNA cloned and sequenced, protein detected (Abend 2009, PMID 19264611). V01108 complement(join(2951..2962,4411..4566,4911..5153)) 136 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "truncTAg",
+            "max_len" : 146,
+            "min_len" : 126,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "VP1" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "205802",
+                  "6251237"
+               ]
+            },
+            "anno" : "Major capsid protein VP1",
+            "bit_cutoff" : 204.2,
+            "comment" : "Pentameric major capsid protein; collinear.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP1",
+            "kmers" : 1,
+            "max_len" : 420,
+            "min_len" : 318,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP2" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "3031509",
+                  "2166822"
+               ]
+            },
+            "anno" : "Minor capsid protein VP2",
+            "bit_cutoff" : 257.1,
+            "comment" : "N-myristoylated minor capsid protein (Gly2, after initiator-Met removal -- a lipid modification, not a cleavage). VP3 is its in-frame N-terminally truncated form from an internal ATG, sharing its stop; VP2's identity is its upstream ATG.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP2",
+            "kmers" : 1,
+            "max_len" : 465,
+            "min_len" : 283,
+            "require_met_start" : 1,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP3" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "27093155",
+                  "23990782"
+               ]
+            },
+            "anno" : "Minor capsid protein VP3",
+            "bit_cutoff" : 77.2,
+            "comment" : "Translated from an internal in-frame ATG of the VP2 ORF (SV40 J02400 916..1620, 234 aa), sharing VP2's C-terminus.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP3",
+            "kmers" : 1,
+            "max_len" : 310,
+            "min_len" : 188,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 0
+         }
+      },
+      "segments" : {
+         "Single DNA Segment" : {
+            "max_len" : 5793,
+            "min_len" : 4388,
+            "replicon_geometry" : "circular"
+         }
+      }
+   }
+}

@@ -1,0 +1,18 @@
+{
+ "ST": {
+  "bit_cutoff": 58.2,
+  "why": "half the lowest genuine panel score (116.4, n=33), cap 500"
+ },
+ "VP1": {
+  "bit_cutoff": 240.5,
+  "why": "half the lowest genuine panel score (481.1, n=33), cap 500"
+ },
+ "VP2": {
+  "bit_cutoff": 104.0,
+  "why": "half the lowest genuine panel score (208.0, n=33), cap 500"
+ },
+ "VP3": {
+  "bit_cutoff": 75.7,
+  "why": "half the lowest genuine panel score (151.4, n=33), cap 500"
+ }
+}

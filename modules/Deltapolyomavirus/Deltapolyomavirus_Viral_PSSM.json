@@ -1,0 +1,169 @@
+{
+   "Deltapolyomavirus" : {
+      "close_genomes" : {
+         "Deltapolyomavirus.1.dna" : {
+            "genome_ids" : "1203539.51.con.0001",
+            "genome_name" : "MW polyomavirus Pool1"
+         },
+         "Deltapolyomavirus.10.dna" : {
+            "genome_ids" : "2998241.3.con.0001",
+            "genome_name" : "Grifec polyomavirus GB3 Grifec_GB3"
+         },
+         "Deltapolyomavirus.11.dna" : {
+            "genome_ids" : "2998242.3.con.0001",
+            "genome_name" : "Lyfec polyomavirus MAF12 Lyfec_MAF12"
+         },
+         "Deltapolyomavirus.2.dna" : {
+            "genome_ids" : "2506584.3.con.0001",
+            "genome_name" : "Quebec polyomavirus QPyV"
+         },
+         "Deltapolyomavirus.3.dna" : {
+            "genome_ids" : "3067642.3.con.0001",
+            "genome_name" : "Human polyomavirus 16 39H"
+         },
+         "Deltapolyomavirus.4.dna" : {
+            "genome_ids" : "1277649.20.con.0001",
+            "genome_name" : "STL polyomavirus MA138"
+         },
+         "Deltapolyomavirus.5.dna" : {
+            "genome_ids" : "2170403.3.con.0001",
+            "genome_name" : "Canis lupus polyomavirus 1 8476"
+         },
+         "Deltapolyomavirus.6.dna" : {
+            "genome_ids" : "1561705.3.con.0001",
+            "genome_name" : "Bovine polyomavirus 3 3S5"
+         },
+         "Deltapolyomavirus.7.dna" : {
+            "genome_ids" : "1978920.3.con.0001",
+            "genome_name" : "Raccoon-associated polyomavirus 2 Rac2"
+         },
+         "Deltapolyomavirus.8.dna" : {
+            "genome_ids" : "2752309.3.con.0001",
+            "genome_name" : "California sea lion polyomavirus 2 Hanchett_2"
+         },
+         "Deltapolyomavirus.9.dna" : {
+            "genome_ids" : "2969696.3.con.0001",
+            "genome_name" : "Steenbok polyomavirus"
+         }
+      },
+      "features" : {
+         "LT" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "206891",
+                  "22740408"
+               ],
+               "function" : [
+                  "206891",
+                  "205802"
+               ]
+            },
+            "anno" : "Large T antigen, replication initiator and SF3 helicase",
+            "comment" : "Spliced: exon 1 is shared with small T, the intron removes sT's C-terminus, and exon 2 carries the origin-binding and helicase domains (S1 mapping, Berk & Sharp 1978, PMID 206891). Called from literature-anchored junction references only -- a profile cannot place the first exon, and spurious residues are never acceptable. Anchors: HPyV6 NC_014406 complement(join(2527..4293,4684..4926)) 669 aa; MWPyV NC_018102 complement(join(2566..4332,4688..4927)) 668 aa.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "LT",
+            "max_len" : 766,
+            "min_len" : 617,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "ST" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "206891",
+                  "6321148"
+               ]
+            },
+            "anno" : "Small T antigen (PP2A-binding)",
+            "bit_cutoff" : 95.1,
+            "comment" : "Collinear. HPyV6 NC_014406 complement(4354..4926) 190 aa.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "sT",
+            "kmers" : 1,
+            "max_len" : 234,
+            "min_len" : 169,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP1" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "205802",
+                  "6251237"
+               ]
+            },
+            "anno" : "Major capsid protein VP1",
+            "bit_cutoff" : 174.1,
+            "comment" : "Pentameric major capsid protein; collinear.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP1",
+            "kmers" : 1,
+            "max_len" : 508,
+            "min_len" : 340,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP2" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "3031509",
+                  "2166822"
+               ]
+            },
+            "anno" : "Minor capsid protein VP2",
+            "bit_cutoff" : 250.8,
+            "comment" : "N-myristoylated minor capsid protein (Gly2, after initiator-Met removal -- a lipid modification, not a cleavage). VP3 is its in-frame N-terminally truncated form from an internal ATG, sharing its stop; VP2's identity is its upstream ATG.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP2",
+            "kmers" : 1,
+            "max_len" : 356,
+            "min_len" : 284,
+            "require_met_start" : 1,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VP3" : {
+            "PMID_claude_generated" : {
+               "function" : [
+                  "27093155",
+                  "23990782"
+               ]
+            },
+            "anno" : "Minor capsid protein VP3",
+            "bit_cutoff" : 66,
+            "comment" : "Translated from an internal in-frame ATG of the VP2 ORF (SV40 J02400 916..1620, 234 aa), sharing VP2's C-terminus.",
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "VP3",
+            "kmers" : 1,
+            "max_len" : 249,
+            "min_len" : 181,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 0
+         }
+      },
+      "segments" : {
+         "Single DNA Segment" : {
+            "max_len" : 5486,
+            "min_len" : 4536,
+            "replicon_geometry" : "circular"
+         }
+      }
+   }
+}
