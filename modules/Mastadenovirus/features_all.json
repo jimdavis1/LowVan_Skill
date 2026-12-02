@@ -300,7 +300,7 @@
    "17881437"
   ],
   "gene_symbol": "UXP",
-  "comment": "Calls the U-exon ORF (exon 1 of UXP) only. The full UXP is a 3-exon product (HAdV-5 CDS 31031..30868, 24744..24668, 24041..23629, 217 aa; PMID 17881437; equals the authors' deposit EU202643). It cannot be called until get_splice_variant_features.pl supports more than one junction per reference (see adeno_v3/UXP_SET_ASIDE.md).",
+  "comment": "Calls the U-exon ORF (exon 1 of UXP). On species C genomes the full three-exon UXP is called by UXP_SPLICED, which retires this call; elsewhere spliced UXP is not demonstrated (PMID 17881437) and this ORF call stands.",
   "downstream_ext": 1
  },
  "K33": {
@@ -564,5 +564,20 @@
   "feature_type": "mat_peptide",
   "params": {},
   "comment": "HAdV-2 pIIIa residues 1-570: cut after 570 (LGGS^GN) removes the 15-aa C-terminal propeptide. Cut sites are the HAdV-2/5 adenovirus protease (AVP) sites from the literature, carried to every precursor in the collection by pairwise alignment to the HAdV-5 protein; a site is accepted only where the member carries the AVP consensus (M/I/L/V)XGX^G or (M/I/L/V)XGG^X (PMID 2691633) at the aligned residue or uniquely within 2 residues. The product is installed in a module only where >=60% of its precursors carry the site. 395/452 precursors of this module cut."
+ },
+ "UXP_SPLICED": {
+  "special": "splice",
+  "gene_symbol": "UXP",
+  "feature_type": "CDS",
+  "segment": "Single DNA Segment",
+  "anno": "U exon protein",
+  "PMID_claude_generated": [
+   "17881437"
+  ],
+  "min_len": 195,
+  "max_len": 240,
+  "splice_id": 90,
+  "splice_cov": 90,
+  "comment": "The full UXP: a THREE-exon product, HAdV-5 AC_000008 complement(join(23629..24041,24668..24744,30868..31031)), 217 aa, exons 54/27/136 aa with exon 3 inside DBP in another frame (Tollefson 2007, PMID 17881437; the translation equals the authors' deposit EU202643). Spliced UXP is demonstrated in species C only. 427 references carried from the Ad5 anchor by site-window alignment (start, both donors and both acceptors aligned separately, >=80% window identity, the paper's GT..AG required at both junctions, product >=85% identical to Ad5 UXP); they reach species C sequence only, including Ad5-backbone vectors deposited under other type names (D37 capsid chimeras, 'unidentified adenovirus'). All 3 references with a comparable deposit reproduce it exactly. splice_id/splice_cov 90: the reference spans 7.4 kb including the hypervariable E3 region; at 95 a held-out HAdV-1 genome was missed, at 90 it is called at 211 aa, the paper's Ad1 length; 85 adds nothing and no non-C genome is called at any setting. Same annotation as UXP, so on a species C genome the caller retires the U-exon ORF call sharing this join's first exon. Requires the multi-intron splice caller (Dec 2026)."
  }
 }

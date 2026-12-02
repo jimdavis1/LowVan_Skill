@@ -114,3 +114,18 @@ genomes module-wide. A literature search (16 Nov 2026) found no paper mapping ex
 in any uncovered lineage, so no references were added (literature only, not GenBank/RefSeq joins).
 
 **22K rebuilt (16 Nov 2026).** The old 33K collection was still a homology seed although 33K is a splice special with no PSSM, so 22K deposits (which share 33K exon 1) went AMBIGUOUS or to 33K, and the K22 collections picked up spliced 33K proteins. Rebuilt structurally: each candidate tblastn'd onto its own genome (one HSP over >=90% = unspliced), and 22K = unspliced, starting inside that genome's 100K call in another frame. Tested with the plain annotator on a lineage-diverse set: no genome has more than one K22 call. K22: 331 sequences (18 spliced 33K removed), 20 PSSMs, bit_cutoff 50: profile K22.7 hit protein VI at 30.46 in 1123958.3-.5 and made a second, same-frame call; the lowest real 22K scored 72.87. 50 test genomes: 5 starts moved; 1907210.3299/.3356 lose K22 (the 22K frame has an internal stop).
+
+## UXP_SPLICED -- the three-exon UXP, called (1 Dec 2026)
+
+Set aside on 14 Nov because the splice caller modelled one intron
+(`adeno_v3/UXP_SET_ASIDE.md`). The caller now takes one SD/SA pair per junction
+(`Splice-Variants/README.md`, "More than one intron"). UXP_SPLICED is called from
+427 references carried from the Ad5 anchor (PMID 17881437) by site-window
+alignment and confined to species C sequence. Test on held-out genomes, old vs
+new module: no existing call changed on any genome; on species C the 217-aa
+class protein replaces the 56-aa U-exon call (129951.1362 211 aa, exons
+164 + 77 + 395 nt; HAdV-1 10533.1211 211 aa, the paper's Ad1 length);
+canine and bovine adenoviruses unchanged. Two held-out species C lineages
+(HAdV-1 JPN_096, the "AdV-lum" genomes) are beyond the references' reach.
+The Adenoviridae pages predate this feature and still describe UXP as the
+U-exon ORF only.
