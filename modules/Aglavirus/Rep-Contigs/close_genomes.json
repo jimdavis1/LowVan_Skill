@@ -1,0 +1,22 @@
+{
+ "Aglavirus.1.dna": {
+  "genome_ids": "1454552.73.con.0001",
+  "genome_name": "Po-Circo-like virus HN2016-2016"
+ },
+ "Aglavirus.2.dna": {
+  "genome_ids": "1454552.26.con.0001",
+  "genome_name": "Po-Circo-like virus JX1-2020"
+ },
+ "Aglavirus.3.dna": {
+  "genome_ids": "1454552.17.con.0001",
+  "genome_name": "Po-Circo-like virus FJ4-2020"
+ },
+ "Aglavirus.4.dna": {
+  "genome_ids": "1105383.4.con.0001",
+  "genome_name": "Po-Circo-like virus 21 302_4"
+ },
+ "Aglavirus.5.dna": {
+  "genome_ids": "1105384.5.con.0001",
+  "genome_name": "Po-Circo-like virus 22 PF201/con/CirV12"
+ }
+}

@@ -1,0 +1,11 @@
+genus	orthogroup	unique_deposits	reason
+Edravirus	REP	1	genus not modelled: one genome in BV-BRC
+Halavirus	ORF5	1	genus not modelled: one genome in BV-BRC
+Edravirus	CAP	1	genus not modelled: one genome in BV-BRC
+Edravirus	ORF3	1	genus not modelled: one genome in BV-BRC
+Halavirus	unclustered	1	genus not modelled: one genome in BV-BRC
+Halavirus	CAP	1	genus not modelled: one genome in BV-BRC
+Aglavirus	unclustered	1	singleton cluster, no orthogroup
+Halavirus	ORF4	1	genus not modelled: one genome in BV-BRC
+Halavirus	REP	1	genus not modelled: one genome in BV-BRC
+Edravirus	ORF4	1	genus not modelled: one genome in BV-BRC

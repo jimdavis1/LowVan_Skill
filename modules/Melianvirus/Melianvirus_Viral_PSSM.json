@@ -1,0 +1,99 @@
+{
+ "Melianvirus": {
+  "close_genomes": {
+   "Melianvirus.1.dna": {
+    "genome_ids": "1105385.5.con.0001",
+    "genome_name": "Po-Circo-like virus 41 302_5"
+   },
+   "Melianvirus.2.dna": {
+    "genome_ids": "1105386.3.con.0001",
+    "genome_name": "Po-Circo-like virus 51"
+   },
+   "Melianvirus.3.dna": {
+    "genome_ids": "1105386.7.con.0001",
+    "genome_name": "Po-Circo-like virus 51 PF187/con/CirV10"
+   },
+   "Melianvirus.4.dna": {
+    "genome_ids": "1105386.8.con.0001",
+    "genome_name": "Po-Circo-like virus 51 PF101/con/CirV4"
+   },
+   "Melianvirus.5.dna": {
+    "genome_ids": "2876210.12.con.0001",
+    "genome_name": "Porcine kirkovirus HNU-XX-2020"
+   }
+  },
+  "features": {
+   "CAP": {
+    "PMID_claude_generated": [
+     "35312844",
+     "36937298",
+     "34361862"
+    ],
+    "anno": "Capsid protein",
+    "bit_cutoff": 160,
+    "comment": "Same orthogroup as Aglavirus CAP. Published as a 175 aa capsid protein (PMID 35312844); deposited as putative capsid in OM095377 and as unknown in JF713718 and JF713719. The capsid assignment rests entirely on the arginine-rich N-terminal arm - no virion has been observed - and PMID 36937298 denies this family encodes a Cap at all. See the Aglavirus CAP comment. JF713718 carries a 16-residue N-terminal extension before the arginine-rich arm that no other genus has, with no in-frame Met at the canonical position, so the N-terminus of this alignment is ragged by construction. BUILD PARAMETER DEPARTURE: profiles built at -m 2 rather than the default -m 5. Melianvirus holds 7-9 unique sequences per feature across 12 genomes, which at -m 5 produced zero clusters and zero profiles; -mi stays at the 0.8 default, so the identity floor is unchanged and only the member count is relaxed.",
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "Cap",
+    "kmers": 1,
+    "max_len": 202,
+    "min_len": 163,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 7-genome panel (lowest 321.8 bits). Best cross-family hit, 6-frame against the Circovirus, Cyclovirus and Redondoviridae rep contigs (57 contigs): 25.9 bits (6.2x margin). Best hit from the sister genus Aglavirus within Kirkoviridae: 136 bits -- homologous by descent, not contamination; the cutoff sits above it, so the two genera stay separable even if a genome mis-routes."
+   },
+   "ORF3": {
+    "PMID_claude_generated": [
+     "35312844",
+     "34361862"
+    ],
+    "anno": "Uncharacterized lineage-specific ORF3 protein",
+    "bit_cutoff": 143,
+    "comment": "Same orthogroup as Aglavirus ORF3. No name and no function; published only as 'one protein (209 amino acids) of unknown function' (PMID 35312844) and as ORF2 1956..2543 in strain 302_5 (PMID 34361862). Keyed ORF3 to match the Aglavirus orthogroup rather than Feher's per-genome ORF2 label, because the two are the same protein family and a module-specific number would hide that. No copy_num: uncharacterized. BUILD PARAMETER DEPARTURE: profiles built at -m 2 rather than the default -m 5. Melianvirus holds 7-9 unique sequences per feature across 12 genomes, which at -m 5 produced zero clusters and zero profiles; -mi stays at the 0.8 default, so the identity floor is unchanged and only the member count is relaxed.",
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF3",
+    "kmers": 1,
+    "max_len": 221,
+    "min_len": 179,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 7-genome panel (lowest 287.7 bits). Best cross-family hit, 6-frame against the Circovirus, Cyclovirus and Redondoviridae rep contigs (57 contigs): 48.5 bits (2.9x margin). Best hit from the sister genus Aglavirus within Kirkoviridae: 48.5 bits -- homologous by descent, not contamination; the cutoff sits above it, so the two genera stay separable even if a genome mis-routes."
+   },
+   "REP": {
+    "PMID_claude_generated": [
+     "21900163",
+     "35312844",
+     "34361862"
+    ],
+    "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+    "bit_cutoff": 324,
+    "comment": "N-terminal HUH endonuclease plus C-terminal SF3 helicase, per PMID 21900163. Published at 327 aa in porcine CRESS DNA virus HNU-XX-2020 (PMID 35312844); coordinate table rep 226..1203 in strain 302_5 (PMID 34361862). Melianvirus rep runs on the same sense as the other ORFs (unisense organisation), unlike the ambisense Aglavirus genome - the organisational difference the two modules are split on. BUILD PARAMETER DEPARTURE: profiles built at -m 2 rather than the default -m 5. Melianvirus holds 7-9 unique sequences per feature across 12 genomes, which at -m 5 produced zero clusters and zero profiles; -mi stays at the 0.8 default, so the identity floor is unchanged and only the member count is relaxed. REP is additionally built at -mi 0.9 rather than 0.8. At 0.8 the two Melianvirus Rep N-terminal clades (MSQRVRATRW..., 319 aa, and MSSKRVIATRW..., 320-327 aa) cluster together; the reclustering pass then stripped the leading alignment column, which was a gap in only 2 of 5 members, and deleted the initiator Met from the other 3. Both clades are Met-initiated in every collection member, so they are split rather than trimmed.",
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "Rep",
+    "kmers": 1,
+    "max_len": 346,
+    "min_len": 299,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 7-genome panel (lowest 649.8 bits). Best cross-family hit, 6-frame against the Circovirus, Cyclovirus and Redondoviridae rep contigs (57 contigs): 134.0 bits (2.4x margin). Best hit from the sister genus Aglavirus within Kirkoviridae: 291 bits -- homologous by descent, not contamination; the cutoff sits above it, so the two genera stay separable even if a genome mis-routes."
+   }
+  },
+  "segments": {
+   "Single DNA Segment": {
+    "max_len": 3050,
+    "min_len": 2750,
+    "replicon_geometry": "circular"
+   }
+  }
+ }
+}

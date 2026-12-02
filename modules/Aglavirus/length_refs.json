@@ -1,0 +1,12 @@
+{
+ "REP":  {"min": 280, "max": 350, "pmid": "30040978",
+          "note": "Rep 307 aa in Bo-Circo-like virus CH (PMID 30040978); 305 aa in Kirkovirus Equ1 (PMID 26044792); coordinate table rep 1123..191 in strain 288_4 (PMID 34361862). Measured 307-310 aa across every complete Aglavirus genome in the dump. The 403 aa Nessavirus Rep (KM573773, another genus) is an over-long annotated start, not a real extension, and is not in this module."},
+ "CAP":  {"min": 165, "max": 190, "pmid": "30040978",
+          "note": "Cap 180 aa in Bo-Circo-like virus CH (PMID 30040978); ORF2 1733..2275 = 180 aa in strain 288_4 (PMID 34361862). Measured 174-180 aa within Aglavirus. KU043416 labels two proteins Cap; only the 179 aa APG55808.1 belongs here, the 216 aa APG55806.1 is ORF3."},
+ "ORF3": {"min": 175, "max": 220, "pmid": "30040978",
+          "note": "One of four 'proteins of unknown function' reported at 185 aa (PMID 30040978); ORF3 2289..2849 = 186 aa in strain 288_4 (PMID 34361862). Measured 185-210 aa, 27 of 51 members at exactly 187. JF713716 annotates this protein truncated at 107 aa where its JF713717 ortholog is 186 aa; the window excludes that deposit deliberately."},
+ "ORF1": {"min": 150, "max": 205, "pmid": "34361862",
+          "note": "ORF1 1232..1720 = 162 aa in strain 288_4 (PMID 34361862). PMID 30040978 reports a 129 aa form of this family in Bo-Circo-like virus CH; no deposit that short is present in the BV-BRC dump, so the window is not widened to admit it - the shortest parked outlier is 116 aa. Not rep, although some papers also call rep ORF1."},
+ "ORF4": {"min": 95, "max": 125, "pmid": "34361862",
+          "note": "ORF4 3249..2911 = 112 aa in strain 288_4 (PMID 34361862); reported as a 104 aa protein of unknown function (PMID 30040978). Measured 102-116 aa. Excludes the 106 aa ORF annotated antisense-nested inside rep in JF713716 and MH316857, which is an annotation artefact."}
+}

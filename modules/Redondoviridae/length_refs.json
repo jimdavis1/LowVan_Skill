@@ -1,0 +1,8 @@
+{
+  "CAP": {"min": 430, "max": 560, "pmid": "31071295",
+          "note": "Abbas 2019 Cell Host Microbe: capsid 449-531 aa across the family. Modal 530 aa (1,593 nt), e.g. MK059754 Cap 1..1593. Upper bound widened to 560 for Porcine redondovirus 1 at 541 aa (MW620875, PMID 34928204) and PoSCV-5 at 539 aa (KJ433989). Deposits of 388-394 aa come from genomes with an internal stop and are parked in CAP.outliers.fasta."},
+  "REP": {"min": 320, "max": 400, "pmid": "31071295",
+          "note": "Abbas 2019: Rep 334-363 aa. Zhang 2021 (PMID 35186324) reports 346-396 aa for the five periodontal genomes, which sets the upper bound. Two tight modes: 335-336 aa brisavirus, 347-350 aa vientovirus. The 212 and 267 aa deposits are truncated records."},
+  "ORF3": {"min": 170, "max": 240, "pmid": "35186324",
+           "note": "Zhang 2021 and the ICTV Redondoviridae chapter both give ORF3 as 200 aa; 200 aa in 86 of 89 annotated deposits, at 14..616 on the capsid strand. 216 aa where the start lies further 5' (MK059760, MK059770); 176 aa in Porcine redondovirus 1. Function unknown; never shown to be expressed."}
+}

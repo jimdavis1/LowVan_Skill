@@ -1,0 +1,175 @@
+<title>Redondoviridae Coverage Audit</title>
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Redondoviridae module &middot; 2 December 2026</div><h1>Redondoviridae</h1><p class="stand">A LowVan module for the redondoviruses: three proteins on one small circular ssDNA genome, built from the BV-BRC protein dump, with every length window and every annotation string anchored to a published paper. This page is the audit of what it does and what it cannot do.</p><div class="tiles"><div class="tile"><div class="v">3</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">14</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">32/32</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">90.5%</div><div class="l">held-out genomes genuinely clean</div></div><div class="tile"><div class="v">2.3×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">2.7×</div><div class="l">vocabulary collapse at equal proteins sampled</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">What is in the dump, and what the module declares.</p><p class="note">Redondoviridae is a family of small circular single-stranded DNA viruses of the human oro-respiratory tract, first described in 2019 and since found in periodontal disease and in critical illness. The module declares <b>three</b> proteins: the rolling-circle replication initiator <i>Rep</i>, the capsid <i>Cap</i>, and a conserved ORF of unknown function that the literature calls ORF3.</p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>99</td></tr><tr><td>protein features</td><td>276</td></tr><tr><td>unique sequences</td><td>145</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>99</td></tr><tr><td>species</td><td>0</td></tr></tbody></table></div><p class="note">Genomes whose organism name is <code>Redondoviridae sp.</code> are out of scope and were dropped at intake, before any collection was built: six genomes, which took the dump from 161 unique sequences to 145. An <code>sp.</code> bin is a catch-all taxon id, not a virus, so its deposits are not homologous to one another.</p><figure class="lvmap"><style>.lvmap{--orf0:#2a78d6;--orf1:#eb6834;--orf2:#1baf7a;--orf3:#c3c2b7}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}}:root[data-theme="dark"] .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}</style><svg viewBox="0 0 658 535" role="img" aria-label="2563839.3 (2563839.4, 3,033 nt) as the Redondoviridae module annotates it: 3 features (2 essential, 0 mature peptides)."><rect x="4" y="11" width="15" height="11" rx="2" style="fill:var(--orf0)"/><text x="25" y="20" font-size="12" fill="currentColor">Cap</text><rect x="306" y="11" width="15" height="11" rx="2" style="fill:var(--orf1)"/><text x="327" y="20" font-size="12" fill="currentColor">Rep</text><rect x="4" y="31" width="15" height="11" rx="2" style="fill:var(--orf2)"/><text x="25" y="40" font-size="12" fill="currentColor">ORF3</text><text x="4" y="56" font-size="11" fill="currentColor" opacity="0.7">one colour per reading frame &middot; outside the ring = forward strand</text><circle cx="329" cy="302" r="186" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.4"/><line x1="329.0" y1="121.0" x2="329.0" y2="111.0" stroke="currentColor" opacity="0.4"/><line x1="484.5" y1="209.4" x2="493.1" y2="204.3" stroke="currentColor" opacity="0.4"/><text x="474.2" y="215.5" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">0.5</text><line x1="488.0" y1="388.6" x2="496.7" y2="393.4" stroke="currentColor" opacity="0.4"/><text x="477.4" y="382.8" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">1.0</text><line x1="335.6" y1="482.9" x2="335.9" y2="492.9" stroke="currentColor" opacity="0.4"/><text x="335.1" y="470.9" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">1.5</text><line x1="176.7" y1="399.9" x2="168.3" y2="405.3" stroke="currentColor" opacity="0.4"/><text x="186.8" y="393.4" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">2.0</text><line x1="167.2" y1="220.9" x2="158.2" y2="216.4" stroke="currentColor" opacity="0.4"/><text x="177.9" y="226.3" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">2.5</text><line x1="316.3" y1="121.4" x2="315.6" y2="111.5" stroke="currentColor" opacity="0.4"/><text x="317.1" y="133.4" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">3.0</text><line x1="329" y1="73.0" x2="329" y2="128.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="329" y="67.0" text-anchor="middle" font-size="12" fill="currentColor">origin &middot; nt 1</text><path d="M329.0,93.0 A209.0,209.0 0 0 1 510.0,406.5 L495.3,398.0 A192.0,192.0 0 0 0 329.0,110.0 Z" style="fill:var(--orf1)"/><line x1="492.7" y1="396.5" x2="512.6" y2="408.0" stroke="var(--orf1)" stroke-width="2.5"/><path d="M423.4,455.3 A180.0,180.0 0 1 1 260.0,135.8 L266.5,151.5 A163.0,163.0 0 1 0 414.5,440.8 Z" style="fill:var(--orf0)"/><line x1="412.9" y1="438.2" x2="425.0" y2="457.8" stroke="var(--orf0)" stroke-width="2.5"/><path d="M171.8,317.6 A158.0,158.0 0 0 1 264.5,157.8 L271.4,173.3 A141.0,141.0 0 0 0 188.7,315.9 Z" style="fill:var(--orf2)"/><line x1="191.7" y1="315.6" x2="168.8" y2="317.9" stroke="var(--orf2)" stroke-width="2.5"/><polyline points="512.6,196.0 521.3,191.0 581.0,188.0" fill="none" stroke="var(--orf1)" stroke-width="1.4" opacity="0.9"/><circle cx="512.6" cy="196.0" r="2.8" fill="var(--orf1)"/><text x="588.0" y="188.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">Rep</text><text x="588.0" y="188.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">336 aa</text><polyline points="181.2,377.6 131.4,403.1 77.0,405.8" fill="none" stroke="var(--orf0)" stroke-width="1.4" opacity="0.9"/><circle cx="181.2" cy="377.6" r="2.8" fill="var(--orf0)"/><text x="70.0" y="405.8" dy="-3" text-anchor="end" font-size="13.5" font-weight="600" fill="currentColor">Cap</text><text x="70.0" y="405.8" dy="15" text-anchor="end" font-size="10.5" fill="currentColor" opacity="0.65">530 aa</text><polyline points="204.4,229.7 137.0,190.6 77.0,187.6" fill="none" stroke="var(--orf2)" stroke-width="1.4" opacity="0.9"/><circle cx="204.4" cy="229.7" r="2.8" fill="var(--orf2)"/><text x="70.0" y="187.6" dy="-3" text-anchor="end" font-size="13.5" font-weight="600" fill="currentColor">ORF3</text><text x="70.0" y="187.6" dy="15" text-anchor="end" font-size="10.5" fill="currentColor" opacity="0.65">200 aa</text><text x="329" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="currentColor">3,033 nt</text><text x="329" y="318" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.7">circular</text></svg><figcaption>2563839.3 (2563839.4, 3,033 nt) as the Redondoviridae module annotates it: 3 features (2 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes outside the ring, reverse-strand inside, a tick at each 3&prime; end. Colour marks the reading frame, not the gene &mdash; genes sharing a stop codon share a hue, so the nested forms are visible as one frame. The origin is not biology: it is wherever the submitter cut the circle. Apis mellifera virus 1 BNH267 (BV-BRC 2563839.3), a 3,033 nt circular genome annotated by the module.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">Collections, alignments and profiles.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>REP</td><td>Replication initiator protein Rep (HUH endonuclease and SF3 helicase)</td><td>Rep</td><td>51</td><td>10</td><td>defaults</td></tr><tr><td>CAP</td><td>Capsid protein</td><td>Cap</td><td>57</td><td>2</td><td>defaults</td></tr><tr><td>ORF3</td><td>Uncharacterized lineage-specific ORF3 protein</td><td>ORF3</td><td>36</td><td>2</td><td>defaults</td></tr></tbody></table></div><p class="note">Each collection was built by rule from the deposited annotation strings, then filtered to a literature length window. Sequences the source itself marks partial or truncated are discarded before any rule is tried.</p><p class="note">All three features are plain single-exon CDSs. <b>No spliced feature, no transcript edit and no mature peptide is declared</b>, and that is a positive finding rather than an omission &mdash; see &sect;07.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">Every cutoff on this page was measured, not inherited.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>REP</td><td>265</td><td>0.65</td><td>314</td><td>384</td></tr><tr><td>CAP</td><td>442</td><td>0.65</td><td>414</td><td>573</td></tr><tr><td>ORF3</td><td>182</td><td>0.65</td><td>188</td><td>228</td></tr></tbody></table></div><p class="note">Each bit cutoff is half the lowest genuine call made on the 21-genome panel, read from the annotator's own stderr trace rather than from the emitted proteins, because extension happens after thresholding.</p><p class="note">Each was then checked against a foreign score: every profile was run six-frame against the Circovirus and Cyclovirus rep contigs, 50 contigs in all. The best cross-family hit was <b>99.0 bits for Rep, 29.7 for Cap and none at all for ORF3</b>, against genuine calls bottoming out at 530.8, 886.0 and 364.9. Rep is the feature at risk here &mdash; the HUH endonuclease and SF3 helicase are homologous across every CRESS family &mdash; and its cutoff of 265 sits 2.7-fold above the best circovirus hit.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>140 of 140 (100.0%)</b> &mdash; REP 49/49, CAP 55/55, ORF3 36/36. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">Routing is by BLASTn against the module's rep contigs.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>32</td><td>—</td></tr><tr><td>routed to Redondoviridae</td><td>32</td><td>100.0%</td></tr><tr><td>unrouted</td><td>0</td><td>0.0%</td></tr></tbody></table></div><p class="note">7 rep contigs ship with the module; 7 of them were the best BLASTn hit for at least one exemplar. Routing was measured against a repository holding only the CRESS DNA modules &mdash; Circovirus, Cyclovirus, Aglavirus, Melianvirus and this one &mdash; because nucleotide BLASTn cannot reach the routing threshold across virus families, and restricting the reference set is what makes a family-wide pass affordable.</p><p class="note">Seven references cover all 92 in-scope genomes. Every exemplar routes to this module and none is left unrouted.</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Call rates across the routed exemplars.</p><div class="bars"><div class="bar"><div class="bl">Rep</div><div class="bt"><i style="width:100.00%"></i></div><div class="bv">100.0%</div><div class="bn">32 of 32 routed exemplars</div></div><div class="bar"><div class="bl">Cap</div><div class="bt"><i style="width:100.00%"></i></div><div class="bv">100.0%</div><div class="bn">32 of 32 routed exemplars</div></div><div class="bar"><div class="bl">ORF3</div><div class="bt"><i style="width:96.90%"></i></div><div class="bv">96.9%</div><div class="bn">31 of 32 routed exemplars</div></div></div><p class="note"><b>32 of 32 routed exemplars get every one of the 2 core features.</b> No core feature trails the best-called one by 20 points or more. Excluded from that count: ORF3 &mdash; called by an external program and absent from this table, or a protein part of the genus does not encode.</p><p class="note">ORF3 is excluded from the core-feature count because it is genuinely absent from some members of the family, not because it calls poorly: it is missing from PoSCV-5 (KJ433989) and from Apis mellifera virus 1 (MH973742). That absence is also why it carries no <code>copy_num</code>, which would otherwise flag every genome that truly lacks it.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede">Quality scoring on the held-out panel.</p><div class="tiles"><div class="tile"><div class="v">21</div><div class="l">held-out genomes</div></div><div class="tile"><div class="v">19</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">19</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">2</div><div class="l">flagged</div></div><div class="tile"><div class="v">0</div><div class="l">called nothing</div></div><div class="tile"><div class="v">90.5%</div><div class="l">clean</div></div></div><p class="note">The panel is 21 genomes drawn round-robin across species from this genus's own BV-BRC contigs, with every rep-contig reference genome excluded, built into GTOs with <code>rast-create-genome</code> and scored by <code>viral_genome_quality.pl</code>. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><pre class="mono">   2  Genome is missing essential feature: Capsid protein
+   2  Contig is too short</pre><p class="note">The two flagged genomes are the same two in both passes, and both are truncated contigs that fall below the declared 2,800 nt segment floor. They are incomplete deposits, not mis-annotated ones.</p></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">The limits, stated plainly.</p><p class="note"><b>No mature peptides.</b> Redondoviridae encodes no protease and no polyprotein, and no cleavage product of any redondovirus protein has been reported. Cap carries a basic arginine-rich N-terminal arm ending in the invariant KRAKRQY, but no paper gives a boundary for it and no virion has been purified, so no mature peptide is derived from it.</p><p class="note"><b>No splice variants and no transcript edits.</b> There is no published transcript map for any redondovirus, and no deposited record in the family carries a <code>join(...)</code> CDS, a <code>/transl_except</code> or a <code>/ribosomal_slippage</code> qualifier. The module therefore declares none. If a transcript map is ever published, this is the first thing that should be revisited.</p><p class="note"><b>ORF3 has never been shown to be expressed.</b> It is conserved family-wide and nested entirely within the 5&prime; half of <i>Cap</i> on the same strand at a +13 nt offset, so it is read in a different frame. The module calls it because it is there and conserved, not because its product has been observed.</p><p class="note"><b>The capsid fold is a prediction.</b> The ICTV Redondoviridae chapter assigns it by PHYRE2 alone.</p><div class="verdict warn">Every citation in this module is model-proposed and carried in <code>PMID_claude_generated</code>. None has been read and confirmed by a curator. Treat the length windows and the domain coordinates as sourced but unverified.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">What the coverage run turned up.</p><p class="note">Nothing unexpected. All 32 exemplars route, Rep and Cap are called on every one of them, and ORF3 on 31 of 32. The one exemplar without ORF3 is a genome that does not encode it.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">What a controlled vocabulary bought.</p><figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 8 over 93 proteins; the controlled vocabulary flattens at 3.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="283.6" x2="648" y2="283.6" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="90.4" x2="648" y2="90.4" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="287.6" text-anchor="end" class="tick">2</text><text x="47" y="191.0" text-anchor="end" class="tick">5</text><text x="47" y="94.4" text-anchor="end" class="tick">8</text><text x="47" y="30.0" text-anchor="end" class="tick">10</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="205.5" y="369" text-anchor="middle" class="tick">25</text><text x="353.0" y="369" text-anchor="middle" class="tick">50</text><text x="500.5" y="369" text-anchor="middle" class="tick">75</text><text x="648.0" y="369" text-anchor="middle" class="tick">100</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="606.7" y1="26" x2="606.7" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.0 348.00 L63.9 315.80 L69.8 293.26 L75.7 275.23 L81.6 262.35 L87.5 253.33 L93.4 245.93 L99.3 240.45 L105.2 236.27 L111.1 233.37 L117.0 229.50 L122.9 225.32 L128.8 223.06 L134.7 221.13 L140.6 219.52 L146.5 216.30 L152.4 212.76 L158.3 210.83 L164.2 209.54 L170.1 208.90 L176.0 206.00 L181.9 203.42 L187.8 201.17 L193.7 199.56 L199.6 196.66 L205.5 194.41 L211.4 192.15 L217.3 190.54 L223.2 188.61 L229.1 186.68 L235.0 184.10 L240.9 182.17 L246.8 179.59 L252.7 177.02 L258.6 174.12 L264.5 172.19 L270.4 171.22 L276.3 169.29 L282.2 168.00 L288.1 166.07 L294.0 164.78 L299.9 163.17 L305.8 161.56 L311.7 159.95 L317.6 159.31 L323.5 157.70 L329.4 154.80 L335.3 152.87 L341.2 150.94 L347.1 149.33 L353.0 147.39 L358.9 146.75 L364.8 145.14 L370.7 143.85 L376.6 142.24 L382.5 141.28 L388.4 139.34 L394.3 137.73 L400.2 136.12 L406.1 134.84 L412.0 134.51 L417.9 133.87 L423.8 132.90 L429.7 130.33 L435.6 129.04 L441.5 126.79 L447.4 124.85 L453.3 123.24 L459.2 121.96 L465.1 120.99 L471.0 120.02 L476.9 118.09 L482.8 116.80 L488.7 114.87 L494.6 113.26 L500.5 110.69 L506.4 109.40 L512.3 107.47 L518.2 105.53 L524.1 103.28 L530.0 101.99 L535.9 101.35 L541.8 99.42 L547.7 98.77 L553.6 98.13 L559.5 97.16 L565.4 96.52 L571.3 95.87 L577.2 95.23 L583.1 94.91 L589.0 93.94 L594.9 92.98 L600.8 91.69 L606.7 90.40" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.0 348.00 L63.9 315.80 L69.8 293.90 L75.7 279.74 L81.6 269.11 L87.5 261.38 L93.4 259.45 L99.3 257.52 L105.2 255.59 L111.1 253.98 L117.0 253.33 L122.9 252.69 L128.8 251.72 L134.7 251.40 L140.6 251.40 L146.5 251.40 L152.4 251.40 L158.3 251.40 L164.2 251.40 L170.1 251.40 L176.0 251.40 L181.9 251.40 L187.8 251.40 L193.7 251.40 L199.6 251.40 L205.5 251.40 L211.4 251.40 L217.3 251.40 L223.2 251.40 L229.1 251.40 L235.0 251.40 L240.9 251.40 L246.8 251.40 L252.7 251.40 L258.6 251.40 L264.5 251.40 L270.4 251.40 L276.3 251.40 L282.2 251.40 L288.1 251.40 L294.0 251.40 L299.9 251.40 L305.8 251.40 L311.7 251.40 L317.6 251.40 L323.5 251.40 L329.4 251.40 L335.3 251.40 L341.2 251.40 L347.1 251.40 L353.0 251.40 L358.9 251.40 L364.8 251.40 L370.7 251.40 L376.6 251.40 L382.5 251.40 L388.4 251.40 L394.3 251.40 L400.2 251.40 L406.1 251.40 L412.0 251.40 L417.9 251.40 L423.8 251.40 L429.7 251.40 L435.6 251.40 L441.5 251.40 L447.4 251.40 L453.3 251.40 L459.2 251.40 L465.1 251.40 L471.0 251.40 L476.9 251.40 L482.8 251.40 L488.7 251.40 L494.6 251.40 L500.5 251.40 L506.4 251.40 L512.3 251.40 L518.2 251.40 L524.1 251.40 L530.0 251.40 L535.9 251.40 L541.8 251.40 L547.7 251.40 L553.6 251.40 L559.5 251.40 L565.4 251.40 L571.3 251.40 L577.2 251.40 L583.1 251.40 L589.0 251.40 L594.9 251.40 L600.8 251.40 L606.7 251.40 L612.6 251.40 L618.5 251.40" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="606.7" cy="90.40" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="618.5" cy="251.40" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="616.7" y="89.40" fill="var(--src)">free text</text>
+    <text class="endsub" x="616.7" y="102.40">8 strings</text>
+    <text class="endlab" x="628.5" y="254.40" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="628.5" y="267.40">3 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 32 genomes both sources annotate: 93 source
+  product records and 95 module calls. Both curves start at zero. The dashed line
+  marks 93 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>REP</td><td>Replication initiator protein Rep (HUH endonuclease and SF3 helicase)</td><td>4</td></tr><tr><td>CAP</td><td>Capsid protein</td><td>2</td></tr><tr><td>ORF3</td><td>Uncharacterized lineage-specific ORF3 protein</td><td>1</td></tr><tr><td><i>unbound</i></td><td>—</td><td>3</td></tr></tbody></table></div><p class="note">Rarefaction over proteins: every annotated protein in the 32 genomes both sources annotate (93 source product records, 95 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>8</b> distinct strings, the module's <b>3</b>. At the depth both reach, 93 proteins, free text has used <b>8.0 strings against 3.0 &mdash; a 2.7-fold difference.</b> The source reaches 95% of its final size after 79 proteins, the module after 8.</p><p class="note">The collapse is modest here because the family is small and recently described, so its deposited vocabulary is already fairly disciplined. The gain is consistency rather than volume: the same protein is called the same thing in every genome, including the deposits that call Rep a replication-associated protein and the ones that call it ORF2.</p></section><p class="src">Generated from <code>redondoviridae_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Redondoviridae/work/Redondoviridae/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>

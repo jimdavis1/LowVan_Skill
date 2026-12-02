@@ -1,0 +1,49 @@
+{
+ "REP": {
+  "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+  "gene_symbol": "Rep",
+  "feature_type": "CDS", "type": "CDS", "segment": "Single DNA Segment",
+  "min_len": 280, "max_len": 350,
+  "coverage_cutoff": 0.65, "upstream_ext": 1, "downstream_ext": 1, "kmers": 1,
+  "copy_num": 1,
+  "comment": "The only named and functionally assigned protein in the family. N-terminal viral Rep (HUH endonuclease) superfamily domain plus C-terminal P-loop NTPase (SF3 helicase) domain, per PMID 21900163, the first description of the founding Po-Circo-like virus genomes. Published lengths 307 aa (Bo-Circo-like virus CH, PMID 30040978) and 305 aa (Kirkovirus Equ1, PMID 26044792). Deposited under rep, replicase, replication-associated protein and ORF1 - the ORF1 label is also used for an unrelated 162 aa ORF in this family, see the ORF1 feature.",
+  "PMID_claude_generated": ["21900163","30040978","26044792","34361862"]
+ },
+ "CAP": {
+  "anno": "Capsid protein",
+  "gene_symbol": "Cap",
+  "feature_type": "CDS", "type": "CDS", "segment": "Single DNA Segment",
+  "min_len": 165, "max_len": 190,
+  "coverage_cutoff": 0.65, "upstream_ext": 1, "downstream_ext": 1, "kmers": 1,
+  "copy_num": 1,
+  "comment": "PUBLISHED DISAGREEMENT, recorded rather than resolved. Named Cap at 180 aa in PMID 30040978 and as a 175 aa capsid protein in PMID 35312844, in both cases inferred solely from an arginine-rich N-terminal arm; PMID 36937298 states the opposite twice, verbatim 'Unlike PCVs, PCL viruses do not express the Cap protein'. No kirkovirus has been cultured and no virion has been observed - the ICTV family table gives 'Virion: unknown' - so there is no structural or proteomic evidence either way. Retained as Capsid protein on the two naming papers, with the denial noted here. Carries the orthogroup-diagnostic VK[PT]VKYSNET at approximately residues 17-26. KU043416 labels two proteins Cap (APG55808.1 179 aa is this feature; APG55806.1 216 aa is ORF3) - binned by homology, not by the deposited name.",
+  "PMID_claude_generated": ["30040978","35312844","36937298","34361862"]
+ },
+ "ORF3": {
+  "anno": "Uncharacterized lineage-specific ORF3 protein",
+  "gene_symbol": "ORF3",
+  "feature_type": "CDS", "type": "CDS", "segment": "Single DNA Segment",
+  "min_len": 175, "max_len": 220,
+  "coverage_cutoff": 0.65, "upstream_ext": 1, "downstream_ext": 1, "kmers": 1,
+  "comment": "No name and no established function anywhere in the literature; deposited as unknown, hypothetical protein, ORF3, putative ORF3 and hypothetical protein 3. The only functional statement ever made about it is PMID 34361862, which notes a conserved N-terminal region with an accumulation of R and K and suggests the gene product 'may be' a capsid protein - a second-capsid hypothesis never followed up. Numbering follows the coordinate table of PMID 34361862 (ORF3 2289..2849 in strain 288_4), the one published source that numbers every ORF of this family consistently across genomes. No copy_num: uncharacterized. JF713716, the ICTV exemplar, annotates this protein truncated at 107 aa; the length window excludes that deposit and JF713717 is the better reference.",
+  "PMID_claude_generated": ["34361862","30040978"]
+ },
+ "ORF1": {
+  "anno": "Uncharacterized lineage-specific ORF1 protein",
+  "gene_symbol": "ORF1",
+  "feature_type": "CDS", "type": "CDS", "segment": "Single DNA Segment",
+  "min_len": 150, "max_len": 205,
+  "coverage_cutoff": 0.65, "upstream_ext": 1, "downstream_ext": 1, "kmers": 1,
+  "comment": "No name and no function in the literature. PMID 30040978 counts it among 'proteins of unknown function' and records that it had no GenBank hit at all at the time. The deposited number is unstable - ORF1, ORF4, ORF5, putative ORF1 and hypothetical protein 1 are all used, and the number changes between deposits of the same species - so the numbering here follows the coordinate table of PMID 34361862 (ORF1 1232..1720 = 162 aa in strain 288_4). CAUTION: some papers use ORF1 for rep; this feature is not rep. Carries an FDPF/D(P/S)F acidic block at the N-terminus. ABSENT from every Melianvirus genome, which is why this module and the Melianvirus module are separate. No copy_num: uncharacterized.",
+  "PMID_claude_generated": ["34361862","30040978"]
+ },
+ "ORF4": {
+  "anno": "Uncharacterized lineage-specific ORF4 protein",
+  "gene_symbol": "ORF4",
+  "feature_type": "CDS", "type": "CDS", "segment": "Single DNA Segment",
+  "min_len": 95, "max_len": 125,
+  "coverage_cutoff": 0.65, "upstream_ext": 1, "downstream_ext": 1, "kmers": 1,
+  "comment": "Small sense-strand ORF in the long intergenic region, found only in Aglavirus. No name and no function; the second of the two ORFs PMID 30040978 reports as having no GenBank hit (104 aa). Numbering from the coordinate table of PMID 34361862 (ORF4 3249..2911 = 112 aa in strain 288_4). Modelled because it is present with a tight length class in every complete Aglavirus genome in the dump, not because the literature characterises it. NOT the 106 aa ORF annotated antisense-nested inside rep in JF713716 and MH316857 - that one is an annotation artefact and is excluded. No copy_num: uncharacterized.",
+  "PMID_claude_generated": ["34361862","30040978"]
+ }
+}

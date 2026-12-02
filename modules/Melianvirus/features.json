@@ -1,0 +1,70 @@
+{
+ "REP": {
+  "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+  "gene_symbol": "Rep",
+  "feature_type": "CDS",
+  "type": "CDS",
+  "segment": "Single DNA Segment",
+  "min_len": 305,
+  "max_len": 340,
+  "coverage_cutoff": 0.65,
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "kmers": 1,
+  "copy_num": 1,
+  "comment": "N-terminal HUH endonuclease plus C-terminal SF3 helicase, per PMID 21900163. Published at 327 aa in porcine CRESS DNA virus HNU-XX-2020 (PMID 35312844); coordinate table rep 226..1203 in strain 302_5 (PMID 34361862). Melianvirus rep runs on the same sense as the other ORFs (unisense organisation), unlike the ambisense Aglavirus genome - the organisational difference the two modules are split on. BUILD PARAMETER DEPARTURE: profiles built at -m 2 rather than the default -m 5. Melianvirus holds 7-9 unique sequences per feature across 12 genomes, which at -m 5 produced zero clusters and zero profiles; -mi stays at the 0.8 default, so the identity floor is unchanged and only the member count is relaxed. REP is additionally built at -mi 0.9 rather than 0.8. At 0.8 the two Melianvirus Rep N-terminal clades (MSQRVRATRW..., 319 aa, and MSSKRVIATRW..., 320-327 aa) cluster together; the reclustering pass then stripped the leading alignment column, which was a gap in only 2 of 5 members, and deleted the initiator Met from the other 3. Both clades are Met-initiated in every collection member, so they are split rather than trimmed.",
+  "PMID_claude_generated": [
+   "21900163",
+   "35312844",
+   "34361862"
+  ],
+  "params": {
+   "m": "2",
+   "mi": "0.9"
+  }
+ },
+ "CAP": {
+  "anno": "Capsid protein",
+  "gene_symbol": "Cap",
+  "feature_type": "CDS",
+  "type": "CDS",
+  "segment": "Single DNA Segment",
+  "min_len": 165,
+  "max_len": 200,
+  "coverage_cutoff": 0.65,
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "kmers": 1,
+  "copy_num": 1,
+  "comment": "Same orthogroup as Aglavirus CAP. Published as a 175 aa capsid protein (PMID 35312844); deposited as putative capsid in OM095377 and as unknown in JF713718 and JF713719. The capsid assignment rests entirely on the arginine-rich N-terminal arm - no virion has been observed - and PMID 36937298 denies this family encodes a Cap at all. See the Aglavirus CAP comment. JF713718 carries a 16-residue N-terminal extension before the arginine-rich arm that no other genus has, with no in-frame Met at the canonical position, so the N-terminus of this alignment is ragged by construction. BUILD PARAMETER DEPARTURE: profiles built at -m 2 rather than the default -m 5. Melianvirus holds 7-9 unique sequences per feature across 12 genomes, which at -m 5 produced zero clusters and zero profiles; -mi stays at the 0.8 default, so the identity floor is unchanged and only the member count is relaxed.",
+  "PMID_claude_generated": [
+   "35312844",
+   "36937298",
+   "34361862"
+  ],
+  "params": {
+   "m": "2"
+  }
+ },
+ "ORF3": {
+  "anno": "Uncharacterized lineage-specific ORF3 protein",
+  "gene_symbol": "ORF3",
+  "feature_type": "CDS",
+  "type": "CDS",
+  "segment": "Single DNA Segment",
+  "min_len": 180,
+  "max_len": 220,
+  "coverage_cutoff": 0.65,
+  "upstream_ext": 1,
+  "downstream_ext": 1,
+  "kmers": 1,
+  "comment": "Same orthogroup as Aglavirus ORF3. No name and no function; published only as 'one protein (209 amino acids) of unknown function' (PMID 35312844) and as ORF2 1956..2543 in strain 302_5 (PMID 34361862). Keyed ORF3 to match the Aglavirus orthogroup rather than Feher's per-genome ORF2 label, because the two are the same protein family and a module-specific number would hide that. No copy_num: uncharacterized. BUILD PARAMETER DEPARTURE: profiles built at -m 2 rather than the default -m 5. Melianvirus holds 7-9 unique sequences per feature across 12 genomes, which at -m 5 produced zero clusters and zero profiles; -mi stays at the 0.8 default, so the identity floor is unchanged and only the member count is relaxed.",
+  "PMID_claude_generated": [
+   "35312844",
+   "34361862"
+  ],
+  "params": {
+   "m": "2"
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "Aglavirus": {
+  "close_genomes": {
+   "Aglavirus.1.dna": {
+    "genome_ids": "1454552.73.con.0001",
+    "genome_name": "Po-Circo-like virus HN2016-2016"
+   },
+   "Aglavirus.2.dna": {
+    "genome_ids": "1454552.26.con.0001",
+    "genome_name": "Po-Circo-like virus JX1-2020"
+   },
+   "Aglavirus.3.dna": {
+    "genome_ids": "1454552.17.con.0001",
+    "genome_name": "Po-Circo-like virus FJ4-2020"
+   },
+   "Aglavirus.4.dna": {
+    "genome_ids": "1105383.4.con.0001",
+    "genome_name": "Po-Circo-like virus 21 302_4"
+   },
+   "Aglavirus.5.dna": {
+    "genome_ids": "1105384.5.con.0001",
+    "genome_name": "Po-Circo-like virus 22 PF201/con/CirV12"
+   }
+  },
+  "features": {
+   "CAP": {
+    "PMID_claude_generated": [
+     "30040978",
+     "35312844",
+     "36937298",
+     "34361862"
+    ],
+    "anno": "Capsid protein",
+    "bit_cutoff": 163,
+    "comment": "PUBLISHED DISAGREEMENT, recorded rather than resolved. Named Cap at 180 aa in PMID 30040978 and as a 175 aa capsid protein in PMID 35312844, in both cases inferred solely from an arginine-rich N-terminal arm; PMID 36937298 states the opposite twice, verbatim 'Unlike PCVs, PCL viruses do not express the Cap protein'. No kirkovirus has been cultured and no virion has been observed - the ICTV family table gives 'Virion: unknown' - so there is no structural or proteomic evidence either way. Retained as Capsid protein on the two naming papers, with the denial noted here. Carries the orthogroup-diagnostic VK[PT]VKYSNET at approximately residues 17-26. KU043416 labels two proteins Cap (APG55808.1 179 aa is this feature; APG55806.1 216 aa is ORF3) - binned by homology, not by the deposited name.",
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "Cap",
+    "kmers": 1,
+    "max_len": 190,
+    "min_len": 163,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 6-genome panel (lowest 326.3 bits). Best cross-family hit, 6-frame against the Circovirus, Cyclovirus and Redondoviridae rep contigs (57 contigs): 24.3 bits (6.7x margin). Best hit from the sister genus Melianvirus within Kirkoviridae: 135 bits -- homologous by descent, not contamination; the cutoff sits above it, so the two genera stay separable even if a genome mis-routes."
+   },
+   "ORF1": {
+    "PMID_claude_generated": [
+     "34361862",
+     "30040978"
+    ],
+    "anno": "Uncharacterized lineage-specific ORF1 protein",
+    "bit_cutoff": 156,
+    "comment": "No name and no function in the literature. PMID 30040978 counts it among 'proteins of unknown function' and records that it had no GenBank hit at all at the time. The deposited number is unstable - ORF1, ORF4, ORF5, putative ORF1 and hypothetical protein 1 are all used, and the number changes between deposits of the same species - so the numbering here follows the coordinate table of PMID 34361862 (ORF1 1232..1720 = 162 aa in strain 288_4). CAUTION: some papers use ORF1 for rep; this feature is not rep. Carries an FDPF/D(P/S)F acidic block at the N-terminus. ABSENT from every Melianvirus genome, which is why this module and the Melianvirus module are separate. No copy_num: uncharacterized.",
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF1",
+    "kmers": 1,
+    "max_len": 209,
+    "min_len": 152,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 6-genome panel (lowest 312.4 bits). Best cross-family hit, 6-frame against the Circovirus, Cyclovirus and Redondoviridae rep contigs (57 contigs): 26.6 bits (5.9x margin). Best hit from the sister genus Melianvirus within Kirkoviridae: 26.6 bits -- homologous by descent, not contamination; the cutoff sits above it, so the two genera stay separable even if a genome mis-routes."
+   },
+   "ORF3": {
+    "PMID_claude_generated": [
+     "34361862",
+     "30040978"
+    ],
+    "anno": "Uncharacterized lineage-specific ORF3 protein",
+    "bit_cutoff": 108,
+    "comment": "No name and no established function anywhere in the literature; deposited as unknown, hypothetical protein, ORF3, putative ORF3 and hypothetical protein 3. The only functional statement ever made about it is PMID 34361862, which notes a conserved N-terminal region with an accumulation of R and K and suggests the gene product 'may be' a capsid protein - a second-capsid hypothesis never followed up. Numbering follows the coordinate table of PMID 34361862 (ORF3 2289..2849 in strain 288_4), the one published source that numbers every ORF of this family consistently across genomes. No copy_num: uncharacterized. JF713716, the ICTV exemplar, annotates this protein truncated at 107 aa; the length window excludes that deposit and JF713717 is the better reference.",
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF3",
+    "kmers": 1,
+    "max_len": 222,
+    "min_len": 173,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 6-genome panel (lowest 217.6 bits). Best cross-family hit, 6-frame against the Circovirus, Cyclovirus and Redondoviridae rep contigs (57 contigs): 60.0 bits (1.8x margin). Best hit from the sister genus Melianvirus within Kirkoviridae: 60.0 bits -- homologous by descent, not contamination; the cutoff sits above it, so the two genera stay separable even if a genome mis-routes."
+   },
+   "ORF4": {
+    "PMID_claude_generated": [
+     "34361862",
+     "30040978"
+    ],
+    "anno": "Uncharacterized lineage-specific ORF4 protein",
+    "bit_cutoff": 109,
+    "comment": "Small sense-strand ORF in the long intergenic region, found only in Aglavirus. No name and no function; the second of the two ORFs PMID 30040978 reports as having no GenBank hit (104 aa). Numbering from the coordinate table of PMID 34361862 (ORF4 3249..2911 = 112 aa in strain 288_4). Modelled because it is present with a tight length class in every complete Aglavirus genome in the dump, not because the literature characterises it. NOT the 106 aa ORF annotated antisense-nested inside rep in JF713716 and MH316857 - that one is an annotation artefact and is excluded. No copy_num: uncharacterized.",
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF4",
+    "kmers": 1,
+    "max_len": 122,
+    "min_len": 95,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 6-genome panel (lowest 218.7 bits). Best cross-family hit, 6-frame against the Circovirus, Cyclovirus and Redondoviridae rep contigs (57 contigs): 25.0 bits (4.4x margin). Best hit from the sister genus Melianvirus within Kirkoviridae: 25.0 bits -- homologous by descent, not contamination; the cutoff sits above it, so the two genera stay separable even if a genome mis-routes."
+   },
+   "REP": {
+    "PMID_claude_generated": [
+     "21900163",
+     "30040978",
+     "26044792",
+     "34361862"
+    ],
+    "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+    "bit_cutoff": 285,
+    "comment": "The only named and functionally assigned protein in the family. N-terminal viral Rep (HUH endonuclease) superfamily domain plus C-terminal P-loop NTPase (SF3 helicase) domain, per PMID 21900163, the first description of the founding Po-Circo-like virus genomes. Published lengths 307 aa (Bo-Circo-like virus CH, PMID 30040978) and 305 aa (Kirkovirus Equ1, PMID 26044792). Deposited under rep, replicase, replication-associated protein and ORF1 - the ORF1 label is also used for an unrelated 162 aa ORF in this family, see the ORF1 feature.",
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "Rep",
+    "kmers": 1,
+    "max_len": 362,
+    "min_len": 271,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 6-genome panel (lowest 570.1 bits). Best cross-family hit, 6-frame against the Circovirus, Cyclovirus and Redondoviridae rep contigs (57 contigs): 105.0 bits (2.7x margin). Best hit from the sister genus Melianvirus within Kirkoviridae: 257 bits -- homologous by descent, not contamination; the cutoff sits above it, so the two genera stay separable even if a genome mis-routes."
+   }
+  },
+  "segments": {
+   "Single DNA Segment": {
+    "max_len": 4050,
+    "min_len": 3700,
+    "replicon_geometry": "circular"
+   }
+  }
+ }
+}

@@ -1,0 +1,174 @@
+<title>Melianvirus Coverage Audit</title>
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Melianvirus module &middot; 2 December 2026</div><h1>Melianvirus</h1><p class="stand">A LowVan module for <i>Melianvirus</i>, the unisense genus of <i>Kirkoviridae</i>: three proteins on one circular ssDNA genome of about 2.8 kb. It is a small module built from twelve genomes, and this page is as much a record of that constraint as of what the module does.</p><div class="tiles"><div class="tile"><div class="v">3</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">14</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">7/43</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">100.0%</div><div class="l">held-out genomes genuinely clean</div></div><div class="tile"><div class="v">3.3×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">2.7×</div><div class="l">vocabulary collapse at equal proteins sampled</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">What is in the dump, and what the module declares.</p><p class="note"><i>Melianvirus</i> is the <b>unisense</b> genus of <i>Kirkoviridae</i>: <i>rep</i> and the other ORFs are read from the same strand, unlike the ambisense <i>Aglavirus</i>. Its genome is about a kilobase shorter, and it carries <b>three</b> proteins where <i>Aglavirus</i> carries five.</p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>21</td></tr><tr><td>protein features</td><td>42</td></tr><tr><td>unique sequences</td><td>28</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>12</td></tr><tr><td>species</td><td>3</td></tr></tbody></table></div><p class="note"><b>That difference in gene content is why these are two modules and not one.</b> The two unnamed ORFs that <i>Aglavirus</i> carries &mdash; the 162 aa ORF1 family and the 112 aa ORF4 &mdash; are absent from every <i>Melianvirus</i> genome. Declared in one module across both genera, either would carry no <code>copy_num</code> at all or would flag every <i>Melianvirus</i> genome as missing an essential feature. ICTV demarcates these genera on genome organisation relative to <i>rep</i>, and the measurement agrees with the taxonomy.</p><p class="note">The deposited annotation strings are largely empty or positional, so the collections were built by <b>homology</b> and the assignment validated against what labels do exist.</p><figure class="lvmap"><style>.lvmap{--orf0:#2a78d6;--orf1:#eb6834;--orf2:#1baf7a;--orf3:#c3c2b7}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}}:root[data-theme="dark"] .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}</style><svg viewBox="0 0 658 535" role="img" aria-label="1105385.3 (1105385.12, 2,904 nt) as the Melianvirus module annotates it: 3 features (2 essential, 0 mature peptides)."><rect x="4" y="11" width="15" height="11" rx="2" style="fill:var(--orf0)"/><text x="25" y="20" font-size="12" fill="currentColor">Rep</text><rect x="306" y="11" width="15" height="11" rx="2" style="fill:var(--orf1)"/><text x="327" y="20" font-size="12" fill="currentColor">ORF3</text><rect x="4" y="31" width="15" height="11" rx="2" style="fill:var(--orf2)"/><text x="25" y="40" font-size="12" fill="currentColor">Cap</text><text x="4" y="56" font-size="11" fill="currentColor" opacity="0.7">one colour per reading frame &middot; outside the ring = forward strand</text><circle cx="329" cy="302" r="186" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.4"/><line x1="329.0" y1="121.0" x2="329.0" y2="111.0" stroke="currentColor" opacity="0.4"/><line x1="488.6" y1="216.6" x2="497.4" y2="211.9" stroke="currentColor" opacity="0.4"/><text x="478.0" y="222.3" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">0.5</text><line x1="479.3" y1="402.8" x2="487.6" y2="408.4" stroke="currentColor" opacity="0.4"/><text x="469.4" y="396.1" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">1.0</text><line x1="310.6" y1="482.1" x2="309.6" y2="492.0" stroke="currentColor" opacity="0.4"/><text x="311.8" y="470.1" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">1.5</text><line x1="161.4" y1="370.4" x2="152.1" y2="374.1" stroke="currentColor" opacity="0.4"/><text x="172.5" y="365.8" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">2.0</text><line x1="189.9" y1="186.2" x2="182.2" y2="179.8" stroke="currentColor" opacity="0.4"/><text x="199.1" y="193.8" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">2.5</text><line x1="329" y1="73.0" x2="329" y2="128.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="329" y="67.0" text-anchor="middle" font-size="12" fill="currentColor">origin &middot; nt 1</text><path d="M530.9,247.9 A209.0,209.0 0 0 1 270.6,502.7 L275.3,486.3 A192.0,192.0 0 0 0 514.5,252.3 Z" style="fill:var(--orf0)"/><line x1="276.1" y1="483.5" x2="269.7" y2="505.5" stroke="var(--orf0)" stroke-width="2.5"/><path d="M207.0,471.7 A209.0,209.0 0 0 1 128.9,241.8 L145.1,246.7 A192.0,192.0 0 0 0 217.0,457.9 Z" style="fill:var(--orf2)"/><line x1="148.0" y1="247.6" x2="126.0" y2="241.0" stroke="var(--orf2)" stroke-width="2.5"/><path d="M130.9,235.4 A209.0,209.0 0 0 1 329.0,93.0 L329.0,110.0 A192.0,192.0 0 0 0 147.0,240.8 Z" style="fill:var(--orf1)"/><line x1="329.0" y1="113.0" x2="329.0" y2="90.0" stroke="var(--orf1)" stroke-width="2.5"/><polyline points="477.3,453.5 484.3,460.7 581.0,465.0" fill="none" stroke="var(--orf0)" stroke-width="1.4" opacity="0.9"/><circle cx="477.3" cy="453.5" r="2.8" fill="var(--orf0)"/><text x="588.0" y="465.0" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">Rep</text><text x="588.0" y="465.0" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">325 aa</text><polyline points="128.3,370.3 118.8,373.5 77.0,375.4" fill="none" stroke="var(--orf2)" stroke-width="1.4" opacity="0.9"/><circle cx="128.3" cy="370.3" r="2.8" fill="var(--orf2)"/><text x="70.0" y="375.4" dy="-3" text-anchor="end" font-size="13.5" font-weight="600" fill="currentColor">Cap</text><text x="70.0" y="375.4" dy="15" text-anchor="end" font-size="10.5" fill="currentColor" opacity="0.65">190 aa</text><polyline points="205.3,129.8 199.4,121.7 77.0,120.0" fill="none" stroke="var(--orf1)" stroke-width="1.4" opacity="0.9"/><circle cx="205.3" cy="129.8" r="2.8" fill="var(--orf1)"/><text x="70.0" y="120.0" dy="-3" text-anchor="end" font-size="13.5" font-weight="600" fill="currentColor">ORF3</text><text x="70.0" y="120.0" dy="15" text-anchor="end" font-size="10.5" fill="currentColor" opacity="0.65">191 aa</text><text x="329" y="300" text-anchor="middle" font-size="15" font-weight="600" fill="currentColor">2,904 nt</text><text x="329" y="318" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.7">circular</text></svg><figcaption>1105385.3 (1105385.12, 2,904 nt) as the Melianvirus module annotates it: 3 features (2 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes outside the ring, reverse-strand inside, a tick at each 3&prime; end. Colour marks the reading frame, not the gene &mdash; genes sharing a stop codon share a hue, so the nested forms are visible as one frame. The origin is not biology: it is wherever the submitter cut the circle. Po-Circo-like virus 22 (BV-BRC 1105385.3), a 2,904 nt circular unisense genome with all three declared features called.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">Collections, alignments and profiles.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>REP</td><td>Replication initiator protein Rep (HUH endonuclease and SF3 helicase)</td><td>Rep</td><td>7</td><td>4</td><td>-m 2, -mi 0.9</td></tr><tr><td>CAP</td><td>Capsid protein</td><td>Cap</td><td>7</td><td>3</td><td>-m 2</td></tr><tr><td>ORF3</td><td>Uncharacterized lineage-specific ORF3 protein</td><td>ORF3</td><td>9</td><td>7</td><td>-m 2</td></tr></tbody></table></div><p class="note"><b>This module departs from the default build parameters, and the departure is the main thing to know about it.</b> Twelve genomes yield seven to nine unique sequences per feature. At the default member floor of five, mmseqs produced zero clusters and the build produced zero profiles. Every feature is therefore built at <code>-m 2</code>. The identity floor <code>-mi</code> is untouched at 0.8, so only the member count is relaxed, never the quality threshold.</p><p class="note"><b>Rep is additionally built at <code>-mi 0.9</code>.</b> At 0.8 the two Rep N-terminal clades clustered together, and the reclustering pass then stripped the leading alignment column &mdash; a gap in only two of five members &mdash; deleting the initiator Met from the other three. Both clades begin with Met in every collection member, so they are <b>split rather than trimmed</b>. A profile that starts one residue into the protein calls the wrong start codon on every genome it matches, and nothing downstream would have reported it.</p><p class="note">Several profiles are single-sequence, with the row duplicated so psiblast will accept them. Their cutoffs were measured, not inherited.</p><p class="note">All three features are plain single-exon CDSs. <b>No spliced feature, no transcript edit and no mature peptide is declared</b> &mdash; see &sect;07.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">Every cutoff on this page was measured, not inherited.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>REP</td><td>324</td><td>0.65</td><td>299</td><td>346</td></tr><tr><td>CAP</td><td>160</td><td>0.65</td><td>163</td><td>202</td></tr><tr><td>ORF3</td><td>143</td><td>0.65</td><td>179</td><td>221</td></tr></tbody></table></div><p class="note">Each bit cutoff is half the lowest genuine call made on the seven-genome panel, read from the annotator's own stderr trace.</p><p class="note">Against the other CRESS families in the repository &mdash; <i>Circovirus</i>, <i>Cyclovirus</i> and <i>Redondoviridae</i>, 57 contigs six-frame &mdash; the best cross-family hit was <b>134 bits for Rep and 25.9 for Cap</b>, against cutoffs of 324 and 160.</p><p class="note">Against the <b>sister genus</b> <i>Aglavirus</i> the margin is much narrower: 291 bits for Rep and 136 for Cap. That is shared ancestry, not contamination, and the cutoffs sit above it, so a mis-routed genome fails to call rather than calling wrongly.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>23 of 23 (100.0%)</b> &mdash; REP 7/7, CAP 7/7, ORF3 9/9. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">Routing is by BLASTn against the module's rep contigs.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>43</td><td>—</td></tr><tr><td>routed to Melianvirus</td><td>7</td><td>16.3%</td></tr><tr><td>routed to Aglavirus</td><td>35</td><td>81.4%</td></tr><tr><td>unrouted</td><td>1</td><td>2.3%</td></tr></tbody></table></div><p class="note">5 rep contigs ship with the module; 5 of them were the best BLASTn hit for at least one exemplar. Routing was measured family-wide, against a repository holding only the CRESS DNA modules &mdash; Circovirus, Cyclovirus, Redondoviridae, Aglavirus and this one.</p><p class="note">Every <i>Melianvirus</i> exemplar routes to this module, and no exemplar of another genus routes here.</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Call rates across the routed exemplars.</p><div class="bars"><div class="bar"><div class="bl">Rep</div><div class="bt"><i style="width:100.00%"></i></div><div class="bv">100.0%</div><div class="bn">7 of 7 routed exemplars</div></div><div class="bar"><div class="bl">Cap</div><div class="bt"><i style="width:100.00%"></i></div><div class="bv">100.0%</div><div class="bn">7 of 7 routed exemplars</div></div><div class="bar"><div class="bl">ORF3</div><div class="bt"><i style="width:100.00%"></i></div><div class="bv">100.0%</div><div class="bn">7 of 7 routed exemplars</div></div></div><p class="note"><b>7 of 7 routed exemplars get every one of the 3 core features.</b> No core feature trails the best-called one by 20 points or more.</p><p class="note">All three features are called on every routed exemplar. With seven exemplars that is a weak statement about the genus and a strong one only about these seven genomes.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede">Quality scoring on the held-out panel.</p><div class="tiles"><div class="tile"><div class="v">7</div><div class="l">held-out genomes</div></div><div class="tile"><div class="v">7</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">7</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">0</div><div class="l">flagged</div></div><div class="tile"><div class="v">0</div><div class="l">called nothing</div></div><div class="tile"><div class="v">100.0%</div><div class="l">clean</div></div></div><p class="note">The panel is 7 genomes drawn round-robin across species from this genus's own BV-BRC contigs, with every rep-contig reference genome excluded, built into GTOs with <code>rast-create-genome</code> and scored by <code>viral_genome_quality.pl</code>. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><p class="note">Every panel genome is clean, with no genome, contig or feature flag. The panel is seven genomes, so this is a floor on correctness rather than a demonstration of breadth.</p></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">The limits, stated plainly.</p><p class="note"><b>The module is built from twelve genomes.</b> That is the dominant limitation and it is not fixable from the data available. The profiles are narrow, several are single-sequence, and the panel cannot be held out properly from a set this small. Treat the call rates as evidence that the module works on what exists, not as a measure of how it will behave on a divergent new isolate.</p><p class="note"><b>Two of the three proteins have no name and no function in the literature.</b> Only Rep is named and functionally assigned. Cap is named on the strength of an arginine-rich N-terminal arm alone, and one 2023 paper denies that this family encodes a capsid at all. ORF3 is reported only as <i>one protein of unknown function</i>.</p><p class="note"><b>One Cap deposit has a ragged N-terminus by construction.</b> JF713718 carries a 16-residue N-terminal extension before the arginine-rich arm that no other genus has, with no in-frame Met at the canonical position. The length window admits it deliberately.</p><p class="note"><b>No mature peptides, no splice variants, no transcript edits.</b> No kirkovirus has been cultured, there is no transcript map for any member of the family, and across 28 GenBank records there are zero <code>join(...)</code> CDS locations, zero <code>/transl_except</code> and zero <code>/ribosomal_slippage</code> qualifiers. A measured negative, not an untested assumption.</p><div class="verdict warn">Every citation in this module is model-proposed and carried in <code>PMID_claude_generated</code>. None has been read and confirmed by a curator.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">What the coverage run turned up.</p><p class="note">Nothing adverse. All seven exemplars route and all three features are called on each.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">What a controlled vocabulary bought.</p><figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 8 over 18 proteins; the controlled vocabulary flattens at 3.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="283.6" x2="648" y2="283.6" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="90.4" x2="648" y2="90.4" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="287.6" text-anchor="end" class="tick">2</text><text x="47" y="191.0" text-anchor="end" class="tick">5</text><text x="47" y="94.4" text-anchor="end" class="tick">8</text><text x="47" y="30.0" text-anchor="end" class="tick">10</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="205.5" y="369" text-anchor="middle" class="tick">5</text><text x="353.0" y="369" text-anchor="middle" class="tick">10</text><text x="500.5" y="369" text-anchor="middle" class="tick">15</text><text x="648.0" y="369" text-anchor="middle" class="tick">20</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="589.0" y1="26" x2="589.0" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.0 348.00 L87.5 315.80 L117.0 287.79 L146.5 262.35 L176.0 237.88 L205.5 221.78 L235.0 201.17 L264.5 182.49 L294.0 169.93 L323.5 158.66 L353.0 147.39 L382.5 139.67 L412.0 132.26 L441.5 121.63 L471.0 113.58 L500.5 106.50 L530.0 101.67 L559.5 96.20 L589.0 90.40" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.0 348.00 L87.5 315.80 L117.0 295.19 L146.5 278.77 L176.0 269.43 L205.5 261.06 L235.0 256.23 L264.5 253.33 L294.0 252.37 L323.5 251.72 L353.0 251.40 L382.5 251.40 L412.0 251.40 L441.5 251.40 L471.0 251.40 L500.5 251.40 L530.0 251.40 L559.5 251.40 L589.0 251.40" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="589.0" cy="90.40" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="589.0" cy="251.40" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="599.0" y="89.40" fill="var(--src)">free text</text>
+    <text class="endsub" x="599.0" y="102.40">8 strings</text>
+    <text class="endlab" x="599.0" y="254.40" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="599.0" y="267.40">3 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 6 genomes both sources annotate: 18 source
+  product records and 18 module calls. Both curves start at zero. The dashed line
+  marks 18 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>CAP</td><td>Capsid protein</td><td>4</td></tr><tr><td>REP</td><td>Replication initiator protein Rep (HUH endonuclease and SF3 helicase)</td><td>3</td></tr><tr><td>ORF3</td><td>Uncharacterized lineage-specific ORF3 protein</td><td>3</td></tr><tr><td><i>unbound</i></td><td>—</td><td>1</td></tr></tbody></table></div><p class="note">Rarefaction over proteins: every annotated protein in the 6 genomes both sources annotate (18 source product records, 18 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>8</b> distinct strings, the module's <b>3</b>. At the depth both reach, 18 proteins, free text has used <b>8.0 strings against 3.0 &mdash; a 2.7-fold difference.</b> The source reaches 95% of its final size after 16 proteins, the module after 6.</p><p class="note"><b>The protein pool here is below the floor at which a rarefaction curve normally means anything.</b> Eighteen proteins are shared between the two sources, against a working floor of forty. The curve was computed anyway, over those eighteen, so every number above is measured rather than assumed &mdash; but it is measured on a pool a quarter the usual size, and the knee positions in particular should not be read as a property of the genus.</p><p class="note">What the number does show is the same thing the collapse table shows: the source vocabulary for these genomes is mostly <code>hypothetical protein</code>, <code>unknown</code> and positional ORF labels, and the module replaces it with three stable annotation strings.</p></section><p class="src">Generated from <code>melianvirus_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Kirkoviridae/work/Melianvirus/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>

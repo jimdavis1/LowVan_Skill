@@ -1,0 +1,14 @@
+{
+  "CAP":  {"anno": "Capsid protein",
+           "gene_symbol": "Cap",
+           "PMID_claude_generated": ["31071295", "28707271"],
+           "comment": "ORF1 in some deposits; the literature calls it Cp or Cap. 530 aa in almost every complete genome (1,593 nt), 541 aa in Porcine redondovirus 1. Basic arginine-rich N-terminus (approximately residues 1-60, ending in the invariant KRAKRQY); no published ARM boundary and no virion has been purified, so no mature peptide is derived. Capsid fold assigned by PHYRE2 only (ICTV Redondoviridae chapter)."},
+  "REP":  {"anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+           "gene_symbol": "Rep",
+           "PMID_claude_generated": ["31071295", "34406857", "41779823"],
+           "comment": "Rolling-circle replication initiator; HUH endonuclease plus SF3 helicase, and shown to mediate DNA strand transfer (PMID 34406857). Two length modes: 335-336 aa brisavirus, 347-350 aa vientovirus. Residue coordinates published against Vientovirus FB Rep (MK059763/QCD25311.1, 349 aa): endonuclease 2-114, metal ligands E48/H57/H59, catalytic Y99 (motif III YxxK), helicase 121-327, Walker A 177-GETGEGKT-184, arginine finger R291/R292 (PMID 41779823). Walker B and motif C are not published for this family."},
+  "ORF3": {"anno": "Uncharacterized lineage-specific ORF3 protein",
+           "gene_symbol": "ORF3",
+           "PMID_claude_generated": ["35186324", "31071295"],
+           "comment": "200 aa in 86 of 89 annotated deposits, at 14..616 on the capsid strand: entirely nested inside the 5' half of CAP, same strand, +13 nt offset, so a different reading frame. Conserved family-wide and of completely unknown function - never shown to be expressed - so it keeps the positional name the literature uses. ABSENT from PoSCV-5 (KJ433989) and from Apis mellifera virus 1 (MH973742), which is why it carries no copy_num."}
+}

@@ -1,0 +1,106 @@
+{
+ "Redondoviridae": {
+  "close_genomes": {
+   "Redondoviridae.1.dna": {
+    "genome_ids": "2732655.18.con.0001",
+    "genome_name": "Vientovirus ET738-6"
+   },
+   "Redondoviridae.2.dna": {
+    "genome_ids": "2732654.11.con.0001",
+    "genome_name": "Brisavirus ET239-3"
+   },
+   "Redondoviridae.3.dna": {
+    "genome_ids": "2563839.3.con.0001",
+    "genome_name": "Apis mellifera virus 1 BNH267"
+   },
+   "Redondoviridae.4.dna": {
+    "genome_ids": "2571078.3.con.0001",
+    "genome_name": "Human lung-associated brisavirus RC"
+   },
+   "Redondoviridae.5.dna": {
+    "genome_ids": "2571079.3.con.0001",
+    "genome_name": "Human lung-associated vientovirus AL"
+   },
+   "Redondoviridae.6.dna": {
+    "genome_ids": "2732655.13.con.0001",
+    "genome_name": "Vientovirus CM895-11"
+   },
+   "Redondoviridae.7.dna": {
+    "genome_ids": "2892551.3.con.0001",
+    "genome_name": "Porcine redondovirus 1 P20_29_BR"
+   }
+  },
+  "features": {
+   "CAP": {
+    "PMID_claude_generated": [
+     "31071295",
+     "28707271"
+    ],
+    "anno": "Capsid protein",
+    "bit_cutoff": 442,
+    "comment": "ORF1 in some deposits; the literature calls it Cp or Cap. 530 aa in almost every complete genome (1,593 nt), 541 aa in Porcine redondovirus 1. Basic arginine-rich N-terminus (approximately residues 1-60, ending in the invariant KRAKRQY); no published ARM boundary and no virion has been purified, so no mature peptide is derived. Capsid fold assigned by PHYRE2 only (ICTV Redondoviridae chapter).",
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "Cap",
+    "kmers": 1,
+    "max_len": 573,
+    "min_len": 414,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 21-genome panel (lowest 886.0 bits). Best cross-family hit from Circovirus+Cyclovirus rep contigs (50 contigs, 6-frame): 29.7 bits.",
+    "copy_num": 1
+   },
+   "ORF3": {
+    "PMID_claude_generated": [
+     "35186324",
+     "31071295"
+    ],
+    "anno": "Uncharacterized lineage-specific ORF3 protein",
+    "bit_cutoff": 182,
+    "comment": "200 aa in 86 of 89 annotated deposits, at 14..616 on the capsid strand: entirely nested inside the 5' half of CAP, same strand, +13 nt offset, so a different reading frame. Conserved family-wide and of completely unknown function - never shown to be expressed - so it keeps the positional name the literature uses. ABSENT from PoSCV-5 (KJ433989) and from Apis mellifera virus 1 (MH973742), which is why it carries no copy_num.",
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF3",
+    "kmers": 1,
+    "max_len": 228,
+    "min_len": 188,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 21-genome panel (lowest 364.9 bits). Best cross-family hit from Circovirus+Cyclovirus rep contigs (50 contigs, 6-frame): 0.0 bits."
+   },
+   "REP": {
+    "PMID_claude_generated": [
+     "31071295",
+     "34406857",
+     "41779823"
+    ],
+    "anno": "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+    "bit_cutoff": 265,
+    "comment": "Rolling-circle replication initiator; HUH endonuclease plus SF3 helicase, and shown to mediate DNA strand transfer (PMID 34406857). Two length modes: 335-336 aa brisavirus, 347-350 aa vientovirus. Residue coordinates published against Vientovirus FB Rep (MK059763/QCD25311.1, 349 aa): endonuclease 2-114, metal ligands E48/H57/H59, catalytic Y99 (motif III YxxK), helicase 121-327, Walker A 177-GETGEGKT-184, arginine finger R291/R292 (PMID 41779823). Walker B and motif C are not published for this family.",
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "Rep",
+    "kmers": 1,
+    "max_len": 384,
+    "min_len": 314,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "bit_cutoff_note": "measured: half the lowest genuine call on the 21-genome panel (lowest 530.8 bits). Best cross-family hit from Circovirus+Cyclovirus rep contigs (50 contigs, 6-frame): 99.0 bits.",
+    "copy_num": 1
+   }
+  },
+  "segments": {
+   "Single DNA Segment": {
+    "max_len": 3300,
+    "min_len": 2800,
+    "replicon_geometry": "circular"
+   }
+  }
+ }
+}

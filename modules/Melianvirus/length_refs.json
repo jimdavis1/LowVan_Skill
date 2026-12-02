@@ -1,0 +1,8 @@
+{
+ "REP":  {"min": 305, "max": 340, "pmid": "35312844",
+          "note": "Rep 327 aa in porcine CRESS DNA virus HNU-XX-2020 (PMID 35312844); coordinate table rep 226..1203 in strain 302_5 (PMID 34361862). Measured 320-327 aa (JF713718 325, JF713719 320, OM095377 327)."},
+ "CAP":  {"min": 165, "max": 200, "pmid": "35312844",
+          "note": "Capsid protein 175 aa in HNU-XX-2020 (PMID 35312844); ORF1 1366..1941 in strain 302_5 (PMID 34361862). Measured 174-190 aa. The 190 aa JF713718 protein carries a 16-residue N-terminal extension before the arginine-rich arm with no in-frame Met at the canonical position, so the upper bound admits it deliberately."},
+ "ORF3": {"min": 180, "max": 220, "pmid": "35312844",
+          "note": "Reported only as 'one protein (209 amino acids) of unknown function' (PMID 35312844); ORF2 1956..2543 = 195 aa in strain 302_5 (PMID 34361862). Measured 191-209 aa. Same orthogroup as Aglavirus ORF3."}
+}
