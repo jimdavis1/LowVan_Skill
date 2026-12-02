@@ -127,5 +127,7 @@ class protein replaces the 56-aa U-exon call (129951.1362 211 aa, exons
 164 + 77 + 395 nt; HAdV-1 10533.1211 211 aa, the paper's Ad1 length);
 canine and bovine adenoviruses unchanged. Two held-out species C lineages
 (HAdV-1 JPN_096, the "AdV-lum" genomes) are beyond the references' reach.
-The Adenoviridae pages predate this feature and still describe UXP as the
-U-exon ORF only.
+The Adenoviridae pages were updated for it on 1 Dec 2026: the Mastadenovirus
+coverage audit (55 features, UXP_SPLICED in the special list and as a section 07
+row) and PSSM registry (UXP_SPLICED as an external feature), and the UXP row in
+the other four audits. Call rates in those audits still predate the feature.

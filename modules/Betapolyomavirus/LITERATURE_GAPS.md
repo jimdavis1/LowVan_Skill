@@ -16,3 +16,8 @@ build. This records what was probed for and what was found.
 | VP2 | 2469 | PRESENT | VP2, NOT_MODELLED, UNASSIGNED, DISCARDED | PMID 3031509 |  |
 | VP3 | 2305 | PRESENT | VP3, NOT_MODELLED, UNASSIGNED | PMID 27093155 |  |
 | SV40-type VP4 (not carried) | 0 | ABSENT | — | Daniels 2007 PMID 17658947 -- contested, not carried |  |
+
+## Curator decisions, 1 Dec 2026
+
+- **Large T stays literature-only.** Junctions are carried only from published maps by alignment; a genome's own GenBank join is a submitter's claim and is never used to place one. Where no published junction reaches, large T is left uncalled and the coverage audit says so.
+- **Agnoprotein cutoff stays.** Agnoprotein is claimed only where a paper shows the protein (SV40, BK, JC). The homologous ORFs of SV12, baboon, chimpanzee and cercopithecine polyomaviruses score 98-100.5 bits against 119.8-141.8 for the three established species and are not called; add them when a paper shows the protein.

@@ -322,3 +322,25 @@ fold behaviour, not touched here.
 
 The coverage audit waited behind a voucher gate (`run_step11.sh`: below 250k)
 while another session's run held 330-375k; it launched at 139,833.
+
+## 16. Curator decisions, 1 Dec 2026
+
+Three open questions settled by the curator and recorded in each module's
+`LITERATURE_GAPS.md` and in section 07 of the coverage audits (republished the
+same day; only those sentences changed):
+
+1. **Large T stays literature-only** in every genus. Junctions are carried from
+   published maps by window alignment; a genome's own GenBank join is never used.
+   Genomes no published junction reaches get no large T call.
+2. **VP3 on MCPyV is accepted as a stated limit.** No cutoff separates the MCPyV
+   VP2 internal-Met region (338 bits) from genuine VP3 (153-481 bits).
+3. **The agnoprotein cutoff stays.** Agnoprotein is claimed only in SV40, BK and
+   JC; relatives' homologous ORFs (98-100.5 bits) are added if a paper shows the
+   protein.
+
+Also on 1 Dec: `annotate/tests/splice_multi_intron/run.sh` guards the
+multi-intron splice caller (SV40 17kT across the origin). It fails on any copy
+of the caller older than fe6031c4, which is what the Anelloviridae checkout holds
+uncommitted; that session was told how to merge (keep main's side of the one
+conflicting hunk) and to run the test afterwards.
+

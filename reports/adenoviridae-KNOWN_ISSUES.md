@@ -37,7 +37,8 @@ fiber census but route (correctly) to MultiFiber.
 
 ## 5. Unspliced calls of spliced genes start off-Met
 pol, pTP, IVa2 (and others with upstream exons) are called on the body exon; non-M start
-is expected there. UXP 3-exon product: see UXP_SET_ASIDE.md.
+is expected there. UXP 3-exon product: RESOLVED 1 Dec 2026 -- UXP_SPLICED calls it on species C
+genomes (multi-intron splice caller; Tollefson 2007, PMID 17881437). Elsewhere UXP is the U-exon ORF.
 
 ## Also set aside / not modelled
 Mature products not installed (<60% of precursors carry the site): see RESUME.md

@@ -14,3 +14,8 @@ build. This records what was probed for and what was found.
 | VP1 | 562 | PRESENT | VP1, NOT_MODELLED, DISCARDED, UNASSIGNED | PMID 205802 |  |
 | VP2 | 324 | PRESENT | VP2, UNASSIGNED, NOT_MODELLED | PMID 3031509 |  |
 | VP3 | 181 | PRESENT | VP3, UNASSIGNED, NOT_MODELLED | PMID 27093155 |  |
+
+## Curator decisions, 1 Dec 2026
+
+- **Large T stays literature-only.** Junctions are carried only from published maps by alignment; a genome's own GenBank join is a submitter's claim and is never used to place one. Where no published junction reaches, large T is left uncalled and the coverage audit says so.
+- **VP3 on Merkel cell polyomavirus is accepted as a stated limit.** MCPyV makes no VP3 (PMID 23990782), but its VP2 region scores 338 bits against genuine VP3s of 153-481 and no cutoff separates it. The feature is kept because it is called correctly on the rest of the genus; read VP3 on an MCPyV genome as a reading frame, not a protein.
