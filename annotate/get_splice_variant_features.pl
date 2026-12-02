@@ -11,6 +11,18 @@ use gjoseqlib;
 use Getopt::Long::Descriptive;
 use List::Util qw(max min);
 
+#  ---------------------------------------------------------------------------
+#  MULTI-INTRON SINCE 1 DEC 2026 (commit fe6031c4). A reference may carry
+#  several SD/SA pairs, one per intron; those go through multi_splice() below.
+#  One-pair references take the original path unchanged.
+#
+#  If you are merging an older working copy of this file onto main, resolve
+#  conflicts hunk by hunk. Never take "theirs" for the whole file: that
+#  silently drops multi_splice() and every 3+ exon product (polyomavirus 17kT,
+#  T', sT exon sets; adenovirus UXP_SPLICED) stops being called, with no error.
+#  Check with:  annotate/tests/splice_multi_intron/run.sh   (PASS x2, ~10 s)
+#  ---------------------------------------------------------------------------
+
 # Try to load version module; fall back to "dev" if not available
 my $tool_version;
 eval {

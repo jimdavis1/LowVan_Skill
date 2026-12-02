@@ -764,6 +764,31 @@ in 135 of 173 genomes against the 1333 nt the two-HSP build had measured. Pass
 `--deposits` and `--intron`, and take the intron from references that built
 from two HSPs or that reproduce a deposit — never from the scan's own output.
 
+**A product with more than one intron takes one reference with several SD/SA
+pairs.** Since 1 Dec 2026 `get_splice_variant_features.pl` reads any number of
+`SD:` / `SA:` pairs from a header, in transcript order, one per intron. Windows
+are pooled per junction index across the set, the stop must fall in the last
+exon, and the call carries one location tuple per exon. A one-pair header takes
+the original code path unchanged, so existing sets need nothing. Polyomavirus
+17kT, T′ and the Epsilon sT exon sets, and adenovirus `UXP_SPLICED`, are built
+this way. Format and an example are in `Splice-Variants/README.md`
+("More than one intron").
+
+Carry literature junctions to other genomes by alignment:
+`extend_anchor.py` aligns the whole region around a paper's genome (good when
+the region is one HSP), and `extend_windows.py` aligns each SD/SA window
+separately (needed when the region breaks into several HSPs; adenovirus UXP spans
+7.4 kb). **Do not place junctions de novo** by the nearest GT..AG or a
+pyrimidine tract: on Polyomaviridae Large T that disagreed with the genome's own
+deposit in 130 of 136 genomes. Check every set with the deposit-reproduction
+test before installing it. Where no reference reaches a genome, the product is
+not called there, and the audit says so.
+
+`annotate/tests/splice_multi_intron/run.sh` is the regression test (an SV40
+genome rotated so 17kT exon 2 crosses the origin). Run it after any merge that
+touches the splice caller: a whole-file "take theirs" from an older checkout
+drops the multi-intron path silently.
+
 **Verify every PMID; do not write one from memory.** Of three written from
 memory on 27 Oct 2026, two resolved to unrelated papers — an Italian cardiology
 trial and an SV40 T-antigen study — and both looked entirely plausible as bare
@@ -2176,6 +2201,8 @@ All take `--workdir` pointing at the module working directory, which looks like:
 | `check_annotations.py` | check annotation strings and gene symbols against the vocabulary |
 | `check_dlits.py` | verify DLIT citations resolve, and that model-proposed ones are flagged |
 | `check_dump.py` | verify the BV-BRC dump is complete and line-aligned |
+| `extend_anchor.py` | carry literature splice junctions to other genomes by whole-region alignment (one or many introns) |
+| `extend_windows.py` | the same by per-junction window alignment, for regions that break into several HSPs |
 | `json_canon.py` | one canonical JSON format so diffs show only real changes |
 | `repcontig_budget.py` | go/no-go: what fraction routes on a fixed reference budget |
 | `collection_engine.py` | the binning engine: rules, length windows, ambiguity, chemistry, accessory discovery, tracking files |
