@@ -1594,6 +1594,63 @@ it is. Run it in the first minute of any long job. Three kernel panics
 (`Cannot grow ipc space beyond IVAC_ENTRIES_MAX`) came from getting this wrong,
 and one wasted half-run came from assuming it rather than looking.
 
+#### Pass `-threads 1` and parallelise across genomes
+
+`annotate_by_viral_pssm.pl` sets its own default at line ~129:
+
+```perl
+unless ($threads){$threads = 8}
+```
+
+That value goes to `-num_threads` on **every** `blastn` (one per reference file
+per genome) and **every** `tblastn` (one per PSSM). So a driver running
+`xargs -P 8` over genomes is not asking for 8 threads — it is asking for
+**64 on a 10-core machine**. The job count looks like the dial and it is not;
+the thread default is, and it is invisible unless you read the perl.
+
+Pass `-threads 1` explicitly and let the job count carry the parallelism, since
+genomes are the axis that actually has independent work to divide:
+
+```bash
+cat ids | xargs -P 8 -n 1 ./ann_one.sh     # ann_one.sh passes -threads 1
+```
+
+**What it is worth, measured.** Anelloviridae v3 bootstrap, 3 Dec 2026, 10-core
+machine, 80 genomes per trial run to completion, configurations interleaved
+`A B A B` so drift is controlled by adjacent pairs:
+
+| jobs | threads | g/s |
+|---|---|---|
+| 8 | **1** | **0.45**, **0.37** |
+| 8 | 8 (the default) | 0.39, 0.33 |
+
+`-threads 1` is ahead in both pairings, by 15% and 12%. Throughput also decayed
+monotonically across the run regardless of configuration, which is why the
+pairing matters: a single A-then-B comparison on this machine would have been
+read as a much larger effect than the real one.
+
+**Benchmark the annotator honestly or not at all.** Four runs in that session
+produced numbers that had to be discarded, and not one of them errored:
+
+- Killing the parent `xargs` leaves `blastn` children running into the next
+  trial. Read load at trial start — 36 and 61 meant the previous trial was
+  still draining. Wait for `blastn` and `tblastn` to disappear, not just for
+  the perl that launched them, and **never** `pkill` a blast on a shared
+  machine.
+- The drivers skip a genome that already has a `.feature.tbl`. A slice of
+  already-done genomes therefore completes in 0s and measures nothing, while
+  reporting a confident `80/80 genomes`. Build the todo list by subtracting
+  **every** directory already annotated, the benchmark's own included.
+  `80/80 in 0s` is the tell; `80/80` by itself reads like success.
+- Fixed wall-clock with a variable genome count is noisier than fixed work run
+  to completion. Use the latter.
+
+**Then budget the real run from it.** Per-genome cost scales with the reference
+count, not genome size: a family repo of 73 references is 73 process launches
+per genome before any PSSM is tried. At 0.4 g/s a 4,000-genome bootstrap
+iteration is about 2.8 hours — time a slice and project before launching, not
+after.
+
 **Merge segmented genomes first.** A segmented virus is stored one record per
 segment, so every genome counts as several and a fully annotated one looks like
 a handful of partials. 56 Dichorhavirus records are 28 genomes; scoring them as
