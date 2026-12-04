@@ -351,6 +351,37 @@ Three things make this a different build from the human genera:
    module is a measurement, not an assumption -- and the module is 136 genomes
    spanning both.
 
+### What happened when the mRNA3 pair was built (4 Dec 2026)
+
+All four products are now declared. Three things are worth keeping:
+
+**The builder was the limit, and it was invisible.** `multi_splice()` had read
+N SD/SA pairs since 1 Dec, but `build_splice_refs.py` could only write one
+pair. A product that cannot be written down is never asked for, so nothing in
+the pipeline reports it: the module simply had four features instead of six and
+every page was internally consistent. `--introns N` closes it, and the
+regression test at `skill/scripts/tests/build_splice_refs_introns/run.sh`
+asserts the one-intron path is **byte-identical** to `28647ae8`, because every
+reference set already in `Splice-Variants` was built by that path.
+
+**A short first exon defeats a genome-wide tblastn.** ORF1/1/2's exons are 40,
+38 and 203 aa. At 1e-5 tblastn reported only the last two *on the genome the
+junctions were taken from*, and every genome was dropped as "without 3 usable
+HSPs". The one-intron path had a rescue for exactly this -- re-search the
+uncovered N-terminal residues against the sequence upstream of the exon that
+was found -- and it is now the N-intron rescue. Only the FIRST exon is rescued:
+a missing internal exon would have to be placed between two known boundaries,
+which is the junction the method exists to measure.
+
+**The projection answered question 3 on its own.** Every *Torque teno sus
+virus 1a* genome in the module yields no two-intron reference; nearly every
+TTSuV2 genome yields one. The paper maps TTSuV2, and the references stop where
+the paper does without being told to. The derivation was also checked before it
+was trusted: splicing GU456386 at the published coordinates reproduces the
+shipped ORF1/1 and ORF2/2 seeds byte for byte, which is what licenses taking
+the two-intron seeds the same way. The paper does not state the products'
+lengths, so 141 aa and 224 aa are **derived here**, and labelled as such.
+
 ## The defect the coverage audit actually found (4 Dec 2026)
 
 Not a splice problem, but it was found by this work and it changes the numbers

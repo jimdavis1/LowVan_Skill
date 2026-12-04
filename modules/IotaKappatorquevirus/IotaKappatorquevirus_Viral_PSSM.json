@@ -1,77 +1,99 @@
 {
-    "IotaKappatorquevirus": {
-        "close_genomes": {
-            "IotaKappatorquevirus.1.dna": {
-                "genome_ids": "687387.444",
-                "genome_name": "Torque teno sus virus 1b TTV2SH"
-            },
-            "IotaKappatorquevirus.2.dna": {
-                "genome_ids": "687386.222",
-                "genome_name": "Torque teno sus virus 1a TTV1-SC2"
-            }
-        },
-        "features": {
-            "ORF1": {
-                "PMID_claude_generated": [
-                    "41910247"
-                ],
-                "anno": "ORF1 capsid protein",
-                "bit_cutoff": 60,
-                "coverage_cutoff": 0.65,
-                "downstream_ext": 1,
-                "feature_type": "CDS",
-                "gene_symbol": "ORF1",
-                "kmers": 1,
-                "max_len": 682,
-                "min_len": 534,
-                "segment": "Single DNA Segment",
-                "type": "CDS",
-                "upstream_ext": 1
-            },
-            "ORF1_1": {
-                "PMID_claude_generated": [
-                    "22491450"
-                ],
-                "anno": "ORF1/1 spliced protein",
-                "feature_type": "CDS",
-                "gene_symbol": "ORF1/1",
-                "segment": "Single DNA Segment",
-                "special": "splice",
-                "type": "CDS"
-            },
-            "ORF2": {
-                "anno": "Uncharacterized lineage-specific protein",
-                "bit_cutoff": 25,
-                "coverage_cutoff": 0.65,
-                "downstream_ext": 1,
-                "feature_type": "CDS",
-                "gene_symbol": "ORF2",
-                "kmers": 1,
-                "max_len": 81,
-                "min_len": 63,
-                "segment": "Single DNA Segment",
-                "type": "CDS",
-                "upstream_ext": 1
-            },
-            "ORF2_2": {
-                "PMID_claude_generated": [
-                    "22491450"
-                ],
-                "anno": "ORF2/2 spliced protein",
-                "feature_type": "CDS",
-                "gene_symbol": "ORF2/2",
-                "segment": "Single DNA Segment",
-                "special": "splice",
-                "type": "CDS"
-            }
-        },
-        "segments": {
-            "Single DNA Segment": {
-                "max_len": 2917,
-                "min_len": 1970,
-                "replicon_geometry": "circular"
-            }
-        },
-        "splice_id": 90
-    }
+   "IotaKappatorquevirus": {
+      "close_genomes": {
+         "IotaKappatorquevirus.1.dna": {
+            "genome_ids": "687387.444",
+            "genome_name": "Torque teno sus virus 1b TTV2SH"
+         },
+         "IotaKappatorquevirus.2.dna": {
+            "genome_ids": "687386.222",
+            "genome_name": "Torque teno sus virus 1a TTV1-SC2"
+         }
+      },
+      "features": {
+         "ORF1": {
+            "PMID_claude_generated": [
+               "41910247"
+            ],
+            "anno": "ORF1 capsid protein",
+            "bit_cutoff": 60,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "ORF1",
+            "kmers": 1,
+            "max_len": 682,
+            "min_len": 534,
+            "segment": "Single DNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "ORF1_1": {
+            "PMID_claude_generated": [
+               "22491450"
+            ],
+            "anno": "ORF1/1 spliced protein",
+            "feature_type": "CDS",
+            "gene_symbol": "ORF1/1",
+            "segment": "Single DNA Segment",
+            "special": "splice",
+            "type": "CDS"
+         },
+         "ORF1_1_2": {
+            "PMID_claude_generated": [
+               "22491450"
+            ],
+            "anno": "ORF1/1/2 spliced protein",
+            "feature_type": "CDS",
+            "gene_symbol": "ORF1/1/2",
+            "segment": "Single DNA Segment",
+            "special": "splice",
+            "type": "CDS"
+         },
+         "ORF2": {
+            "anno": "Uncharacterized lineage-specific protein",
+            "bit_cutoff": 25,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "ORF2",
+            "kmers": 1,
+            "max_len": 81,
+            "min_len": 63,
+            "segment": "Single DNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "ORF2_2": {
+            "PMID_claude_generated": [
+               "22491450"
+            ],
+            "anno": "ORF2/2 spliced protein",
+            "feature_type": "CDS",
+            "gene_symbol": "ORF2/2",
+            "segment": "Single DNA Segment",
+            "special": "splice",
+            "type": "CDS"
+         },
+         "ORF2_2_3": {
+            "PMID_claude_generated": [
+               "22491450"
+            ],
+            "anno": "ORF2/2/3 spliced protein",
+            "feature_type": "CDS",
+            "gene_symbol": "ORF2/2/3",
+            "segment": "Single DNA Segment",
+            "special": "splice",
+            "type": "CDS"
+         }
+      },
+      "segments": {
+         "Single DNA Segment": {
+            "max_len": 2917,
+            "min_len": 1970,
+            "replicon_geometry": "circular"
+         }
+      },
+      "splice_id": 90
+   }
 }

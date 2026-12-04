@@ -3,21 +3,30 @@
 4 December 2026. Six modules shipped. These are the things a reader should
 know before trusting a call, in the order they are likely to matter.
 
-## 1. Two published TTSuV2 products cannot be expressed
+## 1. ~~Two published TTSuV2 products cannot be expressed~~ — CLOSED 4 Dec 2026
 
-`IotaKappatorquevirus` declares `ORF1_1` and `ORF2_2`, built from the
-transcription map in Huang *et al.* 2012 (PMID 22491450). That paper describes
-**four** products, not two: TTSuV2 has a two-intron architecture, and mRNA3
-removes both introns to give ORF1/1/2 and ORF2/2/3, with a frame switch at
-each junction.
+`IotaKappatorquevirus` now declares all four products of the transcription map
+in Huang *et al.* 2012 (PMID 22491450): `ORF1_1` and `ORF2_2` from mRNA2, and
+`ORF1_1_2` and `ORF2_2_3` from mRNA3, which removes both introns (648–1988 and
+2103–2193 on GU456386) and shifts the frame at the second junction.
 
-The splice **caller** has handled N introns since 1 December 2026
-(`multi_splice()`). `build_splice_refs.py` still builds one-intron reference
-sets only, so there is no way to write a reference for a three-exon product.
+It was never a biology question and never the caller: `multi_splice()` has read
+N SD/SA pairs since 1 December, but `build_splice_refs.py` could only *write*
+one pair, so a three-exon product could not be put into the reference format
+and was never asked for. The builder takes `--introns N` as of 4 December;
+`skill/scripts/tests/build_splice_refs_introns/run.sh` asserts both that the
+two-intron case works and that the one-intron path is byte-identical to
+`28647ae8`, since every reference set in `Splice-Variants` was built by it.
 
-**This is a tool limit, not a biology question.** Extending the builder is
-scoped and known; until then the module declares the two products it can
-express and is silent about the other two.
+Measured on the 60 exemplars: ORF1/1/2 at 50.0% and ORF2/2/3 at 58.3%, each on
+**exactly the genomes** its mRNA2 sibling is called on, each as a three-exon
+feature, and both reproducing the published-coordinate products byte for byte
+on GU456386. Every *Torque teno sus virus 1a* genome yields no two-intron
+reference at all — the paper maps TTSuV2, and the projection agrees.
+
+What remains open here is the same thing that is open for the mRNA2 pair: all
+four sets descend from one genotype's map, so the rate is bounded by that and
+not by the biology (see §4).
 
 ## 2. Lambdatorquevirus ships with no spliced feature at all
 

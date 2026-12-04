@@ -2,12 +2,12 @@
  "title": "IotaKappatorquevirus Coverage Audit",
  "eyebrow": "LowVan module audit &middot; Anelloviridae",
  "h1": "IotaKappatorquevirus",
- "subhead": "Porcine TTSuV &mdash; a different transcription unit, rebuilt from one paper",
- "standfirst": "IotaKappatorquevirus is 136 genomes of porcine torque teno sus virus, and the one module in this family whose spliced features were built from a single published mRNA map rather than grown across a genus.",
+ "subhead": "Porcine TTSuV &mdash; a two-intron transcription unit, rebuilt from one paper",
+ "standfirst": "IotaKappatorquevirus is 136 genomes of porcine torque teno sus virus, the one module in this family whose spliced features were built from a single published mRNA map rather than grown across a genus, and the only one that calls a protein made of three exons.",
  "headline_tiles": [
   [
-   "4",
-   "features declared, 2 spliced"
+   "6",
+   "features declared, 4 spliced"
   ],
   [
    "4",
@@ -68,6 +68,14 @@
        "22491450"
       ],
       [
+       "ORF1/1/2",
+       "ORF1/1/2 spliced protein",
+       "ORF1/1/2",
+       "splice reference",
+       "&mdash;",
+       "22491450"
+      ],
+      [
        "ORF2",
        "Uncharacterized lineage-specific protein",
        "ORF2",
@@ -79,6 +87,14 @@
        "ORF2/2",
        "ORF2/2 spliced protein",
        "ORF2/2",
+       "splice reference",
+       "&mdash;",
+       "22491450"
+      ],
+      [
+       "ORF2/2/3",
+       "ORF2/2/3 spliced protein",
+       "ORF2/2/3",
        "splice reference",
        "&mdash;",
        "22491450"
@@ -94,11 +110,11 @@
   {
    "num": "02",
    "title": "How it was built",
-   "lede": "Rebuilt from scratch, and its spliced features rebuilt from the literature.",
+   "lede": "Rebuilt from scratch, and its four spliced features rebuilt from the literature.",
    "blocks": [
     {
      "type": "prose",
-     "html": "This is the third attempt at the family and the first that works. The two before it produced nine modules from 32,584 deposits; this one begins by throwing those inputs away. A fresh download admitted only sequences &ge;&nbsp;2000&nbsp;nt &mdash; the earlier Alphatorquevirus &quot;module&quot; had a median deposit length of 404&nbsp;nt and was 61% fragments &mdash; and then binned by homology with MMseqs2 (70% identity over the full nucleotide sequence, then 80% keeping clusters of &ge;&nbsp;11 members) <em>before</em> any name was read. 32,584 deposits across nine modules became 4,006 genomes across six. This module's two spliced features &mdash; <code>ORF1_1</code> and <code>ORF2_2</code> &mdash; had been fragment PSSMs and were retired with the others, then rebuilt from Huang <em>et al.</em> 2012 (PMID&nbsp;22491450), which maps the TTSuV2 transcription unit on GU456386. Both introns were verified GT&hellip;AG on that accession before anything was projected from them; the projection then placed 76 of 76 ORF1/1 references at each genome's own ORF1 start and 82 of 82 ORF2/2 references at its own ORF2 start."
+     "html": "This is the third attempt at the family and the first that works. The two before it produced nine modules from 32,584 deposits; this one begins by throwing those inputs away. A fresh download admitted only sequences &ge;&nbsp;2000&nbsp;nt &mdash; the earlier Alphatorquevirus &quot;module&quot; had a median deposit length of 404&nbsp;nt and was 61% fragments &mdash; and then binned by homology with MMseqs2 (70% identity over the full nucleotide sequence, then 80% keeping clusters of &ge;&nbsp;11 members) <em>before</em> any name was read. 32,584 deposits across nine modules became 4,006 genomes across six. This module's spliced features had been fragment PSSMs and were retired with the others, then rebuilt from Huang <em>et al.</em> 2012 (PMID&nbsp;22491450), which maps the TTSuV2 transcription unit on GU456386. Both introns were verified GT&hellip;AG on that accession before anything was projected from them &mdash; intron&nbsp;1 at 648&ndash;1988 (1,341&nbsp;nt) and intron&nbsp;2 at 2103&ndash;2193 (91&nbsp;nt). Removing intron&nbsp;1 alone gives mRNA2 and its two products <code>ORF1_1</code> and <code>ORF2_2</code>; removing both gives mRNA3 and its two, <code>ORF1_1_2</code> and <code>ORF2_2_3</code>, added on 4&nbsp;December. <strong>The derivation was checked before it was trusted:</strong> splicing GU456386 at the published coordinates reproduces the shipped ORF1/1 and ORF2/2 seeds byte for byte, which is what licenses the two-intron seeds taken the same way. The projection then placed 76 of 76 ORF1/1 and 73 of 73 ORF1/1/2 references at each genome's own ORF1 start, and 82 of 82 ORF2/2 and 82 of 82 ORF2/2/3 references at its own ORF2 start &mdash; a start the builder reached by walking upstream for an initiator, with no knowledge of what the annotator had called there."
     },
     {
      "type": "prose",
@@ -136,6 +152,13 @@
        "76 references"
       ],
       [
+       "ORF1/1/2",
+       "&mdash;",
+       "&mdash;",
+       "splice_id 90",
+       "73 references"
+      ],
+      [
        "ORF2",
        25,
        0.65,
@@ -144,6 +167,13 @@
       ],
       [
        "ORF2/2",
+       "&mdash;",
+       "&mdash;",
+       "splice_id 90",
+       "82 references"
+      ],
+      [
+       "ORF2/2/3",
        "&mdash;",
        "&mdash;",
        "splice_id 90",
@@ -211,6 +241,12 @@
        "30 of 60 exemplars &mdash; spliced, 76 nucleotide references"
       ],
       [
+       "ORF1/1/2",
+       "50.0",
+       50.0,
+       "30 of 60 exemplars &mdash; spliced, 73 nucleotide references"
+      ],
+      [
        "ORF2",
        "100.0",
        100.0,
@@ -221,13 +257,19 @@
        "58.3",
        58.3,
        "35 of 60 exemplars &mdash; spliced, 82 nucleotide references"
+      ],
+      [
+       "ORF2/2/3",
+       "58.3",
+       58.3,
+       "35 of 60 exemplars &mdash; spliced, 82 nucleotide references"
       ]
      ]
     },
     {
      "type": "verdict",
      "kind": "warn",
-     "html": "ORF1 100.0%, ORF2 100.0%, and the two spliced products at 50.0% and 58.3%. The spliced rates are bounded by reference count (76 and 82) and by the fact that both sets descend from <em>one</em> genotype's published map."
+     "html": "ORF1 100.0%, ORF2 100.0%, and the four spliced products at 50.0%, 50.0%, 58.3% and 58.3%. <strong>The mRNA3 products call on exactly the genomes their mRNA2 siblings do</strong> &mdash; the same 30 for the ORF1 pair and the same 35 for the ORF2 pair, not merely the same count &mdash; which is what a shared transcription unit should look like. The spliced rates are bounded by reference count (76, 73, 82 and 82) and by the fact that all four sets descend from <em>one</em> genotype's published map."
     }
    ]
   },
@@ -258,6 +300,12 @@
        "&mdash;"
       ],
       [
+       "ORF1/1/2",
+       0,
+       "0",
+       "&mdash;"
+      ],
+      [
        "ORF2",
        2,
        "54",
@@ -265,6 +313,12 @@
       ],
       [
        "ORF2/2",
+       0,
+       "0",
+       "&mdash;"
+      ],
+      [
+       "ORF2/2/3",
        0,
        "0",
        "&mdash;"
@@ -284,12 +338,12 @@
    "blocks": [
     {
      "type": "prose",
-     "html": "<strong>Two of the four published products are missing.</strong> TTSuV2 has a two-intron architecture, not the human genera's one: mRNA2 removes intron&nbsp;1 and yields ORF1/1 and ORF2/2, while mRNA3 removes both and yields ORF1/1/2 and ORF2/2/3, with frame switches at each junction. This module declares only the first pair. The reason is a tool limit stated plainly: the splice <em>caller</em> has handled N introns since 1 December 2026, but <code>build_splice_refs.py</code> still builds one-intron reference sets only, so there is no way to express ORF1/1/2 or ORF2/2/3 in the reference format. Extending the builder is a known, scoped next step, not a biology question. <strong>One genotype is one genotype.</strong> Both reference sets were projected from GU456386; the held-out work on the human genera showed that a single-genotype seed measures its own clade well and declines outside it."
+     "html": "<strong>All four published products are now declared, and the tool limit that held two of them back is worth recording.</strong> TTSuV2 has a two-intron architecture, not the human genera's one: mRNA2 removes intron&nbsp;1 and yields ORF1/1 and ORF2/2, while mRNA3 removes both and yields ORF1/1/2 and ORF2/2/3, the frame shifting at the second junction so that ORF2/2/3 diverges from ORF2/2 rather than merely ending early. Until 4&nbsp;December this module declared only the first pair, and the reason was neither the biology nor the caller: <code>get_splice_variant_features.pl</code> has read N SD/SA pairs since 1&nbsp;December, but <code>build_splice_refs.py</code> could only <em>write</em> one pair, so the two-intron products could not be expressed in the reference format and were never asked for. They were absent, not wrong, and nothing in the pipeline could have reported them. <strong>The first exon was the obstacle.</strong> ORF1/1/2's three exons are 40, 38 and 203 aa, and a genome-wide tblastn at 1e-5 reports only the last two &mdash; on the very genome the junctions were taken from. The builder now re-searches the uncovered N-terminal residues against the sequence upstream of the exon it did find, which is the rescue the one-intron path already had. <strong>The products stop at the species boundary, and that is the expected answer.</strong> Every <em>Torque teno sus virus 1a</em> genome in the module yields no two-intron reference at all, while nearly every TTSuV2 genome yields one: the paper maps TTSuV2, and the projection agrees without being told. <strong>One genotype is one genotype.</strong> All four reference sets were projected from GU456386; the held-out work on the human genera showed that a single-genotype seed measures its own clade well and declines outside it."
     },
     {
      "type": "verdict",
      "kind": "warn",
-     "html": "ORF1/1/2 and ORF2/2/3 are published, are real, and are not here. The blocker is the reference builder, and it is recorded in <code>splice/DESIGN.md</code> as such."
+     "html": "ORF1/1/2 and ORF2/2/3 are published, are real, and are now called &mdash; as three-exon features, on exactly the genomes that carry their mRNA2 siblings, reproducing the published-coordinate products byte for byte on GU456386."
     }
    ]
   },
@@ -336,7 +390,7 @@
     },
     {
      "type": "prose",
-     "html": "The 6 distinct BV-BRC product strings behind this module's collections collapse to 2 controlled annotations (3.0&times;) &mdash; both sides counted over the same features, so the retired collections still on disk are excluded. Where that output number looks smaller than the feature count, it is: every feature no paper gives a function to carries the <em>same</em> string, &quot;Uncharacterized lineage-specific protein&quot;, which is the convention that keeps this module from inventing biology &mdash; and, on 4 December, the convention that broke a pipeline stage using that string as a feature's identity. The rarefaction is the sharper statement: sampling the same genomes, the source vocabulary is still climbing at 14.0 strings per 122 genomes while the module's is flat at 4.0 (3.5&times;). 4 sequences were left unbinned; they are listed on the string-collapse page rather than forced into a feature."
+     "html": "The 6 distinct BV-BRC product strings behind this module's collections collapse to 2 controlled annotations (3.0&times;) &mdash; both sides counted over the same features, so the retired collections still on disk are excluded. Where that output number looks smaller than the feature count, it is: every feature no paper gives a function to carries the <em>same</em> string, &quot;Uncharacterized lineage-specific protein&quot;, which is the convention that keeps this module from inventing biology &mdash; and, on 4 December, the convention that broke a pipeline stage using that string as a feature's identity. The rarefaction is the sharper statement: sampling the same genomes, the source vocabulary is still climbing at 14.0 strings per 122 genomes while the module's is flat at 6.0 (2.3&times;). 4 sequences were left unbinned; they are listed on the string-collapse page rather than forced into a feature."
     }
    ]
   }

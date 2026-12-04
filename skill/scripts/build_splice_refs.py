@@ -1,29 +1,40 @@
 #!/usr/bin/env python3
-"""Build Splice-Variants references for a one-intron CDS, from a query protein.
+"""Build Splice-Variants references for a spliced CDS, from a query protein.
 
 For a protein the literature describes but the dump does not call -- the ones
 SKILL.md step 2b turns up -- there is no collection to cluster, so there is no
-PSSM to build. If its CDS crosses exactly ONE intron it is instead a splice
+PSSM to build. If its CDS crosses one or more introns it is instead a splice
 feature, and get_splice_variant_features.pl can call it from references of the
 shape Splice-Variants/README.md defines.
 
 "Doubly spliced" in a paper is about the TRANSCRIPT. Count only the junctions
 the CODING sequence crosses: a leader junction upstream of the start codon
-does not count, and the caller models one intron, not one splice event.
+does not count. Pass that count as --introns.
 
     MMTV Rem   301 aa  = SP + C-term            one CDS intron   PMID 16282474
     PFV  Bet   482 aa  = Bel-1[1..88] + Bel-2   one CDS intron   PMID 1846194
+    TTSuV2 ORF1/1/2    = three exons            two CDS introns  PMID 22491450
+
+MULTI-INTRON SINCE 4 DEC 2026. get_splice_variant_features.pl has handled N
+introns since commit fe6031c4 (1 Dec), through multi_splice(), but this script
+built one-intron sets only -- so the published two-intron products of Torque
+teno sus virus 2, ORF1/1/2 and ORF2/2/3, could not be written down and were
+therefore never asked for. The caller was never the limit; the builder was.
+--introns 1 is the default and takes exactly the path it always did.
 
 Method, which is also the verification: tblastn the query protein against each
-genome, take the two plus-strand HSPs that run in query order without
-overlapping on the genome, nudge the exon boundary within +/-3 nt onto a
-canonical GT..AG, then TRANSLATE the spliced product. A reference is kept only
-if it starts at M, carries no internal stop, and lands within 10% of the query
-length. Everything else is dropped and counted -- the drops are the evidence
-that the junction is real, not a BLAST artefact.
+genome, take N+1 plus-strand HSPs that run in query order without overlapping
+on the genome, nudge each exon boundary onto a canonical GT..AG, then TRANSLATE
+the spliced product. A reference is kept only if it starts at M, carries no
+stop before the last exon, and lands within 10% of the query length.
+Everything else is dropped and counted -- the drops are the evidence that the
+junctions are real, not a BLAST artefact.
 
     python3 build_splice_refs.py --query bet.faa --contigs Contigs.Spuma \
             --out Spumaretrovirinae/BET.fasta --name BET
+    python3 build_splice_refs.py --query orf1_1_2.faa --introns 2 \
+            --contigs Contigs.IK --out IotaKappatorquevirus/ORF1_1_2.fasta \
+            --name ORF1_1_2 --min-contig 1900
 """
 import argparse, glob, os, subprocess, sys, tempfile
 
@@ -139,12 +150,80 @@ def exon_a_starts(seq, exA_s, back=300):
     return out
 
 
+def hsp_chains(plus, n_exons, cap):
+    """Every ordered run of n_exons HSPs that could be the exons, best first.
+
+    The one-intron rule, generalised: consecutive HSPs must advance in the
+    QUERY (with 10 residues of slack, because tblastn's boundaries are a few
+    codons loose) and must not go backwards on the GENOME. For n_exons == 2
+    this enumerates exactly the pairs the previous revision did, in the same
+    order -- best exon B first, since the 3'-most exon carries most of the
+    protein and is the piece the junctions are measured against.
+
+    `cap` bounds the search. A 2-intron chain over k HSPs is O(k^3), and a
+    genome whose query hits 30 times would otherwise cost 27,000 chains before
+    a single translation is attempted.
+    """
+    out = []
+
+    def walk(chain):
+        if len(out) >= cap:
+            return
+        if len(chain) == n_exons:
+            out.append(tuple(chain)); return
+        last = chain[-1]
+        for h in plus:
+            if last[1] < h[0] + 10 and last[3] < h[2]:
+                walk(chain + [h])
+
+    for h in plus:
+        walk([h])
+    #  3'-most exon's bitscore dominates, then the next, and so on inwards.
+    out.sort(key=lambda ch: tuple(-h[4] for h in reversed(ch)))
+    return out
+
+
+def boundary_combos(per_junction, cap):
+    """Rank combinations of per-junction (donor nudge, acceptor nudge).
+
+    Each junction contributes its own candidate list, already sorted nearest
+    first. The product is ranked by total displacement so the combination that
+    moves every boundary least is tried first -- the N-intron form of
+    "nearest boundary first". With one junction this returns that junction's
+    own list, in its own order, so the one-intron path is unchanged.
+    """
+    combos = [()]
+    for cands in per_junction:
+        combos = [c + (x,) for c in combos for x in cands]
+        combos.sort(key=lambda c: (sum(abs(d) + abs(e) for d, e in c),
+                                   abs(c[0][0])))
+        combos = combos[:cap]
+    return combos
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--query", required=True, help="protein FASTA, one sequence")
     p.add_argument("--contigs", required=True, help="dir of <genome_id>.fna")
     p.add_argument("--out", required=True)
     p.add_argument("--name", required=True, help="feature key, for the report")
+    p.add_argument("--introns", type=int, default=1,
+                   help="how many introns the CODING sequence crosses "
+                        "(default 1). Count junctions the CDS crosses, not "
+                        "splice events in the transcript: a leader junction "
+                        "upstream of the start codon is not one of these. "
+                        "N introns means N+1 exons and N SD/SA pairs in each "
+                        "reference header, which is what multi_splice() in "
+                        "get_splice_variant_features.pl consumes.")
+    p.add_argument("--max-chains", type=int, default=400,
+                   help="cap on HSP chains enumerated per genome (default "
+                        "400). Only binds with --introns >= 2, where the "
+                        "search is cubic or worse in the HSP count.")
+    p.add_argument("--max-combos", type=int, default=400,
+                   help="cap on boundary combinations tried per chain "
+                        "(default 400). With --noncanonical and N junctions "
+                        "the product is (2*nudge+1)^(2N), so this is what "
+                        "keeps a 2-intron noncanonical run finite.")
     p.add_argument("--min-contig", type=int, default=3000,
                    help="skip contigs shorter than this as assembly fragments "
                         "(default 3000). THE DEFAULT IS SIZED FOR LARGER "
@@ -242,35 +321,50 @@ def main():
         #  reproduced the same wrong join on that genome. 14 of 103 PTLV-1
         #  references carried a mismatched N-terminus, one of them with stop
         #  codons in it.
-        pairs = [(plus[i], plus[j])
-                 for i in range(len(plus)) for j in range(len(plus))
-                 if i != j and plus[i][1] < plus[j][0] + 10
-                 and plus[i][3] < plus[j][2]]
-        #  best exon B first: it carries most of the protein and is the piece
-        #  the junction is measured against.
-        pairs.sort(key=lambda t: (-t[1][4], -t[0][4]))
-        if not pairs:
-            #  one long HSP that does not start at residue 1: the missing
-            #  N-terminus is exon A, too short for the genome-wide search.
-            y = max(plus, key=lambda v: v[4])
-            x = head_hsp(qseq, seq, int(y[0]) - 1, int(y[2]) - 1, tmpd)
-            if x is None or not (x[1] < y[0] + 10):
+        chains = hsp_chains(plus, a.introns + 1, a.max_chains)
+        if not chains:
+            #  The chain is one HSP short and what is missing is the
+            #  N-TERMINUS: the 5'-most exon is too small for a genome-wide
+            #  tblastn to see. Re-search the uncovered N-terminal residues
+            #  alone, against only the sequence upstream of the exon that WAS
+            #  found. Measured on TTSuV2 ORF1/1/2, 4 Dec 2026: its three exons
+            #  are 40, 38 and 203 aa, and at 1e-5 tblastn reported only the
+            #  last two -- on the genome the junctions were taken FROM. Every
+            #  genome was dropped as "without 3 usable HSPs".
+            #
+            #  Only the first exon is rescued, and only one of them. A missing
+            #  INTERNAL exon would have to be placed between two known
+            #  boundaries, which is the junction the method exists to measure;
+            #  guessing it here would make the drop counters meaningless.
+            base = hsp_chains(plus, a.introns, a.max_chains) if a.introns > 1 \
+                else [(max(plus, key=lambda v: v[4]),)]
+            got = None
+            for ch0 in base[:a.max_pairs]:
+                x = head_hsp(qseq, seq, int(ch0[0][0]) - 1, int(ch0[0][2]) - 1, tmpd)
+                if x is not None and x[1] < ch0[0][0] + 10 and x[3] < ch0[0][2]:
+                    got = (x,) + tuple(ch0); break
+            if got is None:
                 stats["no2hsp"] += 1; continue
-            pairs = [(x, y)]
+            chains = [got]
+        if not chains:
+            stats["no2hsp"] += 1; continue
         hits, why = [], "stop"
-        for x, y in pairs[:a.max_pairs]:
-            exA_s, exA_e, exB_s = int(x[2]), int(x[3]), int(y[2])
+        for ch in chains[:a.max_pairs]:
+            exA_s = int(ch[0][2])
 
-            #  Every GT..AG the window reaches, nearest boundary first, and the
-            #  first one whose SPLICED TRANSLATION is a real protein wins. Taking
-            #  the first canonical dinucleotide instead picks a junction that is
-            #  merely possible over the one that codes.
-            cand = sorted(((d, e) for d in range(-a.nudge, a.nudge + 1)
-                           for e in range(-a.nudge, a.nudge + 1)
-                           if seq[exA_e + d:exA_e + d + 2] == "GT"
-                           and seq[exB_s + e - 3:exB_s + e - 1] == "AG"),
-                          key=lambda t: (abs(t[0]) + abs(t[1]), abs(t[0])))
-            if not cand and a.noncanonical:
+            #  Every GT..AG each window reaches, nearest boundary first, and the
+            #  first combination whose SPLICED TRANSLATION is a real protein wins.
+            #  Taking the first canonical dinucleotide instead picks a junction that
+            #  is merely possible over the one that codes.
+            per_junction, usable = [], True
+            for k in range(a.introns):
+              exA_e, exB_s = int(ch[k][3]), int(ch[k + 1][2])
+              cand = sorted(((d, e) for d in range(-a.nudge, a.nudge + 1)
+                             for e in range(-a.nudge, a.nudge + 1)
+                             if seq[exA_e + d:exA_e + d + 2] == "GT"
+                             and seq[exB_s + e - 3:exB_s + e - 1] == "AG"),
+                            key=lambda t: (abs(t[0]) + abs(t[1]), abs(t[0])))
+              if not cand and a.noncanonical:
                 #  GT..AG IS THIS SCRIPT'S RULE, NOT THE CALLER'S.
                 #  get_splice_variant_features.pl never looks at the dinucleotide:
                 #  it takes the SD and SA windows from the reference header and
@@ -289,8 +383,12 @@ def main():
                 cand = sorted(((d, e) for d in range(-a.nudge, a.nudge + 1)
                                for e in range(-a.nudge, a.nudge + 1)),
                               key=lambda t: (abs(t[0]) + abs(t[1]), abs(t[0])))
-            if not cand:
+              if not cand:
+                usable = False; break
+              per_junction.append(cand)
+            if not usable:
                 stats["nojunction"] += 1; continue
+            combos = boundary_combos(per_junction, a.max_combos)
 
             #  COLLECT EVERY WORKING COMBINATION AND KEEP THE BEST, instead of
             #  keeping the first. The start walk offers upstream ATGs as well as
@@ -302,27 +400,42 @@ def main():
             #  closest to the query length wins, ties going to an ATG and then to
             #  the boundary nearest the HSPs.
             for exA_try in exon_a_starts(seq, exA_s):
-              for d, e in cand:
-                ie, ib = exA_e + d, exB_s + e
+              for combo in combos:
+                #  One donor and one acceptor per junction, in 5'->3' order.
+                #  `ends[k]` is the last nt of exon k, `starts[k]` its first.
+                ends = [int(ch[k][3]) + combo[k][0] for k in range(a.introns)]
+                starts = ([exA_try] +
+                          [int(ch[k + 1][2]) + combo[k][1] for k in range(a.introns)])
+                #  Every exon positive, every intron positive. A nudge can
+                #  cross a boundary over its neighbour, and a zero or negative
+                #  exon would still translate to something.
+                if any(ends[k] < starts[k] or starts[k + 1] <= ends[k]
+                       for k in range(a.introns)):
+                    why = "len"; continue
+                ib = starts[-1]
                 #  THE CDS ENDS AT ITS OWN STOP CODON, not at the query's length.
                 #  Padding exon B out to qlen*3 instead runs the reference past a
                 #  real terminator whenever this genome's copy is a few residues
                 #  shorter than the query, and the genuine junction is then thrown
                 #  out as "internal stop". That lost most of the foamy virus
                 #  genomes for BET, whose Bet runs 482-490 aa across isolates.
-                head = seq[exA_try - 1:ie]
+                head = "".join(seq[starts[k] - 1:ends[k]]
+                               for k in range(a.introns))   # every exon but the last
                 tail = seq[ib - 1:]
                 off = (3 - len(head) % 3) % 3          # nt of the split codon in B
                 prot = tr(head + tail)
                 cut = prot.find("*")
                 if cut < 0:
                     why = "len"; continue
-                nt = (cut + 1) * 3 - len(head)         # nt taken from exon B
+                nt = (cut + 1) * 3 - len(head)         # nt taken from the last exon
                 if nt <= off or ib + nt - 1 > len(seq):
                     why = "len"; continue
+                #  The reference is the CONTIGUOUS genomic span from the start
+                #  codon to the stop, introns included -- the caller blastn's
+                #  it against the genome and cuts the exons out by column.
                 ref = seq[exA_try - 1:ib + nt - 1]
-                sd_last = ie - exA_try + 1
-                sa_first = ib - exA_try + 1
+                sd_last = [e - exA_try + 1 for e in ends]
+                sa_first = [s - exA_try + 1 for s in starts[1:]]
                 prot = prot[:cut]
                 #  A NON-AUG INITIATOR IS NOT A BROKEN REFERENCE.
                 #  Requiring the product to start at M is this script's rule and
@@ -346,12 +459,12 @@ def main():
                 #  wrong, so product length and overall homology both look
                 #  fine. The only term that separates them is how the
                 #  exon-A residues compare with the query's own N-terminus.
-                nA = sd_last // 3
+                nA = sd_last[0] // 3
                 agree = sum(1 for u, v in zip(prot[1:nA], qseq[1:nA]) if u == v)
                 hits.append(((-agree,
                               abs(len(prot) - qlen),
                               0 if seq[exA_try - 1:exA_try + 2] == "ATG" else 1,
-                              abs(d) + abs(e)),
+                              sum(abs(d) + abs(e) for d, e in combo)),
                              (gid, ref, sd_last, sa_first, len(prot)), prot))
         #  HOMOLOGY LAST, ON THE RANKED LIST. product_is_homologous() shells
         #  out to blastp, and --noncanonical offers (2*nudge+1)^2 boundaries
@@ -372,11 +485,15 @@ def main():
 
     os.makedirs(os.path.dirname(os.path.abspath(a.out)) or ".", exist_ok=True)
     with open(a.out, "w") as fh:
-        for gid, ref, sd, sa, _ in refs:
+        for gid, ref, sds, sas, _ in refs:
             #  windows bracket each junction and are matched exactly between
-            #  reference and subject -- that is the conservation check.
-            fh.write(">%s SD:%d-%d;%d SA:%d-%d;%d\n%s\n"
-                     % (gid, sd - 2, sd + 8, sd, sa - 12, sa + 1, sa, ref))
+            #  reference and subject -- that is the conservation check. With
+            #  more than one junction the pairs run 5'->3' and multi_splice()
+            #  matches them BY INDEX, so the order here is load-bearing.
+            hdr = " ".join("SD:%d-%d;%d SA:%d-%d;%d"
+                           % (sd - 2, sd + 8, sd, sa - 12, sa + 1, sa)
+                           for sd, sa in zip(sds, sas))
+            fh.write(">%s %s\n%s\n" % (gid, hdr, ref))
     #  SAY SO WHEN THE LENGTH FLOOR ATE THE POOL. --min-contig is applied
     #  before tblastn, so a floor set for larger genomes removes candidates
     #  with no trace: the drop counters below all read zero and the result
@@ -392,12 +509,14 @@ def main():
               "than assembly fragments, lower --min-contig and re-run."
               % (a.min_contig, len(short), len(pool),
                  short[0], short[len(short) // 2], short[-1]))
-    print("  %s references: %d written -> %s" % (a.name, len(refs), a.out))
-    print("  dropped: %d without two usable HSPs, %d without a canonical "
+    print("  %s references: %d written -> %s (%d intron%s, %d exons)"
+          % (a.name, len(refs), a.out, a.introns,
+             "" if a.introns == 1 else "s", a.introns + 1))
+    print("  dropped: %d without %d usable HSPs, %d without a canonical "
           "junction, %d with an internal stop, %d out of length range, "
           "%d not homologous enough to the query"
-          % (stats["no2hsp"], stats["nojunction"], stats["stop"], stats["len"],
-             stats["nterm"]))
+          % (stats["no2hsp"], a.introns + 1, stats["nojunction"], stats["stop"],
+             stats["len"], stats["nterm"]))
     if refs:
         L = sorted(r[4] for r in refs)
         print("  query %d aa; spliced product min %d med %d max %d"
@@ -411,14 +530,18 @@ def main():
         #  outside the window. BLV G4 failed because of this script's own
         #  start-at-M and GT..AG rules, neither of which the caller shares.
         #  Say what to try before blaming the biology.
-        sys.exit("  no references built. Before concluding the CDS has more "
-                 "than one intron, try:\n"
+        sys.exit("  no references built. Before concluding the junctions are "
+                 "not there, try:\n"
                  "    --nudge 30      a short exon's HSP ends are imprecise "
                  "and the junction can fall outside a narrow window\n"
                  "    --alt-start     the CDS may begin at a near-cognate "
                  "codon; the deposit still writes it as M\n"
                  "    --noncanonical  the junction need not be GT..AG -- the "
-                 "caller checks the SD/SA windows, not the dinucleotide")
+                 "caller checks the SD/SA windows, not the dinucleotide\n"
+                 "    --introns N     the CDS may cross more junctions than "
+                 "you asked for; count the ones the CODING sequence crosses, "
+                 "and remember a short internal exon may not reach tblastn's "
+                 "evalue on its own")
 
 
 main()

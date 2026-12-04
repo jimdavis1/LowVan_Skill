@@ -782,6 +782,29 @@ ABSENT was to go and get the sequences, not to record a shortfall. The same pass
 caught glyco-Gag and R-peptide sitting unbound in Gammaretrovirus and lifted
 bound-by-rule from 88.6% to 94.6%.
 
+**A CDS with more than one intron: `--introns N`.** N introns means N+1 exons
+and N SD/SA pairs per reference, which is what `multi_splice()` in
+`get_splice_variant_features.pl` consumes. Count the junctions the **coding
+sequence** crosses, not splice events in the transcript: a leader junction
+upstream of the start codon is not one of these.
+
+Until 4 Dec 2026 the builder wrote one pair only, while the caller had read N
+since 1 Dec — and that asymmetry is the thing to take from it. **A product that
+cannot be written down is never asked for**, so it is never dropped and never
+counted: TTSuV2's published ORF1/1/2 and ORF2/2/3 were simply absent from
+`IotaKappatorquevirus` while every page about that module stayed internally
+consistent. When one half of a pipeline is narrower than the other, the narrow
+half sets the scope and nothing announces it.
+
+Expect the **first exon** to be the obstacle. ORF1/1/2's exons are 40, 38 and
+203 aa, and a genome-wide tblastn at 1e-5 reports only the last two — on the
+genome the junctions were taken from — so every genome drops as "without N+1
+usable HSPs", which reads like biology and is a search threshold. The builder
+re-searches the uncovered N-terminal residues against the sequence upstream of
+the exon it did find. Only the first exon is rescued: a missing internal exon
+would have to be placed between two known boundaries, which is the junction the
+method exists to measure.
+
 **Building the references: raise `--nudge` before you conclude anything.**
 `build_splice_refs.py` defaults to 12 nt, and that default decided the answer
 for Parvoviridae: Amdoparvovirus NS2 gave **14** references at 12 and **227** at

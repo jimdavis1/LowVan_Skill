@@ -214,3 +214,50 @@ renaming their directories **in place**, inside the live `Viral-PSSMs` tree.
 The annotator still walked every one of them on every genome. They are now
 parked in `retired_pssms_parked/` with a README; they are the build record and
 are not deleted.
+
+## A fourth kind of defect: a feature nobody could ask for
+
+Added 4 Dec 2026, after the six modules shipped.
+
+The three defects above were wrong numbers. This one was a *missing question*,
+and it is the harder shape to notice.
+
+`IotaKappatorquevirus` shipped with four features. The paper it is built from,
+Huang *et al.* 2012 (PMID 22491450), describes **six** products across two
+transcripts: mRNA2 removes one intron and gives ORF1/1 and ORF2/2, mRNA3
+removes a second and gives ORF1/1/2 and ORF2/2/3. The module had the first
+pair and not the second.
+
+Nothing was wrong with the biology, the references, the caller, or the pages.
+`get_splice_variant_features.pl` had handled N introns since 1 December.
+**`build_splice_refs.py` could only write one SD/SA pair**, so a three-exon
+product could not be expressed in the reference format — and a feature that
+cannot be written down is never asked for, never dropped, and never counted.
+Every page was internally consistent with a module that was missing a third of
+its published products.
+
+The two lessons are both about where to look:
+
+**A tool's input format is a silent scope limit.** The caller's capability was
+measured and documented; the *builder's* was not, and the builder is what
+decides which features can exist. When a pipeline has an asymmetry like that,
+the narrower half sets the scope and nothing announces it.
+
+**The drop counters only count things that were tried.** ORF1/1/2's exons are
+40, 38 and 203 aa, and a genome-wide tblastn at 1e-5 finds only the last two —
+on the genome the junctions came from. Every genome was then dropped as
+"without 3 usable HSPs", which reads as a biological negative and is a search
+threshold. The one-intron path already had the rescue (re-search the uncovered
+N-terminal residues against the sequence upstream of the exon that was found);
+it now applies at any intron count.
+
+Both products now call as three-exon features on exactly the genomes their
+one-intron siblings are called on, and reproduce the published-coordinate
+products byte for byte on GU456386. Every *Torque teno sus virus 1a* genome in
+the module yields no two-intron reference at all, which is the right answer:
+the paper maps TTSuV2.
+
+The one-intron path is unchanged, and that is asserted rather than assumed —
+`skill/scripts/tests/build_splice_refs_introns/run.sh` requires its output to
+be **byte-identical** to commit `28647ae8`, because every reference set already
+shipped in `Splice-Variants` was built by it.
