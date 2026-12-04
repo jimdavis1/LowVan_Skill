@@ -83,21 +83,34 @@ def main():
             return o
         with ThreadPoolExecutor(max_workers=a.jobs) as ex:
             outs=list(ex.map(run,list(enumerate(queries))))
+        #  ONE blastp for the whole round, not one per product. The guard was
+        #  spawning a process per candidate -- thousands of execs, each one
+        #  paying Rosetta translation and a Gatekeeper check on an x86_64
+        #  BLAST binary. On Alphatorquevirus round 0 that was ~3,300 spawns
+        #  and roughly 40 minutes of wall clock for about 3 seconds of work.
+        cand={}
         for o in outs:
             if not os.path.exists(o): continue
             for h,s in read_fa(o).items():
                 gid=h.split()[0]
-                if gid in solved: continue
+                if gid in solved or gid in cand: continue
                 prot=product(h,s)
                 if prot is None: continue
                 aa=tr(prot)
                 if not aa.startswith("M") or aa.rstrip("*").count("*"): continue
-                #  anchor guard: still the literature's protein?
-                pf=os.path.join(a.work,"p.faa"); open(pf,"w").write(">p\n%s\n"%aa.rstrip("*"))
-                bb=subprocess.run(["blastp","-query",pf,"-subject",anchor,"-outfmt","6 bitscore",
-                    "-evalue",str(a.anchor_evalue)],capture_output=True,text=True)
-                if not bb.stdout.strip(): continue
-                solved[gid]=(h,s); got+=1
+                cand[gid]=(h,s,aa.rstrip("*"))
+        if cand:
+            qf=os.path.join(a.work,"cand.r%d.faa"%rnd)
+            with open(qf,"w") as fh:
+                for gid,(h,s,aa) in cand.items(): fh.write(">%s\n%s\n"%(gid,aa))
+            bb=subprocess.run(["blastp","-query",qf,"-subject",anchor,
+                "-outfmt","6 qseqid","-evalue",str(a.anchor_evalue),
+                "-num_threads",str(a.jobs),"-max_target_seqs","1"],
+                capture_output=True,text=True)
+            ok=set(l.split("\t")[0] for l in bb.stdout.strip().split("\n") if l)
+            for gid in ok:
+                if gid in cand:
+                    h,s,_=cand[gid]; solved[gid]=(h,s); got+=1
         print("round %d: %d queries -> +%d  (total %d/%d = %.1f%%)"%(
             rnd,len(queries),got,len(solved),len(pool),100.0*len(solved)/len(pool)),flush=True)
         if got==0: break
