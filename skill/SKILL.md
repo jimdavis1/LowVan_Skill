@@ -926,6 +926,38 @@ the second product separately -- seeded on its own it found nothing in
 Betatorquevirus, while the same run that built ORF2/2 carried 32 ORF2/3
 references along with it.
 
+#### Measure `splice_id` before you believe a coverage number
+
+`get_splice_variant_features.pl` defaults to 95% identity and 95% query
+coverage. That is sized for a short, conserved reference like influenza M2,
+and on a divergent family it is a **silent coverage ceiling**: the feature is
+declared, the references are installed, and the genomes that need them are
+simply never called.
+
+Measure it as a hold-out -- for each sampled genome, blastn every reference
+**except its own** against it, and take the best match. That is exactly what
+the caller sees on a genome it has no reference for.
+`scan_splice_thresholds.py` does it. Anelloviridae, 4 Dec 2026:
+
+| genus | id>=95 (default) | id>=90 | id>=85 |
+|---|---|---|---|
+| Alphatorquevirus | 96.0% | **100.0%** | 100.0% |
+| Betatorquevirus | **76.0%** | **94.0%** | 100.0% |
+| Gammatorquevirus | **76.7%** | **96.7%** | 100.0% |
+
+**Coverage never binds** -- 100% at the 10th percentile in all three genera --
+so only identity moves, and the default was costing Beta and Gamma 18-20
+points apiece. 90 is where the curve flattens; 85 buys the last few points and
+loosens the guard for nothing. Set it per module (`splice_id`), which
+overrides the CLI and is itself overridden per feature.
+
+**A RefSeq type genome is not the right yardstick for this.** The same Gamma
+set matches `NC_009225`, the TTMDV type genome, at 84.9% identity over 24% of
+the reference -- RefSeq is one record per species and those records sit at the
+far edges of the family, not in the dump's dense regions. Measure the
+threshold on the population you are annotating, and report the type genomes
+separately as what they are: a reach test.
+
 `annotate/tests/splice_multi_intron/run.sh` is the regression test (an SV40
 genome rotated so 17kT exon 2 crosses the origin). Run it after any merge that
 touches the splice caller: a whole-file "take theirs" from an older checkout
