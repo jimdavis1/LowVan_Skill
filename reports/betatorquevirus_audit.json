@@ -239,16 +239,16 @@
       ],
       [
        "UNC",
-       "11.4",
-       11.4,
-       "20 of 175 exemplars"
+       "6.3",
+       6.3,
+       "11 of 175 exemplars"
       ]
      ]
     },
     {
      "type": "verdict",
      "kind": "warn",
-     "html": "ORF1, ORF2 and UNC call at 99.4%, 99.4% and 11.4%. The two spliced products call at 81.7% and 28.0%, and <strong>that low rate is the reference sets, not the caller</strong>: Betatorquevirus ORF2/2 has 316 references and ORF2/3 only 73, against 1,495 and 1,569 in Alphatorquevirus."
+     "html": "ORF1, ORF2 and UNC call at 99.4%, 99.4% and 6.3%. The two spliced products call at 81.7% and 28.0%, and <strong>that low rate is the reference sets, not the caller</strong>: Betatorquevirus ORF2/2 has 316 references and ORF2/3 only 73, against 1,495 and 1,569 in Alphatorquevirus."
     }
    ]
   },
@@ -311,7 +311,7 @@
    "blocks": [
     {
      "type": "prose",
-     "html": "<strong>UNC is trained on four deposits.</strong> Its whole collection is <strong>4 sequences behind 1 profile</strong>, and it calls 11.4%. tblastn of that collection against all 406 genomes in the module finds a UNC-like protein above 30 bits in <strong>229 of them</strong>, at a median 47.7% identity over 98 aa &mdash; so the protein is in better than half this genus and four people deposited it. That is a <em>sampling</em> limit and no threshold change fixes it; the repair is to extract the protein from the genomes rather than wait for deposits. Read an absent UNC here as &quot;not determined&quot;. <strong>The spliced features under-call, and they under-call honestly.</strong> In the held-out junction test Betatorquevirus ORF2/2 called 11 junctions and got <em>all 11 exactly right</em> while declining 30; ORF2/3 called 6, got all 6 right, and declined 35. That is a reference set too small to span the genus, meeting a threshold that correctly refuses to guess. The repair is more references, grown from more literature footholds &mdash; not a lower <code>splice_id</code>. The human anellovirus transcription unit has one donor at the 3' end of ORF2 and two acceptors about 200&nbsp;nt apart, giving ORF2/2 (a serine-rich phosphoprotein) and ORF2/3 (the replication-initiation protein). Because exon&nbsp;1 is shared between the two products, a homology guard on the whole product cannot separate them: the reference sets were grown by scoring exon&nbsp;2 alone, and each round's accepted products were fed back as queries from the literature seeds outward."
+     "html": "<strong>UNC calls 6.3%, and that is close to right.</strong> Its whole collection is 4 sequences behind 1 profile, which looks like a sampling limit, and an earlier version of this page said so: tblastn finds UNC-like sequence in 304 of this module's 406 genomes, and the obvious reading was that the protein is in most of the genus and four people deposited it. <strong>That reading was wrong, and the correction is the useful part.</strong> Homology is not a protein. Asked whether each genome can actually <em>encode</em> UNC &mdash; a Met-started ORF, running to its own stop, reaching the declared 75 aa minimum, in the frame the homology sits in &mdash; the answer is <strong>33 of 406</strong>. The median stop-free stretch in that frame is <strong>41 codons</strong>, for a 105 aa protein. The DNA is conserved; the reading frame is interrupted. <strong>So the repair was the opposite of a bigger collection.</strong> On 4 December UNC was called in 20 exemplars and <strong>9 of those 20 proteins began at no initiator at all</strong> &mdash; the annotator extends a hit to the upstream stop codon, and where no Met is found the extension is kept. Those are fragments, which this family does not ship. <code>require_met_start</code> now refuses them: 11 calls, every one Met-started, and 10 of the 11 in a genome that demonstrably holds the ORF. The ceiling, measured the same way, is 14 of 175 exemplars. Read an absent UNC here as &quot;not determined&quot; &mdash; but read it knowing the frame is shut in most of this genus. <strong>The spliced features under-call, and they under-call honestly.</strong> In the held-out junction test Betatorquevirus ORF2/2 called 11 junctions and got <em>all 11 exactly right</em> while declining 30; ORF2/3 called 6, got all 6 right, and declined 35. That is a reference set too small to span the genus, meeting a threshold that correctly refuses to guess. The repair is more references, grown from more literature footholds &mdash; not a lower <code>splice_id</code>. The human anellovirus transcription unit has one donor at the 3' end of ORF2 and two acceptors about 200&nbsp;nt apart, giving ORF2/2 (a serine-rich phosphoprotein) and ORF2/3 (the replication-initiation protein). Because exon&nbsp;1 is shared between the two products, a homology guard on the whole product cannot separate them: the reference sets were grown by scoring exon&nbsp;2 alone, and each round's accepted products were fed back as queries from the literature seeds outward."
     },
     {
      "type": "verdict",

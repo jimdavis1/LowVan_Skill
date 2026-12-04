@@ -145,17 +145,94 @@ radius well beyond this family, so it is written down rather than done here.
 Until then, a duplicated spliced call should be resolved by preferring the one
 that starts at the called ORF2.
 
-## 10. Several features are present in genomes the module does not call them in
+## 10. ~~Several features are present in genomes the module does not call them in~~ — CORRECTED 4 Dec 2026
 
-Measured by tblastn of each feature's own collection against its module's
-genomes, above that feature's own bit cutoff. The gap is almost always
-**sampling**, not thresholds — these are proteins that few people deposited:
+**This section was wrong, and the way it was wrong is worth more than the
+section was.** It read:
 
-- `Betatorquevirus` **UNC**: the entire collection is **4 sequences behind 1
-  profile**, and the protein is found in **229 of 406** genomes at a median
-  47.7% identity over 98 aa. No cutoff change touches this; the repair is to
-  extract the protein from the genomes instead of waiting for deposits.
-- `Alphatorquevirus` **ORF4**: 280 sequences from **27 distinct genomes**.
+> `Betatorquevirus` **UNC**: the entire collection is 4 sequences behind 1
+> profile, and the protein is found in **229 of 406** genomes … the repair is
+> to extract the protein from the genomes instead of waiting for deposits.
 
-A feature that cannot be trained is not a feature that is absent. Where this
-page says a protein is "not called", read it as *not determined*.
+That is a **homology count quoted as a protein count**. tblastn finding a
+feature's sequence in a genome says the DNA is similar. It does not say the
+genome can encode the protein. Asked the second question — is there a
+Met-started ORF, running to its own stop, reaching the declared minimum
+length, in the frame the homology sits in? — the answer for UNC is **33 of
+406**, not 229. The median stop-free stretch in that frame is **41 codons**,
+for a 105 aa protein. The frame is shut in most of this genus.
+
+So there was no sampling limit to repair, and extracting from the genomes
+would have built a collection out of stop-interrupted DNA. What the
+measurement found instead was the opposite defect:
+
+- **`Betatorquevirus` UNC was calling fragments.** Of its 20 calls on the
+  exemplars, **9 began at no initiator** — the annotator extends a hit to the
+  upstream stop codon and keeps the extension when no Met is found. All 9 were
+  in clean genomes (no ambiguity codes) with no ATG upstream before a stop.
+  `require_met_start: 1` now refuses them: **11 calls, every one Met-started**,
+  10 of the 11 in a genome that demonstrably holds the ORF. The ceiling,
+  measured the same way, is 14 of 175 exemplars. **6.3% is the honest rate.**
+- **`Alphatorquevirus` ORF4 is already at its ceiling.** 282 of 373 exemplars
+  hold the ORF and 279 are called: **3 genomes of headroom.** (The old claim of
+  "27 distinct genomes" was also wrong — the collection is 280 sequences from
+  280 distinct genomes across 18 taxa. The narrow base is taxonomic, not
+  genomic.) No rebuild is warranted.
+
+`skill/scripts/audit_feature_presence.py` is the measurement, kept so the
+mistake is not available to make again. The rule it enforces: **a low call
+rate is a profile problem only in the cell where an ORF is present and not
+called.** Everything else is biology or a bad call.
+
+Where this page says a protein is "not called", read it as *not determined* —
+but check which cell it is in first.
+
+## 11. 123 calls across the family begin at no initiator — OPEN, a curator decision
+
+Found while fixing §10 and measured family-wide on the 985 exemplars. After
+`require_met_start` was set on Betatorquevirus UNC, **123 of 3,814 calls (3.2%)
+still emit a protein whose first residue is not Met.** `upstream_ext` extends a
+hit to the upstream stop codon; `scan_to_met_start` then looks for an
+initiator, and **where it finds none the extension is kept**, so the protein
+begins immediately after a stop.
+
+| module | feature | calls | non-Met | |
+|---|---|---|---|---|
+| Alphatorquevirus | ORF1 | 368 | 54 | 14.7% |
+| Alphatorquevirus | ORF2 | 366 | 27 | 7.4% |
+| Gammatorquevirus | ORF2 | 274 | 13 | 4.7% |
+| Alphatorquevirus | ORF2/2 | 347 | 5 | 1.4% |
+| Gammatorquevirus | ORF2/3 | 242 | 6 | 2.5% |
+| Alphatorquevirus | ORF4 | 308 | 4 | 1.3% |
+| others (6 features) | | | 14 | ≤3.3% |
+
+**These are not genome-quality artefacts.** Of Alphatorquevirus ORF1's 54, **50
+are in genomes with no ambiguity code anywhere**, and in all 54 there is no ATG
+upstream of the call before an in-frame stop. None of the 54 begins on a
+near-cognate initiator (CTG/TTG/GTG/ACG) — the codons are GCC, TCC, CCC, ACC and
+so on, arbitrary.
+
+**Two causes, which look identical and need opposite repairs.** Length against
+the feature's own Met-started calls tells them apart:
+
+- **ORF1: the product is full-length and its initiator is absent.** 49 of 54
+  fall inside the Met calls' own 731–779 aa window *untrimmed*; trimming to the
+  first internal Met (median residue 91) gives 607–661 aa, and **0 of 54** then
+  fit. Deleting these would lose 54 correct capsid calls. The N-terminus is
+  genuinely unexplained — the initiator is mutated or the N-terminal region is
+  more variable than the profiles allow.
+- **ORF2: the call is over-extended at the N-terminus.** Alphatorquevirus ORF2
+  has 7 of 27 right untrimmed and **17 of 23 right trimmed**; Gammatorquevirus
+  ORF2 has 0 of 13 and 5 of 11. Here the real start *is* the first internal Met
+  and the leading residues are spurious.
+
+**Why this is not fixed here.** `require_met_start` deletes rather than trims,
+so it is right for UNC and wrong for ORF1. The repair ORF2 needs — fall forward
+to the first internal Met when no upstream initiator exists, and only if the
+resulting length lands in the feature's distribution — is new behaviour in
+`annotate_by_viral_pssm.pl`, which every module in the kit shares. That is a
+curator's call on shared machinery, not a module fix.
+
+Until then: a non-Met call is flagged by
+`skill/scripts/audit_feature_presence.py`, and the figure above is the honest
+size of the problem.

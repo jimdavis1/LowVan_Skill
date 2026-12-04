@@ -2160,6 +2160,61 @@ cause.** The gene is either absent from those genomes or invisible to the
 profiles, and those demand opposite responses. The check is cheap and it is
 decisive.
 
+**First, ask whether the genome can encode the protein at all — and do not
+answer with a homology count.** tblastn finding a feature's sequence in a
+genome says the DNA is similar. It says nothing about whether there is a
+reading frame there. Betatorquevirus UNC called 11.4%, and this project's own
+build record said the protein was "found in 229 of 406 genomes" and was
+therefore limited by sampling, with the repair being to extract it from the
+genomes. Asked the second question — a Met-started ORF, running to its own
+stop, reaching the declared `min_len`, in the frame the homology sits in —
+the answer was **33 of 406**, with a median stop-free stretch of **41 codons**
+for a 105 aa protein. Extraction would have built a collection out of
+stop-interrupted DNA.
+
+```bash
+python3 scripts/audit_feature_presence.py --module <M> --feature <F> \
+        --collection <workdir>/collections/<M>/<F>.fasta \
+        --contigs <contigs> --ids <exemplars> --anno <annotated gtos> \
+        --min-len <the feature's declared min_len> [--circular]
+```
+
+It prints a 2x2 — ORF present or not, against called or not — and **only one
+cell is a profile problem**:
+
+| | called | not called |
+|---|---|---|
+| **ORF present** | working | **headroom** — the only cell a better collection fixes |
+| **no ORF** | a call the genome cannot encode | correctly silent |
+
+If the headroom cell is small, no rebuild can raise the rate, whatever the
+homology count says. Alphatorquevirus ORF4, which had the same "thinly
+trained" story attached to it, measured 282 of 373 exemplars holding the ORF
+and 279 called: **three genomes of headroom**, and nothing to do.
+
+The same script reports the **N-terminus of every call**, which is where UNC's
+real defect was. `upstream_ext` extends a hit to the upstream stop codon and
+`scan_to_met_start` then looks for an initiator; **where it finds none the
+extension is kept**, and the emitted protein begins immediately after a stop,
+at no initiator at all. 9 of UNC's 20 calls were like that, in clean genomes
+with no upstream ATG. A low rate and a wrong call look identical from the
+outside: nearly half of that 11.4% was over-calling.
+
+Two causes, told apart by LENGTH against the feature's own Met-started calls,
+and they need opposite repairs:
+
+- **Untrimmed length fits the distribution** → the product is full-length and
+  its initiator is absent. Alphatorquevirus ORF1: 49 of 54 fit untrimmed,
+  0 of 54 fit trimmed. `require_met_start` here would delete 54 correct capsid
+  calls.
+- **Trimmed length fits** → the call is over-extended and the real start is the
+  first internal Met. Alphatorquevirus ORF2: 7 of 27 untrimmed, 17 of 23
+  trimmed.
+
+Check the start codon before calling either one alternative initiation: a
+near-cognate (CTG/TTG/GTG/ACG) is a documented way to begin a CDS, and **none**
+of ORF1's 54 was near-cognate — they were GCC, TCC, CCC, ACC and the like.
+
 Take the genomes that called the protein's two genomic neighbours but not the
 protein itself, and look in the interval between them.
 
@@ -2478,6 +2533,8 @@ All take `--workdir` pointing at the module working directory, which looks like:
 | `build_leftover_pssms.py` | second-pass profiles from `Leftover_Seqs.aa` at a member floor of 2 |
 | `filter_unchar.py` | split uncharacterized proteins into `UNC1..UNCn` by homology |
 | `analyze_feature_gap.py` | why is this feature called less often than its neighbours? |
+| `audit_feature_presence.py` | can the genome encode this protein at all, and does every call begin at an initiator? |
+| `extract_by_ref.py` | pull a protein off the genomes by homology when the databases barely hold it (`--circular` for circular replicons) |
 | `check_cleaved_ends.py` | are `cleave=` termini crisp, or is the alignment drifting? |
 | `check_met_start.py` | does every **CDS** profile begin at the protein's start? |
 | `merge_segments.py` | reassemble multi-segment genomes split one record per segment |

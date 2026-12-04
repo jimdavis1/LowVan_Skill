@@ -261,3 +261,49 @@ The one-intron path is unchanged, and that is asserted rather than assumed —
 `skill/scripts/tests/build_splice_refs_introns/run.sh` requires its output to
 be **byte-identical** to commit `28647ae8`, because every reference set already
 shipped in `Splice-Variants` was built by it.
+
+## A fifth defect: a homology count quoted as a protein count
+
+Added 4 Dec 2026, and this one was mine.
+
+`Betatorquevirus` UNC called 11.4% of exemplars. The build record said the
+protein was "found in 229 of 406 genomes" by tblastn and concluded that the
+feature was limited by **sampling** — four deposits behind one profile — and
+that the repair was to extract the protein from the genomes.
+
+The first number is a homology count. tblastn finding a feature's sequence in a
+genome says the DNA is similar; it says nothing about whether the genome can
+translate a protein there. Asked the second question — is there a Met-started
+ORF, running to its own stop, reaching the declared 75 aa minimum, in the frame
+the homology sits in? — the answer is **33 of 406**. The median stop-free
+stretch in that frame is **41 codons**, for a 105 aa protein.
+
+So the recommendation was backwards. Extracting would have built a collection
+out of stop-interrupted DNA, and a profile trained on it would have called
+UNC-like fragments across the genus with a healthy-looking rate.
+
+What the measurement found instead was the opposite defect, sitting in plain
+sight: **9 of UNC's 20 calls began at no initiator.** `upstream_ext` extends a
+hit to the upstream stop codon and `scan_to_met_start` looks for a Met; where
+it finds none, the extension is kept and the emitted protein starts immediately
+after a stop. All 9 were in genomes with no ambiguity codes and no ATG upstream
+before a stop — fragments, which this family does not ship.
+`require_met_start: 1` refuses them, and UNC now calls **11 exemplars, every
+one Met-started**, 10 of them in a genome that demonstrably holds the ORF.
+
+`Alphatorquevirus` ORF4, checked the same way, needed nothing: 282 of 373
+exemplars hold the ORF and 279 are called. **Three genomes of headroom.**
+
+Three things to carry forward:
+
+**Homology is not a protein.** The question is whether the genome can encode
+the thing, and it costs one more pass over the same HSPs to ask.
+
+**The 2x2 is the unit, not the rate.** ORF present/absent against called/not
+called has four cells, and only one of them — ORF present, not called — is
+improved by a better collection. A call rate collapses all four into a number
+that cannot tell you which problem you have.
+`skill/scripts/audit_feature_presence.py` prints the cells.
+
+**A low rate and a wrong call look the same from the outside.** UNC's 11.4%
+looked like under-calling. Nearly half of it was over-calling.
