@@ -1,0 +1,318 @@
+{
+ "title": "Gyrovirus Coverage Audit",
+ "eyebrow": "LowVan module audit &middot; Anelloviridae",
+ "h1": "Gyrovirus",
+ "subhead": "Chicken anemia virus and its relatives &mdash; the one genus with named proteins",
+ "standfirst": "Gyrovirus is 686 genomes and three features, and it is the only module in this family whose proteins have names, functions and papers: VP1, VP2 and VP3.",
+ "headline_tiles": [
+  [
+   "3",
+   "features declared, 0 spliced"
+  ],
+  [
+   "6",
+   "PSSMs"
+  ],
+  [
+   "60/60",
+   "exemplars routed"
+  ],
+  [
+   "0",
+   "duplicate calls"
+  ],
+  [
+   "686",
+   "genomes in the module"
+  ],
+  [
+   "8.7\u00d7",
+   "annotation string collapse"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "Chicken anemia virus and related gyroviruses. One circular DNA segment; 2.2&ndash;2.4 kb, median 2,298 nt.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "Anelloviridae are small circular negative-sense ssDNA viruses &mdash; roughly 2.0&ndash;4.3 kb across the genomes admitted here &mdash; that infect most humans and many other vertebrates without a known disease association. They are also, from an annotation point of view, close to the worst case: the deposits are overwhelmingly amplicons rather than genomes, the organism names are frequently wrong, and the product strings are mostly <code>hypothetical protein</code> or a bare ORF number. Gyrovirus is the exception that makes the rest of the family legible. Its three proteins are characterised: VP1 is the capsid and carries the replication-associated motifs, VP2 is a dual-specificity protein phosphatase that acts as a scaffold for capsid assembly, and VP3 is apoptin, the apoptosis-inducing protein that made this virus interesting outside veterinary medicine. Each has a verified PMID; every other feature in this family is an ORF number."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "called by",
+      "length window",
+      "PMID"
+     ],
+     "rows": [
+      [
+       "VP1",
+       "VP1 capsid and replication-associated protein",
+       "VP1",
+       "PSSM",
+       "449&ndash;463 aa",
+       "41910247"
+      ],
+      [
+       "VP2",
+       "VP2 dual-specificity protein phosphatase",
+       "VP2",
+       "PSSM",
+       "216&ndash;231 aa",
+       "12151384"
+      ],
+      [
+       "VP3",
+       "VP3 apoptosis-inducing protein",
+       "VP3",
+       "PSSM",
+       "121&ndash;124 aa",
+       "8254747"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "from": "gyrovirus-genome-map.html"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Rebuilt from scratch, and one module absorbed into another.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "This is the third attempt at the family and the first that works. The two before it produced nine modules from 32,584 deposits; this one begins by throwing those inputs away. A fresh download admitted only sequences &ge;&nbsp;2000&nbsp;nt &mdash; the earlier Alphatorquevirus &quot;module&quot; had a median deposit length of 404&nbsp;nt and was 61% fragments &mdash; and then binned by homology with MMseqs2 (70% identity over the full nucleotide sequence, then 80% keeping clusters of &ge;&nbsp;11 members) <em>before</em> any name was read. 32,584 deposits across nine modules became 4,006 genomes across six. The second attempt had split this genus in two, with a <code>Gyrovirus_galga1</code> module of 341 deposits beside a <code>Gyrovirus</code> module of 2,060. Under homology binning galga1's 91 whole genomes fall inside a single cluster of the main genus, so the split had no genome-organisation basis and the two were merged."
+    },
+    {
+     "type": "prose",
+     "html": "Binning by homology rather than by name is what made the module boundaries mean anything. Routing the second attempt's own exemplars, the <code>Anelloviridae</code> catch-all module claimed only 58% of them, about 520 pig-host genomes deposited as &quot;Torque teno virus&quot; sat inside the human Alphatorquevirus module, and 3,105 genomes marked OUT_OF_SCOPE were being annotated anyway by profiles built without them. It also cuts the other way: 417 of the 4,006 genomes here &mdash; 10.4% &mdash; carry an unclassified <code>&hellip; sp.</code> name and would be dropped by this project's standing intake rule, yet every one sits inside a tight 80% cluster with named viruses and is good training data. Test the genome's homology; let the name describe the cluster afterwards."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "A cutoff that was measured is worth more than a cutoff that is conventional, and the two are distinguished here.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bits",
+      "coverage",
+      "length / threshold",
+      "measured"
+     ],
+     "rows": [
+      [
+       "VP1",
+       60,
+       0.65,
+       "449&ndash;463 aa",
+       "median call 449 aa"
+      ],
+      [
+       "VP2",
+       30,
+       0.65,
+       "216&ndash;231 aa",
+       "median call 216 aa"
+      ],
+      [
+       "VP3",
+       30,
+       0.65,
+       "121&ndash;124 aa",
+       "median call 121 aa"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "VP1 at 60 bits, VP2 and VP3 at 30. The length windows are the tightest in the family &mdash; VP1 449&ndash;463 aa, VP2 216&ndash;231, VP3 121&ndash;124 &mdash; which is what a genus with real species boundaries looks like, and a useful contrast with Alphatorquevirus's 674&ndash;824 aa ORF1."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "A module that does not claim its own genomes cannot annotate them.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "60/60",
+       "exemplars routed"
+      ],
+      [
+       "0",
+       "routed with no feature called"
+      ],
+      [
+       "686",
+       "genomes behind them"
+      ],
+      [
+       "10",
+       "of those unclassified by name"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Routing is done by BLASTn against the module's rep contigs, which are whole genomes rather than gene fragments. All 60 exemplars routed. The number that matters more than the percentage is the second tile: a genome that routes here and then has nothing called is a genome this module claimed and could not annotate, and there are none. The fourth tile is the one this family turns on &mdash; 10 of the 686 genomes behind these exemplars carry an unclassified <code>&hellip; sp.</code> name and were admitted on their homology instead."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "In complete genomes the core proteins should appear in near-equal numbers. This is the question nothing else on this page answers.",
+   "blocks": [
+    {
+     "type": "bars",
+     "unit": "%",
+     "rows": [
+      [
+       "VP1",
+       "100.0",
+       100.0,
+       "60 of 60 exemplars"
+      ],
+      [
+       "VP2",
+       "100.0",
+       100.0,
+       "60 of 60 exemplars"
+      ],
+      [
+       "VP3",
+       "100.0",
+       100.0,
+       "60 of 60 exemplars"
+      ]
+     ]
+    },
+    {
+     "type": "verdict",
+     "kind": "ok",
+     "html": "VP1 100.0%, VP2 100.0%, VP3 100.0%. No spliced feature is declared: the three proteins are translated from overlapping reading frames on one unspliced transcript, so there is no junction to find and none is claimed."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "Called is not correct. These are the checks that can tell the difference.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "profiles",
+      "collection sequences",
+      "recalled by its own profiles"
+     ],
+     "rows": [
+      [
+       "VP1",
+       2,
+       "355",
+       "100.0%"
+      ],
+      [
+       "VP2",
+       2,
+       "178",
+       "100.0%"
+      ],
+      [
+       "VP3",
+       2,
+       "152",
+       "100.0%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Three checks, in increasing order of what they can prove. <strong>Self-recall:</strong> the table above re-scores each collection against its own profiles; 685 of 685 sequences are recovered, and a feature that cannot recall its own training data has a profile problem rather than a threshold one. <strong>Duplicates:</strong> no feature is called twice in any exemplar. <strong>Junction coordinates:</strong> not applicable &mdash; this module declares no spliced feature."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "Written from the measurements. A coverage hole with two training sequences is not a threshold problem.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>The exemplar set is a top-up, not a clustering result.</strong> Clustering this module's 686 genomes at 95%&nbsp;identity collapses them to four exemplars &mdash; the genus is that tight &mdash; which is too thin to audit. The 60 exemplars here are those four plus a deterministic random draw (sorted, then seeded at 20261204) from the rest, so the call rates below describe the module's own population rather than its diversity. <strong>Host range is not covered.</strong> Gyroviruses have been reported from human skin and stool as well as from birds; the module makes no statement about host, only about sequence."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Three features, three functions, three papers &mdash; and four distinct sequence clusters at 95%. A high call rate here is a statement about a narrow genus, not about a hard problem solved."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "The audit run itself: 60 exemplars clustered at 95% identity from 686 genomes.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "60 of 60 exemplars routed, 0 with no feature called. No feature is called twice in any exemplar. This is the only module in the family that declares no spliced feature and retires none."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "The deposits name almost nothing in this family. That is the point of the module.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "gyrovirus-vocabulary-saturation.html"
+    },
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "26",
+       "BV-BRC product strings"
+      ],
+      [
+       "3",
+       "controlled annotations"
+      ],
+      [
+       "8.7\u00d7",
+       "collapse"
+      ],
+      [
+       "21",
+       "sequences left unbinned"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The 26 distinct BV-BRC product strings behind this module's collections collapse to 3 controlled annotations (8.7&times;) &mdash; both sides counted over the same features, so the retired collections still on disk are excluded. Where that output number looks smaller than the feature count, it is: every feature no paper gives a function to carries the <em>same</em> string, &quot;Uncharacterized lineage-specific protein&quot;, which is the convention that keeps this module from inventing biology &mdash; and, on 4 December, the convention that broke a pipeline stage using that string as a feature's identity. The rarefaction is the sharper statement: sampling the same genomes, the source vocabulary is still climbing at 13.0 strings per 137 genomes while the module's is flat at 3.0 (4.3&times;). 21 sequences were left unbinned; they are listed on the string-collapse page rather than forced into a feature."
+    }
+   ]
+  }
+ ],
+ "source_note": "Measured 4 December 2026 on exemplars clustered at 95% identity from the module's own genomes, annotated with the shipped module through <code>annotate_viral_genome.pl</code> (annotate &rarr; transcript-edit &rarr; splice &rarr; fold). Numbers on this page come from <code>splice/audit/numbers.json</code>, the module's <code>registry.json</code>, <code>agg.json</code> and <code>rarefaction.json</code>. Build decisions and their evidence are in <code>ANELLOVIRIDAE_BUILD_NOTES.md</code> and <code>splice/DESIGN.md</code>. Citations marked PMID were written by Claude into <code>PMID_claude_generated</code> and verified against PubMed; the curator's bare <code>PMID</code> field is untouched."
+}

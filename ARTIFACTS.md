@@ -24,6 +24,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Alphapapillomavirus** | [live](https://claude.ai/artifact/QEBHcHDvwF2s79mj72CNaW) | [live](https://claude.ai/artifact/X3fAnbWvPPSLcLMXPsNxAn) | [live](https://claude.ai/artifact/PezbpvPjwBABYxN82aF2k4) | [live](https://claude.ai/artifact/YSTzZAtP8EvHYa6NEsnzMH) | — |
 | **Alphapolyomavirus** | [live](https://claude.ai/artifact/MJy1hrpSB7CnnWmFDrRS7v) | [live](https://claude.ai/artifact/47JC1yKci7fGgE1iJ9wHwV) | [live](https://claude.ai/artifact/SZjtb97pSvbHMJZHa9h4aL) | [live](https://claude.ai/artifact/K6uXFdydyZw9gWPJFiTxLW) | [live](https://claude.ai/artifact/SArjXHRhCNeVRV1eVpi29i) |
 | **Alpharetrovirus** | [live](https://claude.ai/artifact/CfpgXESRmcejTpMaqkga2H) | [live](https://claude.ai/artifact/79W5AL2FdcGK8mJaEzXVeZ) | [live](https://claude.ai/artifact/2se3RSaF9Cbv1brCHo3uxp) | [live](https://claude.ai/artifact/AnobFFvUDqjQfPHECo2bPp) | [src only](reports/alpharetrovirus-genome-map.html) |
+| **Alphatorquevirus** | [src only](reports/alphatorquevirus-string-collapse.html) | [src only](reports/alphatorquevirus-pssm-registry.html) | [src only](reports/alphatorquevirus-vocabulary-saturation.html) | [src only](reports/alphatorquevirus-coverage-audit.html) | [src only](reports/alphatorquevirus-genome-map.html) |
 | **Amdoparvovirus** | [live](https://claude.ai/artifact/PxHeyoB1J2JS6gzPKkpeX7) | [src only](reports/amdoparvovirus-pssm-registry.html) | [src only](reports/amdoparvovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/DwDcB9syhWAQRbzMP5BB9o) | [src only](reports/amdoparvovirus-genome-map.html) |
 | **Ampelovirus** | [live](https://claude.ai/artifact/V77bT21KMdY3A773D7cujf) | [live](https://claude.ai/artifact/PrU3CcqcRtYUGq4Jb8ej8H) | [live](https://claude.ai/artifact/MZUpPrD6pMqZv896inLPdm) | [live](https://claude.ai/artifact/WmyppgnifhqgPwp1Fd11KL) | — |
 | **Aphthovirus** | [live](https://claude.ai/artifact/KdaADibFPANEzfuUFHPFKn) | [live](https://claude.ai/artifact/9tbrUrJKKq41HT6MS88stL) | [live](https://claude.ai/artifact/VG7VGspxEMqfRJvTUNJwzo) | [live](https://claude.ai/artifact/1ZtduTvq8yXtbpb1CxTyex) | — |
@@ -39,6 +40,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Betapapillomavirus** | [live](https://claude.ai/artifact/J6z2kaud9djfE7LD6BerDJ) | [live](https://claude.ai/artifact/K7RqnU94mFe9n6gkvW4HeH) | [live](https://claude.ai/artifact/Kdxn4zBARasmKL1rNfLdw2) | [live](https://claude.ai/artifact/EnNWJNbcjGBPuMaDtqpRyv) | — |
 | **Betapolyomavirus** | [live](https://claude.ai/artifact/SJLuxL58iBcvWrQeiXpS41) | [live](https://claude.ai/artifact/JYTY3jLq3YkjwGRYGNLHrV) | [live](https://claude.ai/artifact/6eGCMbSwhM5RvRFCvqkqZz) | [live](https://claude.ai/artifact/ExbKEDpkjUjVL1VLr6Z9KN) | [live](https://claude.ai/artifact/X3wzsr4nxv5rBGLXEQuJE2) |
 | **Betaretrovirus** | [live](https://claude.ai/artifact/QmBMhMeySeeWx1xSEGB7b2) | [live](https://claude.ai/artifact/NWA1P4R6gtTixbvjjPva4h) | [live](https://claude.ai/artifact/XPJL3x1kDK7NtrULEvg7wi) | [live](https://claude.ai/artifact/WG4UHp5QzR5NqYy5RFvStr) | [src only](reports/betaretrovirus-genome-map.html) |
+| **Betatorquevirus** | [src only](reports/betatorquevirus-string-collapse.html) | [src only](reports/betatorquevirus-pssm-registry.html) | [src only](reports/betatorquevirus-vocabulary-saturation.html) | [src only](reports/betatorquevirus-coverage-audit.html) | [src only](reports/betatorquevirus-genome-map.html) |
 | **Birnaviridae** | [live](https://claude.ai/artifact/8W9HxHEESReTX6UEgs9xxR) | [live](https://claude.ai/artifact/FCfWq6RENeLKAcbUfCqfk1) | [live](https://claude.ai/artifact/MLswZUSWg1DGQbxeHojGc1) | [live](https://claude.ai/artifact/GbGRjHVFoXRoHK3d97DRq2) | — |
 | **Bocaparvovirus** | [live](https://claude.ai/artifact/VZJSrH8RoyZhd6DRXLvCSR) | [live](https://claude.ai/artifact/Gu41kvU6WiQRrQQGfQS2iq) | [live](https://claude.ai/artifact/RRhZe9QT2uziPZDKQSqcZP) | [live](https://claude.ai/artifact/JqUwPr1jeg2Qexh1iGZXEh) | [src only](reports/bocaparvovirus-genome-map.html) |
 | **Bornaviridae** | [live](https://claude.ai/artifact/Gvjg5z3wFpG2b2jFKhruta) | [live](https://claude.ai/artifact/HJf93TfAmd1HYKnYWypcgz) | [live](https://claude.ai/artifact/5AoHm7Ze1A253hZH6L7thc) | [live](https://claude.ai/artifact/Sk1doUT1soe48KJb3PDfme) | [live](https://claude.ai/artifact/PGcDVpmXmmqcJGcZDFN2SC) |
@@ -68,16 +70,20 @@ per-taxon tables below carry the dates and the source paths.
 | **Gammapapillomavirus** | [live](https://claude.ai/artifact/Bvuy9bkdm44E8QYZ8MMsLj) | [live](https://claude.ai/artifact/WtSHwspwu13yx7XumkFjWD) | [live](https://claude.ai/artifact/3NF7N6Tz2N3s1AHoVPB6xA) | [live](https://claude.ai/artifact/LYE3bn9dxoQyWXzZHg6ju6) | — |
 | **Gammapolyomavirus** | [live](https://claude.ai/artifact/Pcw7GGP1Cpy7wkHzJaGnag) | [live](https://claude.ai/artifact/18pLPCuhEXufKkitEz1MCd) | [live](https://claude.ai/artifact/DyU2YHhsbgvtur8NpjL3BZ) | [live](https://claude.ai/artifact/N8XEgw8e19bv6v1xqRKLF8) | [live](https://claude.ai/artifact/Unk81XDo2U2oxWhCZrFvWL) |
 | **Gammaretrovirus** | [live](https://claude.ai/artifact/Q8bws2vKjuyKBb4ZAuCCAF) | [live](https://claude.ai/artifact/3WcJXhsNk1fqU74ftQ6Stu) | [live](https://claude.ai/artifact/SnWBfiMoMut4R5Ykff8GEg) | [live](https://claude.ai/artifact/ELrfaFZbTYfUnVupig7Uxq) | [src only](reports/gammaretrovirus-genome-map.html) |
+| **Gammatorquevirus** | [src only](reports/gammatorquevirus-string-collapse.html) | [src only](reports/gammatorquevirus-pssm-registry.html) | [src only](reports/gammatorquevirus-vocabulary-saturation.html) | [src only](reports/gammatorquevirus-coverage-audit.html) | [src only](reports/gammatorquevirus-genome-map.html) |
+| **Gyrovirus** | [src only](reports/gyrovirus-string-collapse.html) | [src only](reports/gyrovirus-pssm-registry.html) | [src only](reports/gyrovirus-vocabulary-saturation.html) | [src only](reports/gyrovirus-coverage-audit.html) | [src only](reports/gyrovirus-genome-map.html) |
 | **Hamaparvovirinae** | [live](https://claude.ai/artifact/5EfjTxcX3VK5VJtJZRHebN) | [live](https://claude.ai/artifact/CtjGdJYec31tJVRsbtAtEW) | [live](https://claude.ai/artifact/XqSG3kZMFmgbRmsKuGhvGd) | [live](https://claude.ai/artifact/1UrnLiaRuZqyeyVTvAGmaj) | [src only](reports/hamaparvovirinae-genome-map.html) |
 | **Hepaciviridae** | [live](https://claude.ai/artifact/SuSzzD4Lgid5Nqh4wsAUsw) | [live](https://claude.ai/artifact/G2CDRQ1g7bPZQwJCAeVCNR) | [live](https://claude.ai/artifact/PFSG6T5FP4Pdv82KTtpRb3) | [live](https://claude.ai/artifact/8vMTNVAXKjhCEqmbsUBcry) | — |
 | **Hepatovirus** | [live](https://claude.ai/artifact/93JNSJkTL6tnxWAqqh1Ehj) | [live](https://claude.ai/artifact/HPeVWDKLb1684L7Lksqrug) | [live](https://claude.ai/artifact/BExLQ7zj3sT4KhFebPsmqK) | [live](https://claude.ai/artifact/4EgbaxJcXnos8VjP5o5qwq) | — |
 | **Hepeviridae** | [src only](reports/hepeviridae-string-collapse.html) | [live](https://claude.ai/artifact/Rv8Qtd6yogBhSxwxN83zUB) | [live](https://claude.ai/artifact/Lhe1p5zfzv6drE9XPXWB9n) | [live](https://claude.ai/artifact/9rab6t9Wg2jyUjpd31FCmz) | — |
 | **HIV-1** | [live](https://claude.ai/artifact/4MYTtF1b6CK2zVFcffChS2) | [live](https://claude.ai/artifact/1m9N8qBAKsy5kA2E8FXqtS) | [live](https://claude.ai/artifact/1Cix57VHwBNRs6qCbf6Apm) | [live](https://claude.ai/artifact/7bsqucJtLNCMQdZX4Kk8pL) | [src only](reports/hiv1-genome-map.html) |
 | **HIV2** | [live](https://claude.ai/artifact/KbGvBwhAtTVTCawuggMUx9) | [live](https://claude.ai/artifact/GGGXozTRJwQRXd933xjV82) | [live](https://claude.ai/artifact/P7XMfPgbeAKkVBSRsrLNQL) | [live](https://claude.ai/artifact/9tzr7kovzhCR8WzHgBuiQN) | [src only](reports/hiv2-genome-map.html) |
+| **IotaKappatorquevirus** | [src only](reports/iotakappatorquevirus-string-collapse.html) | [src only](reports/iotakappatorquevirus-pssm-registry.html) | [src only](reports/iotakappatorquevirus-vocabulary-saturation.html) | [src only](reports/iotakappatorquevirus-coverage-audit.html) | [src only](reports/iotakappatorquevirus-genome-map.html) |
 | **Kobuvirus** | [live](https://claude.ai/artifact/G5BNV47HTuCKGDHstSCYkD) | [live](https://claude.ai/artifact/HXpLhyF1AdFbSbKPFcLgEp) | [live](https://claude.ai/artifact/JT8vdj6PBbm31asVQdHxGZ) | [live](https://claude.ai/artifact/644ijYfi9wT8E9YRUkxu31) | — |
 | **Kolmioviridae** | [live](https://claude.ai/artifact/NFFjoQzgCLhzPnZDiHMsDM) | [live](https://claude.ai/artifact/XFVFn9RirHoTfVWioPwDCJ) | [live](https://claude.ai/artifact/LC28PjG6HhNbGgHTSST3uk) | [live](https://claude.ai/artifact/Uyt6TyWqbj4XCNpUKFoZhG) | [live](https://claude.ai/artifact/VfbAE1xE3uBKM2FdtK4AFr) |
 | **Lagovirus** | [live](https://claude.ai/artifact/MaXyiZhw6iYWGgut5PhNJF) | [live](https://claude.ai/artifact/CqYYq1ekytoZf5oVCb5zVK) | [live](https://claude.ai/artifact/HxygdrBS6JjHyAzphnj7eD) | [live](https://claude.ai/artifact/XvhotU5g7M4DcukfBTGGuT) | — |
 | **Lambdapapillomavirus** | [live](https://claude.ai/artifact/WS86xhcSZhxVMy6wMfwjXp) | [live](https://claude.ai/artifact/KRjbMPujTdk4eLKVzCrEje) | [live](https://claude.ai/artifact/JvdPScF6x34V7Ngsgy9bq6) | [live](https://claude.ai/artifact/4HZcnYzjzviEmJA4r9B9X6) | — |
+| **Lambdatorquevirus** | [src only](reports/lambdatorquevirus-string-collapse.html) | [src only](reports/lambdatorquevirus-pssm-registry.html) | [src only](reports/lambdatorquevirus-vocabulary-saturation.html) | [src only](reports/lambdatorquevirus-coverage-audit.html) | [src only](reports/lambdatorquevirus-genome-map.html) |
 | **Le Blanc nodavirus** | [live](https://claude.ai/artifact/S5HSfuke1vRjptjSJboMEv) | [live](https://claude.ai/artifact/3YuE57hMktp5hC5JtjWGUB) | [live](https://claude.ai/artifact/R6dwynrfa9tiHbBHqDzB7L) | [live](https://claude.ai/artifact/15pxXKc8HCokJvbpu34Gov) | [src only](reports/le-blanc-nodavirus-genome-map.html) |
 | **Macrobrachium rosenbergii nodavirus** | [live](https://claude.ai/artifact/KiMLNvA2iHYMkzEzaecv93) | [live](https://claude.ai/artifact/JJtxL2nYcSuy2zN5J9Usmo) | [live](https://claude.ai/artifact/SYJmXqc79owHWhvBMrFpva) | [live](https://claude.ai/artifact/WiEeCV9r6WR6apmLysiYeN) | [src only](reports/macrobrachium-rosenbergii-nodavirus-genome-map.html) |
 | **Mamastrovirus** | [live](https://claude.ai/artifact/QpYi5xQgkJ9DfhLz7Jbjbi) | [live](https://claude.ai/artifact/9TiskqqapCz6kKTp3X54dP) | [live](https://claude.ai/artifact/KK2DD6dqtiU3u7kWUfoWHZ) | [live](https://claude.ai/artifact/HivykiHqcCeiWMAUczQShN) | — |
@@ -223,6 +229,13 @@ Not made: genome map.
 | Alpharetrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/2se3RSaF9Cbv1brCHo3uxp) | [source](reports/alpharetrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
 Built but never published, source is here: [genome map](reports/alpharetrovirus-genome-map.html).
+
+### Alphatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/alphatorquevirus-coverage-audit.html), [PSSM registry](reports/alphatorquevirus-pssm-registry.html), [string collapse](reports/alphatorquevirus-string-collapse.html), [vocabulary saturation](reports/alphatorquevirus-vocabulary-saturation.html), [genome map](reports/alphatorquevirus-genome-map.html).
 
 ### Amdoparvovirus
 
@@ -379,6 +392,13 @@ Not made: genome map.
 | Betaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/XPJL3x1kDK7NtrULEvg7wi) | [source](reports/betaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
 
 Built but never published, source is here: [genome map](reports/betaretrovirus-genome-map.html).
+
+### Betatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/betatorquevirus-coverage-audit.html), [PSSM registry](reports/betatorquevirus-pssm-registry.html), [string collapse](reports/betatorquevirus-string-collapse.html), [vocabulary saturation](reports/betatorquevirus-vocabulary-saturation.html), [genome map](reports/betatorquevirus-genome-map.html).
 
 ### Birnaviridae
 
@@ -690,6 +710,20 @@ Not made: genome map.
 
 Built but never published, source is here: [genome map](reports/gammaretrovirus-genome-map.html).
 
+### Gammatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/gammatorquevirus-coverage-audit.html), [PSSM registry](reports/gammatorquevirus-pssm-registry.html), [string collapse](reports/gammatorquevirus-string-collapse.html), [vocabulary saturation](reports/gammatorquevirus-vocabulary-saturation.html), [genome map](reports/gammatorquevirus-genome-map.html).
+
+### Gyrovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/gyrovirus-coverage-audit.html), [PSSM registry](reports/gyrovirus-pssm-registry.html), [string collapse](reports/gyrovirus-string-collapse.html), [vocabulary saturation](reports/gyrovirus-vocabulary-saturation.html), [genome map](reports/gyrovirus-genome-map.html).
+
 ### Hamaparvovirinae
 
 | page | live | source | updated |
@@ -756,6 +790,13 @@ Built but never published, source is here: [genome map](reports/hiv1-genome-map.
 
 Built but never published, source is here: [genome map](reports/hiv2-genome-map.html).
 
+### IotaKappatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/iotakappatorquevirus-coverage-audit.html), [PSSM registry](reports/iotakappatorquevirus-pssm-registry.html), [string collapse](reports/iotakappatorquevirus-string-collapse.html), [vocabulary saturation](reports/iotakappatorquevirus-vocabulary-saturation.html), [genome map](reports/iotakappatorquevirus-genome-map.html).
+
 ### Kobuvirus
 
 | page | live | source | updated |
@@ -798,6 +839,13 @@ Not made: genome map.
 | Lambdapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/JvdPScF6x34V7Ngsgy9bq6) | [source](reports/lambdapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
 
 Not made: genome map.
+
+### Lambdatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/lambdatorquevirus-coverage-audit.html), [PSSM registry](reports/lambdatorquevirus-pssm-registry.html), [string collapse](reports/lambdatorquevirus-string-collapse.html), [vocabulary saturation](reports/lambdatorquevirus-vocabulary-saturation.html), [genome map](reports/lambdatorquevirus-genome-map.html).
 
 ### Le Blanc nodavirus
 

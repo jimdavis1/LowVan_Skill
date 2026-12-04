@@ -1,0 +1,169 @@
+{
+    "Gammatorquevirus": {
+        "close_genomes": {
+            "Gammatorquevirus.1.dna": {
+                "genome_ids": "2055263.419",
+                "genome_name": "Anelloviridae sp. SP22_C2"
+            },
+            "Gammatorquevirus.10.dna": {
+                "genome_ids": "432261.254",
+                "genome_name": "Torque teno midi virus SAfiA-250-10"
+            },
+            "Gammatorquevirus.11.dna": {
+                "genome_ids": "432261.3766",
+                "genome_name": "Torque teno midi virus SAfiA-376-40"
+            },
+            "Gammatorquevirus.12.dna": {
+                "genome_ids": "432261.5655",
+                "genome_name": "Torque teno midi virus SAfiA-493-1"
+            },
+            "Gammatorquevirus.13.dna": {
+                "genome_ids": "432261.4342",
+                "genome_name": "Torque teno midi virus SAfiA-116-41"
+            },
+            "Gammatorquevirus.14.dna": {
+                "genome_ids": "432261.13",
+                "genome_name": "Torque teno midi virus MDJN91"
+            },
+            "Gammatorquevirus.15.dna": {
+                "genome_ids": "432261.4905",
+                "genome_name": "Torque teno midi virus SAfiA-378-4"
+            },
+            "Gammatorquevirus.16.dna": {
+                "genome_ids": "2809423.233",
+                "genome_name": "Gammatorquevirus sp. TF1YBNFKN"
+            },
+            "Gammatorquevirus.17.dna": {
+                "genome_ids": "432261.3823",
+                "genome_name": "Torque teno midi virus SAfiA-626-42"
+            },
+            "Gammatorquevirus.18.dna": {
+                "genome_ids": "2055263.911",
+                "genome_name": "Anelloviridae sp. SPI7_C1"
+            },
+            "Gammatorquevirus.19.dna": {
+                "genome_ids": "432261.3532",
+                "genome_name": "Torque teno midi virus SAfiA-611-192"
+            },
+            "Gammatorquevirus.2.dna": {
+                "genome_ids": "432261.1105",
+                "genome_name": "Torque teno midi virus SAfiA-386-6"
+            },
+            "Gammatorquevirus.20.dna": {
+                "genome_ids": "2809423.194",
+                "genome_name": "Gammatorquevirus sp. SRR6316236_NODE_4"
+            },
+            "Gammatorquevirus.21.dna": {
+                "genome_ids": "432261.2666",
+                "genome_name": "Torque teno midi virus SAfiA-453-24"
+            },
+            "Gammatorquevirus.22.dna": {
+                "genome_ids": "432261.4779",
+                "genome_name": "Torque teno midi virus SAfiA-361-73"
+            },
+            "Gammatorquevirus.23.dna": {
+                "genome_ids": "432261.1126",
+                "genome_name": "Torque teno midi virus SAfiA-628-89"
+            },
+            "Gammatorquevirus.24.dna": {
+                "genome_ids": "432261.2363",
+                "genome_name": "Torque teno midi virus SAfiA-642-45"
+            },
+            "Gammatorquevirus.3.dna": {
+                "genome_ids": "432261.457",
+                "genome_name": "Torque teno midi virus SAfiA-777-8"
+            },
+            "Gammatorquevirus.4.dna": {
+                "genome_ids": "2055263.848",
+                "genome_name": "Anelloviridae sp. SPI32_C12"
+            },
+            "Gammatorquevirus.5.dna": {
+                "genome_ids": "432261.5722",
+                "genome_name": "Torque teno midi virus UC145V1_C197"
+            },
+            "Gammatorquevirus.6.dna": {
+                "genome_ids": "432261.4083",
+                "genome_name": "Torque teno midi virus SAfiA-66-4"
+            },
+            "Gammatorquevirus.7.dna": {
+                "genome_ids": "68887.9894",
+                "genome_name": "Torque teno virus 0405_TTV3"
+            },
+            "Gammatorquevirus.8.dna": {
+                "genome_ids": "432261.2236",
+                "genome_name": "Torque teno midi virus SAfiA-347-17"
+            },
+            "Gammatorquevirus.9.dna": {
+                "genome_ids": "432261.2256",
+                "genome_name": "Torque teno midi virus SAfiA-654-5"
+            }
+        },
+        "features": {
+            "ORF1": {
+                "PMID_claude_generated": [
+                    "41910247"
+                ],
+                "anno": "ORF1 capsid protein",
+                "bit_cutoff": 60,
+                "coverage_cutoff": 0.65,
+                "downstream_ext": 1,
+                "feature_type": "CDS",
+                "gene_symbol": "ORF1",
+                "kmers": 1,
+                "max_len": 678,
+                "min_len": 653,
+                "segment": "Single DNA Segment",
+                "type": "CDS",
+                "upstream_ext": 1
+            },
+            "ORF2": {
+                "anno": "Uncharacterized lineage-specific protein",
+                "bit_cutoff": 30,
+                "coverage_cutoff": 0.65,
+                "downstream_ext": 1,
+                "feature_type": "CDS",
+                "gene_symbol": "ORF2",
+                "kmers": 1,
+                "max_len": 134,
+                "min_len": 76,
+                "segment": "Single DNA Segment",
+                "type": "CDS",
+                "upstream_ext": 1
+            },
+            "ORF2_2": {
+                "PMID_claude_generated": [
+                    "11024126",
+                    "11500036",
+                    "15858033"
+                ],
+                "anno": "ORF2/2 serine-rich phosphoprotein",
+                "feature_type": "CDS",
+                "gene_symbol": "ORF2/2",
+                "segment": "Single DNA Segment",
+                "special": "splice",
+                "type": "CDS"
+            },
+            "ORF2_3": {
+                "PMID_claude_generated": [
+                    "11024126",
+                    "15858033",
+                    "41433061"
+                ],
+                "anno": "ORF2/3 replication initiation protein",
+                "feature_type": "CDS",
+                "gene_symbol": "ORF2/3",
+                "segment": "Single DNA Segment",
+                "special": "splice",
+                "type": "CDS"
+            }
+        },
+        "segments": {
+            "Single DNA Segment": {
+                "max_len": 3248,
+                "min_len": 2188,
+                "replicon_geometry": "circular"
+            }
+        },
+        "splice_id": 90
+    }
+}

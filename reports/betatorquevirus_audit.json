@@ -1,0 +1,372 @@
+{
+ "title": "Betatorquevirus Coverage Audit",
+ "eyebrow": "LowVan module audit &middot; Anelloviridae",
+ "h1": "Betatorquevirus",
+ "subhead": "Human TTMV, and the module where the junctions are thinnest",
+ "standfirst": "Betatorquevirus &mdash; torque teno mini virus &mdash; is 406 genomes and five features. Its ORF1 is the one that exposed an ORF1 profile count of 886 for a single hypervariable gene, and its spliced products have the smallest reference sets in the family.",
+ "headline_tiles": [
+  [
+   "5",
+   "features declared, 2 spliced"
+  ],
+  [
+   "28",
+   "PSSMs"
+  ],
+  [
+   "175/175",
+   "exemplars routed"
+  ],
+  [
+   "0",
+   "duplicate calls"
+  ],
+  [
+   "406",
+   "genomes in the module"
+  ],
+  [
+   "2.0\u00d7",
+   "annotation string collapse"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "Human torque teno mini virus. One circular DNA segment; 2.5&ndash;2.9 kb, median 2,757 nt.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "Anelloviridae are small circular negative-sense ssDNA viruses &mdash; roughly 2.0&ndash;4.3 kb across the genomes admitted here &mdash; that infect most humans and many other vertebrates without a known disease association. They are also, from an annotation point of view, close to the worst case: the deposits are overwhelmingly amplicons rather than genomes, the organism names are frequently wrong, and the product strings are mostly <code>hypothetical protein</code> or a bare ORF number. Betatorquevirus is the mini-virus genus: a shorter genome than Alphatorquevirus with the same transcription unit, plus one uncharacterized lineage-specific protein (<code>UNC</code>) that no paper assigns a function to and that is annotated as such."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "called by",
+      "length window",
+      "PMID"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       "ORF1 capsid protein",
+       "ORF1",
+       "PSSM",
+       "627&ndash;674 aa",
+       "41910247"
+      ],
+      [
+       "ORF2",
+       "Uncharacterized lineage-specific protein",
+       "ORF2",
+       "PSSM",
+       "80&ndash;108 aa",
+       "&mdash;"
+      ],
+      [
+       "ORF2/2",
+       "ORF2/2 serine-rich phosphoprotein",
+       "ORF2/2",
+       "splice reference",
+       "&mdash;",
+       "11024126, 11500036, 15858033"
+      ],
+      [
+       "ORF2/3",
+       "ORF2/3 replication initiation protein",
+       "ORF2/3",
+       "splice reference",
+       "&mdash;",
+       "11024126, 15858033, 41433061"
+      ],
+      [
+       "UNC",
+       "Uncharacterized lineage-specific protein",
+       "UNC",
+       "PSSM",
+       "75&ndash;169 aa",
+       "&mdash;"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "from": "betatorquevirus-genome-map.html"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Rebuilt from scratch, and then de-fragmented.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "This is the third attempt at the family and the first that works. The two before it produced nine modules from 32,584 deposits; this one begins by throwing those inputs away. A fresh download admitted only sequences &ge;&nbsp;2000&nbsp;nt &mdash; the earlier Alphatorquevirus &quot;module&quot; had a median deposit length of 404&nbsp;nt and was 61% fragments &mdash; and then binned by homology with MMseqs2 (70% identity over the full nucleotide sequence, then 80% keeping clusters of &ge;&nbsp;11 members) <em>before</em> any name was read. 32,584 deposits across nine modules became 4,006 genomes across six. Betatorquevirus then produced the clearest build-time defect in the family: its ORF1 had splintered into <strong>886 profiles</strong> for one hypervariable gene. Re-clustering at <code>-mi 0.6</code> cut that to 294 with byte-identical annotation output on 24 stratified genomes, so the fragmentation had been pure noise. The same pass found that ORF3 cluster&nbsp;7, with <em>two members</em>, had been winning 1,191 genomes &mdash; every one emitting a protein that does not begin with Met. Cluster size has no relationship to cluster influence."
+    },
+    {
+     "type": "prose",
+     "html": "Binning by homology rather than by name is what made the module boundaries mean anything. Routing the second attempt's own exemplars, the <code>Anelloviridae</code> catch-all module claimed only 58% of them, about 520 pig-host genomes deposited as &quot;Torque teno virus&quot; sat inside the human Alphatorquevirus module, and 3,105 genomes marked OUT_OF_SCOPE were being annotated anyway by profiles built without them. It also cuts the other way: 417 of the 4,006 genomes here &mdash; 10.4% &mdash; carry an unclassified <code>&hellip; sp.</code> name and would be dropped by this project's standing intake rule, yet every one sits inside a tight 80% cluster with named viruses and is good training data. Test the genome's homology; let the name describe the cluster afterwards."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "A cutoff that was measured is worth more than a cutoff that is conventional, and the two are distinguished here.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bits",
+      "coverage",
+      "length / threshold",
+      "measured"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       60,
+       0.65,
+       "627&ndash;674 aa",
+       "median call 662 aa"
+      ],
+      [
+       "ORF2",
+       30,
+       0.65,
+       "80&ndash;108 aa",
+       "median call 92 aa"
+      ],
+      [
+       "ORF2/2",
+       "&mdash;",
+       "&mdash;",
+       "splice_id 90",
+       "316 references"
+      ],
+      [
+       "ORF2/3",
+       "&mdash;",
+       "&mdash;",
+       "splice_id 90",
+       "73 references"
+      ],
+      [
+       "UNC",
+       30,
+       0.65,
+       "75&ndash;169 aa",
+       "median call 105 aa"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "ORF1 at 60 bits, the short features at 30, the spliced features by nucleotide identity at <code>splice_id</code> 90. The length windows here are tight because the genus is tight: ORF1 627&ndash;674 aa against Alphatorquevirus's 674&ndash;824."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "A module that does not claim its own genomes cannot annotate them.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "175/175",
+       "exemplars routed"
+      ],
+      [
+       "0",
+       "routed with no feature called"
+      ],
+      [
+       "406",
+       "genomes behind them"
+      ],
+      [
+       "47",
+       "of those unclassified by name"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Routing is done by BLASTn against the module's rep contigs, which are whole genomes rather than gene fragments. All 175 exemplars routed. The number that matters more than the percentage is the second tile: a genome that routes here and then has nothing called is a genome this module claimed and could not annotate, and there are none. The fourth tile is the one this family turns on &mdash; 47 of the 406 genomes behind these exemplars carry an unclassified <code>&hellip; sp.</code> name and were admitted on their homology instead."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "In complete genomes the core proteins should appear in near-equal numbers. This is the question nothing else on this page answers.",
+   "blocks": [
+    {
+     "type": "bars",
+     "unit": "%",
+     "rows": [
+      [
+       "ORF1",
+       "99.4",
+       99.4,
+       "174 of 175 exemplars"
+      ],
+      [
+       "ORF2",
+       "99.4",
+       99.4,
+       "174 of 175 exemplars"
+      ],
+      [
+       "ORF2/2",
+       "81.7",
+       81.7,
+       "143 of 175 exemplars &mdash; spliced, 316 nucleotide references"
+      ],
+      [
+       "ORF2/3",
+       "28.0",
+       28.0,
+       "49 of 175 exemplars &mdash; spliced, 73 nucleotide references"
+      ],
+      [
+       "UNC",
+       "11.4",
+       11.4,
+       "20 of 175 exemplars"
+      ]
+     ]
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "ORF1, ORF2 and UNC call at 99.4%, 99.4% and 11.4%. The two spliced products call at 81.7% and 28.0%, and <strong>that low rate is the reference sets, not the caller</strong>: Betatorquevirus ORF2/2 has 316 references and ORF2/3 only 73, against 1,495 and 1,569 in Alphatorquevirus."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "Called is not correct. These are the checks that can tell the difference.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "profiles",
+      "collection sequences",
+      "recalled by its own profiles"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       23,
+       "390",
+       "100.0%"
+      ],
+      [
+       "ORF2",
+       4,
+       "25",
+       "100.0%"
+      ],
+      [
+       "ORF2/2",
+       0,
+       "0",
+       "&mdash;"
+      ],
+      [
+       "ORF2/3",
+       0,
+       "0",
+       "&mdash;"
+      ],
+      [
+       "UNC",
+       1,
+       "4",
+       "100.0%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Three checks, in increasing order of what they can prove. <strong>Self-recall:</strong> the table above re-scores each collection against its own profiles; 419 of 419 sequences are recovered, and a feature that cannot recall its own training data has a profile problem rather than a threshold one. <strong>Duplicates:</strong> no feature is called twice in any exemplar. <strong>Junction coordinates:</strong> tested directly by held-out re-calling; see below."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "Written from the measurements. A coverage hole with two training sequences is not a threshold problem.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>UNC is trained on four deposits.</strong> Its whole collection is <strong>4 sequences behind 1 profile</strong>, and it calls 11.4%. tblastn of that collection against all 406 genomes in the module finds a UNC-like protein above 30 bits in <strong>229 of them</strong>, at a median 47.7% identity over 98 aa &mdash; so the protein is in better than half this genus and four people deposited it. That is a <em>sampling</em> limit and no threshold change fixes it; the repair is to extract the protein from the genomes rather than wait for deposits. Read an absent UNC here as &quot;not determined&quot;. <strong>The spliced features under-call, and they under-call honestly.</strong> In the held-out junction test Betatorquevirus ORF2/2 called 11 junctions and got <em>all 11 exactly right</em> while declining 30; ORF2/3 called 6, got all 6 right, and declined 35. That is a reference set too small to span the genus, meeting a threshold that correctly refuses to guess. The repair is more references, grown from more literature footholds &mdash; not a lower <code>splice_id</code>. The human anellovirus transcription unit has one donor at the 3' end of ORF2 and two acceptors about 200&nbsp;nt apart, giving ORF2/2 (a serine-rich phosphoprotein) and ORF2/3 (the replication-initiation protein). Because exon&nbsp;1 is shared between the two products, a homology guard on the whole product cannot separate them: the reference sets were grown by scoring exon&nbsp;2 alone, and each round's accepted products were fed back as queries from the literature seeds outward."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Betatorquevirus declines more junctions than it calls, and every junction it called in the held-out test was exact. Treat an absent ORF2/2 or ORF2/3 here as &quot;not determined&quot;, never as &quot;not present&quot;."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "The audit run itself: 175 exemplars clustered at 95% identity from 406 genomes.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "175 of 175 exemplars routed, 0 with no feature called. No feature is called twice in any exemplar. <strong>UNC's number here is a re-measurement.</strong> This module declares both ORF2 and <code>UNC</code> as uncharacterized lineage-specific proteins, so they carry the identical annotation string, and until 4 December the pipeline's last stage used that string as a feature's identity and deleted whichever of the two nested inside the other. The defect was found on Alphatorquevirus ORF4 and fixed in kit commit <code>98cd65dc</code>; this page is from the re-run. On 4 December 2026 ten features across five modules were retired. Each was the <em>second exon of a spliced product</em> &mdash; a profile that called a piece of a protein beginning at no particular codon. They inflated the call rate and annotated nothing. The replacement, where the literature documents a junction, is the whole protein declared as a <code>special: splice</code> feature with nucleotide references carrying donor and acceptor offsets; where the literature documents no junction, the module declares nothing rather than shipping a fragment."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "The deposits name almost nothing in this family. That is the point of the module.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "betatorquevirus-vocabulary-saturation.html"
+    },
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "4",
+       "BV-BRC product strings"
+      ],
+      [
+       "2",
+       "controlled annotations"
+      ],
+      [
+       "2.0\u00d7",
+       "collapse"
+      ],
+      [
+       "17",
+       "sequences left unbinned"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The 4 distinct BV-BRC product strings behind this module's collections collapse to 2 controlled annotations (2.0&times;) &mdash; both sides counted over the same features, so the retired collections still on disk are excluded. Where that output number looks smaller than the feature count, it is: every feature no paper gives a function to carries the <em>same</em> string, &quot;Uncharacterized lineage-specific protein&quot;, which is the convention that keeps this module from inventing biology &mdash; and, on 4 December, the convention that broke a pipeline stage using that string as a feature's identity. The rarefaction is the sharper statement: sampling the same genomes, the source vocabulary is still climbing at 7.0 strings per 196 genomes while the module's is flat at 4.0 (1.8&times;). 17 sequences were left unbinned; they are listed on the string-collapse page rather than forced into a feature."
+    }
+   ]
+  }
+ ],
+ "source_note": "Measured 4 December 2026 on exemplars clustered at 95% identity from the module's own genomes, annotated with the shipped module through <code>annotate_viral_genome.pl</code> (annotate &rarr; transcript-edit &rarr; splice &rarr; fold). Numbers on this page come from <code>splice/audit/numbers.json</code>, the module's <code>registry.json</code>, <code>agg.json</code> and <code>rarefaction.json</code>. Build decisions and their evidence are in <code>ANELLOVIRIDAE_BUILD_NOTES.md</code> and <code>splice/DESIGN.md</code>. Citations marked PMID were written by Claude into <code>PMID_claude_generated</code> and verified against PubMed; the curator's bare <code>PMID</code> field is untouched."
+}

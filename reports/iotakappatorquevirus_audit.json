@@ -1,0 +1,345 @@
+{
+ "title": "IotaKappatorquevirus Coverage Audit",
+ "eyebrow": "LowVan module audit &middot; Anelloviridae",
+ "h1": "IotaKappatorquevirus",
+ "subhead": "Porcine TTSuV &mdash; a different transcription unit, rebuilt from one paper",
+ "standfirst": "IotaKappatorquevirus is 136 genomes of porcine torque teno sus virus, and the one module in this family whose spliced features were built from a single published mRNA map rather than grown across a genus.",
+ "headline_tiles": [
+  [
+   "4",
+   "features declared, 2 spliced"
+  ],
+  [
+   "4",
+   "PSSMs"
+  ],
+  [
+   "60/60",
+   "exemplars routed"
+  ],
+  [
+   "0",
+   "duplicate calls"
+  ],
+  [
+   "136",
+   "genomes in the module"
+  ],
+  [
+   "3.0\u00d7",
+   "annotation string collapse"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "Porcine torque teno sus virus 1 and 2. One circular DNA segment; 2.5&ndash;2.9 kb, median 2,803 nt.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "Anelloviridae are small circular negative-sense ssDNA viruses &mdash; roughly 2.0&ndash;4.3 kb across the genomes admitted here &mdash; that infect most humans and many other vertebrates without a known disease association. They are also, from an annotation point of view, close to the worst case: the deposits are overwhelmingly amplicons rather than genomes, the organism names are frequently wrong, and the product strings are mostly <code>hypothetical protein</code> or a bare ORF number. The pig anelloviruses matter here for a second reason: about 520 of them, deposited as &quot;Torque teno virus&quot;, were sitting inside the human Alphatorquevirus module in the previous attempt. Homology binning put them back."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "called by",
+      "length window",
+      "PMID"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       "ORF1 capsid protein",
+       "ORF1",
+       "PSSM",
+       "534&ndash;682 aa",
+       "41910247"
+      ],
+      [
+       "ORF1/1",
+       "ORF1/1 spliced protein",
+       "ORF1/1",
+       "splice reference",
+       "&mdash;",
+       "22491450"
+      ],
+      [
+       "ORF2",
+       "Uncharacterized lineage-specific protein",
+       "ORF2",
+       "PSSM",
+       "63&ndash;81 aa",
+       "&mdash;"
+      ],
+      [
+       "ORF2/2",
+       "ORF2/2 spliced protein",
+       "ORF2/2",
+       "splice reference",
+       "&mdash;",
+       "22491450"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "from": "iotakappatorquevirus-genome-map.html"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Rebuilt from scratch, and its spliced features rebuilt from the literature.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "This is the third attempt at the family and the first that works. The two before it produced nine modules from 32,584 deposits; this one begins by throwing those inputs away. A fresh download admitted only sequences &ge;&nbsp;2000&nbsp;nt &mdash; the earlier Alphatorquevirus &quot;module&quot; had a median deposit length of 404&nbsp;nt and was 61% fragments &mdash; and then binned by homology with MMseqs2 (70% identity over the full nucleotide sequence, then 80% keeping clusters of &ge;&nbsp;11 members) <em>before</em> any name was read. 32,584 deposits across nine modules became 4,006 genomes across six. This module's two spliced features &mdash; <code>ORF1_1</code> and <code>ORF2_2</code> &mdash; had been fragment PSSMs and were retired with the others, then rebuilt from Huang <em>et al.</em> 2012 (PMID&nbsp;22491450), which maps the TTSuV2 transcription unit on GU456386. Both introns were verified GT&hellip;AG on that accession before anything was projected from them; the projection then placed 76 of 76 ORF1/1 references at each genome's own ORF1 start and 82 of 82 ORF2/2 references at its own ORF2 start."
+    },
+    {
+     "type": "prose",
+     "html": "Binning by homology rather than by name is what made the module boundaries mean anything. Routing the second attempt's own exemplars, the <code>Anelloviridae</code> catch-all module claimed only 58% of them, about 520 pig-host genomes deposited as &quot;Torque teno virus&quot; sat inside the human Alphatorquevirus module, and 3,105 genomes marked OUT_OF_SCOPE were being annotated anyway by profiles built without them. It also cuts the other way: 417 of the 4,006 genomes here &mdash; 10.4% &mdash; carry an unclassified <code>&hellip; sp.</code> name and would be dropped by this project's standing intake rule, yet every one sits inside a tight 80% cluster with named viruses and is good training data. Test the genome's homology; let the name describe the cluster afterwards."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "A cutoff that was measured is worth more than a cutoff that is conventional, and the two are distinguished here.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bits",
+      "coverage",
+      "length / threshold",
+      "measured"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       60,
+       0.65,
+       "534&ndash;682 aa",
+       "median call 627 aa"
+      ],
+      [
+       "ORF1/1",
+       "&mdash;",
+       "&mdash;",
+       "splice_id 90",
+       "76 references"
+      ],
+      [
+       "ORF2",
+       25,
+       0.65,
+       "63&ndash;81 aa",
+       "median call 68 aa"
+      ],
+      [
+       "ORF2/2",
+       "&mdash;",
+       "&mdash;",
+       "splice_id 90",
+       "82 references"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "ORF1 at 60 bits. ORF2 sits at <strong>25</strong> bits rather than 30, the only lowered bit cutoff in the family, because the protein is 63&ndash;81 aa and a 30-bit floor on a 70 aa profile is a length test wearing a score's clothing. The spliced features are called by nucleotide identity at <code>splice_id</code> 90."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "A module that does not claim its own genomes cannot annotate them.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "60/60",
+       "exemplars routed"
+      ],
+      [
+       "0",
+       "routed with no feature called"
+      ],
+      [
+       "136",
+       "genomes behind them"
+      ],
+      [
+       "1",
+       "of those unclassified by name"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Routing is done by BLASTn against the module's rep contigs, which are whole genomes rather than gene fragments. All 60 exemplars routed. The number that matters more than the percentage is the second tile: a genome that routes here and then has nothing called is a genome this module claimed and could not annotate, and there are none. The fourth tile is the one this family turns on &mdash; 1 of the 136 genomes behind these exemplars carry an unclassified <code>&hellip; sp.</code> name and were admitted on their homology instead."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "In complete genomes the core proteins should appear in near-equal numbers. This is the question nothing else on this page answers.",
+   "blocks": [
+    {
+     "type": "bars",
+     "unit": "%",
+     "rows": [
+      [
+       "ORF1",
+       "100.0",
+       100.0,
+       "60 of 60 exemplars"
+      ],
+      [
+       "ORF1/1",
+       "50.0",
+       50.0,
+       "30 of 60 exemplars &mdash; spliced, 76 nucleotide references"
+      ],
+      [
+       "ORF2",
+       "100.0",
+       100.0,
+       "60 of 60 exemplars"
+      ],
+      [
+       "ORF2/2",
+       "58.3",
+       58.3,
+       "35 of 60 exemplars &mdash; spliced, 82 nucleotide references"
+      ]
+     ]
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "ORF1 100.0%, ORF2 100.0%, and the two spliced products at 50.0% and 58.3%. The spliced rates are bounded by reference count (76 and 82) and by the fact that both sets descend from <em>one</em> genotype's published map."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "Called is not correct. These are the checks that can tell the difference.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "profiles",
+      "collection sequences",
+      "recalled by its own profiles"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       2,
+       "41",
+       "100.0%"
+      ],
+      [
+       "ORF1/1",
+       0,
+       "0",
+       "&mdash;"
+      ],
+      [
+       "ORF2",
+       2,
+       "54",
+       "100.0%"
+      ],
+      [
+       "ORF2/2",
+       0,
+       "0",
+       "&mdash;"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Three checks, in increasing order of what they can prove. <strong>Self-recall:</strong> the table above re-scores each collection against its own profiles; 95 of 95 sequences are recovered, and a feature that cannot recall its own training data has a profile problem rather than a threshold one. <strong>Duplicates:</strong> no feature is called twice in any exemplar. <strong>Junction coordinates:</strong> tested directly by held-out re-calling; see below."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "Written from the measurements. A coverage hole with two training sequences is not a threshold problem.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>Two of the four published products are missing.</strong> TTSuV2 has a two-intron architecture, not the human genera's one: mRNA2 removes intron&nbsp;1 and yields ORF1/1 and ORF2/2, while mRNA3 removes both and yields ORF1/1/2 and ORF2/2/3, with frame switches at each junction. This module declares only the first pair. The reason is a tool limit stated plainly: the splice <em>caller</em> has handled N introns since 1 December 2026, but <code>build_splice_refs.py</code> still builds one-intron reference sets only, so there is no way to express ORF1/1/2 or ORF2/2/3 in the reference format. Extending the builder is a known, scoped next step, not a biology question. <strong>One genotype is one genotype.</strong> Both reference sets were projected from GU456386; the held-out work on the human genera showed that a single-genotype seed measures its own clade well and declines outside it."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "ORF1/1/2 and ORF2/2/3 are published, are real, and are not here. The blocker is the reference builder, and it is recorded in <code>splice/DESIGN.md</code> as such."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "The audit run itself: 60 exemplars clustered at 95% identity from 136 genomes.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "60 of 60 exemplars routed, 0 with no feature called. No feature is called twice in any exemplar. On 4 December 2026 ten features across five modules were retired. Each was the <em>second exon of a spliced product</em> &mdash; a profile that called a piece of a protein beginning at no particular codon. They inflated the call rate and annotated nothing. The replacement, where the literature documents a junction, is the whole protein declared as a <code>special: splice</code> feature with nucleotide references carrying donor and acceptor offsets; where the literature documents no junction, the module declares nothing rather than shipping a fragment."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "The deposits name almost nothing in this family. That is the point of the module.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "iotakappatorquevirus-vocabulary-saturation.html"
+    },
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "6",
+       "BV-BRC product strings"
+      ],
+      [
+       "2",
+       "controlled annotations"
+      ],
+      [
+       "3.0\u00d7",
+       "collapse"
+      ],
+      [
+       "4",
+       "sequences left unbinned"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The 6 distinct BV-BRC product strings behind this module's collections collapse to 2 controlled annotations (3.0&times;) &mdash; both sides counted over the same features, so the retired collections still on disk are excluded. Where that output number looks smaller than the feature count, it is: every feature no paper gives a function to carries the <em>same</em> string, &quot;Uncharacterized lineage-specific protein&quot;, which is the convention that keeps this module from inventing biology &mdash; and, on 4 December, the convention that broke a pipeline stage using that string as a feature's identity. The rarefaction is the sharper statement: sampling the same genomes, the source vocabulary is still climbing at 14.0 strings per 122 genomes while the module's is flat at 4.0 (3.5&times;). 4 sequences were left unbinned; they are listed on the string-collapse page rather than forced into a feature."
+    }
+   ]
+  }
+ ],
+ "source_note": "Measured 4 December 2026 on exemplars clustered at 95% identity from the module's own genomes, annotated with the shipped module through <code>annotate_viral_genome.pl</code> (annotate &rarr; transcript-edit &rarr; splice &rarr; fold). Numbers on this page come from <code>splice/audit/numbers.json</code>, the module's <code>registry.json</code>, <code>agg.json</code> and <code>rarefaction.json</code>. Build decisions and their evidence are in <code>ANELLOVIRIDAE_BUILD_NOTES.md</code> and <code>splice/DESIGN.md</code>. Citations marked PMID were written by Claude into <code>PMID_claude_generated</code> and verified against PubMed; the curator's bare <code>PMID</code> field is untouched."
+}
