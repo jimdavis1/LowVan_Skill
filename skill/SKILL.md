@@ -829,6 +829,68 @@ deposit in 130 of 136 genomes. Check every set with the deposit-reproduction
 test before installing it. Where no reference reaches a genome, the product is
 not called there, and the audit says so.
 
+#### Grow the reference set: one genome's product is the next genome's query
+
+A literature isolate is one point in a genus, and projecting it onto the genus
+reaches only its own neighbourhood. But every genome the projection *does*
+reach yields a new protein that is closer to the rest -- so the set grows
+itself. Seed round 0 with the authors' own deposited `join()` proteins, run
+`build_splice_refs.py`, cluster the products, and use the cluster
+representatives as round 1's queries, repeating until a round adds nothing.
+
+Measured on Alphatorquevirus, 4 Dec 2026, over 150 genomes: 2 literature
+queries reached **28.0%**, their products as 12 queries reached **82.0%**, and
+round 2 added nothing. The whole gain is in the first bootstrap.
+
+**Guard it against drift** -- a round-5 query descends from a round-0 one
+through four intermediates, and nothing in the junction test notices if the
+protein has wandered. Every accepted product must still blastp back to the
+**original literature seeds**, not to the query that found it. Transitive
+discovery is the point; transitive redefinition is not.
+
+**One foothold is enough, and no foothold is fatal.** The same run, seeded with
+23 Alpha and Gamma literature proteins:
+
+| genus | round 0 | after bootstrap |
+|---|---|---|
+| Betatorquevirus | 1 of 406 (0.2%) | **129 (31.8%) in one round** |
+| Lambdatorquevirus | 0 of 105 | 0 -- nothing to bootstrap from |
+| IotaKappatorquevirus | 0 of 136 | 0 -- nothing to bootstrap from |
+
+A single cross-genus hit carried a whole genus. Two genera got none, which is
+the cross-genus identity null doing exactly what it is measured to do -- so for
+those, retry seeded with ANOTHER genus's grown set before concluding anything,
+and if that still returns nothing, the module ships without the feature and the
+audit says why.
+
+#### Check exon A against the genome's own upstream CDS, and repair it
+
+`build_splice_refs.py` picks exon A's initiator by walking upstream from the
+tblastn HSP and offering every in-frame ATG. On a divergent genome that walk
+stops at an **internal** methionine, and the reference carries a truncated
+N-terminus that the caller then reproduces on every genome it wins. The
+junction is right and the translation is clean, so nothing downstream objects.
+
+The genome itself holds the answer, because exon A belongs to a CDS the module
+already calls. Measured on 60 Alphatorquevirus references, every projected
+exon A aligned to **that same genome's independently called ORF2 at 100%
+identity** over its whole length -- the builder knew nothing of those calls, so
+that agreement is the junction's independent confirmation *and* the repair:
+where exon A is short, slide its 5' end back to the called start codon, keep
+the donor and acceptor exactly where they are, and re-translate.
+
+`splice/repair_refs.py` in the Anelloviridae workdir does this. On 123 grown
+references: 82 already had exon A at the right length (100-140 codons, against
+117 in the literature), **18 were repaired**, and 23 were dropped -- 13 because
+the called start was not in exon A's frame, 9 because the longer product did
+not translate, 1 because exon A was too long. The 100 that survived are 100%
+GT..AG, 100% stop-free, exon A 112-123 codons against the literature's 117-124,
+and products 249-279 aa against the literature's 256-294.
+
+**Do not skip the repair and just drop the short ones.** It recovers a third of
+the losses, and the dropped-for-frame cases are telling you something about the
+upstream CDS's own start calls.
+
 `annotate/tests/splice_multi_intron/run.sh` is the regression test (an SV40
 genome rotated so 17kT exon 2 crosses the origin). Run it after any merge that
 touches the splice caller: a whole-file "take theirs" from an older checkout

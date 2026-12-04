@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Grow a splice-reference set by iterated projection.
+
+Round 0 projects the literature's own spliced proteins (the authors' deposited
+join() products) onto every genome in the module with build_splice_refs.py,
+which keeps a genome only if its donor/acceptor pair is canonical GT..AG AND
+the spliced CDS translates from M to its own stop with no internal stop.
+
+Each genome that passes yields a NEW protein, closer to its neighbours than
+the literature isolate is.  Those become round 1's queries, and so on until a
+round adds nothing.
+
+The guard against drift: a product is accepted only if it still blastp's back
+to the ORIGINAL literature seed set at --anchor-evalue.  Transitive discovery
+is allowed; wandering off the protein is not.
+"""
+import argparse, glob, os, shutil, subprocess, sys, tempfile, collections
+from concurrent.futures import ThreadPoolExecutor
+
+BSR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_splice_refs.py")
+B='TCAG'; AAs='FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'
+TAB={a+b+c:AAs[i] for i,(a,b,c) in enumerate((x,y,z) for x in B for y in B for z in B)}
+def tr(s): return "".join(TAB.get(s[i:i+3],'X') for i in range(0,len(s)-2,3))
+
+def read_fa(p):
+    out={}; k=None
+    for l in open(p):
+        if l.startswith(">"): k=l[1:].strip(); out[k]=[]
+        elif k is not None: out[k].append(l.strip())
+    return {k:"".join(v) for k,v in out.items()}
+
+def product(hdr, seq):
+    """Rebuild the spliced CDS from the SD/SA header the builder wrote."""
+    f=hdr.split()
+    sd=[x for x in f if x.startswith("SD:")]; sa=[x for x in f if x.startswith("SA:")]
+    if not sd or not sa: return None
+    last=int(sd[0].split(";")[1]); first=int(sa[0].split(";")[1])
+    return seq[:last]+seq[first-1:]
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--seeds", nargs="+", required=True)
+    p.add_argument("--contigs", required=True)
+    p.add_argument("--out", required=True)
+    p.add_argument("--name", required=True)
+    p.add_argument("--work", required=True)
+    p.add_argument("--min-contig", type=int, default=1800)
+    p.add_argument("--len-tol", type=float, default=0.25)
+    p.add_argument("--nudge", type=int, default=24)
+    p.add_argument("--min-id", type=float, default=30.0)
+    p.add_argument("--min-cov", type=float, default=0.55)
+    p.add_argument("--rounds", type=int, default=8)
+    p.add_argument("--max-queries", type=int, default=12)
+    p.add_argument("--cluster-id", type=float, default=0.80)
+    p.add_argument("--anchor-evalue", type=float, default=1e-3)
+    p.add_argument("--jobs", type=int, default=8)
+    a=p.parse_args()
+
+    os.makedirs(a.work, exist_ok=True)
+    anchor=os.path.join(a.work,"anchor.faa")
+    with open(anchor,"w") as fh:
+        for i,s in enumerate(a.seeds):
+            for k,v in read_fa(s).items(): fh.write(">seed%d\n%s\n"%(i,v))
+
+    pool={os.path.basename(f)[:-4]:f for f in glob.glob(os.path.join(a.contigs,"*.fna"))}
+    solved={}                      # gid -> (header, nt)
+    queries=list(a.seeds)
+    for rnd in range(a.rounds):
+        todo=os.path.join(a.work,"todo.r%d"%rnd)
+        if os.path.isdir(todo): shutil.rmtree(todo)
+        os.makedirs(todo)
+        rem=[g for g in pool if g not in solved]
+        if not rem: break
+        for g in rem: os.symlink(os.path.abspath(pool[g]), os.path.join(todo,g+".fna"))
+        got=0
+        def run(qi_q):
+            qi,q=qi_q
+            o=os.path.join(a.work,"r%d.q%d.fasta"%(rnd,qi))
+            subprocess.run([sys.executable,BSR,"--query",q,"--contigs",todo,"--out",o,
+                "--name",a.name,"--min-contig",str(a.min_contig),"--len-tol",str(a.len_tol),
+                "--nudge",str(a.nudge),"--min-id",str(a.min_id),"--min-cov",str(a.min_cov)],
+                capture_output=True,text=True)
+            return o
+        with ThreadPoolExecutor(max_workers=a.jobs) as ex:
+            outs=list(ex.map(run,list(enumerate(queries))))
+        for o in outs:
+            if not os.path.exists(o): continue
+            for h,s in read_fa(o).items():
+                gid=h.split()[0]
+                if gid in solved: continue
+                prot=product(h,s)
+                if prot is None: continue
+                aa=tr(prot)
+                if not aa.startswith("M") or aa.rstrip("*").count("*"): continue
+                #  anchor guard: still the literature's protein?
+                pf=os.path.join(a.work,"p.faa"); open(pf,"w").write(">p\n%s\n"%aa.rstrip("*"))
+                bb=subprocess.run(["blastp","-query",pf,"-subject",anchor,"-outfmt","6 bitscore",
+                    "-evalue",str(a.anchor_evalue)],capture_output=True,text=True)
+                if not bb.stdout.strip(): continue
+                solved[gid]=(h,s); got+=1
+        print("round %d: %d queries -> +%d  (total %d/%d = %.1f%%)"%(
+            rnd,len(queries),got,len(solved),len(pool),100.0*len(solved)/len(pool)),flush=True)
+        if got==0: break
+        #  next round's queries: cluster the NEW products, take representatives
+        nf=os.path.join(a.work,"new.r%d.faa"%rnd)
+        with open(nf,"w") as fh:
+            for gid,(h,s) in solved.items():
+                fh.write(">%s\n%s\n"%(gid,tr(product(h,s)).rstrip("*")))
+        cl=os.path.join(a.work,"clu.r%d"%rnd)
+        subprocess.run(["mmseqs","easy-cluster",nf,cl,os.path.join(a.work,"mmtmp"),
+            "--min-seq-id",str(a.cluster_id),"-c","0.8","--cov-mode","1","-v","1"],
+            capture_output=True,text=True)
+        reps=read_fa(cl+"_rep_seq.fasta")
+        items=sorted(reps.items(), key=lambda kv:-len(kv[1]))[:a.max_queries]
+        queries=[]
+        for i,(k,v) in enumerate(items):
+            qp=os.path.join(a.work,"q.r%d.%d.faa"%(rnd+1,i))
+            open(qp,"w").write(">%s\n%s\n"%(k,v)); queries.append(qp)
+
+    with open(a.out,"w") as fh:
+        for gid in sorted(solved):
+            h,s=solved[gid]; fh.write(">%s\n%s\n"%(h,s))
+    print("WROTE %d references -> %s"%(len(solved),a.out))
+
+main()
