@@ -203,8 +203,18 @@ if ($opt->from eq 'annotate')
 {
 	$cur = run_stage("annotate_by_viral_pssm-GTO.pl", $cur, "annotate",
 	                 "-x", $prefix, "-t", $opt->threads, @json);
-	$cur = run_stage("get_transcript_edited_features.pl", $cur, "edited", @json);
-	$cur = run_stage("get_splice_variant_features.pl",   $cur, "spliced", @json);
+	#  --threads, NOT -t: both stages declare the option as "threads|a=i"
+	#  with a default of 24, and the wrapper used to pass them nothing. So
+	#  -t 1 produced a run whose annotate stage honoured one thread while
+	#  the transcript-edit and splice stages each asked BLASTN for 24.
+	#  Measured 4 Dec 2026 on one Alphatorquevirus genome: 9 BLAST calls at
+	#  num_threads 1 and 13 at num_threads 24. Parallelising 14 genomes
+	#  across the machine then drove the load average to 139 and made the
+	#  run SLOWER than 7 genomes at a time.
+	$cur = run_stage("get_transcript_edited_features.pl", $cur, "edited",
+	                 "--threads", $opt->threads, @json);
+	$cur = run_stage("get_splice_variant_features.pl",   $cur, "spliced",
+	                 "--threads", $opt->threads, @json);
 }
 else
 {
