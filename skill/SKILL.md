@@ -887,9 +887,44 @@ not translate, 1 because exon A was too long. The 100 that survived are 100%
 GT..AG, 100% stop-free, exon A 112-123 codons against the literature's 117-124,
 and products 249-279 aa against the literature's 256-294.
 
-**Do not skip the repair and just drop the short ones.** It recovers a third of
-the losses, and the dropped-for-frame cases are telling you something about the
-upstream CDS's own start calls.
+**Do not skip the repair and just drop the short ones**, and **do not gate it
+on a length window**. Exon A is the upstream CDS truncated at the donor, and
+that CDS is 117 codons in *Torque teno virus* and 91 in *Torque teno mini
+virus*: a window taken from one genus dropped **313 of 352 correct**
+Betatorquevirus references. The test is an identity, not a range -- exon A
+must begin at the anchor CDS's own called start codon. On the grown Beta set
+349 of 352 already did, which is the projection and the module's ORF2 profile
+agreeing on a start codon independently.
+
+#### When two products share a first exon, score the SECOND exon alone
+
+A whole-product homology guard cannot tell them apart. Anelloviruses splice one
+donor to two acceptors ~200 nt apart; ORF2/2 and ORF2/3 share exon 1 entirely,
+so a reference that took the *other* acceptor still blasts back to the seeds on
+exon 1 and is accepted. Every one of them is a canonical GT..AG with a clean
+translation, so nothing else objects, and **4 of 10 test calls came back on the
+wrong acceptor.**
+
+Scoring exon 2 by itself separates them, and the deposits already draw the
+line. Across the 24 deposited pairs, the second exon of ORF2/2 is **13.8-24.4%
+serine** (median 19.2) and that of ORF2/3 is **0.7-8.8%** (median 5.0) -- no
+overlap, and that is Asabe 2001's serine-rich phosphoprotein falling out of the
+records by itself. `classify_splice_acceptor.py` scores exon 2 against both
+literature sets and keeps the one the feature is named for:
+
+| | kept as ORF2/2 | took the other acceptor | exon-2 serine, kept vs strays |
+|---|---|---|---|
+| Alphatorquevirus | 97 of 120 | 18 | 20.4% vs 7.2% |
+| Betatorquevirus | 314 of 351 | 32 | 16.7% vs 4.5% |
+
+It holds in Betatorquevirus, which has **no deposited spliced product at all**
+-- all 25 of its RefSeq records, against 24 across TTV and TTMDV that have two.
+
+**And the strays are the other product's reference set.** One growth run gives
+both: grow with one product's seeds, repair, then classify twice. Do not run
+the second product separately -- seeded on its own it found nothing in
+Betatorquevirus, while the same run that built ORF2/2 carried 32 ORF2/3
+references along with it.
 
 `annotate/tests/splice_multi_intron/run.sh` is the regression test (an SV40
 genome rotated so 17kT exon 2 crosses the origin). Run it after any merge that
