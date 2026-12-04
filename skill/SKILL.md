@@ -423,6 +423,51 @@ exactly like a cutoff problem. Chasing it there means a coverage run to find
 it and a rebuild of everything downstream to fix it, which is the most
 expensive possible place to learn that two genes shared a bin.
 
+#### The frame of a call is the hardest evidence you have
+
+A protein cannot occupy two reading frames. So the frame of each call,
+measured relative to the module's main ORF on the same strand, separates
+coding units that nothing else separates — not identity, not length, not
+position. It costs one pass over the feature tables:
+
+```bash
+#  (start - mainORF_start) % 3, per feature, plus whether the call lies
+#  inside the main ORF's span. One frame per feature is the clean result.
+python3 scripts/frame_audit.py --ann <annotation_dir> --main ORF1
+```
+
+**A feature whose calls split across two frames is a mixed collection**, and
+its profiles are calling two different proteins under one name. **Two features
+at the same position fraction *and* the same frame are one protein under two
+names** — the U-number trap in its structural form.
+
+Measured on Anelloviridae, 3–4 Dec 2026. Alphatorquevirus carried four feature
+names on one locus inside ORF1, which is two coding units:
+
+| feature | calls | frame rel. ORF1 |
+|---|---|---|
+| UNC | 1852 | +1 (99%) |
+| ORF3_LONG | 653 | +2 (97%) |
+| ORF3_SHORT | 1830 | +2 (97%) |
+| ORF3, before growth | 1429 | +1 (97%) — a duplicate of UNC in 893 genomes |
+| ORF3, after growth | 1878 | **+1 in 946, +2 in 924** |
+
+That last row is the trap, and it is worth more than the rest of the table.
+Growing ORF3's collection from proteins extracted out of the genomes it had
+**failed** on took the call rate from 76.1% to 99.9% — and made the feature
+incoherent, because the genomes it failed on carried the *other* frame's
+protein at that locus. **Coverage went up while the feature got worse.**
+Position agreed, length agreed, and mmseqs at 25% identity agreed; only frame
+dissented.
+
+So when a bootstrap grows a collection from its own failures — which is the
+right way to widen a thin profile — **audit the frame of the result before you
+believe the new call rate.** The same pass then does the cross-module work for
+free: tabulating position-in-main-ORF and frame across six Anelloviridae
+modules showed one orthologue named `UNC` in two modules, `ORF3` in two more
+and `ORF2/2` in a fifth, which cross-module search then confirmed at 40–58%
+identity against a 26–29% cross-genus null.
+
 So: **write down what the literature says each named feature measures, with a
 PMID, before you build anything.**
 
