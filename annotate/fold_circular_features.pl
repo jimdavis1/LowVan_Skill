@@ -133,10 +133,13 @@ my (@to_delete, $n_folded, $n_dup, $n_over, $n_contained);
 #  same for both, and keep the longest. That is one rule for both strands and
 #  for truncation and duplication alike.
 #
-#  The group key carries the function as well, so two genuinely different
-#  features that happen to share a start -- nested ORFs do this routinely; in
-#  this same rubella genome p150 and p200 both start at 1803 -- are never
-#  collapsed into one.
+#  The group key carries the feature's IDENTITY as well, so two genuinely
+#  different features that happen to share a start -- nested ORFs do this
+#  routinely; in this same rubella genome p150 and p200 both start at 1803 --
+#  are never collapsed into one. That identity is the family assignment and
+#  not the annotation string: see the long note on the containment pass below
+#  for why the string cannot carry it, and for the Alphatorquevirus ORF4
+#  measurement that found it out.
 {
 	my %group;
 	for my $feat (@{$genome_in->{features} || []})
@@ -151,7 +154,7 @@ my (@to_delete, $n_folded, $n_dup, $n_over, $n_contained);
 		$total += $_->[3] for @$loc;
 
 		my $key = join("|", $feat->{type} // '', $loc->[0][0], $loc->[0][2] // '',
-		                    $anchor, $feat->{function} // '');
+		                    $anchor, feature_identity($feat));
 		push @{$group{$key}}, [$feat, $total];
 	}
 
@@ -241,8 +244,31 @@ for my $feat (@{$genome_in->{features} || []})
 			if (($sd // '+') eq '-') { $pos{$_} = 1 for ($st - $ln + 1) .. $st }
 			else                     { $pos{$_} = 1 for $st .. ($st + $ln - 1) }
 		}
+		#  IDENTITY IS THE FAMILY ASSIGNMENT, NOT THE ANNOTATION STRING.
+		#  The containment rule below is sound only for two calls of the SAME
+		#  protein, and `function` does not say which protein a call is: this
+		#  project assigns the identical string "Uncharacterized
+		#  lineage-specific protein" to every feature no paper gives a
+		#  function to, so a module routinely carries two or three distinct
+		#  genes under one string. Alphatorquevirus ORF4 sits wholly inside
+		#  ORF2 in a different frame, both annotated with that string, and the
+		#  rule below deleted ORF4 from every genome where the two nest --
+		#  measured 4 Dec 2026 at a 2.1% call rate for a protein that tblastn
+		#  finds in 276 of 373 exemplars, scoring 123.9 bits and being chosen
+		#  by the PSSM stage before this stage removed it. Betatorquevirus UNC
+		#  and Lambdatorquevirus UNC share the string with their ORF2 the same
+		#  way. Nothing reported an error; the feature was simply absent, and
+		#  it read as a threshold problem for a day.
+		#
+		#  The family assignment names the PSSM family that called the feature
+		#  (`<Module>.<FEATURE>.<n>`, or `<Module>.<FEATURE>` for a special
+		#  feature), so its FEATURE field is the identity this test needs.
+		#  Fall back to the function where there is no assignment: that is the
+		#  old behaviour, and it stays correct for the hepadnavirus case the
+		#  rule was written for, where both calls are the same feature and so
+		#  agree on either key.
 		my $key = join("|", $feat->{type} // '', $loc->[0][0],
-		                    $loc->[0][2] // '', $feat->{function} // '');
+		                    $loc->[0][2] // '', feature_identity($feat));
 		push @{$by{$key}}, [$feat, \%pos, scalar keys %pos];
 	}
 
@@ -354,4 +380,44 @@ sub fold_piece
 		        [$c, 1,  '+', $e - $L]);
 	}
 	return ([$c, $b, '+', $e - $b + 1]);
+}
+
+#  WHICH FEATURE a call is, for the two de-duplication passes above.
+#
+#  Not the annotation string. `function` says what a protein DOES, and this
+#  project deliberately gives every feature no paper assigns a function to the
+#  same string -- "Uncharacterized lineage-specific protein" -- so a module
+#  routinely carries two or three distinct genes under one. Both passes above
+#  delete a feature that duplicates or is contained by "the same" feature, and
+#  with the string as the key they delete genuinely different proteins.
+#
+#  Measured on Alphatorquevirus, 4 Dec 2026: ORF4 lies wholly inside ORF2 in a
+#  different frame and both carry that string. The PSSM stage found ORF4 at
+#  123.9 bits and chose it; the containment pass then dropped it, in every
+#  genome where the two nest. The module reported a 2.1% call rate for a
+#  protein tblastn finds in 276 of 373 exemplars, and nothing anywhere printed
+#  an error. Betatorquevirus UNC and Lambdatorquevirus UNC nest with their
+#  ORF2 the same way.
+#
+#  The family assignment is the identity: `<Module>.<FEATURE>.<n>` from a PSSM
+#  call, `<Module>.<FEATURE>` from a special feature. Where a feature has no
+#  assignment -- anything this pipeline did not call -- fall back to the
+#  function, which is the behaviour these passes have always had and is still
+#  right for the hepadnavirus surface-ORF case they were written for, where
+#  the two calls ARE the same feature and so agree on either key.
+sub feature_identity
+{
+	my ($feat) = @_;
+	if (ref $feat->{family_assignments} eq 'ARRAY'
+	    && @{$feat->{family_assignments}}
+	    && ref $feat->{family_assignments}[0] eq 'ARRAY')
+	{
+		my $name = $feat->{family_assignments}[0][1] // '';
+		if ($name ne '')
+		{
+			my @p = split /\./, $name;
+			return "fam:" . (@p >= 2 ? $p[1] : $name);
+		}
+	}
+	return $feat->{function} // '';
 }
