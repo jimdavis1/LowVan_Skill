@@ -84,13 +84,18 @@ genomes its stop codon lies downstream of the splice donor — median 4 nt past
 — so it terminates before any splice could reach it and is a complete protein
 rather than exon 1 of something longer.
 
-## 6. ORF4's training set is 280 sequences from 27 genomes
+## 6. ORF4's training set is narrow by taxon, not by genome
 
-`Alphatorquevirus` ORF4 is present in roughly three quarters of exemplars by
-tblastn and almost nobody deposited it. 280 of its collection's sequences come
-from **27 distinct genomes**, so the profiles describe a narrow slice of a
-widespread protein. It calls; treat its boundaries with more caution than
-ORF1's.
+**Corrected 4 Dec 2026.** This section previously said 280 sequences from
+**27 distinct genomes**. That was wrong: they are 280 sequences from **280
+distinct genomes**, drawn from **18 taxa**. The base is narrow
+taxonomically, not genomically.
+
+Measured the same day with `audit_feature_presence.py`: **282 of 373
+exemplars hold a Met-started ORF** where the homology is, and **279 are
+called** — three genomes of headroom. ORF4 is at its ceiling and was
+deliberately not rebuilt. Treat its boundaries with more caution than ORF1's
+because of the taxonomic spread, not the call rate.
 
 ## 7. Gyrovirus's exemplar set is a top-up, not a clustering result
 
