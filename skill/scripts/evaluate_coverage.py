@@ -103,6 +103,24 @@ def stage(contigs, work):
     return fa, seqs
 
 
+def restage(seqs, work):
+    """Rewrite the clustering FASTA after genomes have been gated out.
+
+    stage() writes the LONGEST contig of each genome, because that is the
+    redundancy fingerprint mmseqs clusters on; annotation still sees every
+    contig through `seqs`. A gate that drops genomes has to rewrite that file
+    or mmseqs clusters the ones that were just excluded -- and they would come
+    back as cluster representatives, which is the whole thing being prevented.
+    """
+    fa = os.path.join(work, "genomes.fna")
+    with open(fa, "w") as fh:
+        for gid in sorted(seqs):
+            fh.write(">%s\n%s\n" % (gid, max(seqs[gid], key=len)))
+    print("  restaged %d genome(s) after the ambiguity gate -> %s"
+          % (len(seqs), fa))
+    return fa
+
+
 def cluster(fa, work, pid, cov, threads):
     pre = os.path.join(work, "clu")
     tsv = pre + "_cluster.tsv"
@@ -642,6 +660,10 @@ def main():
     ap.add_argument("--contigs", required=True, help="directory of per-genome contig files")
     ap.add_argument("--repo", required=True)
     ap.add_argument("--work", default="coverage_eval")
+    ap.add_argument("--max-ambiguous", type=float, default=0.01,
+                    help="exclude genomes whose non-ACGT fraction exceeds this "
+                         "BEFORE clustering (default 0.01). Pass a value above "
+                         "1 to disable the gate entirely.")
     ap.add_argument("--pident", type=float, default=0.95)
     ap.add_argument("--cov", type=float, default=0.80)
     ap.add_argument("--min-complete", type=int, default=0,
@@ -677,6 +699,57 @@ def main():
 
     work = os.path.abspath(args.work)
     fa, seqs = stage(args.contigs, work)
+
+    #  GATE ON AMBIGUITY BEFORE CLUSTERING.
+    #
+    #  A genome that is mostly N does not belong in module development at all.
+    #  The resolved-bases floor below stops it clearing the floor on padding,
+    #  but that is too late: a padded genome still clusters, can still be
+    #  chosen to REPRESENT its cluster, and still manufactures feature flags
+    #  that read as module defects.
+    #
+    #  Measured on Orthoherpesviridae, 8 Dec 2026. Lymphocryptovirus came back
+    #  2 good / 967 poor with 1,460 "feature is too short" flags. Genome
+    #  10376.10363 is 45% non-ACGT, and its major capsid call was 1,005 aa
+    #  against a 1,296-1,463 window with 284 X residues in it -- a statement
+    #  about the assembly, not about the profile. The module median was 5.5%
+    #  ambiguous and 61% of its genomes were over 1%.
+    #
+    #  The same cut removes 56% of Simplexvirus and 52% of Rhadinovirus, the
+    #  two other modules whose audits were both slowest and worst-behaved, and
+    #  takes the family from 5,622 genomes to 3,627. Losing a third of the
+    #  dump is not a cost: those genomes were producing flags that had to be
+    #  investigated and discarded one at a time.
+    #
+    #  The threshold is deliberately strict. 1% of a 150 kb herpesvirus genome
+    #  is still 1,500 unresolved bases, which is 500 codons -- more than enough
+    #  to truncate a real gene.
+    dropped_amb = []
+    if args.max_ambiguous is not None:
+        keep = {}
+        for gid, ss in seqs.items():
+            tot = sum(len(x) for x in ss)
+            res = sum(len(RESOLVED_SUB("", x)) for x in ss)
+            frac = (tot - res) / tot if tot else 1.0
+            if frac <= args.max_ambiguous:
+                keep[gid] = ss
+            else:
+                dropped_amb.append((gid, frac))
+        if dropped_amb:
+            print("  %d genome(s) over %.1f%% ambiguous bases, EXCLUDED before "
+                  "clustering (worst %.1f%%)"
+                  % (len(dropped_amb), 100 * args.max_ambiguous,
+                     100 * max(f for _g, f in dropped_amb)))
+            with open(os.path.join(work, "excluded_ambiguous.tsv"), "w") as fh:
+                fh.write("genome\tambiguous_fraction\n")
+                for gid, f in sorted(dropped_amb, key=lambda x: -x[1]):
+                    fh.write("%s\t%.4f\n" % (gid, f))
+        if not keep:
+            raise SystemExit("every genome is over the ambiguity ceiling; "
+                             "raise --max-ambiguous or check the dump")
+        seqs = keep
+        fa = restage(seqs, work)
+
     members = cluster(fa, work, args.pident, args.cov, args.threads)
 
     #  A single completeness floor is wrong the moment the taxon contains a

@@ -1717,6 +1717,53 @@ python3 scripts/evaluate_coverage.py --contigs Contigs \
         --repo $LOWVAN_DATA_DIR --min-complete 10000 --out coverage.json
 ```
 
+#### Gate the genomes at 1% ambiguous bases — they do not belong in module development
+
+`evaluate_coverage.py` excludes any genome whose non-ACGT fraction exceeds
+`--max-ambiguous` (default **0.01**) **before clustering**, and writes the
+excluded set to `<work>/excluded_ambiguous.tsv`. Do not raise it to make a
+module look better.
+
+A padded genome is not a weak data point, it is a source of false defects. An
+N run inside a CDS stops the tblastn extension, so these genomes *manufacture*
+"feature is too short" flags, and the feature gets blamed for the assembly.
+
+Measured on Orthoherpesviridae, 8 Dec 2026. Lymphocryptovirus came back
+**2 good / 967 poor** with 1,460 too-short flags. Genome `10376.10363` is 45%
+non-ACGT; its major capsid call was 1,005 aa against a 1,296–1,463 window with
+284 X residues in it. The worst genome in that module is **86% N**. 61% of
+Lymphocryptovirus, 56% of Simplexvirus and 52% of Rhadinovirus sit over 1% —
+and those were exactly the three modules whose audits were slowest and
+worst-behaved. The same pattern had already been recorded on
+Alphapapillomavirus a fortnight earlier: 1,340 of 1,536 exemplars poor for
+ambiguity alone, against 112 clean of 123 once restricted.
+
+**The gate runs before clustering, not at exemplar selection.** The
+resolved-bases completeness floor stops a padded genome clearing the floor on
+padding, but that is too late: the genome still clusters, and can still be
+chosen to REPRESENT its cluster. One 86%-N genome then speaks for every
+genome that clustered with it.
+
+Two consequences worth planning for:
+
+- **It removes about a third of a family's genomes, and that is a gain.** The
+  Orthoherpesviridae dump goes 5,622 → 3,627. Those 1,995 genomes were
+  producing flags that had to be investigated and discarded one at a time. The
+  audit also runs roughly twice as fast.
+- **What is left is readable.** Proboscivirus went 41 flags to 23, and with
+  the padding gone a single feature — EE20 — was 19 of the remaining 23. It
+  turned out to be a spliced gene whose C-terminal 80 aa were present at 100%
+  identity in every genome that called it short. That diagnosis was not
+  available while the noise was there.
+
+`viral_genome_quality.pl` carries the same idea one level down: it does not
+evaluate the length of a protein that is more than `--prot-ambiguous` (default
+**0.05**) X residues. Use the looser figure there deliberately — the contig
+default of 0.01 would unevaluate a 500 aa protein over five X's, and between
+1% and 5% the length is still informative. The contig ambiguity flag still
+fires either way, so the genome is still reported poor; what changes is that
+the FEATURE stops being blamed for it.
+
 #### Route against the FAMILY's rep contigs — not the whole repository, and not one module
 
 **First, make the routing repo SHARE the module file.** A routing repo is a
@@ -2499,7 +2546,7 @@ All take `--workdir` pointing at the module working directory, which looks like:
 |---|---|
 | `rebuild_pssms.py` | find alignments edited since their PSSM was built; rebuild |
 | `build_sp_pssms.py` | derive per-cluster signal-peptide PSSMs from a parent CDS and its mature peptide |
-| `evaluate_coverage.py` | cluster the taxon's whole BV-BRC holding, annotate one exemplar per cluster, and report routing, quality and protein distribution |
+| `evaluate_coverage.py` | gate out genomes over `--max-ambiguous` (default 1%) non-ACGT, cluster the taxon's whole BV-BRC holding, annotate one exemplar per cluster, and report routing, quality and protein distribution |
 | `apply_signalp.py` | stage consensus N-termini for SignalP, then cut verified `_SP` / `_MAT` products from a parent CDS |
 | `norm_pssm.py` | normalise `psiblast -out_pssm` output to the pipeline's format |
 | `test_profile_specificity.py` | can this feature's profiles call it? measure on real precursors instead of assuming from length |

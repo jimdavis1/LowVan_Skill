@@ -965,3 +965,34 @@ internal check passed in both cases; only comparing the product with each
 genome's own deposit showed it. Carry literature sites by aligning the donor and
 acceptor windows instead, and check every reference set against the deposits
 before installing it.
+
+## A padded genome represents its whole cluster
+
+A genome that is mostly N clusters normally, and `evaluate_coverage.py` picks
+the best-resolved member to represent each cluster — which is the right rule
+only when something in the cluster IS resolved. Where a whole cluster is
+padded, an 86%-N genome speaks for all of it, and its manufactured flags are
+reported as module defects.
+
+The mechanism is not dilution. An N run inside a CDS stops the tblastn
+extension, so these genomes *generate* "feature is too short": Orthoherpesviridae
+Lymphocryptovirus came back 2 good / 967 poor on 1,460 short flags, and genome
+`10376.10363` (45% non-ACGT) called major capsid at 1,005 aa against a
+1,296–1,463 window with 284 X residues in the product.
+
+Three hypotheses were tested and all three were wrong before the right one was
+found, which is why this is recorded rather than summarised:
+
+- not contig fragmentation — the genomes are single-contig and the short calls
+  sit in the interior, none within 150 nt of an end;
+- not truncated profile clusters — the major capsid clusters are 1,379–1,381
+  residues against deposits of 1,379–1,381;
+- not ambiguity *correlating with* failure — binned by flag count, the genomes
+  with **four or more** short calls had the LOWEST N content (4.3%) and the most
+  resolved sequence. Flag count tracks how many genes are callable at all, so
+  within a padded dump the correlation inverts and hides the cause.
+
+The fix is a gate at 1% non-ACGT applied BEFORE clustering, not a threshold
+applied to the verdict afterwards. Resolved-bases floors are not enough: they
+stop a genome clearing the floor on padding, and do nothing about it being
+chosen to represent others.

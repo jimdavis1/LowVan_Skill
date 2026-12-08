@@ -42,6 +42,7 @@ my $default_data_dir = $ENV{LOWVAN_DATA_DIR} // "/home/jjdavis/bin/Viral_Annotat
 
 my($opt, $usage) = describe_options("%c %o",
 				    ["ambiguous|a=f"   => "Fraction of ambiguous bases, (Default = 0.01)", { default => 0.01 }],
+				    ["prot-ambiguous=f" => "Fraction of ambiguous RESIDUES above which a protein's length is not evaluated, (Default = 0.05)", { default => 0.05 }],
 				    ["input|i=s"       => "Input GTO"],
 				    ["output|o=s"      => "Output GTO"],
 				    ["prefix|p=s"      => "Genome Quality File Prefix", { default => "Viral_Anno" }],
@@ -157,7 +158,33 @@ for my $i (0 .. $#{$genome_in->{features}})
 			$feature_eval->{$id}->{CONTIG} = $genome_in->{features}->[$i]->{location}->[0]->[0];
 			$anno_count{$anno} ++;
 		
-			if ($len > $essential->{$anno}->{max_len}) 
+			#  A protein made largely of X cannot inform a length window.
+			#  Measured on Orthoherpesviridae, 8 Dec 2026: the Lymphocryptovirus
+			#  dump carries heavily N-padded assemblies -- 10376.10363 is 45%
+			#  non-ACGT -- and its major capsid call came out 1,005 aa against a
+			#  1,296-1,463 window with 284 X residues in it. That is a statement
+			#  about the assembly, not about the profile, and counting it as
+			#  "Feature is too short" buries the real profile defects in noise:
+			#  127 of 1,460 short calls in that module are >5% X.
+			#
+			#  The contig-level ambiguity flag already exists and fires here, so
+			#  the genome is still reported as poor and nothing is hidden; what
+			#  changes is that the FEATURE is no longer blamed for it. The
+			#  threshold is its OWN switch (--prot-ambiguous, default 0.05), not
+			#  the contig --ambiguous one, whose 0.01 would unevaluate
+			#  a 500 aa protein over five X's -- and between 1% and 5% the length
+			#  is still informative. The break measured in this family is at 5%.
+			my $xfrac = $len ? (($prot =~ tr/Xx//) / $len) : 0;
+			if ($xfrac > $opt->prot_ambiguous)
+			{
+				$feature_eval->{$id}->{EVALUATED} = 0;
+				push @{$feature_eval->{$id}->{EXCEPTION}},
+					sprintf("Length not evaluated: %.0f%% ambiguous residues", 100 * $xfrac);
+				$genome_in->{features}->[$i]->{feature_quality} = "Unevaluated";
+				push(@{$genome_in->{features}->[$i]->{feature_quality_flags}},
+					"Length not evaluated: ambiguous residues");
+			}
+			elsif ($len > $essential->{$anno}->{max_len}) 
 			{
 				push @{$feature_eval->{$id}->{EXCEPTION}},   "Feature is too long";
 				$genome_in->{features}->[$i]->{feature_quality} = "Poor";
