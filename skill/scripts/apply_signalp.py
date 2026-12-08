@@ -371,7 +371,17 @@ def main():
             refused.append((sid, "probability %.2f below %.2f" % (p["prob"], args.min_prob)))
             continue
 
-        cons, cols = consensus_with_columns(rows, length=60)
+        #  LONG ENOUGH FOR THE CUT, not a fixed 60. SignalP cuts a signal
+        #  peptide inside the first ~40 residues, so 60 was always enough for
+        #  it -- but --motif derives INTERNAL cleavage sites too, and those sit
+        #  wherever the literature puts them. The HSV-1 UL26 protease R site is
+        #  Ala247-Ser248: the motif path above found column 247 in 3 of 4
+        #  Simplexvirus clusters and this line then rebuilt the consensus at 60
+        #  residues, so every one of them was refused as "cut 247 beyond the 60
+        #  consensus residues". The detection path already sizes itself with
+        #  max(col + 2, 60); size the verification path the same way, or no
+        #  internal cleavage site can ever be built.
+        cons, cols = consensus_with_columns(rows, length=max(p["cut"] + 2, 60))
         q = None if p["pred"] == "SP(motif)" else queries.get(sid)
         if q and cons[:len(q)] != q:
             refused.append((sid, "consensus no longer matches the query SignalP saw "

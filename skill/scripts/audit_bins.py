@@ -529,6 +529,35 @@ def verdict(f, rec, medlens, protected, coherence, min_component,
     #  Retiring it would have deleted a real protein.
     tnest = (rec.get("nest") or {}).get(tgt)
     contradicted = bool(tnest) and tnest[1] >= 3 and tnest[0] == 0
+
+    #  A BIN THE SAME LENGTH AS ITS TARGET IS NOT A FRAGMENT OF IT.
+    #
+    #  `scov` is the median coverage of the BEST SINGLE HSP, so a divergent
+    #  orthologue of a long protein scores low on it by construction: the
+    #  alignment breaks into several blocks and only the best one is counted.
+    #  The verdict then reads "partial of X over 11% of X" for a sequence that
+    #  is 91% of X's length and aligns end to end in four pieces.
+    #
+    #  Varicellovirus OG141, 4 Dec 2026: one sequence, 2,873 aa, called
+    #  `partial of ORF22 (89.9% id, 11% of ORF22)` and retired. ORF22 is the
+    #  large tegument protein -- median 3,138 aa, minimum 2,191. OG141 blasts to
+    #  ORF22 at 7-284, 1281-1617, 2370-2470 and 2739-2873: its whole length,
+    #  in four blocks, the best of which is 337 aa = 11% of the target. It is
+    #  the ORF22 of Caprine alphaherpesvirus 1, which has no other ORF22 in the
+    #  module, so retiring it deleted that genome's large tegument protein.
+    #
+    #  `same_len` is already computed above for the DUPLICATE test. Reused here
+    #  it can only ever PREVENT a retirement, never cause one, so it cannot
+    #  delete anything that the rule would otherwise have kept.
+    if same_len:
+        contradicted = False
+        if pid >= 84:
+            return ("CONSERVED-REGION",
+                    "%.1f%% to %s over %.0f%% of it (best HSP), but the bin's "
+                    "median length is %d against %s's %d -- same length, so not "
+                    "a fragment of it" % (pid, tgt, sc * 100, rec["medlen"], tgt, tl))
+        return None
+
     if not contradicted:
         if pid >= 90 and qc >= 0.85 and sc <= 0.75:
             return ("FRAGMENT", "partial of %s (%.1f%% id over %.0f%% of %s)%s"

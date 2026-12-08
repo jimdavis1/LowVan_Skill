@@ -51,6 +51,25 @@ def cutoff(key, medlen):
     return 25
 
 
+def ali_lens(path):
+    """Ungapped lengths of every sequence in one alignment file."""
+    out, cur = [], None
+    try:
+        fh = open(path)
+    except (IOError, OSError):
+        return out
+    for l in fh:
+        if l.startswith(">"):
+            if cur is not None:
+                out.append(cur)
+            cur = 0
+        elif cur is not None:
+            cur += len(l.strip().replace("-", "").rstrip("*"))
+    if cur:
+        out.append(cur)
+    return out
+
+
 def lens(path):
     out, cur = [], 0
     for l in open(path):
@@ -74,6 +93,20 @@ def main():
                          "length range from (default: <workdir>/Contigs)")
     ap.add_argument("--segments", default=None,
                     help='JSON: {"RNA1": {"min_len":.., "max_len":..}, ...}')
+    #  The measured branch below cannot know whether what it just measured is
+    #  RNA or DNA -- it counts bases in a contig file -- so it named every
+    #  derived segment "Single RNA Segment". That shipped on all sixteen
+    #  Orthoherpesviridae modules, which are linear dsDNA: 2,540 features each
+    #  carrying an "RNA" label into every feature table the annotator writes.
+    #  Nothing errors, because the name is only a key; it is simply false, and
+    #  false in the one field a reader looks at to see what kind of genome this
+    #  is. Let the caller say, and keep the old default so every existing RNA
+    #  module regenerates byte-identical.
+    ap.add_argument("--segment-name", default="Single RNA Segment",
+                    help="name for the single segment the --contigs branch "
+                         "measures (default: Single RNA Segment). Pass "
+                         "'Single DNA Segment' for a DNA taxon. Ignored when "
+                         "--segments names the segments explicitly.")
     ap.add_argument("--allow-dropped", action="store_true",
                     help="permit a feature declared `special` in the existing "
                          "--out JSON to disappear from it. Use only when that "
@@ -140,7 +173,7 @@ def main():
             sys.exit("no *.fna or *.contigs with sequence under %s -- pass --contigs <dir> "
                      "or --segments '<json>'" % cd)
         L.sort()
-        segments = {"Single RNA Segment": {
+        segments = {a.segment_name: {
             "min_len": int(L[0] * 0.95), "max_len": int(L[-1] * 1.05),
             "replicon_geometry": "linear"}}
 
@@ -229,17 +262,56 @@ def main():
                     except Exception:
                         srcs = []
                 if not srcs:
+                    #  A DERIVED MATURE PEPTIDE HAS NO COLLECTION EITHER, and
+                    #  this is the third way a declared feature has silently
+                    #  vanished here. apply_signalp.py cuts a parent's
+                    #  alignments at a measured cleavage column and writes
+                    #  <PRODUCT>/corrected_alis + pssms -- it never writes a
+                    #  collections/<PRODUCT>.fasta, because the product is a
+                    #  coordinate operation on the parent, not a bin of
+                    #  deposits.
+                    #
+                    #  Measured 5 Dec 2026: Simplexvirus VP24, VP21 and VP22a
+                    #  were built from the UL26/UL26.5 autocleavage sites, had
+                    #  4, 4 and 3 profiles on disk and entries in
+                    #  features_Simplexvirus.json, and came out of this script
+                    #  dropped. The annotator then called UL26 at 636 aa and
+                    #  UL26.5 at 330 and emitted none of the three products,
+                    #  reporting no error -- a feature that is not in the JSON
+                    #  is not a feature that failed, it is a feature nobody
+                    #  asked for.
+                    #
+                    #  So take the range from the feature's own alignments.
+                    adir = os.path.join(W, "Alignments", M, key, "corrected_alis")
+                    L = sorted(x for f in glob.glob(os.path.join(adir, "*"))
+                               for x in ali_lens(f))
+                    if L:
+                        print("  %-16s no collection; length range from its own "
+                              "alignments (derived product)" % key)
+                        lo = int(L[0] * (1 - a.pad)); hi = int(L[-1] * (1 + a.pad))
+                        med = L[len(L) // 2]
+                        srcs = None
+                    else:
+                        missing.append(key); continue
+                if srcs is None:
+                    pass
+                elif not srcs:
                     missing.append(key); continue
-                L = sorted(x for s in srcs
-                           for x in lens(os.path.join(cdir, s + ".fasta")))
-                print("  %-16s no collection; length range from the merged "
-                      "sources %s" % (key, ", ".join(srcs)))
+                else:
+                    L = sorted(x for s in srcs
+                               for x in lens(os.path.join(cdir, s + ".fasta")))
+                    print("  %-16s no collection; length range from the merged "
+                          "sources %s" % (key, ", ".join(srcs)))
+                    if not L:
+                        missing.append(key); continue
+                    lo = int(L[0] * (1 - a.pad)); hi = int(L[-1] * (1 + a.pad))
+                    med = L[len(L) // 2]
             else:
                 L = lens(fa)
-            if not L:
-                missing.append(key); continue
-            lo = int(L[0] * (1 - a.pad)); hi = int(L[-1] * (1 + a.pad))
-            med = L[len(L) // 2]
+                if not L:
+                    missing.append(key); continue
+                lo = int(L[0] * (1 - a.pad)); hi = int(L[-1] * (1 + a.pad))
+                med = L[len(L) // 2]
         seg = spec.get("segment") or (list(segments)[0] if len(segments) == 1 else None)
         if seg is None:
             sys.exit("feature %s has no 'segment' and the module has %d segments"
@@ -435,6 +507,18 @@ def main():
           % (M, len(out), len(close), len(segments), a.out))
     if missing:
         print("  NO COLLECTION (not declared): %s" % ", ".join(missing))
+        #  A dropped feature that HAS PROFILES is never acceptable: somebody
+        #  built it, it is declared, and leaving it out of the JSON means it
+        #  can never be called and nothing will say so. Refuse instead.
+        withp = [k for k in missing
+                 if glob.glob(os.path.join(W, "Alignments", M, k, "pssms", "*.pssm"))]
+        if withp:
+            sys.exit("REFUSING: %d declared feature(s) have PSSMs but no length "
+                     "source, so they would be dropped silently: %s\n"
+                     "       give them min_len/max_len in the features file, or "
+                     "a collection, or alignments under "
+                     "Alignments/%s/<FEATURE>/corrected_alis"
+                     % (len(withp), ", ".join(withp), M))
     ncn = sum(1 for v in out.values() if "copy_num" in v)
     if ncn:
         print("  copy_num carried through on %d feature(s) from the spec "
