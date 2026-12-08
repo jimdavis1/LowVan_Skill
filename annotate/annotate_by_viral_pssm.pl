@@ -3,6 +3,7 @@
 use strict;
 use JSON::XS;
 use File::Slurp;
+use File::Path qw(make_path);   #  build_rps_db() creates the profile database directory
 use Getopt::Long;
 use Cwd;
 use gjoseqlib;
@@ -126,7 +127,25 @@ unless ($prefix){$prefix = "Viral_Annotation";}
 unless ($cdir){$cdir = "$default_data_dir/Viral-Rep-Contigs"; }
 unless ($pdir){$pdir = "$default_data_dir/Viral-PSSMs"; }
 unless ($opt_file){$opt_file = "$default_data_dir/Viral_PSSM.json"; }
-unless ($threads){$threads = 8}
+#  BLAST THREADS.  The default stays 8 so nothing that relied on it changes,
+#  but it is now settable from the environment, because 8 is the wrong number
+#  whenever this script is run many-at-once.
+#
+#  The taxon driver (New-annotate-viral-taxon.pl) parallelises OVER GENOMES and
+#  never passes -threads down, so each of its workers silently asks for 8.  Four
+#  modules x three genome workers x eight threads is 96 threads on a ten-core
+#  box: measured load average 22-39, with the work going slower, not faster.
+#
+#  And the threads buy almost nothing on the rpstblastn path that now does the
+#  profile search.  Measured on one HSV-1 genome against 955 profiles
+#  (logs/tune2.log): 1 thread 138.9 s, 2 threads 136.4 s, 4 threads 135.8 s,
+#  8 threads 134.5 s -- a 3.2% gain for eight times the cores.  rpstblastn
+#  parallelises across database volumes, and the profile DB is one volume.
+#
+#  So: parallelise across GENOMES, and leave each BLAST single-threaded.
+unless ($threads){
+    $threads = $ENV{LOWVAN_BLAST_THREADS} ? $ENV{LOWVAN_BLAST_THREADS} : 8;
+}
 
 
 ## This is the json file with all of the protein-specific information for 
@@ -470,6 +489,187 @@ my @all_seqs;
 my %positions;
 #my ($upstream_ext, $downstream_ext, $keep_stop, $bit_cutoff, $cov_cutoff);
 
+#######################################################################
+#  ONE SEARCH PER MODULE INSTEAD OF ONE PER PROFILE
+#
+#  The loop below used to run `tblastn -in_pssm` once per profile file: a separate
+#  process that starts up, opens the subject database, reads the contigs and spawns
+#  -num_threads workers, to search ONE profile. On a 5 kb polyomavirus with 77 profiles
+#  that overhead is invisible. On Cytomegalovirus it is the run: ~1,500 profiles x a
+#  236 kb genome x 5,649 genomes.
+#
+#  A LowVan .pssm file is already an ASN.1 PssmWithParameters -- byte-for-byte what
+#  makeprofiledb consumes as a .smp. Nothing is rebuilt, re-scored or re-derived. The
+#  only obstacle is the identifier: psiblast writes `local str "1"` into every profile,
+#  so all of them would collide in one database. build_rps_db() rewrites that one line
+#  to the profile's own name and copies every other byte, so the matrix, the query, the
+#  length and the Karlin-Altschul parameters are untouched and the scores are the same
+#  numbers tblastn produced.
+#
+#  The .pssms directory on disk does not change. The database is a derived index built
+#  beside it, once, and reused by every later genome.
+#
+#  -comp_based_stats 0 is MANDATORY, not tuning: LowVan profiles carry no frequency
+#  ratios, so rpstblastn refuses to run with its default. It changes nothing -- tblastn
+#  on the same profiles returns identical scores under 0, 1 and 2, because the scores
+#  come from the PSSM.
+#
+#  -max_target_seqs MUST be the profile count. Its default is 500. In the old loop the
+#  genome was the SUBJECT and each profile its own query, so the cap never bound. Here
+#  the genome is ONE query and every profile is a subject, so the cap decides how many
+#  PROFILES may be reported at all. At 808 Hepaciviridae profiles the default silently
+#  dropped NS4A (113 bits) and P7 (144) -- two whole features, no error, nothing in the
+#  log. Raising -evalue does not recover them. A fixed number is a landmine; count them.
+#######################################################################
+my $use_rps = 1;
+$use_rps = 0 if $ENV{LOWVAN_NO_RPS};      #  escape hatch: force the old per-profile loop
+my %rps_hits;                             #  "FEATURE/profile_stem" => the hits for that profile
+
+sub build_rps_db
+{
+	my ($pssm_root, $out) = @_;
+	my @smp;
+	opendir(my $D, $pssm_root) or return (undef, 0);
+	for my $feat (sort grep { !/^\./ } readdir($D))
+	{
+		next unless -d "$pssm_root/$feat";
+		opendir(my $F, "$pssm_root/$feat") or next;
+		for my $f (sort grep { !/^\./ } readdir($F))
+		{
+			next unless -f "$pssm_root/$feat/$f";
+			(my $stem = $f) =~ s/\.pssm$//;
+			push @smp, ["$feat/$stem", "$pssm_root/$feat/$f"];
+		}
+		closedir($F);
+	}
+	closedir($D);
+	return (undef, 0) unless @smp;
+
+	#  Rebuild only when the database is missing or older than the profiles, so a module
+	#  whose profiles are edited cannot keep being searched through a stale index.
+	my $db_time = (-f "$out/db.rps") ? (stat("$out/db.rps"))[9] : 0;
+	my $newest  = 0;
+	for (@smp) { my $t = (stat($_->[1]))[9]; $newest = $t if $t > $newest; }
+	return ("$out/db", scalar @smp) if $db_time && $db_time >= $newest;
+
+	make_path($out);
+	open(my $PN, ">", "$out/profiles.pn") or die "Could not write $out/profiles.pn: $!";
+	for my $s (@smp)
+	{
+		(my $safe = $s->[0]) =~ s|/|~|g;
+		my $dst = "$out/$safe.smp";
+		open(my $IN,  "<", $s->[1]) or die "Could not read $s->[1]: $!";
+		open(my $OUT, ">", $dst)    or die "Could not write $dst: $!";
+		my $done = 0;
+		while (my $line = <$IN>)
+		{
+			if (!$done && $line =~ /^(\s*local str )"[^"]*"(,?)\s*$/)
+			{
+				print $OUT qq{$1"$s->[0]"$2\n};
+				$done = 1;
+			}
+			else { print $OUT $line; }
+		}
+		close $IN; close $OUT;
+		die "No `local str` line in $s->[1] -- not a PssmWithParameters?\n" unless $done;
+		print $PN "$dst\n";
+	}
+	close $PN;
+	my $rc = system("makeprofiledb -in $out/profiles.pn -out $out/db -dbtype rps > $out/makeprofiledb.log 2>&1");
+	die "makeprofiledb failed; see $out/makeprofiledb.log\n" if $rc != 0;
+	return ("$out/db", scalar @smp);
+}
+
+if ($use_rps)
+{
+	my ($db, $nprof) = build_rps_db("$pdir/$virus.pssms", "$pdir/$virus.rps");
+	if ($db)
+	{
+		print STDERR "\tRPS: one rpstblastn over $nprof profiles ($db)\n";
+		open(my $R, "rpstblastn -query $s_file -db $db -seg no -comp_based_stats 0 "
+		          . "-max_target_seqs $nprof -num_threads $threads -outfmt 15 |")
+			or die "Could not run rpstblastn: $!";
+		my $raw = scalar read_file($R);
+		close $R;
+		my $rps = eval { decode_json($raw) };
+		die "rpstblastn produced no parsable JSON\n" if $@ || !$rps;
+
+		#  THE GENOME AND THE PROFILE SWAP SIDES.
+		#
+		#  Under `tblastn -in_pssm` the profile is the QUERY and the genome the SUBJECT.
+		#  Under rpstblastn the genome is the QUERY and every profile a SUBJECT. Each
+		#  field matching_tblastn_hsps_json() reads has an exact counterpart, so that
+		#  parser is left alone and the result is reshaped into what it already expects:
+		#
+		#      contig title      <- search.query_title        (was hits[k].description)
+		#      hsp.hit_from/to   <- hsp.query_from/query_to   (genome coordinates)
+		#      hsp.hit_frame     <- hsp.query_frame
+		#      hsp.hseq          <- hsp.qseq   (translated genome AA, carrying '*')
+		#      hsp.query_from/to <- hsp.hit_from/hit_to       (profile coordinates)
+		#      search.query_len  <- hits[k].len               (coverage denominator)
+		#
+		#  hseq <- qseq is the one that matters most: LowVan ranks profiles on the best
+		#  STOP-FREE bit and honours internal_stop, so the '*' has to survive. It does --
+		#  an in-frame TAA planted at VP1 residue 200 gave tblastn and rpstblastn the
+		#  same 841 bits, the same coordinates, and one '*' in the same column.
+		for my $out (@{$rps->{BlastOutput2}})
+		{
+			my $search = $out->{report}->{results}->{search} or next;
+			my $contig = $search->{query_title} || $search->{query_id};
+			for my $hit (@{$search->{hits} || []})
+			{
+				my $name = $hit->{description}->[0]->{id};
+				next unless defined $name;
+				my @hsps;
+				for my $h (@{$hit->{hsps} || []})
+				{
+					push @hsps, {
+						bit_score  => $h->{bit_score},
+						hseq       => $h->{qseq},
+						hit_from   => $h->{query_from},
+						hit_to     => $h->{query_to},
+						hit_frame  => $h->{query_frame},
+						query_from => $h->{hit_from},
+						query_to   => $h->{hit_to},
+						align_len  => $h->{align_len},
+						evalue     => $h->{evalue},
+						num        => $h->{num},
+					};
+				}
+				next unless @hsps;
+				#  One "hit" per contig, exactly as tblastn splits a multi-contig subject.
+				push @{$rps_hits{$name}}, { description => [{ title => $contig }],
+				                            hsps        => \@hsps,
+				                            _qlen       => $hit->{len} };
+			}
+		}
+	}
+	else
+	{
+		print STDERR "\tRPS: no profiles under $pdir/$virus.pssms; using the per-profile loop\n";
+		$use_rps = 0;
+	}
+}
+
+#  Hand matching_tblastn_hsps_json() the structure it already parses.
+sub rps_blast_for
+{
+	my ($name) = @_;
+	my $hits = $rps_hits{$name};
+	#  A profile with no hit is not an error: the old loop ran tblastn and got nothing
+	#  back, and the caller treats a zero bit as "no feature here". Return an empty but
+	#  well-formed report so both paths reach that branch the same way.
+	my $qlen = ($hits && @$hits) ? $hits->[0]->{_qlen} : 0;
+	return { BlastOutput2 => [ { report => { results => { iterations => [ {
+	           iter_num => 1,
+	           search   => {
+	               query_len => $qlen,
+	               hits      => [ map { { description => $_->{description}, hsps => $_->{hsps} } }
+	                              @{$hits || []} ],
+	           },
+	         } ] } } } ] };
+}
+
 my $non_pssm_feat = {};
 foreach (@pssm_dirs)  #Each PSSM dir contains one or more PSSMs for a given homolog
 {
@@ -515,10 +715,20 @@ foreach (@pssm_dirs)  #Each PSSM dir contains one or more PSSMs for a given homo
 	{		
 		my $pssm_file = "$pdir/$virus.pssms/$pssmdir/$_";
 		my $name = $_;
-		open (IN, "tblastn -outfmt 15 -db $s_file -in_pssm $pssm_file -seg no -num_threads $threads |") or die "Could not run tblastn: $!";
-		my $pssm_blast = decode_json(scalar read_file(\*IN));		
-		close IN; 	
-		
+		my $pssm_blast;
+		if ($use_rps)
+		{
+			#  Already searched, once, for the whole module. Same profile, same scores.
+			(my $stem = $name) =~ s/\.pssm$//;
+			$pssm_blast = rps_blast_for("$pssmdir/$stem");
+		}
+		else
+		{
+			open (IN, "tblastn -outfmt 15 -db $s_file -in_pssm $pssm_file -seg no -num_threads $threads |") or die "Could not run tblastn: $!";
+			$pssm_blast = decode_json(scalar read_file(\*IN));
+			close IN;
+		}
+
 		my  ($results, $hsp_best_bit, $hsp_clean_bit) = matching_tblastn_hsps_json($pssm_blast, $bit_cutoff, $cov_cutoff,
 		                                                                           ($keep_stop || $internal_stop) ? 1 : 0);
 		print STDERR "\t$name\t$hsp_best_bit\tstop-free $hsp_clean_bit\n"; 
