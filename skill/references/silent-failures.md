@@ -996,3 +996,22 @@ The fix is a gate at 1% non-ACGT applied BEFORE clustering, not a threshold
 applied to the verdict afterwards. Resolved-bases floors are not enough: they
 stop a genome clearing the floor on padding, and do nothing about it being
 chosen to represent others.
+
+## A retired profile survives in the rps index
+
+`build_rps_db()` rebuilds `<Module>.rps` only when `db.rps` is older than the
+**newest** `.pssm` file. That catches an edited profile and an added one, and
+misses a REMOVED one: deleting a profile directory makes nothing newer, so the
+index keeps searching the profile that was just retired. The feature then ends
+up both `special: splice` and PSSM-backed — the state `install_module.py`
+refuses — and the collinear profile can still win on genomes where it scores
+higher, emitting exactly the truncated product the conversion existed to stop.
+
+Whenever a profile is parked, move the module's `<Module>.rps` index aside so
+it is rebuilt from what is actually on disk. Renaming the profile directory in
+place is not enough either: `build_rps_db()` walks every subdirectory of
+`<Module>.pssms`, so a directory renamed within it is still found and rebuilt.
+Park it OUTSIDE that tree.
+
+Found on Orthoherpesviridae, 8 Dec 2026, converting MDV003, UL29, LMP_1 and
+EE20 to splice features.

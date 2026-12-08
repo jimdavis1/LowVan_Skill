@@ -17,7 +17,9 @@ is allowed; wandering off the protein is not.
 import argparse, glob, os, shutil, subprocess, sys, tempfile, collections
 from concurrent.futures import ThreadPoolExecutor
 
-BSR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_splice_refs.py")
+HERE = os.path.dirname(os.path.abspath(__file__))
+BSR = os.path.join(HERE, "build_splice_refs.py")
+BSR_MULTI = os.path.join(HERE, "build_splice_refs_multi.py")
 B='TCAG'; AAs='FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'
 TAB={a+b+c:AAs[i] for i,(a,b,c) in enumerate((x,y,z) for x in B for y in B for z in B)}
 def tr(s): return "".join(TAB.get(s[i:i+3],'X') for i in range(0,len(s)-2,3))
@@ -30,12 +32,26 @@ def read_fa(p):
     return {k:"".join(v) for k,v in out.items()}
 
 def product(hdr, seq):
-    """Rebuild the spliced CDS from the SD/SA header the builder wrote."""
-    f=hdr.split()
-    sd=[x for x in f if x.startswith("SD:")]; sa=[x for x in f if x.startswith("SA:")]
-    if not sd or not sa: return None
-    last=int(sd[0].split(";")[1]); first=int(sa[0].split(";")[1])
-    return seq[:last]+seq[first-1:]
+    """Rebuild the spliced CDS from the SD/SA header the builder wrote.
+
+    ANY number of pairs, in transcript order. This used to read sd[0]/sa[0] and
+    drop the rest, which silently truncated every multi-intron product to its
+    first junction -- and since the caller has read N pairs since 1 Dec 2026,
+    the grower was the thing standing between a two-intron gene and a reference
+    set. HSV-1 ICP0 is three exons.
+    """
+    f = hdr.split()
+    pairs = []
+    for i in range(1, len(f) - 1, 2):
+        if not f[i].startswith("SD:") or not f[i + 1].startswith("SA:"):
+            break
+        pairs.append((int(f[i].split(";")[1]), int(f[i + 1].split(";")[1])))
+    if not pairs: return None
+    out, prev = "", 0
+    for d, acc in pairs:
+        if d <= prev or acc <= d: return None
+        out += seq[prev:d]; prev = acc - 1
+    return out + seq[prev:]
 
 def main():
     p=argparse.ArgumentParser()
@@ -54,6 +70,13 @@ def main():
     p.add_argument("--cluster-id", type=float, default=0.80)
     p.add_argument("--anchor-evalue", type=float, default=1e-3)
     p.add_argument("--jobs", type=int, default=8)
+    p.add_argument("--introns", type=int, default=1,
+                   help="introns in the product (default 1). Above 1 this uses "
+                        "build_splice_refs_multi.py, which is the only builder "
+                        "in the kit that writes more than one SD/SA pair.")
+    p.add_argument("--short-first-exon", action="store_true",
+                   help="pass through to the multi-intron builder: recover a 5' "
+                        "exon too short for tblastn to report at any e-value.")
     a=p.parse_args()
 
     os.makedirs(a.work, exist_ok=True)
@@ -76,10 +99,18 @@ def main():
         def run(qi_q):
             qi,q=qi_q
             o=os.path.join(a.work,"r%d.q%d.fasta"%(rnd,qi))
-            subprocess.run([sys.executable,BSR,"--query",q,"--contigs",todo,"--out",o,
-                "--name",a.name,"--min-contig",str(a.min_contig),"--len-tol",str(a.len_tol),
-                "--nudge",str(a.nudge),"--min-id",str(a.min_id),"--min-cov",str(a.min_cov)],
-                capture_output=True,text=True)
+            if a.introns > 1:
+                cmd=[sys.executable,BSR_MULTI,"--query",q,"--contigs",todo,"--out",o,
+                     "--name",a.name,"--introns",str(a.introns),
+                     "--min-contig",str(a.min_contig),"--len-tol",str(a.len_tol),
+                     "--nudge",str(a.nudge)]
+                if a.short_first_exon: cmd.append("--short-first-exon")
+            else:
+                cmd=[sys.executable,BSR,"--query",q,"--contigs",todo,"--out",o,
+                     "--name",a.name,"--min-contig",str(a.min_contig),
+                     "--len-tol",str(a.len_tol),"--nudge",str(a.nudge),
+                     "--min-id",str(a.min_id),"--min-cov",str(a.min_cov)]
+            subprocess.run(cmd,capture_output=True,text=True)
             return o
         with ThreadPoolExecutor(max_workers=a.jobs) as ex:
             outs=list(ex.map(run,list(enumerate(queries))))

@@ -888,6 +888,14 @@ audit says why.
 
 #### Check exon A against the genome's own upstream CDS, and repair it
 
+**`build_splice_refs.py` sees only the PLUS strand.** It keeps HSPs where
+`send > sstart` and discards the rest, so a gene on the minus strand reports
+"no two usable HSPs" in every genome and reads as collinear. EBV LMP-1 came
+back 1,437 genomes without a solution for a three-exon gene whose two HSPs are
+plainly there, on the minus strand. `build_splice_refs_multi.py` chains either
+strand — use it even for a single intron, passing `--introns 1`, unless the
+gene is known to be on the plus strand.
+
 `build_splice_refs.py` picks exon A's initiator by walking upstream from the
 tblastn HSP and offering every in-frame ATG. On a divergent genome that walk
 stops at an **internal** methionine, and the reference carries a truncated
@@ -2558,6 +2566,10 @@ All take `--workdir` pointing at the module working directory, which looks like:
 | `check_dlits.py` | verify DLIT citations resolve, and that model-proposed ones are flagged |
 | `check_dump.py` | verify the BV-BRC dump is complete and line-aligned |
 | `extend_anchor.py` | carry literature splice junctions to other genomes by whole-region alignment (one or many introns) |
+| `build_splice_refs_multi.py` | build a splice reference set for a product with MORE THAN ONE intron — and the only builder that chains HSPs on EITHER strand |
+| `convert_to_splice.py` | turn a collinear CDS feature into `special: splice`: reduce the JSON block, install the references, park the profile |
+| `refine_splice_junction.py` | move each reference's junction to the GT..AG that best reproduces the deposit |
+| `lift_noise_cutoffs.py` | raise only the cutoffs sitting at or inside their own profile's noise |
 | `extend_windows.py` | the same by per-junction window alignment, for regions that break into several HSPs |
 | `json_canon.py` | one canonical JSON format so diffs show only real changes |
 | `repcontig_budget.py` | go/no-go: what fraction routes on a fixed reference budget |
