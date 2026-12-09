@@ -2136,6 +2136,13 @@ genome**, not a lone segment.
 ```bash
 python3 scripts/collect_synmap.py .                       # then gen the collapse page
 python3 scripts/collect_registry.py --workdir . --out registry.json
+#  notes.json carries the per-feature reasons the page shows beside each row.
+#  Build it FROM THE MODULE JSON: a reason written in a feature's `_note` ships
+#  with the profiles, and this is what carries it onto the page. Without this
+#  step every one of those reasons lives only in a file nobody opens, and the
+#  registry shows a bare row. Hand-written prose in notes.json is preserved.
+python3 scripts/notes_from_json.py --json <Module>_Viral_PSSM.json \
+    --module <Module> --out notes.json
 python3 scripts/gen_registry.py --registry registry.json --taxon <Family> \
     --notes notes.json --out registry.html
 python3 scripts/annotation_rarefaction.py --new coverage_eval/ann \
@@ -2645,6 +2652,7 @@ All take `--workdir` pointing at the module working directory, which looks like:
 | `evaluate_module.py` | score against **GenBank** CDS via NCBI eutils — slow, rate-limited; use the GTO path unless the submitter comparison is the point |
 | `collect_registry.py` | measure per-feature self-recall |
 | `gen_registry.py` | render the PSSM registry artifact |
+| `notes_from_json.py` | build the registry's notes.json from the module JSON's `_note` fields |
 | `gen_genome_map.py` | to-scale genome map of one annotated panel genome, as a `<figure>` for the coverage audit — REQUIRED on every module |
 | `collect_synmap.py` | gather data for the string-collapse artifact |
 | `build_leftover_pssms.py` | second-pass profiles from `Leftover_Seqs.aa` at a member floor of 2 |
