@@ -1,5 +1,5 @@
 #!/bin/bash
-#  Regression test for get_splice_variant_features.pl, wrapped (splice_wrap) path.
+#  Regression test for get_splice_variant_features.pl: the wrap path and HSP chaining.
 #
 #  Input: EBV genome 10376.11324 (166 kb, one contig). LMP-2A exon 1 lies right
 #  of the fused terminal repeats and exons 2-8 at the left end, so the product

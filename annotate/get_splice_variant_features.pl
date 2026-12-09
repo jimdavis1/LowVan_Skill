@@ -137,16 +137,30 @@ foreach (keys %{$json->{$fam}->{features}})
 		my $f_cov = $json->{$fam}->{features}->{$prot}->{splice_cov}
 		         // $json->{$fam}->{splice_cov} // $opt->cov;
 
-		#  splice_wrap: the transcript crosses the ends of the deposited sequence
-		#  (EBV LMP2A: exon 1 sits right of the fused terminal repeats, exons 2-9
-		#  at the left end). A linear contig never holds that span unbroken, so
-		#  the feature is searched against a WRAPPED view of each contig -- its
-		#  last K nt joined to its first K -- and the call is mapped back to the
+		#  wrap: the product crosses the ENDS of the deposited sequence (EBV
+		#  LMP-2A: exon 1 sits right of the fused terminal repeats, exons 2-8 at
+		#  the left end). A linear contig never holds that span unbroken, so the
+		#  feature is searched against a WRAPPED view of each contig -- its last
+		#  K nt joined to its first K -- and the call is mapped back to the
 		#  contig's own coordinates (unwrap_loc). Only flagged features see the
 		#  wrapped view, so nothing else can be called twice near the ends.
-		my $f_wrap = $json->{$fam}->{features}->{$prot}->{splice_wrap} ? 1 : 0;
+		#  This flag is about the ENDS OF THE CONTIG and nothing else.
+		my $f_wrap = $json->{$fam}->{features}->{$prot}->{wrap} ? 1 : 0;
 
-		push @to_analyze, ([$prot, $anno, $feature_type, $symbol, $f_id, $f_cov, $f_wrap]);
+		#  chain_hsps: join several collinear alignment blocks of ONE reference
+		#  into one alignment. Needed whenever something inside the reference
+		#  breaks the alignment -- a strain-variable intron, an N run, an indel
+		#  -- which has nothing to do with the ends of the contig. Measured on
+		#  the Orthoherpesviridae build (9 Dec 2026): without it, HSV-1 RL2
+		#  (ICP0) was called in 2 of 40 genomes, HCMV UL37 (vMIA) in 0 of 40 and
+		#  KSHV K8.1 in 2 of 40, every miss being a reference whose alignment
+		#  broke INSIDE an intron. Default ON; set chain_hsps: 0 to switch it
+		#  off for one feature. A wrapped feature is always chained, because its
+		#  repeat intron varies in N runs and in copy number between deposits.
+		my $f_chain = exists $json->{$fam}->{features}->{$prot}->{chain_hsps}
+		            ? ($json->{$fam}->{features}->{$prot}->{chain_hsps} ? 1 : 0) : 1;
+
+		push @to_analyze, ([$prot, $anno, $feature_type, $symbol, $f_id, $f_cov, $f_wrap, $f_chain]);
 	}
 }
 
@@ -211,6 +225,7 @@ if (scalar @to_analyze)
 		my $f_id   = $to_analyze[$i][4];
 		my $f_cov  = $to_analyze[$i][5];
 		my $f_wrap = $to_analyze[$i][6];
+		my $f_chain = $to_analyze[$i][7];
 
 		print STDERR "Analyzing $name  (min id = $f_id, min cov = $f_cov)\n";
 		my $query = "$dir/$fam/$name.fasta";
@@ -246,7 +261,7 @@ if (scalar @to_analyze)
 		      "-soft_masking",   "false",
 		      "-dust",           "no",
 		      "-perc_identity",  $f_id,
-		      ($f_wrap ? () : ("-qcov_hsp_perc", $f_cov)),
+		      (($f_wrap || $f_chain) ? () : ("-qcov_hsp_perc", $f_cov)),
 		      "-num_threads",    $opt->threads);
 
 		#  A wrapped feature's first intron spans the fused terminal repeats.
@@ -281,8 +296,33 @@ if (scalar @to_analyze)
 		
 		
 		#Gather in the best match.
-		my $matches = $f_wrap ? chain_blastn_hsps($results, $f_id, $f_cov)
-		                      : best_blastn_match_by_loc($results);  #removed id, cov, and gap thresholds from here
+		#  Chaining is ADDITIVE: the single-HSP path runs first, over results
+		#  filtered exactly as -qcov_hsp_perc would have filtered them, so every
+		#  call made today is still made. A chain is used only for a subject
+		#  that path found nothing on, and only when it joins TWO OR MORE
+		#  blocks -- so this recovers broken alignments and changes nothing
+		#  else. A wrapped feature goes straight to the chainer, the only path
+		#  that understands wrapped coordinates.
+		my $matches;
+		if ($f_wrap)
+		{
+			$matches = chain_blastn_hsps($results, $f_id, $f_cov, 1);
+		}
+		else
+		{
+			$matches = best_blastn_match_by_loc($f_chain ? filter_by_qcov($results, $f_cov) : $results);
+			if ($f_chain)
+			{
+				my $ch = chain_blastn_hsps($results, $f_id, $f_cov, 2);
+				for my $sid (keys %$ch)
+				{
+					next if exists $matches->{$sid};
+					my ($k) = keys %{$ch->{$sid}};
+					$matches->{$sid} = $ch->{$sid};
+					print STDERR "Chained $ch->{$sid}{$k}{NHSP} alignment blocks for $name on $sid\n";
+				}
+			}
+		}
 		
 
 		#Create a hash of valid Sequence Donor and Sequence Acceptor sites. 
@@ -910,6 +950,35 @@ sub best_blastn_match_by_loc
 	return $matches;
 }
 
+
+#-----------------------------------------------------------------------------
+#  Reproduce blastn's -qcov_hsp_perc in perl: drop every HSP that covers less
+#  than $f_cov percent of its own query. The flag is left off the command line
+#  when chaining is on, because the chainer needs the HSPs the flag removes;
+#  this keeps the SINGLE-HSP path seeing exactly what it saw before.
+#-----------------------------------------------------------------------------
+sub filter_by_qcov
+{
+	my ($blast, $f_cov) = @_;
+	my @out;
+	for my $rep (@{$blast->{BlastOutput2}})
+	{
+		my $search = $rep->{report}->{results}->{search};
+		my $qlen = $search->{query_len} or next;
+		my @hits;
+		for my $hit (@{$search->{hits} || []})
+		{
+			my @h = grep { 100 * ($_->{query_to} - $_->{query_from} + 1) / $qlen >= $f_cov }
+			        @{$hit->{hsps} || []};
+			next unless @h;
+			push @hits, { %$hit, hsps => \@h };
+		}
+		push @out, { %$rep, report => { %{$rep->{report}}, results => { %{$rep->{report}->{results}},
+		             search => { %$search, hits => \@hits } } } };
+	}
+	return { %$blast, BlastOutput2 => \@out };
+}
+
 ##########################sub chain_blastn_hsps##############
 #  For wrapped features (splice_wrap): join collinear HSPs of one reference
 #  on one subject strand into a single pseudo-HSP that the single-HSP code
@@ -929,7 +998,8 @@ sub best_blastn_match_by_loc
 #----------------------------------------------------------
 sub chain_blastn_hsps
 {
-	my ($blast, $f_id, $f_cov) = @_;
+	my ($blast, $f_id, $f_cov, $min_hsps) = @_;
+	$min_hsps = 1 unless defined $min_hsps;
 	my $matches = {};
 	for my $rep (@{$blast->{BlastOutput2}})
 	{
@@ -973,6 +1043,7 @@ sub chain_blastn_hsps
 				}
 				my $end = 0; for my $i (1 .. $#s) { $end = $i if $best[$i] > $best[$end]; }
 				my @c; for (my $i = $end; $i >= 0; $i = $prev[$i]) { unshift @c, $s[$i]; }
+				next if scalar(@c) < $min_hsps;
 				my $inside = sub { my $p = shift; for my $x (@c) { return 1 if $p >= $x->{query_from} && $p <= $x->{query_to}; } return 0; };
 				my ($ok, $cov) = (1, 0);
 				for my $w (@win) { for my $p ($w->[0] .. $w->[1]) { $ok = 0, last unless $inside->($p); } last unless $ok; }

@@ -104,14 +104,14 @@
       },
       "features": {
          "LMP_2A": {
-            "_note": "spliced (8 exons, 7 introns; exon 1 lies right of the fused terminal repeats, exons 2-8 at the left end, so the transcript crosses the ends of the deposited sequence): junctions from Mamane-Logsdon et al. 2025 nanopore RNA-seq on NC_007605, carried by site-window alignment over each genome joined end-to-start (splice_wrap: the caller searches a wrapped view, last 30 kb + first 30 kb, and maps the call back); introns may carry N where the terminal repeats are unresolved, exons and site windows may not; exact on the anchor genome; reaches 1238/1444 EBV genomes; 1167 references (9 Dec 2026)",
+            "_note": "spliced (8 exons, 7 introns; exon 1 lies right of the fused terminal repeats, exons 2-8 at the left end, so the transcript crosses the ends of the deposited sequence): junctions from Mamane-Logsdon et al. 2025 nanopore RNA-seq on NC_007605, carried by site-window alignment over each genome joined end-to-start (splice_wrap: the caller searches a wrapped view, last 30 kb + first 30 kb, and maps the call back); introns may carry N where the terminal repeats are unresolved, exons and site windows may not; exact on the anchor genome; reaches 1238/1444 EBV genomes; 1167 references (9 Dec 2026) 9 Dec 2026: flag renamed splice_wrap -> wrap; wrap means only that the product crosses the ends of the contig. HSP chaining is now a separate concern (chain_hsps, default on).",
             "anno": "Membrane protein LMP-2A",
             "feature_type": "CDS",
             "gene_symbol": "LMP-2A",
             "segment": "Single DNA Segment",
             "special": "splice",
-            "splice_wrap": 1,
-            "type": "CDS"
+            "type": "CDS",
+            "wrap": 1
          }
       },
       "segments": {
