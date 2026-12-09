@@ -564,7 +564,22 @@ sub build_rps_db
 	my $db_time = (-f "$out/db.rps") ? (stat("$out/db.rps"))[9] : 0;
 	my $newest  = 0;
 	for (@smp) { my $t = (stat($_->[1]))[9]; $newest = $t if $t > $newest; }
-	return ("$out/db", scalar @smp) if $db_time && $db_time >= $newest;
+	#  ...and when the SET of profiles changed. mtime alone misses a retired profile
+	#  (nothing is newer, so the index keeps searching a profile that no longer
+	#  exists) and a profile copied in with its old timestamp (cp -p). profiles.pn
+	#  lists exactly what the index was built from, so compare against it.
+	my $same_set = 0;
+	if ($db_time && open(my $OLD, "<", "$out/profiles.pn"))
+	{
+		#  Compare file NAMES, not paths: one index is reached through several repo
+		#  paths (VA_x and its VA_x_only_<M> symlink views), and a path compare
+		#  would rebuild it every time the caller changed.
+		my @old = sort map { chomp; s|.*/||; $_ } <$OLD>;
+		close $OLD;
+		my @now = sort map { (my $safe = $_->[0]) =~ s|/|~|g; "$safe.smp" } @smp;
+		$same_set = ("@old" eq "@now") ? 1 : 0;
+	}
+	return ("$out/db", scalar @smp) if $db_time && $db_time >= $newest && $same_set;
 
 	make_path($out);
 	open(my $PN, ">", "$out/profiles.pn") or die "Could not write $out/profiles.pn: $!";
