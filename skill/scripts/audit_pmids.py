@@ -129,11 +129,25 @@ def main():
             a.workdir, "%s_Viral_PSSM.json" % a.module if a.module
             else "*_Viral_PSSM.json")))
     if not paths:
-        #  Not an error. A module with nothing to audit has no bad citation
-        #  in it, and failing here fails every first ship. Say what happened
-        #  and succeed; --strict still fails on anything actually found.
-        print("no module JSON found under %s/modules%s -- nothing to audit"
-              % (kit, " or %s" % a.workdir if a.workdir else ""))
+        #  A SURVEY OF NOTHING SUCCEEDS; A CHECK ON A NAMED MODULE DOES NOT.
+        #  This used to return 0 unconditionally, reasoning that a module
+        #  with nothing to audit has no bad citation in it. That was true of
+        #  the survey form (no --module) and false of the gate: ship_module.py
+        #  calls this with --module and --strict and treats rc=0 as "no
+        #  curated PMID", so a wrong --workdir turned the one gate that can
+        #  refuse a ship into a pass. Measured on Orthoherpesviridae, 9 Dec
+        #  2026: all 16 modules "passed" with rc=0 and the message below,
+        #  because their JSONs sit in <workdir>/pagework/<M>/, not <workdir>/.
+        #  A check must assert it had a subject.
+        msg = ("no module JSON found under %s/modules%s -- nothing to audit"
+               % (kit, " or %s" % a.workdir if a.workdir else ""))
+        if a.module and a.strict:
+            sys.stderr.write(
+                "REFUSED: %s\nAsked to audit %s and found no JSON to audit. "
+                "Point --workdir at the directory holding "
+                "%s_Viral_PSSM.json.\n" % (msg, a.module, a.module))
+            return 1
+        print(msg)
         return 0
 
     n_new = n_curated = n_shape = 0
