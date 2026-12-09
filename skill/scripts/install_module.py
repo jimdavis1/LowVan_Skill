@@ -364,6 +364,44 @@ def validate(workdir, mod_json):
                 print("       LENGTH AUDIT is OLDER than the collections it"
                       " describes -- re-run it: %s" % audit)
                 problems.append((module, "length-audit-stale", [audit]))
+        #  A collection holds clean full-length protein. A member carrying a
+        #  non-standard residue is gap translation -- an N run in the deposit,
+        #  not sequence -- and a profile built from it models the gap. Worse,
+        #  such members CLUSTER BY THEIR SHARED GAPS, so they form whole bins
+        #  of their own that then call. collection_engine.py gates this
+        #  (AMB_MAX), but collections written by any other path did not, and
+        #  202 all-ambiguous profiles reached the herpes modules before it was
+        #  caught (9 Dec 2026). Gate here, where every path meets.
+        if cols:
+            STD = set("ACDEFGHIKLMNPQRSTVWY")
+            amb = {}
+            for f in sorted(glob.glob(os.path.join(cols, "*.fasta"))):
+                n_bad = n_all = 0
+                cur = []
+                def _tally(seq):
+                    return 1 if (seq and set(seq) - STD) else 0
+                for line in open(f, errors="replace"):
+                    if line.startswith(">"):
+                        if cur:
+                            n_all += 1; n_bad += _tally("".join(cur))
+                        cur = []
+                    else:
+                        cur.append(line.strip())
+                if cur:
+                    n_all += 1; n_bad += _tally("".join(cur))
+                if n_bad:
+                    amb[os.path.basename(f)[:-6]] = (n_bad, n_all)
+            if amb:
+                tot = sum(v[0] for v in amb.values())
+                print("       %d AMBIGUOUS MEMBER(S) in %d collection(s) -- a"
+                      " profile built from these models the N gap, not the"
+                      " protein:" % (tot, len(amb)))
+                for k, (b, a) in sorted(amb.items(), key=lambda kv: -kv[1][0])[:8]:
+                    print("          %-22s %d of %d%s"
+                          % (k, b, a, "   ENTIRE COLLECTION" if b == a else ""))
+                if len(amb) > 8:
+                    print("          ... and %d more" % (len(amb) - 8))
+                problems.append((module, "ambiguous-members", sorted(amb)))
         if missing:
             print("       %2d DECLARED BUT UNBUILT -> would never be called:" % len(missing))
             print("          %s" % ", ".join(sorted(missing)))

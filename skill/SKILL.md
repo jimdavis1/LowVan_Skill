@@ -1097,6 +1097,36 @@ against the previous build before moving on.**
 
 ### 3. Build the alignments and PSSMs
 
+#### A collection holds clean, full-length protein — nothing else
+
+A member carrying non-standard residues (`X`, `B`, `Z`, `J`, `U`, `O`, or an
+internal `*`) is not sequence. It is gap translation: an `N` run in the
+deposited genome, read through. A profile built from it models the gap.
+
+`collection_engine.py` enforces this with `AMB_MAX` — at most 2 non-standard
+residues per member, plus a sole-representative exception capped at 1% so that
+a taxon with no clean deposit is not silently lost. **Any other path that
+writes a collection must gate the same way, and must do it BEFORE clustering**,
+not after: ambiguous members *cluster by their shared gaps*, so they do not
+merely pollute a bin, they form whole bins of their own, which then build
+profiles and call.
+
+In the herpes build an accessory-discovery helper skipped this gate. It put
+5,147 ambiguous members (11.5% of all collection members) and **202 profiles
+built entirely from gap translation** into 16 modules — including 10 profiles
+in HSV `RS1` (ICP4) and 5 in `RL1` (ICP34.5), the real features. One collection
+was five copies of a 248-residue "protein" of which 187 residues were `X`.
+Nothing downstream catches this: the profiles reproduce from their alignments,
+the length audit passes, and the co-call report sees no tie.
+
+`install_module.py --check` now reports any ambiguous member in
+`collections/`, as problem `ambiguous-members`. That is the backstop, not the
+rule; the rule is that the collection was clean when it was written.
+
+Do not repair such a member by trimming it. A deposit that cannot be read
+through has nothing a clean deposit does not, and where no clean deposit
+exists, the honest module does not declare the feature.
+
 **Steps 2a and 2a-ii must both be clean first.** `build_features.py` checks
 for a current `LENGTH_AUDIT` **and** a current `BIN_AUDIT`, each reporting
 `Unresolved: 0`, and refuses otherwise. A profile built from a mixed
