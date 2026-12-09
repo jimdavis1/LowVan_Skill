@@ -1015,3 +1015,30 @@ Park it OUTSIDE that tree.
 
 Found on Orthoherpesviridae, 8 Dec 2026, converting MDV003, UL29, LMP_1 and
 EE20 to splice features.
+
+## A remote ID allocation writes a zero-byte genome and returns success
+
+`rast-create-genome` asks the BV-BRC ID server to allocate a genome id. On
+9 Dec 2026 that service answered **522**. The command then wrote a ZERO-BYTE
+`.contig.gto` and exited without a failure the caller could see; the three
+downstream stages each printed "Error reading and parsing input" against an
+empty STDIN, and the pipeline carried on to the next genome.
+
+**8 of the first 161 Cytomegalovirus genomes disappeared from the audit.** No
+stage reported a count. Nothing in the coverage JSON says "161 attempted, 153
+measured" -- the genome is simply not in any denominator, so every per-feature
+rate is wrong by an unknown amount and in an unknown direction. A feature
+absent from the eight looks *better* than it is; one they all carried looks
+worse. The run is not salvageable by re-running the failures either, because
+you cannot tell from the output which numbers were computed before the outage
+started.
+
+The fix is to stop making the call: `--genome-id $id`, where `$id` is already
+the source genome id the contig file is named for. Offline, 1.08 s per genome,
+and more faithful than a freshly minted id because the fig| ids stay tied to
+the genome they came from.
+
+The general shape is worth keeping: **a remote call on the critical path of a
+long batch job will eventually fail in the middle of a run**, and the damage is
+not the failure, it is that the batch keeps going. Check for zero-byte output
+in the stage that produces it, and count what went in against what came out.

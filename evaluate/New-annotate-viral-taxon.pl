@@ -619,7 +619,18 @@ run_parallel(
 		# ------------------------------------------------------------------
 		if ($contigDir)
 		{
+			#  --genome-id: rast-create-genome otherwise asks the BV-BRC
+			#  ID server to allocate one, and that is a remote call on the
+			#  critical path of every genome in every audit.  When the
+			#  service answered 522 on 9 Dec 2026 it wrote a ZERO-BYTE gto
+			#  and returned success, so 8 of the first 161 Cytomegalovirus
+			#  genomes vanished from the audit without an error -- the
+			#  denominators silently shrink and a feature looks better or
+			#  worse than it is.  $id is already the source genome id, so
+			#  supplying it is both offline and more faithful than a newly
+			#  minted one.  Measured: 1.08 s per genome, no network.
 			system "rast-create-genome "
+			     . "--genome-id $id "
 			     . "--ncbi-taxonomy-id $tax "
 			     . "--scientific-name \"$name\" "
 			     . "--domain Viruses "
@@ -630,7 +641,18 @@ run_parallel(
 		else
 		{
 			system "echo $item | BVBRC_clean_contigs.pl -d $base/$contigD";
+			#  --genome-id: rast-create-genome otherwise asks the BV-BRC
+			#  ID server to allocate one, and that is a remote call on the
+			#  critical path of every genome in every audit.  When the
+			#  service answered 522 on 9 Dec 2026 it wrote a ZERO-BYTE gto
+			#  and returned success, so 8 of the first 161 Cytomegalovirus
+			#  genomes vanished from the audit without an error -- the
+			#  denominators silently shrink and a feature looks better or
+			#  worse than it is.  $id is already the source genome id, so
+			#  supplying it is both offline and more faithful than a newly
+			#  minted one.  Measured: 1.08 s per genome, no network.
 			system "rast-create-genome "
+			     . "--genome-id $id "
 			     . "--ncbi-taxonomy-id $tax "
 			     . "--scientific-name \"$name\" "
 			     . "--domain Viruses "
