@@ -22,7 +22,18 @@ BSR = os.path.join(HERE, "build_splice_refs.py")
 BSR_MULTI = os.path.join(HERE, "build_splice_refs_multi.py")
 B='TCAG'; AAs='FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'
 TAB={a+b+c:AAs[i] for i,(a,b,c) in enumerate((x,y,z) for x in B for y in B for z in B)}
-def tr(s): return "".join(TAB.get(s[i:i+3],'X') for i in range(0,len(s)-2,3))
+def tr(s):
+    #  .upper() is load-bearing. A splice reference file holds LOWERCASE
+    #  genomic sequence, and TAB is keyed on uppercase codons, so without this
+    #  every product translates to a solid run of X. It then fails the
+    #  "startswith('M')" guard below and is dropped WITHOUT A MESSAGE -- the
+    #  round simply reports "+0" and the grower stops, which reads as "the
+    #  seeds reach nothing" rather than "nothing was translated". Measured on
+    #  Proboscivirus EE20, 9 Dec 2026: the builder wrote 26 references into
+    #  r0.q0.fasta, all 26 were discarded as not-Met-started, and the feature
+    #  shipped with the 7 references one direct builder run had produced.
+    s = s.upper()
+    return "".join(TAB.get(s[i:i+3],'X') for i in range(0,len(s)-2,3))
 
 def read_fa(p):
     out={}; k=None
@@ -62,7 +73,14 @@ def main():
     p.add_argument("--work", required=True)
     p.add_argument("--min-contig", type=int, default=1800)
     p.add_argument("--len-tol", type=float, default=0.25)
-    p.add_argument("--nudge", type=int, default=24)
+    #  90, the multi builder's own default. This was 24, and the grower passes
+    #  it straight through -- overriding the builder's 90 with a window that
+    #  cannot reach the junction. Measured on HCMV UL111A, 9 Dec 2026: at 24
+    #  the anchor genome's donor/acceptor landed 9 nt downstream of the
+    #  paper's (cDNA AF182315), a clean GT..AG with a 3-residue-wrong product;
+    #  at 90 it is the paper's junction exactly. 1 of 413 grown references
+    #  reproduced the published protein.
+    p.add_argument("--nudge", type=int, default=90)
     p.add_argument("--min-id", type=float, default=30.0)
     p.add_argument("--min-cov", type=float, default=0.55)
     p.add_argument("--rounds", type=int, default=8)
@@ -99,18 +117,27 @@ def main():
         def run(qi_q):
             qi,q=qi_q
             o=os.path.join(a.work,"r%d.q%d.fasta"%(rnd,qi))
-            if a.introns > 1:
-                cmd=[sys.executable,BSR_MULTI,"--query",q,"--contigs",todo,"--out",o,
-                     "--name",a.name,"--introns",str(a.introns),
-                     "--min-contig",str(a.min_contig),"--len-tol",str(a.len_tol),
-                     "--nudge",str(a.nudge)]
-                if a.short_first_exon: cmd.append("--short-first-exon")
-            else:
-                cmd=[sys.executable,BSR,"--query",q,"--contigs",todo,"--out",o,
-                     "--name",a.name,"--min-contig",str(a.min_contig),
-                     "--len-tol",str(a.len_tol),"--nudge",str(a.nudge),
-                     "--min-id",str(a.min_id),"--min-cov",str(a.min_cov)]
-            subprocess.run(cmd,capture_output=True,text=True)
+            #  ALWAYS the multi builder, single-intron case included.
+            #  build_splice_refs.py keeps only HSPs with send > sstart -- plus
+            #  strand only -- so it cannot see a minus-strand gene at all, and
+            #  it reports that as "no usable HSPs", which reads like the gene
+            #  is not spliced rather than like the builder is blind. Measured
+            #  on Proboscivirus EE20, 9 Dec 2026: growing from 7 seeds over 36
+            #  genomes returned "+0, total 0/36" through this branch, and the
+            #  multi builder on the same inputs chains the HSPs normally.
+            #  Lymphocryptovirus LMP-1 was the same story at 1,437 genomes.
+            cmd=[sys.executable,BSR_MULTI,"--query",q,"--contigs",todo,"--out",o,
+                 "--name",a.name,"--introns",str(max(1,a.introns)),
+                 "--min-contig",str(a.min_contig),"--len-tol",str(a.len_tol),
+                 "--nudge",str(a.nudge)]
+            if a.short_first_exon: cmd.append("--short-first-exon")
+            r=subprocess.run(cmd,capture_output=True,text=True)
+            #  A crashed builder (tblastn not on PATH, 9 Dec 2026) used to
+            #  read as "+0 references" -- indistinguishable from a gene the
+            #  query cannot reach. Fail loudly instead.
+            if r.returncode!=0:
+                raise SystemExit("build_splice_refs_multi.py failed (exit %d):\n%s"
+                                 % (r.returncode, r.stderr[-2000:]))
             return o
         with ThreadPoolExecutor(max_workers=a.jobs) as ex:
             outs=list(ex.map(run,list(enumerate(queries))))
@@ -128,8 +155,17 @@ def main():
                 prot=product(h,s)
                 if prot is None: continue
                 aa=tr(prot)
-                if not aa.startswith("M") or aa.rstrip("*").count("*"): continue
-                cand[gid]=(h,s,aa.rstrip("*"))
+                #  A reference deliberately carries genomic sequence PAST the
+                #  stop codon -- the caller translates to the first stop, it
+                #  does not trust the window's end. So the product is what
+                #  comes before the first stop, and stops after it are the
+                #  file working as designed, not an internal stop. The old
+                #  test counted them: on Proboscivirus EE20, 9 Dec 2026, all
+                #  26 candidates were Met-started and every one was discarded
+                #  as "internal stop" for terminating properly.
+                aa=aa.split("*")[0]
+                if not aa.startswith("M") or len(aa) < 30: continue
+                cand[gid]=(h,s,aa)
         if cand:
             qf=os.path.join(a.work,"cand.r%d.faa"%rnd)
             with open(qf,"w") as fh:
@@ -149,7 +185,7 @@ def main():
         nf=os.path.join(a.work,"new.r%d.faa"%rnd)
         with open(nf,"w") as fh:
             for gid,(h,s) in solved.items():
-                fh.write(">%s\n%s\n"%(gid,tr(product(h,s)).rstrip("*")))
+                fh.write(">%s\n%s\n"%(gid,tr(product(h,s)).split("*")[0]))
         cl=os.path.join(a.work,"clu.r%d"%rnd)
         subprocess.run(["mmseqs","easy-cluster",nf,cl,os.path.join(a.work,"mmtmp"),
             "--min-seq-id",str(a.cluster_id),"-c","0.8","--cov-mode","1","-v","1"],
