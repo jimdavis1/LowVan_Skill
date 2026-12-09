@@ -21,3 +21,6 @@ coverage_eval/
 *.bak
 *.presync
 *.preinternalstop
+
+# rebuild_pssms.py writes a scratch dir beside itself; a crashed run leaves it
+skill/scripts/.rebuild_tmp.*/
