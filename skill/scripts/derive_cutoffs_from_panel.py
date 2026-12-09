@@ -136,7 +136,16 @@ def main():
     solo = collections.defaultdict(list)       # feature -> uncontested loci
 
     with tempfile.TemporaryDirectory() as td:
-        for gf in sorted(glob.glob(os.path.join(a.anno, "*.ann.gto"))):
+        #  Both spellings. The audit (evaluate_coverage) writes *.anno.gto and
+        #  this read only *.ann.gto, so on 9 Dec 2026 it scanned 337 CMV
+        #  genomes, found none, and reported "0 co-located loci" -- a clean
+        #  result made of nothing. An empty input is now an error.
+        gtos = sorted(set(glob.glob(os.path.join(a.anno, "*.ann.gto")))
+                      | set(glob.glob(os.path.join(a.anno, "*.anno.gto"))))
+        if not gtos:
+            sys.exit("no *.ann.gto or *.anno.gto in %s" % a.anno)
+        print("  reading %d annotated genomes from %s" % (len(gtos), a.anno))
+        for gf in gtos:
             G = json.load(open(gf))
             ctg = {c["id"]: c["dna"] for c in G.get("contigs", [])}
             by = collections.defaultdict(list)
@@ -145,6 +154,14 @@ def main():
                 if s and k:
                     by[s].append((k, ft.get("protein_translation") or ""))
             for s, rows in by.items():
+                #  One row per FEATURE at a span. Identical duplicate calls of
+                #  one profile (fixed in the annotator 9 Dec 2026, still in
+                #  older GTOs) would otherwise make a feature contest a locus
+                #  with itself and enter its own score as foreign.
+                _u = collections.OrderedDict()
+                for k, p in rows:
+                    _u.setdefault(k, p)
+                rows = list(_u.items())
                 if len(rows) < 2:
                     if len(solo[rows[0][0]]) < 400:
                         solo[rows[0][0]].append((gf, s))
