@@ -137,7 +137,16 @@ foreach (keys %{$json->{$fam}->{features}})
 		my $f_cov = $json->{$fam}->{features}->{$prot}->{splice_cov}
 		         // $json->{$fam}->{splice_cov} // $opt->cov;
 
-		push @to_analyze, ([$prot, $anno, $feature_type, $symbol, $f_id, $f_cov]);
+		#  splice_wrap: the transcript crosses the ends of the deposited sequence
+		#  (EBV LMP2A: exon 1 sits right of the fused terminal repeats, exons 2-9
+		#  at the left end). A linear contig never holds that span unbroken, so
+		#  the feature is searched against a WRAPPED view of each contig -- its
+		#  last K nt joined to its first K -- and the call is mapped back to the
+		#  contig's own coordinates (unwrap_loc). Only flagged features see the
+		#  wrapped view, so nothing else can be called twice near the ends.
+		my $f_wrap = $json->{$fam}->{features}->{$prot}->{splice_wrap} ? 1 : 0;
+
+		push @to_analyze, ([$prot, $anno, $feature_type, $symbol, $f_id, $f_cov, $f_wrap]);
 	}
 }
 
@@ -162,7 +171,27 @@ if (scalar @to_analyze)
 	{
 		print STDERR "get_splice_variant_features:  makeblastdb failed with rc=$?. Stdout:\n";
 	}
-	
+
+	#  The wrapped view, built only when some feature asks for it. Each contig
+	#  of length L becomes <id>__WRAP__<L>__<K>: its last K nt then its first K,
+	#  K = min(WRAP_K, int(L/2)) so the halves never overlap.
+	my $WRAP_K = 30000;
+	my $wrapdb = "$contigs.wrap";
+	if (grep { $_->[6] } @to_analyze)
+	{
+		open(my $W, ">", $wrapdb) or die "Cannot write $wrapdb: $!";
+		for my $c (@{$genome_in->{contigs}})
+		{
+			my $s = $c->{dna}; my $L = length($s);
+			next if $L < 2;
+			my $K = $L < 2 * $WRAP_K ? int($L / 2) : $WRAP_K;
+			print $W ">$c->{id}__WRAP__${L}__$K\n", substr($s, $L - $K), substr($s, 0, $K), "\n";
+		}
+		close $W;
+		run("makeblastdb -dbtype nucl -in $wrapdb >/dev/null")
+			or print STDERR "get_splice_variant_features: makeblastdb of the wrapped view failed\n";
+	}
+
 	# create the GTO analysis event.
 	my $event = {
  	   tool_name => "LowVan Splice Variant Features",
@@ -181,6 +210,7 @@ if (scalar @to_analyze)
 		my $symbol = $to_analyze[$i][3];
 		my $f_id   = $to_analyze[$i][4];
 		my $f_cov  = $to_analyze[$i][5];
+		my $f_wrap = $to_analyze[$i][6];
 
 		print STDERR "Analyzing $name  (min id = $f_id, min cov = $f_cov)\n";
 		my $query = "$dir/$fam/$name.fasta";
@@ -207,7 +237,7 @@ if (scalar @to_analyze)
 
 			my @blast_parms = (
 		      "-query",         $query,
-		      "-db",            $contigs, #### fix this in the original program
+		      "-db",            ($f_wrap ? $wrapdb : $contigs), #### fix this in the original program
 		      "-evalue",        0.5,
 		      "-reward",          2,
 		      "-penalty",        -3,
@@ -216,9 +246,22 @@ if (scalar @to_analyze)
 		      "-soft_masking",   "false",
 		      "-dust",           "no",
 		      "-perc_identity",  $f_id,
-              "-qcov_hsp_perc",  $f_cov,
+		      ($f_wrap ? () : ("-qcov_hsp_perc", $f_cov)),
 		      "-num_threads",    $opt->threads);
-		      
+
+		#  A wrapped feature's first intron spans the fused terminal repeats.
+		#  Deposits leave them as runs of N and carry different numbers of
+		#  repeat copies, so no single HSP spans a reference: EBV 10376.11324
+		#  against its OWN reference gave three HSPs (3775 + 761 + 2085 of 6729
+		#  nt), and the 125 shortest-distinct references gave none at 95/95.
+		#  X-drop 5000 bridged the N runs but cost ~3 s per reference per
+		#  genome (24 min for one genome at 1167 references) and still could
+		#  not bridge a copy-number difference. Wrapped features are instead
+		#  searched without a per-HSP coverage filter and their HSPs CHAINED
+		#  (chain_blastn_hsps): a call needs every splice-site window and every
+		#  internal exon base inside a real HSP, so the chain's gaps can only
+		#  fall in introns. Every other feature searches exactly as before.
+
 
 		my $do_blast = run(["blastn", @blast_parms], ">", "$name.json", "2>", "$name.blastn.stderr.txt");
 		unless (-s "$name.json")
@@ -238,7 +281,8 @@ if (scalar @to_analyze)
 		
 		
 		#Gather in the best match.
-		my $matches = best_blastn_match_by_loc($results);  #removed id, cov, and gap thresholds from here  
+		my $matches = $f_wrap ? chain_blastn_hsps($results, $f_id, $f_cov)
+		                      : best_blastn_match_by_loc($results);  #removed id, cov, and gap thresholds from here
 		
 
 		#Create a hash of valid Sequence Donor and Sequence Acceptor sites. 
@@ -284,8 +328,8 @@ if (scalar @to_analyze)
         		my $is_reverse = ($from > $to);
 				my $strand = $is_reverse ? "-" : "+";
 
-				my $pid     =  (($iden/$ali_len) * 100);				
-				my $qcov    =  (($ali_len/(length $qseq)) * 100); 										
+				my $pid     =  $matches->{$sid}->{$from}->{PID}  // (($iden/$ali_len) * 100);
+				my $qcov    =  $matches->{$sid}->{$from}->{QCOV} // (($ali_len/(length $qseq)) * 100);
 				my $qtitle  =  $matches->{$sid}->{$from}->{QTITLE};
 				
 				print STDERR "Best Match: $qtitle\n";
@@ -514,7 +558,8 @@ if (scalar @to_analyze)
 			foreach (@{$features{$type}})
 			{
 				my $data = $_;
-	
+				$data->{location} = unwrap_loc($data->{location});
+
 				if ($type eq 'CDS' || $type eq 'mat_peptide')
 				{
 					my $p = {
@@ -639,6 +684,42 @@ if (scalar @to_analyze)
 #  form of the one-intron rule that the 5' exon may carry no stop. Location is
 #  one tuple per exon, the last one cropped at the stop codon.
 #  Returns { aa => ..., loc => [...] } or undef.
+#  Map a location found on a wrapped view (<id>__WRAP__<L>__<K>) back to the
+#  contig. Wrapped position p is contig position L-K+p when p <= K, else p-K.
+#  A segment that crosses the seam is split in two, kept in transcript order.
+#  Segments are [contig, start, strand, len]; start is the 5' end (the HIGH
+#  coordinate on the minus strand). Locations on ordinary contigs pass through.
+sub unwrap_loc
+{
+	my ($loc) = @_;
+	return $loc unless ref $loc eq 'ARRAY';
+	my @out;
+	for my $seg (@$loc)
+	{
+		my ($sid, $pos, $strand, $len) = @$seg;
+		unless ($sid =~ /^(.*)__WRAP__(\d+)__(\d+)$/) { push @out, $seg; next; }
+		my ($c, $L, $K) = ($1, $2, $3);
+		my $m = sub { my $p = shift; return $p <= $K ? $L - $K + $p : $p - $K; };
+		if ($strand eq '-')
+		{
+			my $lo = $pos - $len + 1;
+			if ($lo > $K || $pos <= $K) { push @out, [$c, $m->($pos), $strand, $len]; next; }
+			my $first = $pos - $K;                       # wrapped pos .. K+1 -> contig first..1
+			push @out, [$c, $first, $strand, $first];
+			push @out, [$c, $L, $strand, $len - $first]; # wrapped K .. lo -> contig L ..
+		}
+		else
+		{
+			my $hi = $pos + $len - 1;
+			if ($pos > $K || $hi <= $K) { push @out, [$c, $m->($pos), $strand, $len]; next; }
+			my $first = $K - $pos + 1;                   # wrapped pos .. K -> contig L-K+pos .. L
+			push @out, [$c, $m->($pos), $strand, $first];
+			push @out, [$c, 1, $strand, $len - $first];  # wrapped K+1 .. hi -> contig 1 ..
+		}
+	}
+	return \@out;
+}
+
 sub multi_splice
 {
 	my ($pairs, $qseq, $sseq, $qfrom, $from, $to, $ali_len, $sid, $is_reverse, $strand,
@@ -823,6 +904,110 @@ sub best_blastn_match_by_loc
 						$matches->{$sid}->{$hit_from}->{QTITLE}   = $qtitle;
 					}
 				}
+			}
+		}
+	}
+	return $matches;
+}
+
+##########################sub chain_blastn_hsps##############
+#  For wrapped features (splice_wrap): join collinear HSPs of one reference
+#  on one subject strand into a single pseudo-HSP that the single-HSP code
+#  and multi_splice() consume unchanged. Between two chained HSPs the
+#  unaligned query bases are written as N against '-' and the unaligned
+#  subject bases as '-' against N, so every column count, and therefore
+#  every subject coordinate, is exact; no filler base can reach a protein
+#  because a chain is accepted only when
+#    - every SD/SA window position lies inside a real HSP,
+#    - every exon base between the first and last HSP lies inside a real
+#      HSP (unaligned query is allowed only before the first HSP and after
+#      the last, as a single HSP may also leave it),
+#    - exon bases covered / exon bases >= f_cov, and
+#    - identities / aligned columns over the real HSPs >= f_id.
+#  Returns the same structure as best_blastn_match_by_loc, one chain per
+#  subject, with PID and QCOV precomputed.
+#----------------------------------------------------------
+sub chain_blastn_hsps
+{
+	my ($blast, $f_id, $f_cov) = @_;
+	my $matches = {};
+	for my $rep (@{$blast->{BlastOutput2}})
+	{
+		my $search = $rep->{report}->{results}->{search};
+		my $qtitle = $search->{query_title};
+		my $qlen   = $search->{query_len};
+		my @pp = $qtitle =~ /SD:(\d+)-(\d+);(\d+) SA:(\d+)-(\d+);(\d+)/g;
+		next unless @pp && $qlen;
+		my (@exon, @win);
+		my $st = 1;
+		for (my $j = 0; $j + 5 <= $#pp; $j += 6)
+		{
+			push @exon, [$st, $pp[$j+2]]; $st = $pp[$j+5];
+			push @win, [$pp[$j], $pp[$j+1]], [$pp[$j+3], $pp[$j+4]];
+		}
+		push @exon, [$st, $qlen];
+		my $nexon = 0; $nexon += $_->[1] - $_->[0] + 1 for @exon;
+		for my $hit (@{$search->{hits} || []})
+		{
+			my $sid = $hit->{description}->[0]->{title};
+			my @h = grep { $_->{align_len} && 100 * $_->{identity} / $_->{align_len} >= $f_id } @{$hit->{hsps}};
+			for my $rev (0, 1)
+			{
+				my @s = sort { $a->{query_from} <=> $b->{query_from} }
+				        grep { ($_->{hit_from} > $_->{hit_to}) == $rev } @h;
+				next unless @s;
+				#  best collinear chain by aligned query length
+				my (@best, @prev);
+				for my $i (0 .. $#s)
+				{
+					$best[$i] = $s[$i]->{query_to} - $s[$i]->{query_from} + 1; $prev[$i] = -1;
+					for my $k (0 .. $i - 1)
+					{
+						next unless $s[$k]->{query_to} < $s[$i]->{query_from};
+						my $sgap = $rev ? $s[$k]->{hit_to} - $s[$i]->{hit_from} - 1
+						                : $s[$i]->{hit_from} - $s[$k]->{hit_to} - 1;
+						next if $sgap < 0 || $sgap > 60000;
+						my $v = $best[$k] + $s[$i]->{query_to} - $s[$i]->{query_from} + 1;
+						if ($v > $best[$i]) { $best[$i] = $v; $prev[$i] = $k; }
+					}
+				}
+				my $end = 0; for my $i (1 .. $#s) { $end = $i if $best[$i] > $best[$end]; }
+				my @c; for (my $i = $end; $i >= 0; $i = $prev[$i]) { unshift @c, $s[$i]; }
+				my $inside = sub { my $p = shift; for my $x (@c) { return 1 if $p >= $x->{query_from} && $p <= $x->{query_to}; } return 0; };
+				my ($ok, $cov) = (1, 0);
+				for my $w (@win) { for my $p ($w->[0] .. $w->[1]) { $ok = 0, last unless $inside->($p); } last unless $ok; }
+				next unless $ok;
+				for my $e (@exon)
+				{
+					for my $p ($e->[0] .. $e->[1])
+					{
+						if ($inside->($p)) { $cov++; }
+						elsif ($p > $c[0]->{query_from} && $p < $c[-1]->{query_to}) { $ok = 0; last; }
+					}
+					last unless $ok;
+				}
+				next unless $ok;
+				my ($iden, $ali, $bit) = (0, 0, 0);
+				$iden += $_->{identity}, $ali += $_->{align_len}, $bit += $_->{bit_score} for @c;
+				my $pid  = 100 * $iden / $ali;
+				my $qcov = 100 * $cov / $nexon;
+				next unless $pid >= $f_id && $qcov >= $f_cov;
+				my ($q, $s) = ($c[0]->{qseq}, $c[0]->{hseq});
+				for my $i (1 .. $#c)
+				{
+					my $qg = $c[$i]->{query_from} - $c[$i-1]->{query_to} - 1;
+					my $sg = $rev ? $c[$i-1]->{hit_to} - $c[$i]->{hit_from} - 1
+					              : $c[$i]->{hit_from} - $c[$i-1]->{hit_to} - 1;
+					$q .= ("N" x $qg) . ("-" x $sg) . $c[$i]->{qseq};
+					$s .= ("-" x $qg) . ("N" x $sg) . $c[$i]->{hseq};
+				}
+				my $from = $c[0]->{hit_from};
+				next if $matches->{$sid} && grep { $_->{BIT} >= $bit } values %{$matches->{$sid}};
+				$matches->{$sid} = { $from => {
+					BIT => $bit, TO => $c[-1]->{hit_to}, QSEQ => $q, HSEQ => $s,
+					IDEN => $iden, ALI_LEN => length($q), GAPS => 0, QTITLE => $qtitle,
+					QFROM => $c[0]->{query_from}, QTO => $c[-1]->{query_to},
+					PID => $pid, QCOV => $qcov, NHSP => scalar @c } };
 			}
 		}
 	}

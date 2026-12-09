@@ -35,6 +35,12 @@ ap.add_argument("--ids", required=True); ap.add_argument("--out", required=True)
 ap.add_argument("--W", type=int, default=60); ap.add_argument("--min-wid", type=float, default=70.0)
 ap.add_argument("--len-tol", type=float, default=0.20); ap.add_argument("--min-id", type=float, default=40.0)
 ap.add_argument("--report")
+#  --intron-n: accept ambiguity codes INSIDE introns. An intron that spans the
+#  fused terminal repeats (EBV LMP2A, 627 of 1,457 genomes) is routinely
+#  N-padded in the deposit; the protein does not depend on it. Exons and the
+#  splice-site windows must still be clean. Off by default: no existing
+#  reference set changes.
+ap.add_argument("--intron-n", action="store_true")
 a = ap.parse_args()
 tmp = tempfile.mkdtemp(prefix="extwin.")
 
@@ -132,7 +138,13 @@ for an in anchors:
             if not (1 - a.len_tol) * len(an["prot"]) <= len(prot) <= (1 + a.len_tol) * len(an["prot"]):
                 why[an["lab"]]["length out of range"] += 1; continue
             region = D[st:last + 3 * (k + 1) - len(head)]
-            if re.search(r"[^ACGT]", region): why[an["lab"]]["ambiguous base"] += 1; continue
+            if a.intron_n:
+                cod = [(s_ - st, e_ - st) for s_, e_ in exs] + [(last - st, last - st + 3 * (k + 1) - len(head))]
+                sites = [(dd[j] - st - 2, dd[j] - st + 9) for j in range(an["nj"])] + \
+                        [(aa_[j] - st - 13, aa_[j] - st + 2) for j in range(an["nj"])]
+                if any(re.search(r"[^ACGT]", region[max(0, x):y]) for x, y in cod + sites):
+                    why[an["lab"]]["ambiguous base in an exon or site window"] += 1; continue
+            elif re.search(r"[^ACGT]", region): why[an["lab"]]["ambiguous base"] += 1; continue
             hdr = " ".join(f"SD:{max(1, dd[j] - st + 1 - 2)}-{dd[j] - st + 1 + 8};{dd[j] - st + 1} "
                            f"SA:{aa_[j] - st + 1 - 12}-{aa_[j] - st + 1 + 1};{aa_[j] - st + 1}" for j in range(an["nj"]))
             if g not in best or sc > best[g][0]:
