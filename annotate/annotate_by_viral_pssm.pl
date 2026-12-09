@@ -4,6 +4,7 @@ use strict;
 use JSON::XS;
 use File::Slurp;
 use File::Path qw(make_path);   #  build_rps_db() creates the profile database directory
+use Fcntl qw(:flock);           #  build_rps_db() takes one writer at a time
 use Getopt::Long;
 use Cwd;
 use gjoseqlib;
@@ -544,6 +545,19 @@ sub build_rps_db
 	}
 	closedir($D);
 	return (undef, 0) unless @smp;
+
+	#  ONE WRITER.  The audit runs many copies of this script at once, and every module's
+	#  database is shared (the per-module repos symlink one Viral-PSSMs/).  When the
+	#  Cytomegalovirus profiles were edited on 9 Dec 2026, eight copies all found the
+	#  index stale and rebuilt it into the same files together.  The result was a
+	#  99 MB db.rps where a clean build is 14 MB.  On some genomes rpstblastn climbed to
+	#  7-13 GB and crashed, and enough of them at once ran the 32 GB laptop out of
+	#  memory.  On the rest it returned 97 hits from 16 profiles where the clean index
+	#  gives 2,497 from 367, with no error.  The lock covers the check AND the
+	#  build, so a copy that waited re-reads the timestamps and finds the index fresh.
+	#  It is released when $LOCK goes out of scope, i.e. on every return below.
+	open(my $LOCK, ">>", "$out.lock") or die "Could not open lock $out.lock: $!";
+	flock($LOCK, LOCK_EX)             or die "Could not lock $out.lock: $!";
 
 	#  Rebuild only when the database is missing or older than the profiles, so a module
 	#  whose profiles are edited cannot keep being searched through a stale index.

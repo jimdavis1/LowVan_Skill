@@ -44,6 +44,7 @@ import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -371,6 +372,58 @@ def gto_ok(work, g):
     return False
 
 
+#  CONTIG GTO CACHE.
+#
+#  A Contig GTO is built by rast-create-genome, which is a network call to the
+#  genome-annotation service (tutorial.theseed.org). It depends only on the
+#  contigs and the metadata, so it never needs building twice -- yet every
+#  audit rebuilt every one. On 9 Dec 2026 the network went down mid-run and 878
+#  genomes came out zero-byte. The cache keeps each non-empty Contig GTO beside
+#  the contigs, so re-annotating a module after a profile change makes no
+#  network call at all; New-annotate-viral-taxon.pl reuses any non-empty Contig
+#  GTO it finds. Only non-empty files are kept, so a failed call is never cached.
+
+def default_gto_cache(contigs):
+    return os.path.abspath(contigs).rstrip("/") + ".contig_gtos"
+
+
+def seed_contig_gtos(ex, work, cache):
+    """Copy cached Contig GTOs into work/Contig_GTOs. Returns how many."""
+    if not cache or not os.path.isdir(cache):
+        return 0
+    dst_dir = os.path.join(work, "Contig_GTOs")
+    os.makedirs(dst_dir, exist_ok=True)
+    n = 0
+    for g in ex:
+        src = os.path.join(cache, g + ".contig.gto")
+        dst = os.path.join(dst_dir, g + ".contig.gto")
+        if os.path.isfile(src) and os.path.getsize(src) > 0:
+            if not (os.path.isfile(dst) and os.path.getsize(dst) > 0):
+                shutil.copy2(src, dst)
+            n += 1
+    return n
+
+
+def save_contig_gtos(ex, work, cache):
+    """Add new non-empty Contig GTOs to the cache. Returns how many were added."""
+    if not cache:
+        return 0
+    os.makedirs(cache, exist_ok=True)
+    n = 0
+    for g in ex:
+        src = os.path.join(work, "Contig_GTOs", g + ".contig.gto")
+        dst = os.path.join(cache, g + ".contig.gto")
+        if not (os.path.isfile(src) and os.path.getsize(src) > 0):
+            continue
+        if os.path.isfile(dst) and os.path.getsize(dst) > 0:
+            continue
+        tmp = dst + ".tmp%d" % os.getpid()
+        shutil.copy2(src, tmp)
+        os.replace(tmp, dst)          # atomic: a reader never sees half a file
+        n += 1
+    return n
+
+
 def stage_exemplars(ex, seqs, work, sub="ex_gto", meta_name="exemplars.metadata"):
     """One FASTA per exemplar plus the metadata New-annotate needs.
 
@@ -682,6 +735,10 @@ def main():
     ap.add_argument("--gto-retries", type=int, default=3,
                     help="rounds of sequential retry for exemplars whose "
                          "Contig GTO came back empty (ID-server 403).")
+    ap.add_argument("--gto-cache", default=None,
+                    help="directory of saved Contig GTOs, reused across audits "
+                         "so rast-create-genome runs once per genome (default: "
+                         "<contigs>.contig_gtos; 'none' to disable)")
     ap.add_argument("--no-special", action="store_true",
                     help="force the flat feature-table path even when the JSON "
                          "declares spliced or transcript-edited features. The "
@@ -905,7 +962,17 @@ def main():
     repo = os.path.abspath(args.repo)
     if use_gto:
         exd, meta = stage_exemplars(ex, seqs, work)
-        annotate_gto(exd, meta, work, repo, args.taxon, args.threads)
+        cache = None if args.gto_cache == "none" else (
+            os.path.abspath(args.gto_cache) if args.gto_cache
+            else default_gto_cache(args.contigs))
+        print("  contig GTO cache %s: %d of %d exemplar(s) already built"
+              % (cache, seed_contig_gtos(ex, work, cache), len(ex)), flush=True)
+        try:
+            annotate_gto(exd, meta, work, repo, args.taxon, args.threads)
+        finally:
+            #  Save even if the run dies, so the next one starts further on.
+            print("  contig GTO cache: %d new" % save_contig_gtos(ex, work, cache),
+                  flush=True)
         #  RETRY THE ID-SERVER 403s.
         #
         #  rast-create-genome registers a genome id, and the service rate
@@ -935,6 +1002,9 @@ def main():
                 annotate_gto(rexd, rmeta, work, repo, args.taxon, 1)
             except SystemExit as e:
                 print("  retry %d did not complete: %s" % (rnd, e))
+        n_retry_saved = save_contig_gtos(ex, work, cache)
+        if n_retry_saved:
+            print("  contig GTO cache: %d more from the retries" % n_retry_saved)
         still = [g for g in ex if not gto_ok(work, g)]
         if still:
             print("  %d exemplar(s) still unannotated after %d retries: %s"

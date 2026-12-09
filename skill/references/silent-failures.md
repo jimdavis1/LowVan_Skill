@@ -1016,29 +1016,67 @@ Park it OUTSIDE that tree.
 Found on Orthoherpesviridae, 8 Dec 2026, converting MDV003, UL29, LMP_1 and
 EE20 to splice features.
 
-## A remote ID allocation writes a zero-byte genome and returns success
+## rast-create-genome writes a zero-byte genome and returns success
 
-`rast-create-genome` asks the BV-BRC ID server to allocate a genome id. On
-9 Dec 2026 that service answered **522**. The command then wrote a ZERO-BYTE
-`.contig.gto` and exited without a failure the caller could see; the three
-downstream stages each printed "Error reading and parsing input" against an
-empty STDIN, and the pipeline carried on to the next genome.
+`rast-create-genome` is a client of the genome-annotation service at
+`tutorial.theseed.org`; `create_genome` and `add_contigs` both run there, about
+1.2-1.8 s per genome. When the service or the network fails, the command writes
+a ZERO-BYTE `.contig.gto` and exits 0. The downstream stages each print "Error
+reading and parsing input" against an empty STDIN, and the pipeline carries on.
+Against an address that never answers, the client's own retries keep going
+indefinitely (over 3 minutes on one genome in a test).
 
-**8 of the first 161 Cytomegalovirus genomes disappeared from the audit.** No
-stage reported a count. Nothing in the coverage JSON says "161 attempted, 153
-measured" -- the genome is simply not in any denominator, so every per-feature
-rate is wrong by an unknown amount and in an unknown direction. A feature
-absent from the eight looks *better* than it is; one they all carried looks
-worse. The run is not salvageable by re-running the failures either, because
-you cannot tell from the output which numbers were computed before the outage
-started.
+On 9 Dec 2026 the service answered **522** and 8 of the first 161
+Cytomegalovirus genomes vanished. Later the laptop's VPN dropped, and 878
+genomes across three modules came out zero-byte. A genome that is not built is
+in no denominator, so every per-feature rate is wrong by an unknown amount and
+in an unknown direction.
 
-The fix is to stop making the call: `--genome-id $id`, where `$id` is already
-the source genome id the contig file is named for. Offline, 1.08 s per genome,
-and more faithful than a freshly minted id because the fig| ids stay tied to
-the genome they came from.
+The wrong fix, made and reverted the same day: passing `--genome-id` and calling
+the step "offline". It is not offline; `--genome-id` only skips minting an id.
+`evaluate_coverage.py` already retried empty Contig GTOs (`--gto-retries`).
+
+The real fix is not to make the call twice. A Contig GTO depends only on the
+contigs and the metadata, so `evaluate_coverage.py` keeps every non-empty one
+in a cache beside the contigs (`<contigs>.contig_gtos`, or `--gto-cache`), and
+`New-annotate-viral-taxon.pl` reuses any non-empty Contig GTO it finds instead
+of rebuilding it. A module is then built over the network once, and every
+re-audit after a profile change runs offline. Tested: a second run over the same
+genomes reused all of them, made no call, and gave the same coverage report.
+Only non-empty files are cached, so a failed call is retried next time rather
+than remembered.
 
 The general shape is worth keeping: **a remote call on the critical path of a
-long batch job will eventually fail in the middle of a run**, and the damage is
-not the failure, it is that the batch keeps going. Check for zero-byte output
-in the stage that produces it, and count what went in against what came out.
+long batch job will eventually fail in the middle of a run**. Make it once and
+keep the result; check for zero-byte output in the stage that produces it; and
+count what went in against what came out.
+
+## Parallel annotators rebuilt one shared RPS index and corrupted it
+
+`build_rps_db()` in `annotate_by_viral_pssm.pl` rebuilds a module's profile
+index whenever a profile is newer than `db.rps`. Every per-module audit repo
+symlinks one shared `Viral-PSSMs/`. After the Cytomegalovirus profiles were
+edited on 9 Dec 2026, eight annotators started together. All eight saw a stale
+index and rebuilt it into the same files at the same time, with no lock.
+
+The result was a `db.rps` of **99,259,804 bytes**. A clean `makeprofiledb` from
+the same `profiles.pn` gives **14,258,988**; the other 12 herpes indexes are
+byte-identical to clean rebuilds. Nothing reported an error. The damage took two
+forms:
+
+- **Some genomes blew up.** On three Cytomegalovirus genomes `rpstblastn` grew
+  to 7-13 GB and segfaulted, even single-threaded. Several at once ran the
+  32 GB laptop out of memory: WindowServer was killed and the user logged out,
+  and that in turn dropped the VPN (see the section above).
+- **The rest were silently wrong.** On 10359.10773 the corrupt index returned
+  97 hits on 16 profiles; the clean one returns 2,497 hits on 367.
+
+The fix is an exclusive `flock` on `<module>.rps.lock` held across both the
+staleness check and the build, so a waiting copy re-reads the timestamps and
+finds the index fresh. Tested with eight annotators started together against a
+missing index: one build, byte-identical to the clean reference. On the clean
+index a ~235 kb Cytomegalovirus genome peaks at 127-140 MB and takes about 19 s
+(47 genomes). Eight at once peak at 0.99 GB summed.
+
+When the memory blows up, suspect the index before the genome: one genome
+was fine and three were not, and every one of them is fine on a clean build.

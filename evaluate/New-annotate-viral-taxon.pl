@@ -617,20 +617,19 @@ run_parallel(
 		# ------------------------------------------------------------------
 		# Step 1: Build the contig GTO from raw sequences
 		# ------------------------------------------------------------------
-		if ($contigDir)
+		#  A Contig GTO depends only on the contigs and the metadata, so one that
+		#  already exists is reused rather than rebuilt.  rast-create-genome is a
+		#  network call (tutorial.theseed.org) and is the step that fails when the
+		#  service or the network does; evaluate_coverage.py keeps these files in
+		#  a cache beside the contigs, so each genome makes the call once.  -s,
+		#  not -e: a failed call leaves a zero-byte file, and that must be rebuilt.
+		if (-s "$base/$contig_gto/$id.contig.gto")
 		{
-			#  --genome-id: rast-create-genome otherwise asks the BV-BRC
-			#  ID server to allocate one, and that is a remote call on the
-			#  critical path of every genome in every audit.  When the
-			#  service answered 522 on 9 Dec 2026 it wrote a ZERO-BYTE gto
-			#  and returned success, so 8 of the first 161 Cytomegalovirus
-			#  genomes vanished from the audit without an error -- the
-			#  denominators silently shrink and a feature looks better or
-			#  worse than it is.  $id is already the source genome id, so
-			#  supplying it is both offline and more faithful than a newly
-			#  minted one.  Measured: 1.08 s per genome, no network.
+			print STDERR "Reusing $contig_gto/$id.contig.gto\n";
+		}
+		elsif ($contigDir)
+		{
 			system "rast-create-genome "
-			     . "--genome-id $id "
 			     . "--ncbi-taxonomy-id $tax "
 			     . "--scientific-name \"$name\" "
 			     . "--domain Viruses "
@@ -641,18 +640,7 @@ run_parallel(
 		else
 		{
 			system "echo $item | BVBRC_clean_contigs.pl -d $base/$contigD";
-			#  --genome-id: rast-create-genome otherwise asks the BV-BRC
-			#  ID server to allocate one, and that is a remote call on the
-			#  critical path of every genome in every audit.  When the
-			#  service answered 522 on 9 Dec 2026 it wrote a ZERO-BYTE gto
-			#  and returned success, so 8 of the first 161 Cytomegalovirus
-			#  genomes vanished from the audit without an error -- the
-			#  denominators silently shrink and a feature looks better or
-			#  worse than it is.  $id is already the source genome id, so
-			#  supplying it is both offline and more faithful than a newly
-			#  minted one.  Measured: 1.08 s per genome, no network.
 			system "rast-create-genome "
-			     . "--genome-id $id "
 			     . "--ncbi-taxonomy-id $tax "
 			     . "--scientific-name \"$name\" "
 			     . "--domain Viruses "
