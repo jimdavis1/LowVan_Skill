@@ -69,6 +69,34 @@ genus needed. Quinvirinae lumped routes 81.0%; split, Foveavirus goes 94.6% →
 genera clears alone. The measurement is cheap and it is the difference between
 a module and a documented gap.
 
+## Never leave the machine idle, and never stop to report
+
+A family build is tens of hours of compute. The only thing that should ever
+halt it is a decision that genuinely belongs to a human — a curator call on
+what a feature *is*, not a question you could answer by measuring. Everything
+else you work out yourself and keep going.
+
+Three habits, in order of how much time they save:
+
+**Launch before you write up.** Start the next long job, *then* report on the
+last one. A status message costs minutes of wall clock if the machine is
+running and hours if it is not. Chain the stages in one driver script so a
+single launch carries the build through several steps unattended.
+
+**Always hold a second problem.** While a job runs, work a defect that does not
+touch the same files — a cutoff measurement, a literature lookup, a window
+triage. Never sit watching a log. Audits, builds and reference construction all
+have long serial stretches where the other cores are free.
+
+**Blocking is the last resort, and it blocks nothing else.** If one question
+needs the curator, ask it and carry on with every part of the work that does
+not depend on the answer. Deliver the rest in full and say plainly what is
+waiting. A question is not a reason for the machine to stop.
+
+A run ends when the modules are built, audited clean, the pages are published
+and indexed, and the work is pushed and synced — not when there is something
+interesting to say.
+
 ## Read this before you trust a number
 
 **`references/silent-failures.md`.** Every failure recorded there produced no

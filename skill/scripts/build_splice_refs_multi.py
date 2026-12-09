@@ -33,7 +33,7 @@ builder.
 VALIDATE AGAINST THE DEPOSITS AFTERWARDS, always -- a canonical GT..AG with a
 clean translation is not proof. See refine_splice_junction.py.
 """
-import argparse, glob, os, subprocess, sys, tempfile
+import argparse, difflib, glob, os, subprocess, sys, tempfile
 
 B = 'TCAG'
 AAs = 'FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'
@@ -358,7 +358,20 @@ def main():
             if not got:
                 continue
             p, pairs, sc, s0 = got
-            if sc < a.min_id:
+            #  RANK gapless, ACCEPT indel-tolerant.  solve() has already picked
+            #  the junction under the strict gapless rule -- that is what keeps
+            #  an aligner from papering over a mis-set site at ~99%, and it is
+            #  deliberately unchanged.  The ACCEPTANCE gate must not also be
+            #  gapless: a product that is right can still differ from the query
+            #  by a real indel, and zip() then compares every residue past it
+            #  against the wrong partner.  Measured on Cytomegalovirus UL37,
+            #  9 Dec 2026 -- the 491 aa query against HCMV genomes yields a
+            #  458 aa product that is Met-started and reproduces the query's N-
+            #  and C-termini, scoring 0.360 gapless and 0.885 indel-tolerant.
+            #  480 of 496 genomes were dropped as "identity" over a 33-residue
+            #  indel in a gene that is known to vary in length.
+            if max(sc, difflib.SequenceMatcher(None, p, Q,
+                                               autojunk=False).ratio()) < a.min_id:
                 drop["identity"] += 1
                 continue
             if abs(len(p) - len(Q)) > a.len_tol * len(Q):
