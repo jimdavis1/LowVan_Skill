@@ -61,8 +61,45 @@ def main():
             "not in git HEAD.\nMove it with:  python3 $SK/audit_pmids.py "
             "--module %s --fix" % (M, M))
 
+    #  THE WORKDIR JSON MUST BE THE ONE THE ANNOTATOR WAS TESTED AGAINST.
+    #  This copies <W>/<M>_Viral_PSSM.json into the kit as the module's
+    #  definition, and nothing checked it against the INSTALLED JSON at
+    #  $LOWVAN_DATA_DIR -- which is the file the annotator actually read for
+    #  every audit, every cutoff measurement and every page. The two diverge
+    #  constantly, because cutoffs derived from an annotator trace, copy_num
+    #  removals and `_note` provenance are all written into the installed
+    #  block; sync_back.py is what brings the work tree level again.
+    #
+    #  Measured on Orthoherpesviridae, 9 Dec 2026, before sync_back ran: 14
+    #  of 16 modules differed in feature attributes, and three declared
+    #  features the installed JSON had already dropped (Simplexvirus
+    #  OG111/OG122/UNC2/UNC44, Lymphocryptovirus UNC1, Rhadinovirus UNC1).
+    #  Shipping from there would have put features in the repo that no
+    #  profile exists for and no audit covers, under cutoffs nothing was ever
+    #  run at -- and every check in this script would still have said yes,
+    #  because all three of them look at placement, not content.
+    stale = None
+    wj = os.path.join(W, "%s_Viral_PSSM.json" % M)
+    ij = os.path.join(RT, "Viral_PSSM.json")
+    if os.path.isfile(wj) and os.path.isfile(ij):
+        try:
+            ib = json.load(open(ij)).get(M)
+            pb = json.load(open(wj)).get(M)
+        except Exception:
+            ib = pb = None
+        if ib is not None and pb is not None and ib != pb:
+            iF = set(ib.get("features") or {})
+            pF = set(pb.get("features") or {})
+            stale = ("%s: the workdir JSON is not the installed one "
+                     "(+%d -%d features%s).\nThe installed JSON is what every "
+                     "audit was run against. Reconcile it first -- for this "
+                     "build, sync_back.py --write."
+                     % (M, len(pF - iF), len(iF - pF),
+                        "" if pF == iF else "; " + ",".join(sorted(pF ^ iF)[:6])))
+
     state = {"kit alignments": have_kit(), "Box work": os.path.isdir(B),
-             "Box runtime JSON": have_rt(), }
+             "Box runtime JSON": have_rt(),
+             "workdir JSON == installed": not stale, }
     npssm = len(glob.glob(os.path.join(W, "Alignments", M, "*", "pssms", "*.pssm")))
     print("%s: %d PSSMs in the workdir" % (M, npssm))
     for k, v in state.items():
@@ -75,6 +112,9 @@ def main():
             print("\nplaced everywhere; confirm with:  git -C $LOWVAN_KIT status "
                   "--porcelain modules/%s" % M)
         return 1 if missing else 0
+
+    if stale:
+        raise SystemExit("REFUSED: %s" % stale)
 
     SUB = ("corrected_alis", "reclustered_alis", "truncated_alis", "alis")
     src = os.path.join(W, "Alignments", M)
