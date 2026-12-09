@@ -1084,8 +1084,24 @@ foreach (@contig_order)
 		}		
 	}
 	my @sorted =  sort { $a->[1] <=> $b->[1] } @features;
+	#  ONE CALL PER PROFILE PER ORF.  Every HSP that clears the cutoffs becomes
+	#  a call, and extension to the Met and the stop then maps several HSPs of
+	#  one profile -- a repeat-rich protein, or a match broken by an indel -- onto
+	#  the SAME coordinates.  Nothing removed the copies.  Measured on the
+	#  Orthoherpesviridae audit, 9 Dec 2026: 6,700 identical duplicates across
+	#  13 of 16 modules (Roseolovirus UNC2 1,520; Simplexvirus UNC46 659;
+	#  Varicellovirus UL3_5 237), none flagged, because the features that
+	#  repeat most carry no copy_num.  Identical contig, start, end, strand and
+	#  profile is the same call; anything else is kept.
+	my %emitted;
 	foreach(@sorted)
 	{
+		my $dupkey = join("\t", @{$_}[0, 1, 2, 4, 5]);
+		if ($emitted{$dupkey}++)
+		{
+			print STDERR "\tduplicate call dropped: $_->[9] $_->[0] $_->[1]..$_->[2] $_->[4] ($_->[5])\n";
+			next;
+		}
 		#  On a doubled contig every real feature appears twice, so a profile
 		#  can also pair the 5' end of one copy with the 3' end of the NEXT --
 		#  the same feature, read as though it spanned a whole genome length.
