@@ -1,0 +1,38 @@
+{
+ "Proboscivirus.1.dna": {
+  "genome_ids": "146015.11.con.0001",
+  "genome_name": "Elephantid betaherpesvirus 1 Raman"
+ },
+ "Proboscivirus.2.dna": {
+  "genome_ids": "146015.10.con.0001",
+  "genome_name": "Elephantid betaherpesvirus 1 Emelia"
+ },
+ "Proboscivirus.3.dna": {
+  "genome_ids": "768738.46.con.0001",
+  "genome_name": "Elephant endotheliotropic herpesvirus 5 RajA"
+ },
+ "Proboscivirus.4.dna": {
+  "genome_ids": "1329409.20.con.0001",
+  "genome_name": "Elephant endotheliotropic herpesvirus 3A Nyah NAP97"
+ },
+ "Proboscivirus.5.dna": {
+  "genome_ids": "1382993.12.con.0001",
+  "genome_name": "Elephant endotheliotropic herpesvirus 5B strain North American NAP58 Tucker"
+ },
+ "Proboscivirus.6.dna": {
+  "genome_ids": "548914.29.con.0001",
+  "genome_name": "Elephant endotheliotropic herpesvirus 4 North American NAP69; Baylor"
+ },
+ "Proboscivirus.7.dna": {
+  "genome_ids": "1749251.19.con.0001",
+  "genome_name": "Elephant endotheliotropic herpesvirus 3B strain North American NAP96 MB3"
+ },
+ "Proboscivirus.8.dna": {
+  "genome_ids": "759755.42.con.0001",
+  "genome_name": "Elephant endotheliotropic herpesvirus 2 NAP12 Kijana"
+ },
+ "Proboscivirus.9.dna": {
+  "genome_ids": "768739.43.con.0001",
+  "genome_name": "Elephant endotheliotropic herpesvirus 6 NAP35 Miss Bets"
+ }
+}

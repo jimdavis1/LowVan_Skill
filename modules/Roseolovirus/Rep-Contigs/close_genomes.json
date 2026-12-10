@@ -1,0 +1,98 @@
+{
+ "Roseolovirus.1.dna": {
+  "genome_ids": "10368.306.con.0001",
+  "genome_name": "Human betaherpesvirus 6 HP95C5"
+ },
+ "Roseolovirus.10.dna": {
+  "genome_ids": "1846169.4.con.0001",
+  "genome_name": "Macaca nemestrina herpesvirus 7"
+ },
+ "Roseolovirus.11.dna": {
+  "genome_ids": "32603.145.con.0001",
+  "genome_name": "Human betaherpesvirus 6A HHV6A_303035"
+ },
+ "Roseolovirus.12.dna": {
+  "genome_ids": "32603.85.con.0001",
+  "genome_name": "Human betaherpesvirus 6A GTEX-11DXY"
+ },
+ "Roseolovirus.13.dna": {
+  "genome_ids": "10368.231.con.0001",
+  "genome_name": "Human betaherpesvirus 6 HP58B9"
+ },
+ "Roseolovirus.14.dna": {
+  "genome_ids": "10368.288.con.0001",
+  "genome_name": "Human betaherpesvirus 6 HP33A7"
+ },
+ "Roseolovirus.15.dna": {
+  "genome_ids": "10368.42.con.0001",
+  "genome_name": "Human betaherpesvirus 6 02-542-S1a"
+ },
+ "Roseolovirus.16.dna": {
+  "genome_ids": "10372.264.con.0001",
+  "genome_name": "Human betaherpesvirus 7 FIN-3"
+ },
+ "Roseolovirus.17.dna": {
+  "genome_ids": "10372.266.con.0001",
+  "genome_name": "Human betaherpesvirus 7 FIN-2"
+ },
+ "Roseolovirus.18.dna": {
+  "genome_ids": "10372.267.con.0001",
+  "genome_name": "Human betaherpesvirus 7 FIN-4"
+ },
+ "Roseolovirus.19.dna": {
+  "genome_ids": "1608255.247.con.0001",
+  "genome_name": "Suid betaherpesvirus 2 Kanitz"
+ },
+ "Roseolovirus.2.dna": {
+  "genome_ids": "32603.130.con.0001",
+  "genome_name": "Human betaherpesvirus 6A U1102"
+ },
+ "Roseolovirus.20.dna": {
+  "genome_ids": "3128245.3.con.0001",
+  "genome_name": "Bat roseolovirus 1 LN2020"
+ },
+ "Roseolovirus.21.dna": {
+  "genome_ids": "32603.110.con.0001",
+  "genome_name": "Human betaherpesvirus 6A GLA_25506"
+ },
+ "Roseolovirus.22.dna": {
+  "genome_ids": "32603.112.con.0001",
+  "genome_name": "Human betaherpesvirus 6A GLA_4298"
+ },
+ "Roseolovirus.23.dna": {
+  "genome_ids": "32603.52.con.0001",
+  "genome_name": "Human betaherpesvirus 6A DA"
+ },
+ "Roseolovirus.24.dna": {
+  "genome_ids": "32603.97.con.0001",
+  "genome_name": "Human betaherpesvirus 6A LEI_1501"
+ },
+ "Roseolovirus.3.dna": {
+  "genome_ids": "10372.168.con.0001",
+  "genome_name": "Human betaherpesvirus 7"
+ },
+ "Roseolovirus.4.dna": {
+  "genome_ids": "10368.245.con.0001",
+  "genome_name": "Human betaherpesvirus 6 NY-144"
+ },
+ "Roseolovirus.5.dna": {
+  "genome_ids": "32603.137.con.0001",
+  "genome_name": "Human betaherpesvirus 6A CO3"
+ },
+ "Roseolovirus.6.dna": {
+  "genome_ids": "32603.48.con.0001",
+  "genome_name": "Human betaherpesvirus 6A CO1"
+ },
+ "Roseolovirus.7.dna": {
+  "genome_ids": "10372.274.con.0001",
+  "genome_name": "Human betaherpesvirus 7 JI"
+ },
+ "Roseolovirus.8.dna": {
+  "genome_ids": "1940555.4.con.0001",
+  "genome_name": "Murine roseolovirus YOK1"
+ },
+ "Roseolovirus.9.dna": {
+  "genome_ids": "1608255.154.con.0001",
+  "genome_name": "Suid betaherpesvirus 2 BJ09"
+ }
+}
