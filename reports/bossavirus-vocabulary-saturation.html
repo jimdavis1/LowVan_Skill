@@ -1,0 +1,91 @@
+<title>Bossavirus Vocabulary Saturation</title>
+<meta name="claude:search" content="Vocabulary saturation for the Bossavirus LowVan annotation module (Orthoherpesviridae): rarefaction curves of distinct protein names as genomes are added, deposited annotation against the module's own. A chart-led page, like a species-accumulation curve.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --hair:rgba(11,11,11,.10); --src:#eb6834; --mod:#2a78d6;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) { color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --hair:rgba(255,255,255,.10); --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --hair:rgba(255,255,255,.10); --src:#d95926; --mod:#3987e5; }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:900px; margin:0 auto; padding-block:40px 72px; padding-left:22px; padding-right:22px;
+          display:flex; flex-direction:column; gap:26px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:19px; margin:0 0 10px; }
+  .stand { max-width:68ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .card { background:var(--surface); border:1px solid var(--hair); border-radius:10px; padding:20px 22px; }
+  .note { border-left:3px solid var(--src); padding:14px 18px; background:var(--surface); border-radius:0 8px 8px 0; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  td { padding:7px 4px; border-bottom:1px solid var(--grid); }
+  td.n { text-align:right; font-family:var(--mono); font-variant-numeric:tabular-nums; }
+  tr:last-child td { border-bottom:0; }
+  .cols { display:flex; flex-wrap:wrap; gap:26px; }
+  .cols > div { flex:1 1 260px; min-width:0; }
+  ul { margin:8px 0 0; padding-left:20px; } li { margin:4px 0; }
+  code { font-family:var(--mono); font-size:12.5px; }
+  p { margin:0 0 10px; } p:last-child { margin-bottom:0; }
+  .foot { color:var(--muted); font-size:12.5px; }
+  figure { margin:0; }
+  figcaption { color:var(--muted); font-size:12.5px; margin-top:10px; max-width:68ch; }
+  svg .bar.src, svg rect.src { fill:var(--src); }
+  svg .bar.mod, svg rect.mod { fill:var(--mod); }
+  svg .axis { stroke:var(--grid); stroke-width:1; }
+  svg text { font-family:var(--sans); fill:var(--ink); }
+  svg text.cat { font-size:13px; text-anchor:end; fill:var(--ink2); }
+  svg text.val { font-family:var(--mono); font-size:12.5px; font-variant-numeric:tabular-nums; }
+  svg text.leg { font-size:12px; fill:var(--ink2); }
+</style>
+<div class="wrap">
+  <div>
+    <div class="eyebrow">LowVan &middot; Bossavirus module &middot; 10 December 2026</div>
+    <h1>Bossavirus Vocabulary Saturation</h1>
+    <p class="stand">Every other module in this series answers the vocabulary question with a
+    rarefaction curve. Bossavirus is too small for one, and that is the finding on this page
+    rather than a reason to omit it.</p>
+  </div>
+  <div class="note">
+    <p><b>No curve was drawn.</b> only 9 protein(s) are annotated by both the source and the module, below the floor of 40 needed for a rarefaction curve to mean anything</p>
+    <p>A rarefaction asks how fast distinct annotation strings accumulate as proteins are
+    drawn. With a pool this small the curve would be a handful of points and its plateau an
+    artefact of running out of proteins, not evidence that a vocabulary had saturated.</p>
+  </div>
+  <div class="card">
+    <h2>What was measured</h2>
+    <figure>
+  <svg viewBox="0 0 640 183" width="100%" role="img" aria-label="Proteins annotated and distinct annotation strings, source against this module">
+    <g class="legend"><rect x="196" y="12" width="11" height="11" rx="2" class="src"/><text x="213" y="22" class="leg">source annotation</text><rect x="348" y="12" width="11" height="11" rx="2" class="mod"/><text x="365" y="22" class="leg">this module</text></g>
+    <line x1="196" y1="44" x2="196" y2="169.0" class="axis"/>
+    <text x="182" y="75.5" class="cat">proteins annotated</text>
+    <path class="bar src" d="M196.0 54.0 h37.1 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-37.1 z"><title>source: 9</title></path>
+    <text x="244.1" y="68.0" class="val">9</text>
+    <path class="bar mod" d="M196.0 76.0 h348.0 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-348.0 z"><title>module: 77</title></path>
+    <text x="555.0" y="90.0" class="val">77</text>
+    <text x="182" y="146.5" class="cat">distinct strings</text>
+    <path class="bar src" d="M196.0 125.0 h37.1 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-37.1 z"><title>source: 9</title></path>
+    <text x="244.1" y="139.0" class="val">9</text>
+    <path class="bar mod" d="M196.0 147.0 h302.3 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-302.3 z"><title>module: 67</title></path>
+    <text x="509.3" y="161.0" class="val">67</text>
+  </svg>
+  <figcaption>Counted over the 1 genome(s) both the source and the module annotate. Bars are the measured counts, not a curve &mdash; the shared pool is too small to rarefy.</figcaption>
+</figure>
+    <table style="margin-top:18px"><tr><td>genomes annotated by both</td><td class=n>1</td></tr><tr><td>proteins, source annotation</td><td class=n>9</td></tr><tr><td>proteins, this module</td><td class=n>77</td></tr><tr><td>distinct strings, source</td><td class=n>9</td></tr><tr><td>distinct strings, module</td><td class=n>67</td></tr></table>
+  </div>
+  <div class="card">
+    <h2>The collapse, stated directly</h2>
+    <div class="cols">
+      <div><b>Source strings</b><ul><li><code>DNA packaging terminase subunit 1</code></li><li><code>DNA packaging terminase subunit 2</code></li><li><code>capsid maturation protease</code></li><li><code>capsid scaffold protein</code></li><li><code>envelope glycoprotein 48</code></li><li><code>membrane protein BILF1</code></li><li><code>nuclear antigen LANA-1</code></li><li><code>protein De9</code></li><li><code>tegument protein UL14</code></li></ul></div>
+      <div><b>This module</b><ul><li><code>Apoptosis regulator BALF1</code></li><li><code>Capsid assembly protein</code></li><li><code>Capsid maturation protease</code></li><li><code>Capsid maturation protease catalytic subunit</code></li><li><code>Capsid portal protein</code></li><li><code>Capsid scaffold protein</code></li><li><code>Capsid triplex subunit 1</code></li><li><code>Capsid triplex subunit 2</code></li><li><code>DNA packaging protein UL32</code></li><li><code>DNA packaging protein UL33</code></li><li><code>DNA packaging tegument protein UL17</code></li><li><code>DNA packaging tegument protein UL25</code></li><li><code>DNA packaging terminase subunit 1</code></li><li><code>DNA packaging terminase subunit 2</code></li><li><code>DNA polymerase catalytic subunit</code></li><li><code>DNA polymerase processivity subunit</code></li><li><code>Deoxyribonuclease</code></li><li><code>Deoxyuridine triphosphatase</code></li><li><code>Envelope glycoprotein 150</code></li><li><code>Envelope glycoprotein 48</code></li><li><code>Envelope glycoprotein B</code></li><li><code>Envelope glycoprotein H</code></li><li><code>Envelope glycoprotein L</code></li><li><code>Envelope glycoprotein M</code></li><li><code>Envelope glycoprotein N</code></li><li><code>Envelope protein UL43</code></li><li><code>FLICE inhibitory protein</code></li><li><code>G protein-coupled receptor BILF1</code></li><li><code>Glycoprotein 350</code></li><li><code>Helicase-primase helicase subunit</code></li><li><code>Helicase-primase primase subunit</code></li><li><code>Helicase-primase subunit</code></li><li><code>Large tegument protein</code></li><li><code>Late gene transcription factor UL49 protein</code></li><li><code>Late gene transcription factor UL79 protein</code></li><li><code>Late gene transcription factor UL87 protein</code></li><li><code>Late gene transcription factor UL91 protein</code></li><li><code>Late gene transcription factor UL92 protein</code></li><li><code>Late gene transcription factor UL95 protein</code></li><li><code>Major capsid protein</code></li><li><code>Membrane protein De2</code></li><li><code>Membrane protein De8</code></li><li><code>Multifunctional expression regulator</code></li><li><code>Myristylated tegument protein</code></li><li><code>Nuclear antigen LANA-1</code></li><li><code>Nuclear egress lamina protein</code></li><li><code>Nuclear egress membrane protein</code></li><li><code>Nuclear protein UL24</code></li><li><code>Replication and transcription activator</code></li><li><code>Ribonucleotide reductase subunit 1</code></li><li><code>Ribonucleotide reductase subunit 2</code></li><li><code>Single-stranded DNA-binding protein</code></li><li><code>Small capsid protein</code></li><li><code>Tegument protein G45</code></li><li><code>Tegument protein G48</code></li><li><code>Tegument protein G75</code></li><li><code>Tegument protein UL14</code></li><li><code>Tegument protein UL16</code></li><li><code>Tegument protein UL37</code></li><li><code>Tegument protein UL7</code></li><li><code>Tegument protein UL88</code></li><li><code>Tegument serine/threonine protein kinase</code></li><li><code>Thymidine kinase</code></li><li><code>Uncharacterized lineage-specific protein</code></li><li><code>Uracil-DNA glycosylase</code></li><li><code>Virion protein G11</code></li><li><code>Virion protein G52</code></li></ul></div>
+    </div>
+    <p class="foot" style="margin-top:14px">Counted over the proteins both the source and the
+    module annotate. The string-collapse page carries the same comparison across the whole
+    dump, which for a taxon this size is the more informative of the two.</p>
+  </div>
+</div>

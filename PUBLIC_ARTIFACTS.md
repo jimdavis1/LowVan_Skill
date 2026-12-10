@@ -48,6 +48,7 @@ Treat them as leads, not references.
 | **Birnaviridae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/birnaviridae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/birnaviridae-feature-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/birnaviridae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/birnaviridae-coverage-audit.html) | — |
 | **Bocaparvovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bocaparvovirus-genome-map.html) |
 | **Bornaviridae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-vocabulary-rarefaction.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-genome-map.html) |
+| **Bossavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-genome-map.html) |
 | **Bromoviridae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bromoviridae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bromoviridae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bromoviridae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/bromoviridae-coverage-audit.html) | — |
 | **Capillovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/capillovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/capillovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/capillovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/capillovirus-coverage-audit.html) | — |
 | **Cardiovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-coverage-audit.html) | — |
@@ -82,6 +83,7 @@ Treat them as leads, not references.
 | **Hepeviridae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hepeviridae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hepeviridae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hepeviridae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hepeviridae-coverage-audit.html) | — |
 | **HIV-1** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-genome-map.html) |
 | **HIV2** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-genome-map.html) |
+| **Iltovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-genome-map.html) |
 | **IotaKappatorquevirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-genome-map.html) |
 | **Kobuvirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kobuvirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kobuvirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kobuvirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kobuvirus-coverage-audit.html) | — |
 | **Kolmioviridae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kolmioviridae-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kolmioviridae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kolmioviridae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kolmioviridae-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/kolmioviridae-genome-map.html) |
@@ -89,9 +91,12 @@ Treat them as leads, not references.
 | **Lambdapapillomavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdapapillomavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdapapillomavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdapapillomavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdapapillomavirus-coverage-audit.html) | — |
 | **Lambdatorquevirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdatorquevirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdatorquevirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdatorquevirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdatorquevirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lambdatorquevirus-genome-map.html) |
 | **Le Blanc nodavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-genome-map.html) |
+| **Lymphocryptovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-genome-map.html) |
+| **Macavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-genome-map.html) |
 | **Macrobrachium rosenbergii nodavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/macrobrachium-rosenbergii-nodavirus-genome-map.html) |
 | **Mamastrovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mamastrovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mamastrovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mamastrovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mamastrovirus-coverage-audit.html) | — |
 | **MammalianOrthoreovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mammalianorthoreovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mammalianorthoreovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mammalianorthoreovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mammalianorthoreovirus-coverage-audit.html) | — |
+| **Manticavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-genome-map.html) |
 | **Marafivirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/marafivirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/marafivirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/marafivirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/marafivirus-coverage-audit.html) | — |
 | **Mastadenovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-genome-map.html) |
 | **Mastadenovirus_MultiFiber** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/mastadenovirus-multifiber-genome-map.html) |
@@ -115,15 +120,19 @@ Treat them as leads, not references.
 | **Pipapillomavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/pipapillomavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/pipapillomavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/pipapillomavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/pipapillomavirus-coverage-audit.html) | — |
 | **Piscanivirinae** | — | — | — | — | [live](https://jimdavis1.github.io/LowVan_Skill/reports/tobaniviridae-genome-map-Piscanivirinae.html) |
 | **Piscine Orthoreovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/piscineorthoreovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/piscineorthoreovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/piscineorthoreovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/piscineorthoreovirus-coverage-audit.html) | — |
+| **Proboscivirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-genome-map.html) |
 | **Protoparvovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/protoparvovirus-genome-map.html) |
 | **Pteropine Orthoreovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/pteropineorthoreovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/pteropineorthoreovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/pteropineorthoreovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/pteropineorthoreovirus-coverage-audit.html) | — |
 | **Quinvirinae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quinvirinae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quinvirinae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quinvirinae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quinvirinae-coverage-audit.html) | — |
+| **Quwivirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-genome-map.html) |
 | **Redondoviridae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/redondoviridae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/redondoviridae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/redondoviridae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/redondoviridae-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/redondoviridae-genome-map.html) |
 | **Remotovirinae** | — | — | — | — | [live](https://jimdavis1.github.io/LowVan_Skill/reports/tobaniviridae-genome-map-Remotovirinae.html) |
 | **Rhabdoviridae** | — | [live](https://jimdavis1.github.io/LowVan_Skill/reports/rhabdoviridae-pssm-registry.html) | — | [live](https://jimdavis1.github.io/LowVan_Skill/reports/rhabdoviridae-coverage-audit.html) | — |
+| **Roseolovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-genome-map.html) |
 | **Rotavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/rotavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/rotavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/rotavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/rotavirus-coverage-audit.html) | — |
 | **Sapelovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/sapelovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/sapelovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/sapelovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/sapelovirus-coverage-audit.html) | — |
 | **Sapovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/sapovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/sapovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/sapovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/sapovirus-coverage-audit.html) | — |
+| **Scutavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-genome-map.html) |
 | **Seadornavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/seadornavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/seadornavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/seadornavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/seadornavirus-coverage-audit.html) | — |
 | **Senecavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/senecavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/senecavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/senecavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/senecavirus-coverage-audit.html) | — |
 | **Serpentovirinae** | — | — | — | — | [live](https://jimdavis1.github.io/LowVan_Skill/reports/tobaniviridae-genome-map-Serpentovirinae.html) |
@@ -435,6 +444,16 @@ Built but never published, source is here: [genome map](https://jimdavis1.github
 | Bornaviridae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-string-collapse.html) | 2026-11-18 |
 | Bornaviridae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-vocabulary-rarefaction.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-vocabulary-rarefaction.html) | 2026-11-18 |
 | Bornaviridae Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bornaviridae-genome-map.html) | 2026-11-18 |
+
+### Bossavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Bossavirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-coverage-audit.html) | 2026-12-10 |
+| Bossavirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-pssm-registry.html) | 2026-12-10 |
+| Bossavirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-string-collapse.html) | 2026-12-10 |
+| Bossavirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Bossavirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/bossavirus-genome-map.html) | 2026-12-10 |
 
 ### Bromoviridae
 
@@ -794,6 +813,16 @@ Built but never published, source is here: [genome map](https://jimdavis1.github
 
 Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-genome-map.html).
 
+### Iltovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iltovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-coverage-audit.html) | 2026-12-10 |
+| Iltovirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-pssm-registry.html) | 2026-12-10 |
+| Iltovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-string-collapse.html) | 2026-12-10 |
+| Iltovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Iltovirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-genome-map.html) | 2026-12-10 |
+
 ### IotaKappatorquevirus
 
 | page | live | source | updated |
@@ -862,6 +891,26 @@ Built but never published, source is here: [coverage audit](https://jimdavis1.gi
 
 Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/le-blanc-nodavirus-genome-map.html).
 
+### Lymphocryptovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Lymphocryptovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-coverage-audit.html) | 2026-12-10 |
+| Lymphocryptovirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-pssm-registry.html) | 2026-12-10 |
+| Lymphocryptovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-string-collapse.html) | 2026-12-10 |
+| Lymphocryptovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Lymphocryptovirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/lymphocryptovirus-genome-map.html) | 2026-12-10 |
+
+### Macavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Macavirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-coverage-audit.html) | 2026-12-10 |
+| Macavirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-pssm-registry.html) | 2026-12-10 |
+| Macavirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-string-collapse.html) | 2026-12-10 |
+| Macavirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Macavirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/macavirus-genome-map.html) | 2026-12-10 |
+
 ### Macrobrachium rosenbergii nodavirus
 
 | page | live | source | updated |
@@ -894,6 +943,16 @@ Not made: genome map.
 | MammalianOrthoreovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/mammalianorthoreovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/mammalianorthoreovirus-vocabulary-saturation.html) | 2026-10-15 |
 
 Not made: genome map.
+
+### Manticavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Manticavirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-coverage-audit.html) | 2026-12-10 |
+| Manticavirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-pssm-registry.html) | 2026-12-10 |
+| Manticavirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-string-collapse.html) | 2026-12-10 |
+| Manticavirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Manticavirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/manticavirus-genome-map.html) | 2026-12-10 |
 
 ### Marafivirus
 
@@ -1137,6 +1196,16 @@ Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
 
 Not made: genome map.
 
+### Proboscivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Proboscivirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-coverage-audit.html) | 2026-12-10 |
+| Proboscivirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-pssm-registry.html) | 2026-12-10 |
+| Proboscivirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-string-collapse.html) | 2026-12-10 |
+| Proboscivirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-vocabulary-saturation.html) | 2026-12-10 |
+| Proboscivirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/proboscivirus-genome-map.html) | 2026-12-10 |
+
 ### Protoparvovirus
 
 | page | live | source | updated |
@@ -1168,6 +1237,16 @@ Not made: genome map.
 
 Not made: genome map.
 
+### Quwivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Quwivirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-coverage-audit.html) | 2026-12-10 |
+| Quwivirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-pssm-registry.html) | 2026-12-10 |
+| Quwivirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-string-collapse.html) | 2026-12-10 |
+| Quwivirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-vocabulary-saturation.html) | 2026-12-10 |
+| Quwivirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/quwivirus-genome-map.html) | 2026-12-10 |
+
 ### Redondoviridae
 
 | page | live | source | updated |
@@ -1194,6 +1273,16 @@ Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
 | Rhabdoviridae PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/rhabdoviridae-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/rhabdoviridae-pssm-registry.html) | 2026-10-25 |
 
 Not made: string collapse, vocabulary saturation, genome map.
+
+### Roseolovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Roseolovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-coverage-audit.html) | 2026-12-10 |
+| Roseolovirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-pssm-registry.html) | 2026-12-10 |
+| Roseolovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-string-collapse.html) | 2026-12-10 |
+| Roseolovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Roseolovirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/roseolovirus-genome-map.html) | 2026-12-10 |
 
 ### Rotavirus
 
@@ -1227,6 +1316,16 @@ Not made: genome map.
 | Sapovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/sapovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/sapovirus-vocabulary-saturation.html) | 2026-10-14 |
 
 Not made: genome map.
+
+### Scutavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Scutavirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-coverage-audit.html) | 2026-12-10 |
+| Scutavirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-pssm-registry.html) | 2026-12-10 |
+| Scutavirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-string-collapse.html) | 2026-12-10 |
+| Scutavirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Scutavirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/scutavirus-genome-map.html) | 2026-12-10 |
 
 ### Seadornavirus
 

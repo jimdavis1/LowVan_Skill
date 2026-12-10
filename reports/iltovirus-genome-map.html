@@ -1,0 +1,148 @@
+<title>Iltovirus Genome Map</title>
+<meta name="claude:search" content="Genome map of the Iltovirus LowVan annotation module (Orthoherpesviridae): the protein, splice and mature-peptide features drawn along a representative genome, coloured by kind. A linear map like a GenBank feature viewer.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+
+
+  body { padding-block: 28px;
+         padding-left: max(16px, env(safe-area-inset-left, 0px));
+         padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  figure { margin: 0 auto; max-width: 1000px; }
+  figure svg { width: 100%; height: auto; max-width: 100%; }
+</style>
+<figure class="lvmap"><svg viewBox="0 0 980 395" role="img" aria-label="2604840.3 (2604840.7, 141,537 nt) as the Iltovirus module annotates it: 79 features (60 essential, 0 mature peptides)."><rect x="4" y="14" width="18" height="10" style="fill:var(--built)"/><text x="28" y="23" font-size="11" fill="currentColor">essential CDS</text><rect x="139" y="14" width="18" height="10" style="fill:var(--muted)"/><text x="163" y="23" font-size="11" fill="currentColor">other called CDS</text><rect x="295" y="14" width="18" height="10" style="fill:var(--warn)"/><text x="319" y="23" font-size="11" fill="currentColor">mature peptide</text><polygon points="83.3,197.0 84.6,197.0 86.5,202.0 84.6,207.0 83.3,207.0" style="fill:var(--muted)"/><text x="84.4" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp01</text><polygon points="96.9,245.0 103.3,245.0 103.3,255.0 96.9,255.0 91.9,250.0" style="fill:var(--muted)"/><text x="97.1" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp02</text><polygon points="111.7,172.0 113.1,172.0 115.1,177.0 113.1,182.0 111.7,182.0" style="fill:var(--muted)"/><text x="112.9" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp03</text><polygon points="114.3,147.0 115.6,147.0 117.7,152.0 115.6,157.0 114.3,157.0" style="fill:var(--muted)"/><text x="115.5" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp04</text><polygon points="126.8,270.0 132.6,270.0 132.6,280.0 126.8,280.0 121.8,275.0" style="fill:var(--built)"/><text x="126.7" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL54</text><polygon points="133.4,197.0 135.3,197.0 138.1,202.0 135.3,207.0 133.4,207.0" style="fill:var(--muted)"/><text x="135.3" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">ORFG</text><polygon points="141.9,295.0 144.9,295.0 144.9,305.0 141.9,305.0 137.4,300.0" style="fill:var(--built)"/><text x="140.7" y="316.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL53</text><polygon points="148.9,245.0 165.2,245.0 165.2,255.0 148.9,255.0 143.9,250.0" style="fill:var(--built)"/><text x="154.1" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL52</text><polygon points="166.8,197.0 169.0,197.0 172.2,202.0 169.0,207.0 166.8,207.0" style="fill:var(--built)"/><text x="169.0" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL51</text><polygon points="176.5,270.0 180.5,270.0 180.5,280.0 176.5,280.0 171.5,275.0" style="fill:var(--built)"/><text x="175.5" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL50</text><polygon points="180.6,172.0 181.8,172.0 183.7,177.0 181.8,182.0 180.6,182.0" style="fill:var(--built)"/><text x="181.6" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL49.5</text><polygon points="183.2,147.0 185.6,147.0 189.3,152.0 185.6,157.0 183.2,157.0" style="fill:var(--built)"/><text x="185.7" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL49</text><polygon points="190.4,122.0 196.8,122.0 201.8,127.0 196.8,132.0 190.4,132.0" style="fill:var(--built)"/><text x="195.6" y="119.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL46</text><polygon points="205.3,245.0 207.8,245.0 207.8,255.0 205.3,255.0 201.6,250.0" style="fill:var(--built)"/><text x="204.2" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL45</text><polygon points="215.8,197.0 218.9,197.0 223.7,202.0 218.9,207.0 215.8,207.0" style="fill:var(--muted)"/><text x="219.2" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">ORFA</text><polygon points="224.6,172.0 227.3,172.0 231.2,177.0 227.3,182.0 224.6,182.0" style="fill:var(--built)"/><text x="227.4" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">ORFB</text><polygon points="235.7,270.0 238.9,270.0 238.9,280.0 235.7,280.0 230.9,275.0" style="fill:var(--built)"/><text x="234.4" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">ORFC</text><polygon points="239.3,147.0 242.5,147.0 247.3,152.0 242.5,157.0 239.3,157.0" style="fill:var(--muted)"/><text x="242.8" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">ORFD</text><polygon points="252.2,245.0 256.5,245.0 256.5,255.0 252.2,255.0 247.2,250.0" style="fill:var(--muted)"/><text x="251.4" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">ORFE</text><polygon points="261.3,295.0 271.7,295.0 271.7,305.0 261.3,305.0 256.3,300.0" style="fill:var(--built)"/><text x="263.5" y="316.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL22</text><polygon points="278.2,197.0 280.7,197.0 284.4,202.0 280.7,207.0 278.2,207.0" style="fill:var(--built)"/><text x="280.8" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL24</text><polygon points="276.5,270.0 279.5,270.0 279.5,280.0 276.5,280.0 272.1,275.0" style="fill:var(--built)"/><text x="275.3" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL23</text><polygon points="284.5,172.0 291.6,172.0 296.6,177.0 291.6,182.0 284.5,182.0" style="fill:var(--built)"/><text x="290.1" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL25</text><polygon points="296.4,147.0 304.7,147.0 309.7,152.0 304.7,157.0 296.4,157.0" style="fill:var(--built)"/><text x="302.5" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL26</text><polygon points="314.1,245.0 325.7,245.0 325.7,255.0 314.1,255.0 309.1,250.0" style="fill:var(--built)"/><text x="316.9" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL27</text><polygon points="331.2,270.0 341.8,270.0 341.8,280.0 331.2,280.0 326.2,275.0" style="fill:var(--built)"/><text x="333.5" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL28</text><polygon points="346.2,245.0 364.3,245.0 364.3,255.0 346.2,255.0 341.2,250.0" style="fill:var(--built)"/><text x="352.3" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL29</text><polygon points="364.5,197.0 381.5,197.0 386.5,202.0 381.5,207.0 364.5,207.0" style="fill:var(--built)"/><text x="375.0" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL30</text><polygon points="389.7,245.0 392.4,245.0 392.4,255.0 389.7,255.0 385.6,250.0" style="fill:var(--built)"/><text x="388.5" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL31</text><polygon points="402.7,172.0 403.9,172.0 405.8,177.0 403.9,182.0 402.7,182.0" style="fill:var(--built)"/><text x="403.7" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL33</text><polygon points="396.6,270.0 403.7,270.0 403.7,280.0 396.6,280.0 391.6,275.0" style="fill:var(--built)"/><text x="397.1" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL32</text><polygon points="405.2,197.0 407.8,197.0 411.7,202.0 407.8,207.0 405.2,207.0" style="fill:var(--built)"/><text x="408.0" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL34</text><polygon points="411.2,147.0 412.6,147.0 414.6,152.0 412.6,157.0 411.2,157.0" style="fill:var(--built)"/><text x="412.4" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL35</text><polygon points="419.0,245.0 472.7,245.0 472.7,255.0 419.0,255.0 414.0,250.0" style="fill:var(--built)"/><text x="442.8" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL36</text><polygon points="478.0,270.0 494.0,270.0 494.0,280.0 478.0,280.0 473.0,275.0" style="fill:var(--built)"/><text x="483.0" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL37</text><polygon points="494.9,197.0 499.0,197.0 504.0,202.0 499.0,207.0 494.9,207.0" style="fill:var(--built)"/><text x="498.9" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL38</text><polygon points="503.8,172.0 514.6,172.0 519.6,177.0 514.6,182.0 503.8,182.0" style="fill:var(--built)"/><text x="511.2" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL39</text><polygon points="518.9,147.0 521.6,147.0 525.7,152.0 521.6,157.0 518.9,157.0" style="fill:var(--built)"/><text x="521.8" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL40</text><polygon points="530.1,245.0 534.0,245.0 534.0,255.0 530.1,255.0 525.1,250.0" style="fill:var(--built)"/><text x="529.1" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL41</text><polygon points="534.9,197.0 539.1,197.0 544.1,202.0 539.1,207.0 534.9,207.0" style="fill:var(--built)"/><text x="539.0" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL42</text><polygon points="544.1,172.0 547.3,172.0 552.1,177.0 547.3,182.0 544.1,182.0" style="fill:var(--built)"/><text x="547.6" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL43</text><polygon points="551.2,122.0 553.1,122.0 556.0,127.0 553.1,132.0 551.2,132.0" style="fill:var(--muted)"/><text x="553.1" y="119.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp42</text><polygon points="556.4,147.0 560.2,147.0 565.2,152.0 560.2,157.0 556.4,157.0" style="fill:var(--built)"/><text x="560.3" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL44</text><polygon points="569.9,245.0 576.1,245.0 576.1,255.0 569.9,255.0 564.9,250.0" style="fill:var(--built)"/><text x="570.0" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL21</text><polygon points="576.2,197.0 578.4,197.0 581.7,202.0 578.4,207.0 576.2,207.0" style="fill:var(--built)"/><text x="578.5" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL20</text><polygon points="581.7,172.0 604.0,172.0 609.0,177.0 604.0,182.0 581.7,182.0" style="fill:var(--built)"/><text x="594.9" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL19</text><polygon points="609.3,197.0 612.1,197.0 616.3,202.0 612.1,207.0 609.3,207.0" style="fill:var(--built)"/><text x="612.3" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL18</text><polygon points="624.1,172.0 634.3,172.0 639.3,177.0 634.3,182.0 624.1,182.0" style="fill:var(--built)"/><text x="631.2" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL17</text><polygon points="638.0,147.0 641.0,147.0 645.6,152.0 641.0,157.0 638.0,157.0" style="fill:var(--muted)"/><text x="641.3" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL16</text><polygon points="652.3,197.0 654.1,197.0 657.0,202.0 654.1,207.0 652.3,207.0" style="fill:var(--built)"/><text x="654.1" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL14</text><polygon points="656.6,122.0 659.9,122.0 664.9,127.0 659.9,132.0 656.6,132.0" style="fill:var(--built)"/><text x="660.2" y="119.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL13</text><polygon points="664.7,172.0 670.2,172.0 675.2,177.0 670.2,182.0 664.7,182.0" style="fill:var(--built)"/><text x="669.4" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL12</text><polygon points="673.3,147.0 674.5,147.0 676.3,152.0 674.5,157.0 673.3,157.0" style="fill:var(--built)"/><text x="674.3" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL11</text><polygon points="681.0,245.0 684.3,245.0 684.3,255.0 681.0,255.0 676.0,250.0" style="fill:var(--built)"/><text x="679.7" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL10</text><polygon points="684.1,197.0 696.1,197.0 701.1,202.0 696.1,207.0 684.1,207.0" style="fill:var(--built)"/><text x="692.1" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL9</text><polygon points="700.2,172.0 711.1,172.0 716.1,177.0 711.1,182.0 700.2,182.0" style="fill:var(--built)"/><text x="707.6" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL8</text><polygon points="720.0,245.0 723.0,245.0 723.0,255.0 720.0,255.0 715.4,250.0" style="fill:var(--built)"/><text x="718.7" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL7</text><polygon points="725.7,270.0 736.1,270.0 736.1,280.0 725.7,280.0 720.7,275.0" style="fill:var(--built)"/><text x="727.9" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL6</text><polygon points="735.1,197.0 747.0,197.0 752.0,202.0 747.0,207.0 735.1,207.0" style="fill:var(--built)"/><text x="743.1" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL5</text><polygon points="751.8,172.0 753.7,172.0 756.5,177.0 753.7,182.0 751.8,182.0" style="fill:var(--built)"/><text x="753.7" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL4</text><polygon points="761.9,245.0 763.7,245.0 763.7,255.0 761.9,255.0 759.0,250.0" style="fill:var(--built)"/><text x="760.9" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL3</text><polygon points="767.9,270.0 770.7,270.0 770.7,280.0 767.9,280.0 763.7,275.0" style="fill:var(--built)"/><text x="766.7" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL2</text><polygon points="771.6,295.0 773.1,295.0 773.1,305.0 771.6,305.0 769.3,300.0" style="fill:var(--built)"/><text x="770.7" y="316.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL1</text><polygon points="780.2,320.0 782.6,320.0 782.6,330.0 780.2,330.0 776.5,325.0" style="fill:var(--muted)"/><text x="779.0" y="341.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL0</text><polygon points="820.0,245.0 820.9,245.0 820.9,255.0 820.0,255.0 818.6,250.0" style="fill:var(--muted)"/><text x="819.2" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL0</text><polygon points="793.0,345.0 824.9,345.0 824.9,355.0 793.0,355.0 788.0,350.0" style="fill:var(--muted)"/><text x="805.9" y="366.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp66</text><polygon points="836.3,270.0 837.7,270.0 837.7,280.0 836.3,280.0 834.2,275.0" style="fill:var(--muted)"/><text x="835.4" y="291.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp67</text><polygon points="849.9,197.0 852.5,197.0 856.4,202.0 852.5,207.0 849.9,207.0" style="fill:var(--muted)"/><text x="852.7" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp68</text><polygon points="867.0,245.0 869.1,245.0 869.1,255.0 867.0,255.0 863.9,250.0" style="fill:var(--built)"/><text x="866.0" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">US2</text><polygon points="869.4,172.0 872.7,172.0 877.7,177.0 872.7,182.0 869.4,182.0" style="fill:var(--built)"/><text x="873.1" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">US3</text><polygon points="878.5,147.0 885.5,147.0 890.5,152.0 885.5,157.0 878.5,157.0" style="fill:var(--built)"/><text x="884.0" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">sORF1</text><polygon points="890.5,122.0 893.0,122.0 896.7,127.0 893.0,132.0 890.5,132.0" style="fill:var(--built)"/><text x="893.1" y="119.0" text-anchor="middle" font-size="10.5" fill="currentColor">US4</text><polygon points="897.1,97.0 906.3,97.0 911.3,102.0 906.3,107.0 897.1,107.0" style="fill:var(--muted)"/><text x="903.7" y="94.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp74</text><polygon points="910.6,197.0 913.8,197.0 918.5,202.0 913.8,207.0 910.6,207.0" style="fill:var(--built)"/><text x="914.1" y="194.0" text-anchor="middle" font-size="10.5" fill="currentColor">US6</text><polygon points="918.0,172.0 921.0,172.0 925.6,177.0 921.0,182.0 918.0,182.0" style="fill:var(--built)"/><text x="921.3" y="169.0" text-anchor="middle" font-size="10.5" fill="currentColor">US7</text><polygon points="926.5,147.0 931.6,147.0 936.6,152.0 931.6,157.0 926.5,157.0" style="fill:var(--built)"/><text x="931.0" y="144.0" text-anchor="middle" font-size="10.5" fill="currentColor">US8</text><polygon points="935.8,122.0 940.2,122.0 945.2,127.0 940.2,132.0 935.8,132.0" style="fill:var(--muted)"/><text x="940.0" y="119.0" text-anchor="middle" font-size="10.5" fill="currentColor">QKT46_gp78</text><polygon points="945.0,72.0 947.4,72.0 951.1,77.0 947.4,82.0 945.0,82.0" style="fill:var(--muted)"/><text x="947.5" y="69.0" text-anchor="middle" font-size="10.5" fill="currentColor">sORF4/3</text><line x1="623.0" y1="250.0" x2="644.8" y2="250.0" style="stroke:var(--muted)" stroke-width="1"/><polygon points="620.7,245.0 624.0,245.0 624.0,255.0 620.7,255.0 615.7,250.0" style="fill:var(--muted)"/><polygon points="644.8,245.0 653.3,245.0 653.3,255.0 644.8,255.0 644.8,250.0" style="fill:var(--muted)"/><text x="634.0" y="266.0" text-anchor="middle" font-size="10.5" fill="currentColor">UL15</text><line x1="72" y1="220.0" x2="952.0" y2="220.0" stroke="currentColor" stroke-width="1.5"/><line x1="72.0" y1="216.0" x2="72.0" y2="224.0" stroke="currentColor"/><text x="72.0" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">0 kb</text><line x1="196.3" y1="216.0" x2="196.3" y2="224.0" stroke="currentColor"/><text x="196.3" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">20 kb</text><line x1="320.7" y1="216.0" x2="320.7" y2="224.0" stroke="currentColor"/><text x="320.7" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">40 kb</text><line x1="445.0" y1="216.0" x2="445.0" y2="224.0" stroke="currentColor"/><text x="445.0" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">60 kb</text><line x1="569.4" y1="216.0" x2="569.4" y2="224.0" stroke="currentColor"/><text x="569.4" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">80 kb</text><line x1="693.7" y1="216.0" x2="693.7" y2="224.0" stroke="currentColor"/><text x="693.7" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">100 kb</text><line x1="818.1" y1="216.0" x2="818.1" y2="224.0" stroke="currentColor"/><text x="818.1" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">120 kb</text><line x1="942.4" y1="216.0" x2="942.4" y2="224.0" stroke="currentColor"/><text x="942.4" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">140 kb</text><text x="4" y="218.0" font-size="11" fill="currentColor"><tspan font-weight="600">Single DNA Segment</tspan></text><text x="4" y="232.0" font-size="10" fill="currentColor" opacity="0.75">141,537 nt</text></svg><figcaption>2604840.3 (2604840.7, 141,537 nt) as the Iltovirus module annotates it: 79 features (60 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes above the axis, reverse-strand below.</figcaption></figure>
