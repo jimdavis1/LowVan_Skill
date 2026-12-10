@@ -132,13 +132,14 @@ def measure(aud, mod, feat, blk):
             break
     if best:
         r["rec"] = best[0]
-        r["why"] = ("bit_cutoff %g -> %.0f%% of surviving calls in-window "
-                    "(was %.0f%%), %.0f%% of genomes keep a call, "
+        r["why"] = ("bit_cutoff %g -> %.0f%% of surviving HSPs in-window "
+                    "(was %.0f%%; OPTIMISTIC -- measured on HSPs, not the "
+                    "extended product), %.0f%% of genomes keep a call, "
                     "%.2f calls/genome"
                     % (best[0], 100 * best[1], 100 * purity,
                        100 * best[2], best[3]))
     else:
-        r["why"] = ("no cutoff reaches %.0f%% in-window purity while keeping "
+        r["why"] = ("no cutoff reaches %.0f%% in-window HSP purity while keeping "
                     "%.0f%% of genomes -- score does not separate the right "
                     "call from the noise here"
                     % (100 * MIN_PURITY, 100 * MIN_RETAIN))
