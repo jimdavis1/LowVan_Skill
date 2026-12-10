@@ -100,6 +100,10 @@ vendor/bv-brc/         the BV-BRC/SEED modules the whole toolchain needs, so a
 check-environment.sh   verifies binaries, CPAN modules, and that it all compiles
 reports/               the artifacts these produced
 CHANGELOG.md           what differs from upstream and why, with the measurements
+BLAST_SPEEDUP.md       what changed to speed up the BLAST step, with measured gains
+WRAPPING.md            features that cross the ends of a deposited sequence:
+                       circular doubling and folding, the wrapped view for
+                       linear genomes, and HSP chaining
 ```
 
 ## What you adapt, and what runs unchanged
