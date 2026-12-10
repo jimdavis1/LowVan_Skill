@@ -91,11 +91,12 @@ def main():
     print("%d fragment calls removed; %d feature(s) lost a real splice call"
           % (removed, lost))
     if thin:
-        print("\nSplice reference sets reaching under half their genomes -- a "
-              "separate problem the fragments were masking, not one this "
-              "change caused:")
+        print("\nReaching under half the MODULE's genomes. This is a pointer, "
+              "not a verdict:\nmeasure each against the taxa that carry the "
+              "gene before concluding anything.\nMO8 is 1/453 here and 1/1 "
+              "within its own taxon.")
         for share, mod, feat, n, ng in sorted(thin):
-            print("   %-18s %-12s %4d/%-4d genomes (%3.0f%%)"
+            print("   %-18s %-12s %4d/%-4d module genomes (%3.0f%%)"
                   % (mod, feat, n, ng, share))
 
 
