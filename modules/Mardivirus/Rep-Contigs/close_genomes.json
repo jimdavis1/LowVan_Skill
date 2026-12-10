@@ -1,0 +1,102 @@
+{
+ "Mardivirus.1.dna": {
+  "genome_ids": "10390.1988.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2"
+ },
+ "Mardivirus.10.dna": {
+  "genome_ids": "10390.1524.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 Hrb/17"
+ },
+ "Mardivirus.11.dna": {
+  "genome_ids": "10390.2021.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 RB-1B"
+ },
+ "Mardivirus.12.dna": {
+  "genome_ids": "3050287.26.con.0001",
+  "genome_name": "Mardivirus gallidalpha2 738"
+ },
+ "Mardivirus.13.dna": {
+  "genome_ids": "3050287.70.con.0001",
+  "genome_name": "Mardivirus gallidalpha2 549A(Del-S)B"
+ },
+ "Mardivirus.14.dna": {
+  "genome_ids": "35250.28.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 3 HPRS24"
+ },
+ "Mardivirus.15.dna": {
+  "genome_ids": "37108.17.con.0001",
+  "genome_name": "Meleagrid alphaherpesvirus 1 FC126"
+ },
+ "Mardivirus.16.dna": {
+  "genome_ids": "10390.1394.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 Md5"
+ },
+ "Mardivirus.17.dna": {
+  "genome_ids": "10390.1546.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 LZY76"
+ },
+ "Mardivirus.18.dna": {
+  "genome_ids": "10390.2244.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 MDV-C6"
+ },
+ "Mardivirus.19.dna": {
+  "genome_ids": "10390.2252.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 MDV-C3"
+ },
+ "Mardivirus.2.dna": {
+  "genome_ids": "104388.363.con.0001",
+  "genome_name": "anatid alphaherpesvirus 1 XJ"
+ },
+ "Mardivirus.20.dna": {
+  "genome_ids": "10390.956.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 bd2"
+ },
+ "Mardivirus.21.dna": {
+  "genome_ids": "10390.990.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 HS/1412"
+ },
+ "Mardivirus.22.dna": {
+  "genome_ids": "104388.354.con.0001",
+  "genome_name": "anatid alphaherpesvirus 1 DP8"
+ },
+ "Mardivirus.23.dna": {
+  "genome_ids": "1510155.4.con.0001",
+  "genome_name": "Falconid herpesvirus 1 S-18"
+ },
+ "Mardivirus.24.dna": {
+  "genome_ids": "2560777.4.con.0001",
+  "genome_name": "Spheniscid alphaherpesvirus 1 lib01004 strain GER/2013/S.demersus/B1-01004"
+ },
+ "Mardivirus.25.dna": {
+  "genome_ids": "3050287.32.con.0001",
+  "genome_name": "Mardivirus gallidalpha2 Md5"
+ },
+ "Mardivirus.3.dna": {
+  "genome_ids": "10390.2043.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 HPRS-B14"
+ },
+ "Mardivirus.4.dna": {
+  "genome_ids": "10390.1366.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 GX0101"
+ },
+ "Mardivirus.5.dna": {
+  "genome_ids": "10390.1389.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2"
+ },
+ "Mardivirus.6.dna": {
+  "genome_ids": "10390.954.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 bf1"
+ },
+ "Mardivirus.7.dna": {
+  "genome_ids": "3050287.78.con.0001",
+  "genome_name": "Mardivirus gallidalpha2 583A"
+ },
+ "Mardivirus.8.dna": {
+  "genome_ids": "10390.303.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 2 RB-1B"
+ },
+ "Mardivirus.9.dna": {
+  "genome_ids": "35250.37.con.0001",
+  "genome_name": "Gallid alphaherpesvirus 3 SB-1"
+ }
+}

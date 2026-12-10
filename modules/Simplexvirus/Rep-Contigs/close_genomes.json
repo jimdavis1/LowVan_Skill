@@ -1,0 +1,102 @@
+{
+ "Simplexvirus.1.dna": {
+  "genome_ids": "10298.9750.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 BP-K15"
+ },
+ "Simplexvirus.10.dna": {
+  "genome_ids": "10310.8862.con.0001",
+  "genome_name": "Human alphaherpesvirus 2 HSV2/USA/WA-UW-2P6/2020"
+ },
+ "Simplexvirus.11.dna": {
+  "genome_ids": "10310.8863.con.0001",
+  "genome_name": "Human alphaherpesvirus 2 HSV2/USA/WA-UW-2P5/2020"
+ },
+ "Simplexvirus.12.dna": {
+  "genome_ids": "10298.9762.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 BP-K8"
+ },
+ "Simplexvirus.13.dna": {
+  "genome_ids": "10298.10816.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 X_d8_skin_culture"
+ },
+ "Simplexvirus.14.dna": {
+  "genome_ids": "10298.5967.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 914-Q"
+ },
+ "Simplexvirus.15.dna": {
+  "genome_ids": "10298.9742.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 BP-K16"
+ },
+ "Simplexvirus.16.dna": {
+  "genome_ids": "10298.3589.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 2018-5970"
+ },
+ "Simplexvirus.17.dna": {
+  "genome_ids": "10298.9778.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 INV-2B"
+ },
+ "Simplexvirus.18.dna": {
+  "genome_ids": "10298.9604.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 HSV1-v59_d121_cu_gen_les"
+ },
+ "Simplexvirus.19.dna": {
+  "genome_ids": "10298.1172.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 H166syn"
+ },
+ "Simplexvirus.2.dna": {
+  "genome_ids": "10310.3476.con.0001",
+  "genome_name": "Human alphaherpesvirus 2 2006-18003CAM"
+ },
+ "Simplexvirus.20.dna": {
+  "genome_ids": "10298.9773.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 BP-K2"
+ },
+ "Simplexvirus.21.dna": {
+  "genome_ids": "10310.2547.con.0001",
+  "genome_name": "Human alphaherpesvirus 2 HSV-2/UG/BID-G19090/D39650/2008"
+ },
+ "Simplexvirus.22.dna": {
+  "genome_ids": "10310.738.con.0001",
+  "genome_name": "Human alphaherpesvirus 2 2007_40102"
+ },
+ "Simplexvirus.23.dna": {
+  "genome_ids": "10325.85.con.0001",
+  "genome_name": "Macacine alphaherpesvirus 1 32157-G"
+ },
+ "Simplexvirus.24.dna": {
+  "genome_ids": "2762721.3.con.0001",
+  "genome_name": "Macropodid alphaherpesvirus 4 V3116/09"
+ },
+ "Simplexvirus.25.dna": {
+  "genome_ids": "10295.62.con.0001",
+  "genome_name": "Bovine alphaherpesvirus 2 Riems 8/85"
+ },
+ "Simplexvirus.3.dna": {
+  "genome_ids": "10298.4153.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 HSV-H12117"
+ },
+ "Simplexvirus.4.dna": {
+  "genome_ids": "10310.5589.con.0001",
+  "genome_name": "Human alphaherpesvirus 2 MS"
+ },
+ "Simplexvirus.5.dna": {
+  "genome_ids": "10310.7992.con.0001",
+  "genome_name": "Human alphaherpesvirus 2 333"
+ },
+ "Simplexvirus.6.dna": {
+  "genome_ids": "10310.6327.con.0001",
+  "genome_name": "Human alphaherpesvirus 2 HJ12"
+ },
+ "Simplexvirus.7.dna": {
+  "genome_ids": "10298.2030.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 1998-7487"
+ },
+ "Simplexvirus.8.dna": {
+  "genome_ids": "10298.9760.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 BP-C3"
+ },
+ "Simplexvirus.9.dna": {
+  "genome_ids": "10298.2779.con.0001",
+  "genome_name": "Human alphaherpesvirus 1 10-5-1"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "Muromegalovirus.1.dna": {
+  "genome_ids": "2973540.31.con.0001",
+  "genome_name": "Mastomys natalensis cytomegalovirus 2 MnatCMV2_SL00483"
+ },
+ "Muromegalovirus.10.dna": {
+  "genome_ids": "1261657.12.con.0001",
+  "genome_name": "Murid betaherpesvirus 8 Berlin-BAC"
+ },
+ "Muromegalovirus.11.dna": {
+  "genome_ids": "1431748.4.con.0001",
+  "genome_name": "Murine herpesvirus 72"
+ },
+ "Muromegalovirus.12.dna": {
+  "genome_ids": "2662313.16.con.0001",
+  "genome_name": "Mastomys natalensis cytomegalovirus 3 Mnat35"
+ },
+ "Muromegalovirus.13.dna": {
+  "genome_ids": "2973540.17.con.0001",
+  "genome_name": "Mastomys natalensis cytomegalovirus 2 Mnat2"
+ },
+ "Muromegalovirus.14.dna": {
+  "genome_ids": "2973541.9.con.0001",
+  "genome_name": "Mastomys natalensis cytomegalovirus 1 Mnat36"
+ },
+ "Muromegalovirus.15.dna": {
+  "genome_ids": "79700.19.con.0001",
+  "genome_name": "Rat cytomegalovirus Maastricht"
+ },
+ "Muromegalovirus.16.dna": {
+  "genome_ids": "10366.116.con.0001",
+  "genome_name": "Murid betaherpesvirus 1 AA18d"
+ },
+ "Muromegalovirus.17.dna": {
+  "genome_ids": "10366.119.con.0001",
+  "genome_name": "Murid betaherpesvirus 1 N1"
+ },
+ "Muromegalovirus.18.dna": {
+  "genome_ids": "10366.92.con.0001",
+  "genome_name": "Murid betaherpesvirus 1 s09_sk3086"
+ },
+ "Muromegalovirus.19.dna": {
+  "genome_ids": "10366.95.con.0001",
+  "genome_name": "Murid betaherpesvirus 1 s17_sk2742"
+ },
+ "Muromegalovirus.2.dna": {
+  "genome_ids": "10366.358.con.0001",
+  "genome_name": "Murid betaherpesvirus 1 Smith and K181"
+ },
+ "Muromegalovirus.20.dna": {
+  "genome_ids": "1261657.4.con.0001",
+  "genome_name": "Murid betaherpesvirus 8 Berlin"
+ },
+ "Muromegalovirus.21.dna": {
+  "genome_ids": "28304.39.con.0001",
+  "genome_name": "Murid betaherpesvirus 2 Maastricht"
+ },
+ "Muromegalovirus.22.dna": {
+  "genome_ids": "2973541.3.con.0001",
+  "genome_name": "Mastomys natalensis cytomegalovirus 1 Mnat29"
+ },
+ "Muromegalovirus.23.dna": {
+  "genome_ids": "2973541.4.con.0001",
+  "genome_name": "Mastomys natalensis cytomegalovirus 1 Mnat36"
+ },
+ "Muromegalovirus.3.dna": {
+  "genome_ids": "2662313.5.con.0001",
+  "genome_name": "Mastomys natalensis cytomegalovirus 3 Mnat15"
+ },
+ "Muromegalovirus.4.dna": {
+  "genome_ids": "1261657.11.con.0001",
+  "genome_name": "Murid betaherpesvirus 8 England-BAC"
+ },
+ "Muromegalovirus.5.dna": {
+  "genome_ids": "2973540.9.con.0001",
+  "genome_name": "Mastomys natalensis cytomegalovirus 2 Mnat2"
+ },
+ "Muromegalovirus.6.dna": {
+  "genome_ids": "524650.4.con.0001",
+  "genome_name": "Muromegalovirus G4"
+ },
+ "Muromegalovirus.7.dna": {
+  "genome_ids": "10366.359.con.0001",
+  "genome_name": "Murid betaherpesvirus 1 K181+"
+ },
+ "Muromegalovirus.8.dna": {
+  "genome_ids": "10366.93.con.0001",
+  "genome_name": "Murid betaherpesvirus 1 SN51_s45_sk2703"
+ },
+ "Muromegalovirus.9.dna": {
+  "genome_ids": "10366.94.con.0001",
+  "genome_name": "Murid betaherpesvirus 1 s02_sk2676"
+ }
+}

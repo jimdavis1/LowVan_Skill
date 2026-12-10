@@ -1,0 +1,102 @@
+{
+ "Cytomegalovirus.1.dna": {
+  "genome_ids": "10359.1735.con.0001",
+  "genome_name": "Human betaherpesvirus 5 Merlin"
+ },
+ "Cytomegalovirus.10.dna": {
+  "genome_ids": "10359.10773.con.0001",
+  "genome_name": "Human betaherpesvirus 5"
+ },
+ "Cytomegalovirus.11.dna": {
+  "genome_ids": "10359.10620.con.0001",
+  "genome_name": "Human betaherpesvirus 5 PRA07"
+ },
+ "Cytomegalovirus.12.dna": {
+  "genome_ids": "10359.1192.con.0001",
+  "genome_name": "Human betaherpesvirus 5 PAV6"
+ },
+ "Cytomegalovirus.13.dna": {
+  "genome_ids": "10359.1205.con.0001",
+  "genome_name": "Human betaherpesvirus 5 HAN"
+ },
+ "Cytomegalovirus.14.dna": {
+  "genome_ids": "10359.1569.con.0001",
+  "genome_name": "Human betaherpesvirus 5 PAV20"
+ },
+ "Cytomegalovirus.15.dna": {
+  "genome_ids": "10359.4069.con.0001",
+  "genome_name": "Human betaherpesvirus 5 JER4559"
+ },
+ "Cytomegalovirus.16.dna": {
+  "genome_ids": "10359.4075.con.0001",
+  "genome_name": "Human betaherpesvirus 5 JER5409"
+ },
+ "Cytomegalovirus.17.dna": {
+  "genome_ids": "10359.5098.con.0001",
+  "genome_name": "Human betaherpesvirus 5 UK/Lon8/Urine/2012"
+ },
+ "Cytomegalovirus.18.dna": {
+  "genome_ids": "47929.111.con.0001",
+  "genome_name": "Macacine betaherpesvirus 3 68-1"
+ },
+ "Cytomegalovirus.19.dna": {
+  "genome_ids": "10359.10038.con.0001",
+  "genome_name": "Human betaherpesvirus 5 P4"
+ },
+ "Cytomegalovirus.2.dna": {
+  "genome_ids": "10359.7243.con.0001",
+  "genome_name": "Human betaherpesvirus 5 TR3_BAC"
+ },
+ "Cytomegalovirus.20.dna": {
+  "genome_ids": "10359.1248.con.0001",
+  "genome_name": "Human betaherpesvirus 5 Towne"
+ },
+ "Cytomegalovirus.21.dna": {
+  "genome_ids": "10359.3697.con.0001",
+  "genome_name": "Human betaherpesvirus 5 BE/19/2010"
+ },
+ "Cytomegalovirus.22.dna": {
+  "genome_ids": "188763.17.con.0001",
+  "genome_name": "Panine betaherpesvirus 2 Heberling"
+ },
+ "Cytomegalovirus.23.dna": {
+  "genome_ids": "10359.1091.con.0001",
+  "genome_name": "Human betaherpesvirus 5 AD169-BAC"
+ },
+ "Cytomegalovirus.24.dna": {
+  "genome_ids": "10359.1197.con.0001",
+  "genome_name": "Human betaherpesvirus 5 PAV23"
+ },
+ "Cytomegalovirus.25.dna": {
+  "genome_ids": "10359.1200.con.0001",
+  "genome_name": "Human betaherpesvirus 5 PAV26"
+ },
+ "Cytomegalovirus.3.dna": {
+  "genome_ids": "10359.3557.con.0001",
+  "genome_name": "Human betaherpesvirus 5 BE/7/2011"
+ },
+ "Cytomegalovirus.4.dna": {
+  "genome_ids": "10359.11103.con.0001",
+  "genome_name": "Human betaherpesvirus 5 AB8"
+ },
+ "Cytomegalovirus.5.dna": {
+  "genome_ids": "10359.11186.con.0001",
+  "genome_name": "Human betaherpesvirus 5"
+ },
+ "Cytomegalovirus.6.dna": {
+  "genome_ids": "10359.5954.con.0001",
+  "genome_name": "Human betaherpesvirus 5 NAN4LA"
+ },
+ "Cytomegalovirus.7.dna": {
+  "genome_ids": "2798299.3.con.0001",
+  "genome_name": "Rhesus cytomegalovirus strain 68-1.2"
+ },
+ "Cytomegalovirus.8.dna": {
+  "genome_ids": "10359.3624.con.0001",
+  "genome_name": "Human betaherpesvirus 5 BE/29/2011"
+ },
+ "Cytomegalovirus.9.dna": {
+  "genome_ids": "10359.6145.con.0001",
+  "genome_name": "Human betaherpesvirus 5 LUS243"
+ }
+}

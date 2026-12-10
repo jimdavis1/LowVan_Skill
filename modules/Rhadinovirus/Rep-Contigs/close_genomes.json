@@ -1,0 +1,102 @@
+{
+ "Rhadinovirus.1.dna": {
+  "genome_ids": "37296.4716.con.0001",
+  "genome_name": "Human gammaherpesvirus 8 BC1"
+ },
+ "Rhadinovirus.10.dna": {
+  "genome_ids": "154334.23.con.0001",
+  "genome_name": "Macacine gammaherpesvirus 5 RRV-YFP-wt"
+ },
+ "Rhadinovirus.11.dna": {
+  "genome_ids": "154334.25.con.0001",
+  "genome_name": "Macacine gammaherpesvirus 5 17577"
+ },
+ "Rhadinovirus.12.dna": {
+  "genome_ids": "1605972.4.con.0001",
+  "genome_name": "Cricetid gammaherpesvirus 2"
+ },
+ "Rhadinovirus.13.dna": {
+  "genome_ids": "10385.409.con.0001",
+  "genome_name": "Bovine gammaherpesvirus 4 10-154"
+ },
+ "Rhadinovirus.14.dna": {
+  "genome_ids": "111469.26.con.0001",
+  "genome_name": "Retroperitoneal fibromatosis-associated herpesvirus RFHVMnM78114"
+ },
+ "Rhadinovirus.15.dna": {
+  "genome_ids": "123630.7.con.0001",
+  "genome_name": "Macaca nemestrina rhadinovirus 2 J97167"
+ },
+ "Rhadinovirus.16.dna": {
+  "genome_ids": "154334.22.con.0001",
+  "genome_name": "Macacine gammaherpesvirus 5 rRRVgag-delta-gL-LDNA"
+ },
+ "Rhadinovirus.17.dna": {
+  "genome_ids": "2597325.3.con.0001",
+  "genome_name": "Colobine gammaherpesvirus 1 Hannover"
+ },
+ "Rhadinovirus.18.dna": {
+  "genome_ids": "37296.4900.con.0001",
+  "genome_name": "Human gammaherpesvirus 8 UTSW607_US"
+ },
+ "Rhadinovirus.19.dna": {
+  "genome_ids": "37296.5061.con.0001",
+  "genome_name": "Human gammaherpesvirus 8 HBL6"
+ },
+ "Rhadinovirus.2.dna": {
+  "genome_ids": "37296.4721.con.0001",
+  "genome_name": "Human gammaherpesvirus 8 VG1"
+ },
+ "Rhadinovirus.20.dna": {
+  "genome_ids": "432370.3.con.0001",
+  "genome_name": "Wood mouse herpesvirus WM8"
+ },
+ "Rhadinovirus.21.dna": {
+  "genome_ids": "85618.30.con.0001",
+  "genome_name": "Ateline gammaherpesvirus 3 73"
+ },
+ "Rhadinovirus.22.dna": {
+  "genome_ids": "10385.410.con.0001",
+  "genome_name": "Bovine gammaherpesvirus 4 07-435"
+ },
+ "Rhadinovirus.23.dna": {
+  "genome_ids": "10385.430.con.0001",
+  "genome_name": "Bovine gammaherpesvirus 4 BoHV4-DL-2021"
+ },
+ "Rhadinovirus.24.dna": {
+  "genome_ids": "37296.2445.con.0001",
+  "genome_name": "Human gammaherpesvirus 8 ZM128"
+ },
+ "Rhadinovirus.25.dna": {
+  "genome_ids": "37296.3961.con.0001",
+  "genome_name": "Human gammaherpesvirus 8 DG1"
+ },
+ "Rhadinovirus.3.dna": {
+  "genome_ids": "37296.3172.con.0001",
+  "genome_name": "Human gammaherpesvirus 8"
+ },
+ "Rhadinovirus.4.dna": {
+  "genome_ids": "10385.408.con.0001",
+  "genome_name": "Bovine gammaherpesvirus 4 HB-ZJK"
+ },
+ "Rhadinovirus.5.dna": {
+  "genome_ids": "33708.104.con.0001",
+  "genome_name": "Murid gammaherpesvirus 4"
+ },
+ "Rhadinovirus.6.dna": {
+  "genome_ids": "272551.4.con.0001",
+  "genome_name": "Macaca fuscata rhadinovirus"
+ },
+ "Rhadinovirus.7.dna": {
+  "genome_ids": "37296.4725.con.0001",
+  "genome_name": "Human gammaherpesvirus 8 KSP008"
+ },
+ "Rhadinovirus.8.dna": {
+  "genome_ids": "10381.88.con.0001",
+  "genome_name": "Saimiriine gammaherpesvirus 2 C488"
+ },
+ "Rhadinovirus.9.dna": {
+  "genome_ids": "10385.130.con.0001",
+  "genome_name": "Bovine gammaherpesvirus 4"
+ }
+}

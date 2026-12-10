@@ -1,0 +1,102 @@
+{
+ "Varicellovirus.1.dna": {
+  "genome_ids": "10335.905.con.0001",
+  "genome_name": "Human alphaherpesvirus 3 BC"
+ },
+ "Varicellovirus.10.dna": {
+  "genome_ids": "10335.1841.con.0001",
+  "genome_name": "Human alphaherpesvirus 3 NSYY3"
+ },
+ "Varicellovirus.11.dna": {
+  "genome_ids": "3050243.15.con.0001",
+  "genome_name": "Varicellovirus bovinealpha1 M-29"
+ },
+ "Varicellovirus.12.dna": {
+  "genome_ids": "10326.1722.con.0001",
+  "genome_name": "Equid alphaherpesvirus 1 LS9719959"
+ },
+ "Varicellovirus.13.dna": {
+  "genome_ids": "10326.56.con.0001",
+  "genome_name": "Equid alphaherpesvirus 1 NMKT04"
+ },
+ "Varicellovirus.14.dna": {
+  "genome_ids": "10320.636.con.0001",
+  "genome_name": "Bovine alphaherpesvirus 1 Docile-S101_1"
+ },
+ "Varicellovirus.15.dna": {
+  "genome_ids": "10345.1635.con.0001",
+  "genome_name": "Suid alphaherpesvirus 1 DUL34gfp"
+ },
+ "Varicellovirus.16.dna": {
+  "genome_ids": "3050245.9.con.0001",
+  "genome_name": "Varicellovirus bovinealpha5 D"
+ },
+ "Varicellovirus.17.dna": {
+  "genome_ids": "10326.1296.con.0001",
+  "genome_name": "Equid alphaherpesvirus 1 BE/21P41/2021"
+ },
+ "Varicellovirus.18.dna": {
+  "genome_ids": "10345.2282.con.0001",
+  "genome_name": "Suid alphaherpesvirus 1"
+ },
+ "Varicellovirus.19.dna": {
+  "genome_ids": "10345.2590.con.0001",
+  "genome_name": "Suid alphaherpesvirus 1 LA2017-F126"
+ },
+ "Varicellovirus.2.dna": {
+  "genome_ids": "10334.390.con.0001",
+  "genome_name": "Felid alphaherpesvirus 1 k141_4432"
+ },
+ "Varicellovirus.20.dna": {
+  "genome_ids": "10326.1586.con.0001",
+  "genome_name": "Equid alphaherpesvirus 1 09-I-743"
+ },
+ "Varicellovirus.21.dna": {
+  "genome_ids": "10345.2283.con.0001",
+  "genome_name": "Suid alphaherpesvirus 1"
+ },
+ "Varicellovirus.22.dna": {
+  "genome_ids": "10345.2284.con.0001",
+  "genome_name": "Suid alphaherpesvirus 1"
+ },
+ "Varicellovirus.23.dna": {
+  "genome_ids": "35244.148.con.0001",
+  "genome_name": "Bovine alphaherpesvirus 5 SV507/99"
+ },
+ "Varicellovirus.24.dna": {
+  "genome_ids": "10320.683.con.0001",
+  "genome_name": "bovine alphaherpesvirus 1 IBR/225/2012/M-24"
+ },
+ "Varicellovirus.25.dna": {
+  "genome_ids": "10320.737.con.0001",
+  "genome_name": "bovine alphaherpesvirus 1 BoHV-1.2b/Bovine/CHN/SZ01/2022"
+ },
+ "Varicellovirus.3.dna": {
+  "genome_ids": "10335.1845.con.0001",
+  "genome_name": "Human alphaherpesvirus 3 pOka_gC_GFP"
+ },
+ "Varicellovirus.4.dna": {
+  "genome_ids": "10326.539.con.0001",
+  "genome_name": "Equid alphaherpesvirus 1 Hampshire/1/2008"
+ },
+ "Varicellovirus.5.dna": {
+  "genome_ids": "10320.791.con.0001",
+  "genome_name": "bovine alphaherpesvirus 1 09/210"
+ },
+ "Varicellovirus.6.dna": {
+  "genome_ids": "10331.122.con.0001",
+  "genome_name": "Equid alphaherpesvirus 4 NS80567"
+ },
+ "Varicellovirus.7.dna": {
+  "genome_ids": "170325.131.con.0001",
+  "genome_name": "Canid alphaherpesvirus 1 23612"
+ },
+ "Varicellovirus.8.dna": {
+  "genome_ids": "10334.404.con.0001",
+  "genome_name": "Felid alphaherpesvirus 1 FHV-GZeGTmC"
+ },
+ "Varicellovirus.9.dna": {
+  "genome_ids": "10326.385.con.0001",
+  "genome_name": "Equid alphaherpesvirus 1 717A-82"
+ }
+}
