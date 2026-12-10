@@ -769,6 +769,7 @@
     "upstream_ext": 1
    },
    "BOHV6ORF50": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is BOHV6ORF50_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 59 -> 135, half the lowest best-per-genome call (270.4 over 8 audited genomes, audit6), cap 500.",
     "anno": "Replication and transcription activator",
     "bit_cutoff": 135,
@@ -779,9 +780,21 @@
     "kmers": 1,
     "max_len": 656,
     "min_len": 471,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "BOHV6ORF50_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of BOHV6ORF50 (13 refs: 4 exact deposit reconstructions + 9 grown by alignment). The two OvHV-2 deposits use different first exons (51 vs 77 nt); both kept.",
+    "anno": "Replication and transcription activator",
+    "feature_type": "CDS",
+    "gene_symbol": "BoHV6ORF50",
+    "max_len": 712,
+    "min_len": 433,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "BOHV6ORF52": {
     "_note": "9 Dec 2026: bit_cutoff 31 -> 73, half the lowest best-per-genome call (146.7 over 9 audited genomes, audit6), cap 500.",
@@ -859,6 +872,7 @@
     "upstream_ext": 1
    },
    "BOHV6ORF57": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is BOHV6ORF57_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 47 -> 318, half the lowest best-per-genome call (637.1 over 8 audited genomes, audit6), cap 500.",
     "anno": "Multifunctional expression regulator",
     "bit_cutoff": 318,
@@ -869,9 +883,21 @@
     "kmers": 1,
     "max_len": 486,
     "min_len": 407,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "BOHV6ORF57_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of BOHV6ORF57 (16 refs: 4 exact deposit reconstructions + 12 grown by alignment).",
+    "anno": "Multifunctional expression regulator",
+    "feature_type": "CDS",
+    "gene_symbol": "BoHV6ORF57",
+    "max_len": 528,
+    "min_len": 368,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "BOHV6ORF58": {
     "_note": "9 Dec 2026: bit_cutoff 30 -> 219, half the lowest best-per-genome call (439.9 over 7 audited genomes, audit6), cap 500.",

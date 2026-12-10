@@ -1324,6 +1324,7 @@
     "upstream_ext": 1
    },
    "UL9": {
+    "_fix10c_note": "10 Dec 2026 fix10c: profile 1 trimmed by 22 leading columns. HSV-2 members extended it upstream, so HSV-1 hits began 41 aa above MPFVGG (the 851 aa ORF, McGeoch 1988) and the Met scan ran into a stop: 272 non-Met calls. Original in fix10c/ul9/.",
     "_note": "9 Dec 2026: bit_cutoff 37 -> 369, half the lowest best-per-genome call (738.4 over 399 audited genomes, audit3), cap 500.",
     "anno": "DNA replication origin-binding helicase",
     "bit_cutoff": 369,

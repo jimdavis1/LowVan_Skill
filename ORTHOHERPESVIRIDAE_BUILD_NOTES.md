@@ -1019,3 +1019,66 @@ control rebuild of the original profile was byte-identical.
 
 It also found ATG start errors in Simplexvirus UL9, Varicellovirus UL56 and Scutavirus UL5. All of these are
 proposed in DECISIONS_FOR_JIM.md and not yet done.
+
+## 26. fix10c: splices and non-Met starts in ten more modules (10 Dec)
+
+Jim: "double check the other 23 non-Mets", then "go for it". Work is in `~/lowvan_scratch/herpes/fix10c/`. The
+installed JSON was patched (`patch10c.py`, backup `Viral_PSSM.json.pre_fix10c_20261210`), never regenerated.
+Every changed feature carries `_fix10c_note`. Provisional choices are in DECISIONS_FOR_JIM.md under "fix10c".
+
+**Fourteen spliced genes.** These had been called as exon 2 alone, which gave a non-Met start: Scutavirus
+ORF13; Macavirus BoHV-6/OvHV-2 ORF50 and ORF57; Muromegalovirus R33 and R36; Percavirus ORF50 and ORF57;
+Proboscivirus E24B, EE2, EE23, U12 and U42; Rhadinovirus ORF50 (RTA) and ORF57 (MTA).
+
+- References were built by exact reconstruction from deposits (fix10b `exact_splice_refs.py`), then grown with
+  a held-out control (`grow_one.sh`, `grow_summary.txt`).
+- The Rhadinovirus refs were widened to every deposit annotated RTA/MTA: ORF50 42 exact refs (351 after
+  growing) and ORF57 47 (372). Both controls were all exact (40/40, 45/45).
+- Some of these genes are spliced in one lineage and not in another. Each gets a new `<K>_SPL` key
+  (special:splice). The original PSSM key keeps `require_met_start 1`, so unspliced lineages still get a
+  Met-started call and the exon-2 fragments are dropped. copy_num was removed from both keys.
+
+**Seven features now require a Met start.** E73_5, R118 and E124A (Muromegalovirus); EBNA_LP
+(Lymphocryptovirus); EE62A (Proboscivirus); MDV098 (Mardivirus); and OG139 (Varicellovirus). Their non-Met calls
+were fragments with no supporting splice in any deposit. EBNA-LP is a multi-exon repeat gene that this pass
+does not model; it is no longer called (8 non-Met calls before). copy_num was removed from all seven.
+
+**UL9 (Simplexvirus) and UL5 (Scutavirus): profile starts.**
+- UL9.1 carried 22 leading columns upstream of the true Met. Trimmed; Met-started calls went from 121 to 392.
+- UL5.2 was rebuilt on the TeHV-3 protein (851 aa, MTTDNIKEF...). It now gives a Met start in 8/8 genomes. The
+  control rebuild of UL5.1 was byte-identical.
+
+**Parity defect (183 profiles).** The UL9 control rebuild did not match the installed profile, because the
+installed alignment was stale. `parity.py` checks every herpes profile: the embedded master must equal the
+ungapped first row of its alignment, and a rebuild must be byte-identical to the installed profile.
+- 183 mismatches were found. All 183 were recovered from build-tree alignments (`fix_parity.py`,
+  `parity_fix.tsv`) with byte-identical rebuilds. Stale alignments are parked in `parity_parked/`.
+- The profiles were always correct. Only the shipped alignments were wrong.
+- Bossavirus, Iltovirus and Roseolovirus are re-staged for their alignments only.
+- Parity is now 0 mismatches in every module.
+
+**audit14** (previous audit → audit14). No genome went from Good to Poor and no Met-started call was lost in
+any module.
+
+| Module | Good/Poor | Non-Met CDS | Spliced calls (exact vs deposit) |
+|---|---|---|---|
+| Scutavirus | 5/2 = | 34 → 23 | ORF13 5 (1/1) |
+| Macavirus | 6/5 = | 41 → 24 | ORF50 9 (1/3), ORF57 7 (1/1) |
+| Proboscivirus | 14/6 = | 131 → 74 | EE2 11 (3/5), EE23 10 (4/4), U12 15 (4/4), U42 15 (2/2), E24B 1 (1/1) |
+| Muromegalovirus | 15/12 = | 417 → 340 | R33 16 (2/2), R36 8 (2/2) |
+| Percavirus | 13/16 = | 52 → 9 | ORF50 26 (2/2), ORF57 28 (3/3) |
+| Rhadinovirus | 62/41 → 63/40 | 598 → 444 | ORF50 73 (26/29), ORF57 81 (25/26) |
+| Mardivirus | 112/30 = | 2,179 → 2,091 | |
+| Lymphocryptovirus | 103/107 = | 2,626 → 2,614 | |
+| Simplexvirus | 232/167 = | 14,547 → 14,274 | |
+| Varicellovirus | 211/242 = | 2,391 → 2,377 | |
+
+**Known limits.**
+- Rhadinovirus ORF50 is no longer called in 24 genomes from 10 non-KSHV species. Those calls were non-Met
+  exon-2 fragments, no reference reaches 90% aa identity, and the BoHV-4 deposits are unspliced.
+- Macavirus ORF50 matches its deposit in only 1 of 3 cases. The OvHV-2 deposits disagree with each other at
+  residues 17-20.
+- Proboscivirus EE2 matches its deposit in only 3 of 5. One mismatch is the deposit dropped as the provisional
+  choice; the other is unchecked.
+- Mardivirus still has 2,091 non-Met CDS on other features, and Simplexvirus 14,274, mostly Uncharacterized.
+  These are left for a later pass.

@@ -1736,6 +1736,7 @@
     "upstream_ext": 1
    },
    "MDV098": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1, copy_num removed (was {'copy_num': None, 'require_met_start': None}): non-Met calls are dropped. Md5 AF243438 ORF dropped from RefSeq NC_002229; no literature; 50 of its calls have no Met at all.",
     "anno": "Cytoplasmic protein",
     "bit_cutoff": 25,
     "coverage_cutoff": 0.65,
@@ -1745,6 +1746,7 @@
     "kmers": 1,
     "max_len": 100,
     "min_len": 81,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1

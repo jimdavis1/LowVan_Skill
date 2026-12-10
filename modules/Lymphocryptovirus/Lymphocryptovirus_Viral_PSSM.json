@@ -1497,6 +1497,7 @@
      "1658376",
      "29467311"
     ],
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1, copy_num removed (was {'copy_num': None, 'require_met_start': None}): non-Met calls are dropped. EBNA-LP initiation codon is created by splicing (AT|G across W0/W1', Rogers 1990) and the W-repeat exon count varies per genome; not modellable as a fixed splice reference.",
     "anno": "Nuclear antigen EBNA-LP",
     "bit_cutoff": 125,
     "coverage_cutoff": 0.65,
@@ -1506,6 +1507,7 @@
     "kmers": 1,
     "max_len": 536,
     "min_len": 344,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1

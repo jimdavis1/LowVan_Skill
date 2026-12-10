@@ -167,6 +167,7 @@
     "upstream_ext": 1
    },
    "E24B": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is E24B_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "anno": "Membrane glycoprotein vOX2-B",
     "bit_cutoff": 61,
     "coverage_cutoff": 0.65,
@@ -176,9 +177,21 @@
     "kmers": 1,
     "max_len": 145,
     "min_len": 124,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "E24B_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of E24B (2 refs: 1 exact deposit reconstructions + 1 grown by alignment).",
+    "anno": "Membrane glycoprotein vOX2-B",
+    "feature_type": "CDS",
+    "gene_symbol": "E24B",
+    "max_len": 152,
+    "min_len": 112,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "E2A": {
     "anno": "Uncharacterized lineage-specific protein",
@@ -685,6 +698,7 @@
     "upstream_ext": 1
    },
    "EE2": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is EE2_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 365 -> 500, half the lowest best-per-genome call (1061.6 over 16 audited genomes, audit6), cap 500.",
     "anno": "Nuclear protein ORF-K",
     "bit_cutoff": 500,
@@ -695,6 +709,7 @@
     "kmers": 1,
     "max_len": 808,
     "min_len": 642,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
@@ -750,6 +765,7 @@
     "type": "CDS"
    },
    "EE23": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is EE23_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "anno": "Glycoprotein vOX2-3",
     "bit_cutoff": 74,
     "coverage_cutoff": 0.65,
@@ -759,9 +775,21 @@
     "kmers": 1,
     "max_len": 196,
     "min_len": 131,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "EE23_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of EE23 (14 refs: 6 exact deposit reconstructions + 8 grown by alignment).",
+    "anno": "Glycoprotein vOX2-3",
+    "feature_type": "CDS",
+    "gene_symbol": "EE23",
+    "max_len": 204,
+    "min_len": 120,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "EE24": {
     "_note": "9 Dec 2026: bit_cutoff 28 -> 58, half the lowest best-per-genome call (117.5 over 19 audited genomes, audit6), cap 500.",
@@ -855,6 +883,17 @@
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "EE2_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of EE2 (13 refs: 3 exact deposit reconstructions + 10 grown by alignment). Spliced in EEHV1A only (Ling 2013); EEHV4/5 single-exon and stay with the PSSM. Deposit 759753.695 (164-nt intron) dropped: literature and 3 other deposits give 86 nt.",
+    "anno": "Nuclear protein ORF-K",
+    "feature_type": "CDS",
+    "gene_symbol": "EE2",
+    "max_len": 868,
+    "min_len": 640,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "EE3": {
     "_note": "9 Dec 2026: bit_cutoff 90 -> 237, half the lowest best-per-genome call (475.7 over 11 audited genomes, audit6), cap 500.",
@@ -1334,6 +1373,7 @@
     "upstream_ext": 1
    },
    "EE62A": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1, copy_num removed (was {'copy_num': None, 'require_met_start': None}): non-Met calls are dropped. homopolymer-unstable locus (KF921519 notes G:C and A:T tracts); no literature.",
     "_note": "9 Dec 2026: bit_cutoff 59 -> 172, half the lowest best-per-genome call (344.7 over 9 audited genomes, audit6), cap 500.",
     "anno": "Membrane protein EE62A",
     "bit_cutoff": 172,
@@ -1344,6 +1384,7 @@
     "kmers": 1,
     "max_len": 183,
     "min_len": 156,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
@@ -1440,6 +1481,7 @@
     "upstream_ext": 1
    },
    "U12": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is U12_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 47 -> 500, half the lowest best-per-genome call (1073.2 over 19 audited genomes, audit6), cap 500.",
     "anno": "G protein-coupled receptor homolog UL33",
     "bit_cutoff": 500,
@@ -1450,9 +1492,21 @@
     "kmers": 1,
     "max_len": 829,
     "min_len": 532,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "U12_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of U12 (29 refs: 7 exact deposit reconstructions + 22 grown by alignment). EEHV1A deposits disagree by 2 aa at the acceptor (NAGNAG-type); grown refs inherit the nearest deposit.",
+    "anno": "G protein-coupled receptor homolog UL33",
+    "feature_type": "CDS",
+    "gene_symbol": "U12",
+    "max_len": 901,
+    "min_len": 510,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "U14": {
     "_note": "9 Dec 2026: bit_cutoff 41 -> 491, half the lowest best-per-genome call (983.0 over 19 audited genomes, audit6), cap 500.",
@@ -1726,6 +1780,7 @@
     "upstream_ext": 1
    },
    "U42": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is U42_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 55 -> 155, half the lowest best-per-genome call (311.2 over 20 audited genomes, audit6), cap 500.",
     "anno": "Multifunctional expression regulator",
     "bit_cutoff": 155,
@@ -1736,9 +1791,21 @@
     "kmers": 1,
     "max_len": 870,
     "min_len": 756,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "U42_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of U42 (28 refs: 3 exact deposit reconstructions + 25 grown by alignment).",
+    "anno": "Multifunctional expression regulator",
+    "feature_type": "CDS",
+    "gene_symbol": "U42",
+    "max_len": 929,
+    "min_len": 684,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "U43": {
     "_note": "9 Dec 2026: bit_cutoff 40 -> 500, half the lowest best-per-genome call (1823.1 over 20 audited genomes, audit6), cap 500.",

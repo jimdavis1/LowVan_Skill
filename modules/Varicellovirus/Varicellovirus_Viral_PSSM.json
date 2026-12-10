@@ -395,6 +395,7 @@
     "upstream_ext": 1
    },
    "OG139": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1, copy_num removed (was {'copy_num': None, 'require_met_start': None}): non-Met calls are dropped. UL56 is a single-exon ATG gene (Kemble 2000); its non-Met calls run 200-500 aa past any Met or have none: not UL56.",
     "anno": "Protein UL56",
     "bit_cutoff": 107,
     "coverage_cutoff": 0.65,
@@ -404,6 +405,7 @@
     "kmers": 1,
     "max_len": 236,
     "min_len": 209,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1

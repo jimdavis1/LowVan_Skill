@@ -643,6 +643,7 @@
     "upstream_ext": 1
    },
    "ORF13": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is ORF13_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 25 -> 311, half the lowest best-per-genome call (623.2 over 5 audited genomes, audit6), cap 500.",
     "anno": "Thymidylate synthase",
     "bit_cutoff": 311,
@@ -653,9 +654,21 @@
     "kmers": 1,
     "max_len": 320,
     "min_len": 283,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "ORF13_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of ORF13 (6 refs: 1 exact deposit reconstructions + 5 grown by alignment).",
+    "anno": "Thymidylate synthase",
+    "feature_type": "CDS",
+    "gene_symbol": "ORF13",
+    "max_len": 348,
+    "min_len": 256,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "ORFG": {
     "_note": "9 Dec 2026: bit_cutoff 25 -> 49, half the lowest best-per-genome call (99.4 over 7 audited genomes, audit6), cap 500.",
@@ -1744,6 +1757,7 @@
     "upstream_ext": 1
    },
    "UL5": {
+    "_fix10c_note": "10 Dec 2026 fix10c: profile 2 added: TeHV-3 UL5 from its Met (851 aa, NC_027916, MTTDNIKEF). The ChHV5-only profile started TeHV-3 hits 45 aa upstream, into a stop. copy_num kept.",
     "_note": "window widened to span the 845-845 aa deposited products after the 8 Dec 2026 re-audit flagged 6 calls that agree with those deposits. 9 Dec 2026: bit_cutoff 25 -> 429, half the lowest best-per-genome call (858.6 over 7 audited genomes, audit6), cap 500.",
     "anno": "Helicase-primase helicase subunit",
     "bit_cutoff": 429,

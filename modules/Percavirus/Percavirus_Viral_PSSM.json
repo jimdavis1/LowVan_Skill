@@ -1356,10 +1356,10 @@
     "upstream_ext": 1
    },
    "ORF50": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': 1, 'require_met_start': None}). The spliced product is ORF50_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "window widened to span the 534-704 aa deposited products after the 8 Dec 2026 re-audit flagged 8 calls that agree with those deposits. 9 Dec 2026: bit_cutoff 52 -> 181, half the lowest best-per-genome call (362.8 over 29 audited genomes, audit6), cap 500.",
     "anno": "Replication and transcription activator",
     "bit_cutoff": 181,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1367,9 +1367,21 @@
     "kmers": 1,
     "max_len": 774,
     "min_len": 480,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "ORF50_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of ORF50 (30 refs: 3 exact deposit reconstructions + 27 grown by alignment).",
+    "anno": "Replication and transcription activator",
+    "feature_type": "CDS",
+    "gene_symbol": "ORF50",
+    "max_len": 807,
+    "min_len": 579,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "ORF52": {
     "_note": "9 Dec 2026: bit_cutoff 26 -> 53, half the lowest best-per-genome call (106.3 over 29 audited genomes, audit6), cap 500.",
@@ -1434,10 +1446,10 @@
     "upstream_ext": 1
    },
    "ORF57": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': 1, 'require_met_start': None}). The spliced product is ORF57_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 63 -> 179, half the lowest best-per-genome call (359.8 over 29 audited genomes, audit6), cap 500.",
     "anno": "Multifunctional expression regulator",
     "bit_cutoff": 179,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1445,9 +1457,21 @@
     "kmers": 1,
     "max_len": 685,
     "min_len": 446,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "ORF57_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of ORF57 (33 refs: 4 exact deposit reconstructions + 29 grown by alignment).",
+    "anno": "Multifunctional expression regulator",
+    "feature_type": "CDS",
+    "gene_symbol": "ORF57",
+    "max_len": 740,
+    "min_len": 403,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "ORF58": {
     "_note": "9 Dec 2026: bit_cutoff 38 -> 203, half the lowest best-per-genome call (407.9 over 29 audited genomes, audit6), cap 500.",

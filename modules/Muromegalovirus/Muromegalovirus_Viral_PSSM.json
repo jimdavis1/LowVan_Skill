@@ -125,10 +125,10 @@
     "upstream_ext": 1
    },
    "E124A": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1, copy_num removed (was {'copy_num': 1, 'require_met_start': None}): non-Met calls are dropped. no transcript mapped in the literature; deposits and reference annotations disagree on the start.",
     "_note": "9 Dec 2026: bit_cutoff 25 -> 47, half the lowest best-per-genome call (94.4 over 26 audited genomes, audit3), cap 500. | 9 Dec 2026: min_len 107 -> 85. Measured on audit6: the emitted protein is 88-118 aa and 17 of 26 genomes fell below the 107 floor. No internal stop and no cropping. max_len 132 unchanged; nothing breached it.",
     "anno": "Membrane protein UL124",
     "bit_cutoff": 47,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -136,6 +136,7 @@
     "kmers": 1,
     "max_len": 132,
     "min_len": 85,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
@@ -398,10 +399,10 @@
     "upstream_ext": 1
    },
    "E73_5": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1, copy_num removed (was {'copy_num': 1, 'require_met_start': None}): non-Met calls are dropped. m73.5 is spliced (Scalzo 2004, PMID 15518804) but the deposits (72-73 aa) disagree with the published 84 aa join and no unique reconstruction exists; spliced product not modelled.",
     "_note": "window widened to span the 72-84 aa deposited products after the 8 Dec 2026 re-audit flagged 12 calls that agree with those deposits.",
     "anno": "Envelope glycoprotein 24",
     "bit_cutoff": 64,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -409,6 +410,7 @@
     "kmers": 1,
     "max_len": 92,
     "min_len": 64,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
@@ -1853,6 +1855,7 @@
     "upstream_ext": 1
    },
    "R118": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1, copy_num removed (was {'copy_num': None, 'require_met_start': None}): non-Met calls are dropped. m119-118 joins at a non-consensus splice site (NC_004065 /exception); the caller requires GT-AG, so the spliced product is not modelled.",
     "_note": "9 Dec 2026: bit_cutoff 31 -> 67, half the lowest best-per-genome call (134.0 over 25 audited genomes, audit3), cap 500. | 9 Dec 2026: min_len 245 -> 195. NOT a truncation and NOT a splice defect -- the emitted length splits cleanly by species. Murid betaherpesvirus 1 (mouse CMV) gives 202-218 aa in 7 genomes; rat CMV Maastricht and Mastomys natalensis CMV 3 give 284-285 aa in 4. The 245 floor was fitted to the rat/Mastomys proteins, so every MCMV call -- the real, genuinely shorter MCMV gene -- fell below it. The two stops at codons 100 and 103 that suggested an intron sit past the end of MCMV's shorter ORF. The only published m119 intron is 81 bp and does not reconcile the 1.9 kb ORF with the 1.6 kb transcript, so it is a leader intron that never touches the CDS; constraining the junction search to 81 nt, or to the 284-290 aa band, yields no solution in any genome. max_len 306 unchanged.",
     "anno": "Membrane glycoprotein UL119",
     "bit_cutoff": 67,
@@ -1863,6 +1866,7 @@
     "kmers": 1,
     "max_len": 306,
     "min_len": 195,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
@@ -3002,10 +3006,10 @@
     "upstream_ext": 1
    },
    "R33": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': 1, 'require_met_start': None}). The spliced product is R33_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 43 -> 372, half the lowest best-per-genome call (744.2 over 26 audited genomes, audit3), cap 500.",
     "anno": "G protein-coupled receptor homolog UL33",
     "bit_cutoff": 372,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3013,9 +3017,21 @@
     "kmers": 1,
     "max_len": 470,
     "min_len": 349,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "R33_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of R33 (42 refs: 2 exact deposit reconstructions + 40 grown by alignment). Spliced in MCMV (Davis-Poynter 1997, PMID 8995678) but NOT in RCMV (Beisser 1998, PMID 9499096); RCMV stays with the PSSM.",
+    "anno": "G protein-coupled receptor homolog UL33",
+    "feature_type": "CDS",
+    "gene_symbol": "R33",
+    "max_len": 511,
+    "min_len": 320,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "R34": {
     "_note": "9 Dec 2026: bit_cutoff 67 -> 500, half the lowest best-per-genome call (1197.2 over 26 audited genomes, audit3), cap 500.",
@@ -3049,6 +3065,7 @@
     "upstream_ext": 1
    },
    "R36": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': None, 'require_met_start': None}). The spliced product is R36_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 97 -> 428, half the lowest best-per-genome call (857.4 over 26 audited genomes, audit3), cap 500.",
     "anno": "Tegument protein vICA",
     "bit_cutoff": 428,
@@ -3059,9 +3076,21 @@
     "kmers": 1,
     "max_len": 537,
     "min_len": 445,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "R36_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of R36 (12 refs: 2 exact deposit reconstructions + 10 grown by alignment).",
+    "anno": "Tegument protein vICA",
+    "feature_type": "CDS",
+    "gene_symbol": "R36",
+    "max_len": 584,
+    "min_len": 402,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "R37": {
     "_note": "9 Dec 2026: bit_cutoff 29 -> 333, half the lowest best-per-genome call (667.9 over 26 audited genomes, audit3), cap 500.",

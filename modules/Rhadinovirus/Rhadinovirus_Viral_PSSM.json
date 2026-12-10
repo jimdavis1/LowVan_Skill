@@ -2668,10 +2668,10 @@
     "upstream_ext": 1
    },
    "ORF50": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': 1, 'require_met_start': None}). The spliced product is ORF50_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 57 -> 258, half the lowest best-per-genome call (517.7 over 100 audited genomes, audit3), cap 500.",
     "anno": "Replication and transcription activator",
     "bit_cutoff": 258,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2679,9 +2679,21 @@
     "kmers": 1,
     "max_len": 732,
     "min_len": 459,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "ORF50_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of ORF50 (351 refs: 42 exact deposit reconstructions (all Rhadinovirus deposits matching the RTA/MTA names, not only the collection) + 309 grown by alignment). Held-out control 40/40 exact, 0 wrong.",
+    "anno": "Replication and transcription activator",
+    "feature_type": "CDS",
+    "gene_symbol": "ORF50",
+    "max_len": 795,
+    "min_len": 442,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "ORF52": {
     "_note": "9 Dec 2026: bit_cutoff 28 -> 55, half the lowest best-per-genome call (111.3 over 101 audited genomes, audit3), cap 500.",
@@ -2764,10 +2776,10 @@
     "upstream_ext": 1
    },
    "ORF57": {
+    "_fix10c_note": "10 Dec 2026 fix10c: require_met_start 1 and copy_num removed (was {'copy_num': 1, 'require_met_start': None}). The spliced product is ORF57_SPL; this profile now only calls Met-started (unspliced-lineage) copies.",
     "_note": "9 Dec 2026: bit_cutoff 37 -> 98, half the lowest best-per-genome call (198.0 over 99 audited genomes, audit3), cap 500.",
     "anno": "Multifunctional expression regulator",
     "bit_cutoff": 98,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2775,9 +2787,21 @@
     "kmers": 1,
     "max_len": 489,
     "min_len": 360,
+    "require_met_start": 1,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
+   },
+   "ORF57_SPL": {
+    "_fix10c_note": "10 Dec 2026 fix10c: spliced product of ORF57 (372 refs: 47 exact deposit reconstructions (all Rhadinovirus deposits matching the RTA/MTA names, not only the collection) + 325 grown by alignment). Held-out control 45/45 exact, 0 wrong.",
+    "anno": "Multifunctional expression regulator",
+    "feature_type": "CDS",
+    "gene_symbol": "ORF57",
+    "max_len": 532,
+    "min_len": 357,
+    "segment": "Single DNA Segment",
+    "special": "splice",
+    "type": "CDS"
    },
    "ORF58": {
     "_note": "9 Dec 2026: bit_cutoff 30 -> 43 from the annotator trace (audit3): highest distant secondary hit 42.7, lowest best hit in a depositing taxon 149.1; 0 audited genome(s) lose a best hit below the new cutoff. 9 Dec 2026: bit_cutoff 43 -> 74, half the lowest best-per-genome call (149.1 over 100 audited genomes, audit3), cap 500.",
