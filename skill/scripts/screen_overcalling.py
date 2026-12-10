@@ -38,6 +38,36 @@ def profiles(f):
     return out
 
 
+def mechanism(blk, per):
+    """Classify multiplicity: a repeated locus, or calls of the wrong length.
+
+    Counting calls per genome cannot tell those apart, and only the second is
+    a cutoff problem. The feature's own min_len/max_len window is the handle;
+    the annotator never enforces it, so it is independent evidence.
+    """
+    lo, hi = blk.get("min_len"), blk.get("max_len")
+    if not lo or not hi or not per:
+        return "-"
+    tot = sum(len(v) for v in per.values())
+    inw = sum(1 for v in per.values() for h in v if lo <= h[2] <= hi)
+    nl = []
+    for v in per.values():
+        mg = []
+        for a, b in sorted((h[0], h[1]) for h in v if lo <= h[2] <= hi):
+            if mg and a <= mg[-1][1]:
+                mg[-1] = (mg[-1][0], max(mg[-1][1], b))
+            else:
+                mg.append((a, b))
+        nl.append(len(mg))
+    med = statistics.median(nl) if nl else 0
+    pct = 100.0 * inw / tot
+    if pct >= 85 and med >= 2:
+        return "repeated locus (%.0f%% in-window, %g loci/genome)" % (pct, med)
+    if pct < 60:
+        return "wrong length (%.0f%% in-window)" % pct
+    return "mixed (%.0f%% in-window)" % pct
+
+
 def main():
     J = json.load(open(INST))
     rows = []
@@ -46,6 +76,7 @@ def main():
                       and "." not in d):
         F = J.get(mod, {}).get("features", {})
         cnt, g = collections.Counter(), 0
+        hits = collections.defaultdict(lambda: collections.defaultdict(list))
         for p in glob.glob(os.path.join(AUD, mod, "Quality_GTOs", "*.qual.gto")):
             g += 1
             try:
@@ -53,8 +84,15 @@ def main():
             except Exception:
                 continue
             for f in G.get("features", []):
+                aa = len(f.get("protein_translation", "").rstrip("*"))
+                loc = (f.get("location") or [[None, None, None, 0]])[0]
+                try:
+                    st = int(loc[1]); ln = int(loc[3])
+                except Exception:
+                    st, ln = 0, 0
                 for k in profiles(f):
                     cnt[k] += 1
+                    hits[k][p].append((st, st + ln, aa))
         if not g:
             continue
         for k, v in F.items():
@@ -65,17 +103,27 @@ def main():
             nref = sum(1 for l in open(fa) if l.startswith(">")) \
                 if os.path.exists(fa) else 0
             rows.append((n / float(g), mod, k, v.get("special") or "-",
-                         v.get("copy_num"), nref, n, g))
+                         v.get("copy_num"), nref, n, g,
+                         mechanism(v, hits.get(k, {}))))
     rows.sort(reverse=True)
-    print("%-18s %-16s %-7s %5s %6s %7s %8s"
-          % ("module", "feature", "special", "cap", "refs", "calls", "/genome"))
-    print("-" * 78)
-    for r, mod, k, sp, cn, nref, n, g in rows:
-        print("%-18s %-16s %-7s %5s %6d %7d %8.1f"
-              % (mod, k[:16], sp, cn if cn is not None else "-", nref, n, r))
-    print("-" * 78)
-    print("%d feature(s) average >%.1f calls per genome; %d are splice"
-          % (len(rows), FLOOR, sum(1 for x in rows if x[3] == "splice")))
+    print("%-18s %-16s %-7s %5s %6s %7s %8s  %s"
+          % ("module", "feature", "special", "cap", "refs", "calls",
+             "/genome", "mechanism"))
+    print("-" * 96)
+    for r, mod, k, sp, cn, nref, n, g, mech in rows:
+        print("%-18s %-16s %-7s %5s %6d %7d %8.1f  %s"
+              % (mod, k[:16], sp, cn if cn is not None else "-",
+                 nref, n, r, mech))
+    print("-" * 96)
+    nrep = sum(1 for x in rows if x[8].startswith("repeated"))
+    print("%d feature(s) average >%.1f calls per genome; %d are splice; "
+          "%d are a repeated locus, not a defect"
+          % (len(rows), FLOOR, sum(1 for x in rows if x[3] == "splice"), nrep))
+    print("\nrepeated locus = most calls are the right length at >=2 disjoint\n"
+          "loci per genome (a herpesvirus inverted-repeat copy). Raising\n"
+          "bit_cutoff on one of these deletes real calls: see\n"
+          "measure_cutoff_from_trace.py. Uncharacterized features still take\n"
+          "no copy_num -- they are simply not a finding.")
 
 
 main()
