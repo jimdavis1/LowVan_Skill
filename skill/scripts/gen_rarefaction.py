@@ -47,6 +47,61 @@ if d.get("insufficient"):
             ("distinct strings, module", len(_mod) or d.get("module_total", 0)),
         ))
     _lst = lambda xs: "".join("<li><code>%s</code></li>" % _esc(x) for x in xs)
+
+    #  The declined page still carries a FIGURE. Two reasons, one editorial and
+    #  one mechanical. Editorially, "no curve" is not "no finding": the two
+    #  counts side by side are the finding, and they are what a reader came for.
+    #  Mechanically, gen_coverage_audit.py embeds this page's <figure> into the
+    #  coverage audit, and the shipping gate requires TWO <svg> there -- the
+    #  genome map and this. Without a figure the embed failed, the audit page
+    #  was left at its PREVIOUS contents, and the gate passed it as clean.
+    #
+    #  A grouped bar, not a curve: it asserts only the magnitudes measured.
+    #  Colours are the page's own --src/--mod tokens, which pass the six
+    #  categorical checks in both modes (worst adjacent dE 24.7 protan light,
+    #  26.8 dark; normal-vision 33.6/31.8; contrast >=3:1 on both surfaces).
+    #  Every bar is directly labelled, so no value is hidden behind a hover --
+    #  which matters because the extracted fragment carries no script.
+    _ns, _nm = d.get("n_proteins_source", 0), d.get("n_proteins_module", 0)
+    _ts = len(_src) or d.get("source_total", 0)
+    _tm = len(_mod) or d.get("module_total", 0)
+    _groups = [("proteins annotated", _ns, _nm), ("distinct strings", _ts, _tm)]
+    _peak = max([v for _, a, b in _groups for v in (a, b)] + [1])
+    _X0, _W, _BH, _PAIR, _GAP = 196.0, 352.0, 19.0, 3.0, 30.0
+    _bars, _y = [], 54.0
+    for _label, _vs, _vm in _groups:
+        _bars.append('<text x="%.0f" y="%.1f" class="cat">%s</text>'
+                     % (_X0 - 14, _y + _BH + _PAIR / 2 + 1, _esc(_label)))
+        for _v, _cls, _who in ((_vs, "src", "source"), (_vm, "mod", "module")):
+            _w = max(2.0, _W * _v / _peak)
+            _r = min(4.0, _w / 2)
+            #  square on the baseline, rounded on the data end
+            _bars.append(
+                '<path class="bar %s" d="M%.1f %.1f h%.1f a%.1f %.1f 0 0 1 %.1f %.1f '
+                'v%.1f a%.1f %.1f 0 0 1 %.1f %.1f h-%.1f z"><title>%s: %s</title></path>'
+                % (_cls, _X0, _y, _w - _r, _r, _r, _r, _r,
+                   _BH - 2 * _r, _r, _r, -_r, _r, _w - _r, _who, _v))
+            _bars.append('<text x="%.1f" y="%.1f" class="val">%s</text>'
+                         % (_X0 + _w + 7, _y + _BH - 5, _v))
+            _y += _BH + _PAIR
+        _y += _GAP - _PAIR
+    _FIGH = _y - _GAP + _PAIR + 14
+    _FIG = (
+      '<figure>\n'
+      '  <svg viewBox="0 0 640 %.0f" width="100%%" role="img" '
+      'aria-label="Proteins annotated and distinct annotation strings, source against this module">\n'
+      '    <g class="legend">'
+      '<rect x="196" y="12" width="11" height="11" rx="2" class="src"/>'
+      '<text x="213" y="22" class="leg">source annotation</text>'
+      '<rect x="348" y="12" width="11" height="11" rx="2" class="mod"/>'
+      '<text x="365" y="22" class="leg">this module</text></g>\n'
+      '    <line x1="196" y1="44" x2="196" y2="%.1f" class="axis"/>\n'
+      '    %s\n  </svg>\n'
+      '  <figcaption>Counted over the %s genome(s) both the source and the module '
+      'annotate. Bars are the measured counts, not a curve &mdash; the shared pool '
+      'is too small to rarefy.</figcaption>\n'
+      '</figure>' % (_FIGH, _y - _GAP + _PAIR, "\n    ".join(_bars),
+                     d.get("n_genomes", "&mdash;")))
     HTML = """<title>%(tax)s Vocabulary Saturation</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -81,6 +136,15 @@ if d.get("insufficient"):
   code { font-family:var(--mono); font-size:12.5px; }
   p { margin:0 0 10px; } p:last-child { margin-bottom:0; }
   .foot { color:var(--muted); font-size:12.5px; }
+  figure { margin:0; }
+  figcaption { color:var(--muted); font-size:12.5px; margin-top:10px; max-width:68ch; }
+  svg .bar.src, svg rect.src { fill:var(--src); }
+  svg .bar.mod, svg rect.mod { fill:var(--mod); }
+  svg .axis { stroke:var(--grid); stroke-width:1; }
+  svg text { font-family:var(--sans); fill:var(--ink); }
+  svg text.cat { font-size:13px; text-anchor:end; fill:var(--ink2); }
+  svg text.val { font-family:var(--mono); font-size:12.5px; font-variant-numeric:tabular-nums; }
+  svg text.leg { font-size:12px; fill:var(--ink2); }
 </style>
 <div class="wrap">
   <div>
@@ -98,7 +162,8 @@ if d.get("insufficient"):
   </div>
   <div class="card">
     <h2>What was measured</h2>
-    <table>%(rows)s</table>
+    %(fig)s
+    <table style="margin-top:18px">%(rows)s</table>
   </div>
   <div class="card">
     <h2>The collapse, stated directly</h2>
@@ -113,7 +178,7 @@ if d.get("insufficient"):
 </div>
 """ % {"tax": _esc(_a.taxon), "date": _esc(_a.date),
        "reason": _esc(d.get("reason", "the shared protein pool was below the floor.")),
-       "rows": _rows, "src": _lst(_src), "mod": _lst(_mod)}
+       "rows": _rows, "src": _lst(_src), "mod": _lst(_mod), "fig": _FIG}
     open(_a.out, "w").write(HTML)
     print("wrote %s (%d bytes) -- declined form, pool too small" % (_a.out, len(HTML)))
     sys.exit(0)

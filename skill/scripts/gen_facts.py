@@ -295,7 +295,19 @@ nanno = len({a["anno"] for a in agg})
 collapse = nstr / float(nanno) if nanno else 0
 if rar.get("unit") != "proteins": sys.exit("rarefaction.json is genome-level; re-run annotation_rarefaction.py")
 n_r = rar["n_genomes"]
-fold = rar["source_at_common"] / rar["module_at_common"] if rar["module_at_common"] else 0
+#  annotation_rarefaction.py writes a DECLINED record -- {"insufficient": ...,
+#  "reason": ...} with no curve -- when the module and the deposited table
+#  share too few proteins to rarefy honestly. A one-genome module such as
+#  Bossavirus overlaps on 9 proteins against a floor of 40. That is the right
+#  output, but this generator used to index the curve keys unconditionally and
+#  die with KeyError: 'module_at_common', leaving the PREVIOUS coverage-audit
+#  page in place -- which the content gate then passed, because a stale page
+#  contains everything it checks for. Say the module is too small instead.
+rar_declined = bool(rar.get("insufficient"))
+if rar_declined:
+    fold = 0
+else:
+    fold = rar["source_at_common"] / rar["module_at_common"] if rar["module_at_common"] else 0
 #  agg["anno"] is frozen into the collapse measurement when it is written, so
 #  it goes stale the moment a feature's annotation string is edited -- section
 #  02 showed the corrected Amdoparvovirus NS3 string while section 09 still
@@ -325,7 +337,9 @@ facts = {
    ["%d/%d" % (routed, ex), "exemplars routed"],
    [P(clean, n_p), panel_label + " genuinely clean"],
    ["%.1f\u00d7" % collapse, "string collapse"],
-   ["%.1f\u00d7" % fold, "vocabulary collapse at equal proteins sampled"]],
+   ["\u2014" if rar_declined else "%.1f\u00d7" % fold,
+    "too few shared proteins to rarefy" if rar_declined
+    else "vocabulary collapse at equal proteins sampled"]],
  "sections": [
   {"num": "01", "title": "What the module covers", "lede": pr["lede01"], "blocks":
     [{"type": "prose", "html": h} for h in pr["p01"][:1]] +
@@ -397,7 +411,15 @@ facts = {
   {"num": "09", "title": "What the vocabulary bought", "lede": pr["lede09"], "blocks": [
      {"type": "figure", "from": "%s-vocabulary-saturation.html" % slug},
      {"type": "table", "headers": ["feature", "annotation string", "source strings absorbed"], "rows": agg_rows},
-     {"type": "prose", "html": "Rarefaction over proteins: every annotated protein in the %s genomes both sources annotate "
+     {"type": "prose", "html":
+       ("No rarefaction curve is drawn for this module. The module and the deposited annotation table "
+        "share %s genome(s), carrying %s module calls against %s source product records &mdash; too few "
+        "to shuffle into a curve that would mean anything, so the measurement was declined rather than "
+        "estimated. %s The table above still reports what each feature's annotation string absorbed." %
+        (c(n_r), c(rar.get("n_proteins_module", 0)), c(rar.get("n_proteins_source", 0)),
+         rar.get("reason", "")))
+        if rar_declined else
+        "Rarefaction over proteins: every annotated protein in the %s genomes both sources annotate "
        "(%s source product records, %s module calls) shuffled %d times and drawn one at a time. Both curves start at zero. "
        "The source vocabulary reaches <b>%d</b> distinct strings, the module's <b>%d</b>. At the depth both reach, %s proteins, "
        "free text has used <b>%.1f strings against %.1f &mdash; a %.1f-fold difference.</b> "
@@ -422,7 +444,14 @@ print(json.dumps({"genus": G, "features": len(keys), "pssms": n_pssm, "dump_geno
   "panel": {"n": n_p, "noflag": noflag, "clean": clean, "flagged": flagged, "nothing": nothing,
             "flags": dict(ftally.most_common(12))},
   "selfrecall": [tot_c, tot_n], "collapse": round(collapse, 1), "nstrings": nstr, "unbound": len(unb),
-  "unbound_top": unb[:8], "rarefaction": {"genomes": n_r, "src_prot": rar["source"]["n"], "mod_prot": rar["module"]["n"],
-  "src": rar["source_total"], "mod": rar["module_total"], "common": rar["common_n"],
-  "src_knee": rar["source_knee"], "mod_knee": rar["module_knee"], "fold": round(fold, 1)}, "departures": {k: departures(k) for k in keys},
+  "unbound_top": unb[:8],
+  "rarefaction": ({"genomes": n_r, "declined": True, "reason": rar.get("reason", ""),
+                   "src_prot": rar.get("n_proteins_source", 0),
+                   "mod_prot": rar.get("n_proteins_module", 0),
+                   "src": rar.get("source_total", 0), "mod": rar.get("module_total", 0)}
+                  if rar_declined else
+                  {"genomes": n_r, "src_prot": rar["source"]["n"], "mod_prot": rar["module"]["n"],
+                   "src": rar["source_total"], "mod": rar["module_total"], "common": rar["common_n"],
+                   "src_knee": rar["source_knee"], "mod_knee": rar["module_knee"],
+                   "fold": round(fold, 1)}), "departures": {k: departures(k) for k in keys},
   "collections": {k: (reg[k]["n"] if k in reg else 0) for k in keys}}, indent=1))
