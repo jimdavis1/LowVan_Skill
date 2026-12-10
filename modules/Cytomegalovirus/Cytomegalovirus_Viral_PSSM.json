@@ -276,8 +276,9 @@
     "upstream_ext": 1
    },
    "GRH02": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 29 -> 37: removes 137 of 143 non-Met calls, keeps 8 of 8 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 29,
+    "bit_cutoff": 37,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -290,8 +291,9 @@
     "upstream_ext": 1
    },
    "GRH03": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 28 -> 32: removes 20 of 21 non-Met calls, keeps 8 of 8 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 28,
+    "bit_cutoff": 32,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -401,8 +403,9 @@
     "upstream_ext": 1
    },
    "GRH113": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 27 -> 42: removes 99 of 102 non-Met calls, keeps 20 of 20 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 27,
+    "bit_cutoff": 42,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -429,9 +432,10 @@
     "upstream_ext": 1
    },
    "GRH116": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 49 -> 115: removes 300 of 302 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 26 -> 49, half the lowest best-per-genome call (98.6 over 333 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 49,
+    "bit_cutoff": 115,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -444,8 +448,9 @@
     "upstream_ext": 1
    },
    "GRH119": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 35 -> 152: removes 293 of 302 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 35,
+    "bit_cutoff": 152,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -472,9 +477,10 @@
     "upstream_ext": 1
    },
    "GRH120": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 48 -> 257: removes 7 of 7 non-Met calls, keeps 24 of 24 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 32 -> 48 from the annotator trace (audit5): highest distant secondary hit 47.8, lowest best hit in a depositing taxon 515.0; 1 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 48,
+    "bit_cutoff": 257,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -487,9 +493,10 @@
     "upstream_ext": 1
    },
    "GRH125": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 43 -> 190: removes 280 of 294 non-Met calls, keeps 22 of 22 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 35 -> 43, half the lowest best-per-genome call (87.8 over 337 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 43,
+    "bit_cutoff": 190,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -502,8 +509,9 @@
     "upstream_ext": 1
    },
    "GRH135": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 197: removes 3 of 3 non-Met calls, keeps 18 of 18 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 197,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -571,8 +579,9 @@
     "upstream_ext": 1
    },
    "GRH157": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 81 -> 103: removes 2 of 2 non-Met calls, keeps 7 of 7 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 81,
+    "bit_cutoff": 103,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -672,9 +681,9 @@
     "upstream_ext": 1
    },
    "GRH17": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "anno": "Envelope glycoprotein UL4",
     "bit_cutoff": 50,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -716,9 +725,10 @@
     "upstream_ext": 1
    },
    "GRH172": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 90 -> 189: removes 2 of 2 non-Met calls, keeps 25 of 26 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 30 -> 90, half the lowest best-per-genome call (181.8 over 30 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 90,
+    "bit_cutoff": 189,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -760,8 +770,9 @@
     "upstream_ext": 1
    },
    "GRH177": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 39: removes 30 of 31 non-Met calls, keeps 9 of 9 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 39,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -774,8 +785,9 @@
     "upstream_ext": 1
    },
    "GRH178": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 35 -> 37: removes 44 of 46 non-Met calls, keeps 29 of 29 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 35,
+    "bit_cutoff": 37,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -788,8 +800,9 @@
     "upstream_ext": 1
    },
    "GRH179": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 51 -> 59: removes 117 of 122 non-Met calls, keeps 25 of 25 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 51,
+    "bit_cutoff": 59,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -816,8 +829,9 @@
     "upstream_ext": 1
    },
    "GRH180": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 31: removes 8 of 8 non-Met calls, keeps 16 of 16 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 31,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -976,9 +990,10 @@
     "upstream_ext": 1
    },
    "GRH205": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 35 -> 203: removes 1 of 1 non-Met calls, keeps 15 of 15 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 32 -> 35, half the lowest best-per-genome call (70.5 over 31 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 35,
+    "bit_cutoff": 203,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1005,8 +1020,9 @@
     "upstream_ext": 1
    },
    "GRH208": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 71: removes 285 of 298 non-Met calls, keeps 23 of 24 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 71,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1019,8 +1035,9 @@
     "upstream_ext": 1
    },
    "GRH212": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 28 -> 80: removes 1 of 1 non-Met calls, keeps 24 of 24 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 28,
+    "bit_cutoff": 80,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1033,9 +1050,10 @@
     "upstream_ext": 1
    },
    "GRH213": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 289: removes 2 of 2 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 25 -> 31, half the lowest best-per-genome call (63.9 over 335 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 289,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1063,8 +1081,9 @@
     "upstream_ext": 1
    },
    "GRH219": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 33: removes 3 of 3 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 33,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1105,8 +1124,9 @@
     "upstream_ext": 1
    },
    "GRH227": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 118: removes 8 of 8 non-Met calls, keeps 7 of 7 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 118,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1295,9 +1315,10 @@
     "upstream_ext": 1
    },
    "GRH48": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 68: removes 301 of 306 non-Met calls, keeps 8 of 8 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 25 -> 31 from the annotator trace (audit5): highest distant secondary hit 30.0, lowest best hit in a depositing taxon 199.5; 0 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 68,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1310,9 +1331,10 @@
     "upstream_ext": 1
    },
    "GRH49": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 75: removes 257 of 259 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 26 -> 31, half the lowest best-per-genome call (63.5 over 327 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 75,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1325,9 +1347,10 @@
     "upstream_ext": 1
    },
    "GRH51": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 32 -> 110: removes 1 of 1 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 28 -> 32 from the annotator trace (audit5): highest distant secondary hit 31.6, lowest best hit in a depositing taxon 303.1; 0 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 32,
+    "bit_cutoff": 110,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1355,9 +1378,10 @@
     "upstream_ext": 1
    },
    "GRH58": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 34 -> 70: removes 230 of 232 non-Met calls, keeps 24 of 24 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 29 -> 34 from the annotator trace (audit5): highest distant secondary hit 33.1, lowest best hit in a depositing taxon 265.4; 0 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 34,
+    "bit_cutoff": 70,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1370,9 +1394,10 @@
     "upstream_ext": 1
    },
    "GRH63": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 49 -> 180: removes 11 of 11 non-Met calls, keeps 16 of 16 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 26 -> 49, half the lowest best-per-genome call (98.6 over 30 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 49,
+    "bit_cutoff": 180,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1385,9 +1410,10 @@
     "upstream_ext": 1
    },
    "GRH65": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 30 -> 225: removes 5 of 5 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 25 -> 30, half the lowest best-per-genome call (61.6 over 31 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 30,
+    "bit_cutoff": 225,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1457,9 +1483,10 @@
     "upstream_ext": 1
    },
    "GRH79": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 47 -> 167: removes 8 of 8 non-Met calls, keeps 24 of 24 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 33 -> 47, half the lowest best-per-genome call (94.4 over 336 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 47,
+    "bit_cutoff": 167,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1472,8 +1499,9 @@
     "upstream_ext": 1
    },
    "GRH84": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 29 -> 30: removes 1 of 1 non-Met calls, keeps 321 of 321 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 29,
+    "bit_cutoff": 30,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1486,9 +1514,10 @@
     "upstream_ext": 1
    },
    "GRH86": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 155: removes 279 of 283 non-Met calls, keeps 27 of 27 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 26 -> 31 from the annotator trace (audit5): highest distant secondary hit 30.8, lowest best hit in a depositing taxon 307.8; 0 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 155,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1501,8 +1530,9 @@
     "upstream_ext": 1
    },
    "GRH88": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 26 -> 31: removes 1 of 1 non-Met calls, keeps 24 of 24 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 26,
+    "bit_cutoff": 31,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1545,8 +1575,9 @@
     "upstream_ext": 1
    },
    "GRH95": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 35: removes 707 of 730 non-Met calls, keeps 1 of 1 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 35,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1574,9 +1605,10 @@
     "upstream_ext": 1
    },
    "GRH99": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 35 -> 192: removes 1 of 1 non-Met calls, keeps 22 of 22 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 25 -> 35 from the annotator trace (audit5): highest distant secondary hit 34.3, lowest best hit in a depositing taxon 542.3; 0 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 35,
+    "bit_cutoff": 192,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1589,10 +1621,10 @@
     "upstream_ext": 1
    },
    "IRS1": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "bit_cutoff 1251->1254: exact-span co-call, foreign score measured on audit3 (derive_cutoffs_from_panel, 9 Dec 2026).",
     "anno": "Tegument protein IRS1",
     "bit_cutoff": 1254,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1649,8 +1681,9 @@
     "upstream_ext": 1
    },
    "O24": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 28 -> 33: removes 223 of 232 non-Met calls, keeps 30 of 30 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 28,
+    "bit_cutoff": 33,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1707,9 +1740,10 @@
     "upstream_ext": 1
    },
    "OG022": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 199: removes 2 of 2 non-Met calls, keeps 299 of 300 Met-started in-window calls (audit9 trace)",
     "_note": "bit_cutoff 27->31: exact-span co-call, foreign score measured on audit3 (derive_cutoffs_from_panel, 9 Dec 2026).",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 199,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1717,21 +1751,6 @@
     "kmers": 1,
     "max_len": 115,
     "min_len": 94,
-    "segment": "Single DNA Segment",
-    "type": "CDS",
-    "upstream_ext": 1
-   },
-   "OG027": {
-    "_note": "9 Dec 2026: bit_cutoff 32 -> 39, half the lowest best-per-genome call (78.2 over 299 audited genomes, audit5), cap 500.",
-    "anno": "Glycoprotein UL22A",
-    "bit_cutoff": 39,
-    "coverage_cutoff": 0.65,
-    "downstream_ext": 1,
-    "feature_type": "CDS",
-    "gene_symbol": "UL22A",
-    "kmers": 1,
-    "max_len": 112,
-    "min_len": 96,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
@@ -1767,8 +1786,9 @@
     "upstream_ext": 1
    },
    "OG313": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 41 -> 46: removes 2 of 2 non-Met calls, keeps 7 of 7 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 41,
+    "bit_cutoff": 46,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1825,9 +1845,10 @@
     "upstream_ext": 1
    },
    "OG317": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 49 -> 99: removes 1 of 1 non-Met calls, keeps 1 of 1 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 29 -> 49, half the lowest best-per-genome call (98.2 over 24 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 49,
+    "bit_cutoff": 99,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1868,8 +1889,9 @@
     "upstream_ext": 1
    },
    "OG321": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 26 -> 64: removes 258 of 266 non-Met calls, keeps 24 of 24 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 26,
+    "bit_cutoff": 64,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1882,8 +1904,9 @@
     "upstream_ext": 1
    },
    "OG322": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 28 -> 46: removes 262 of 270 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 28,
+    "bit_cutoff": 46,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1896,8 +1919,9 @@
     "upstream_ext": 1
    },
    "OG323": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 36: removes 130 of 135 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 36,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1939,8 +1963,9 @@
     "upstream_ext": 1
    },
    "OG326": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 125: removes 4 of 4 non-Met calls, keeps 17 of 17 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 125,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1953,8 +1978,9 @@
     "upstream_ext": 1
    },
    "OG327": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 249: removes 5 of 5 non-Met calls, keeps 13 of 13 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 249,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1967,8 +1993,9 @@
     "upstream_ext": 1
    },
    "OG328": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 28 -> 34: removes 7 of 7 non-Met calls, keeps 24 of 24 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 28,
+    "bit_cutoff": 34,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1981,9 +2008,10 @@
     "upstream_ext": 1
    },
    "OG330": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 37 -> 125: removes 223 of 234 non-Met calls, keeps 13 of 13 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 33 -> 37 from the annotator trace (audit5): highest distant secondary hit 36.6, lowest best hit in a depositing taxon 254.6; 80 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 37,
+    "bit_cutoff": 125,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -1996,9 +2024,10 @@
     "upstream_ext": 1
    },
    "OG331": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 34 -> 72: removes 4 of 4 non-Met calls, keeps 23 of 23 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 25 -> 34 from the annotator trace (audit5): highest distant secondary hit 33.9, lowest best hit in a depositing taxon 207.6; 237 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 34,
+    "bit_cutoff": 72,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2011,9 +2040,10 @@
     "upstream_ext": 1
    },
    "OG333": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 39 -> 214: removes 1 of 1 non-Met calls, keeps 8 of 8 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 29 -> 39, half the lowest best-per-genome call (78.2 over 336 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 39,
+    "bit_cutoff": 214,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2026,8 +2056,9 @@
     "upstream_ext": 1
    },
    "OG334": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 72: removes 1 of 1 non-Met calls, keeps 12 of 12 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 72,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2040,8 +2071,9 @@
     "upstream_ext": 1
    },
    "OG337": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 26 -> 43: removes 248 of 260 non-Met calls, keeps 25 of 26 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 26,
+    "bit_cutoff": 43,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2054,8 +2086,9 @@
     "upstream_ext": 1
    },
    "OG338": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 102: removes 1 of 1 non-Met calls, keeps 18 of 18 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 102,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2068,8 +2101,9 @@
     "upstream_ext": 1
    },
    "OG339": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 26 -> 32: removes 2 of 2 non-Met calls, keeps 14 of 14 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 26,
+    "bit_cutoff": 32,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2096,8 +2130,9 @@
     "upstream_ext": 1
    },
    "OG342": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 143: removes 1 of 1 non-Met calls, keeps 7 of 7 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 143,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2110,8 +2145,9 @@
     "upstream_ext": 1
    },
    "OG343": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 26 -> 48: removes 32 of 33 non-Met calls, keeps 17 of 17 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 26,
+    "bit_cutoff": 48,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2152,8 +2188,9 @@
     "upstream_ext": 1
    },
    "OG346": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 46 -> 50: removes 3 of 3 non-Met calls, keeps 24 of 25 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 46,
+    "bit_cutoff": 50,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2166,8 +2203,9 @@
     "upstream_ext": 1
    },
    "OG347": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 54 -> 77: removes 3 of 3 non-Met calls, keeps 17 of 17 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 54,
+    "bit_cutoff": 77,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2180,8 +2218,9 @@
     "upstream_ext": 1
    },
    "OG348": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 46 -> 102: removes 9 of 9 non-Met calls, keeps 1 of 1 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 46,
+    "bit_cutoff": 102,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2194,8 +2233,9 @@
     "upstream_ext": 1
    },
    "OG349": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 80 -> 234: removes 10 of 10 non-Met calls, keeps 1 of 1 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 80,
+    "bit_cutoff": 234,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2247,9 +2287,10 @@
     "upstream_ext": 1
    },
    "OG355": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 32 -> 215: removes 1 of 1 non-Met calls, keeps 15 of 15 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 26 -> 32, half the lowest best-per-genome call (64.3 over 30 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 32,
+    "bit_cutoff": 215,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2262,8 +2303,9 @@
     "upstream_ext": 1
    },
    "OG356": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 110: removes 9 of 9 non-Met calls, keeps 7 of 7 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 110,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2304,8 +2346,9 @@
     "upstream_ext": 1
    },
    "OG359": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 33 -> 112: removes 4 of 4 non-Met calls, keeps 5 of 5 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 33,
+    "bit_cutoff": 112,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2318,9 +2361,10 @@
     "upstream_ext": 1
    },
    "OG360": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 40 -> 84: removes 4 of 4 non-Met calls, keeps 8 of 8 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 32 -> 40, half the lowest best-per-genome call (81.6 over 28 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 40,
+    "bit_cutoff": 84,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2348,8 +2392,9 @@
     "upstream_ext": 1
    },
    "OG362": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 27 -> 29: removes 1 of 1 non-Met calls, keeps 1 of 1 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 27,
+    "bit_cutoff": 29,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2362,9 +2407,10 @@
     "upstream_ext": 1
    },
    "OG363": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 83 -> 178: removes 8 of 8 non-Met calls, keeps 1 of 1 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 27 -> 83, half the lowest best-per-genome call (167.9 over 24 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 83,
+    "bit_cutoff": 178,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2406,18 +2452,15 @@
     "upstream_ext": 1
    },
    "OG428": {
+    "_fix10b_note": "10 Dec 2026 fix10b: converted to special:splice (was PSSM {'bit_cutoff': 28, 'copy_num': None, 'min_len': 72, 'max_len': 81}; the PSSM call lacked the first exon and emitted a non-Met or truncated protein): 66 references; one 77-88 nt intron after an 83- or 86-nt first exon.",
     "anno": "Glycoprotein UL22A",
-    "bit_cutoff": 28,
-    "coverage_cutoff": 0.65,
-    "downstream_ext": 1,
     "feature_type": "CDS",
     "gene_symbol": "UL22A",
-    "kmers": 1,
-    "max_len": 81,
-    "min_len": 72,
+    "max_len": 115,
+    "min_len": 95,
     "segment": "Single DNA Segment",
-    "type": "CDS",
-    "upstream_ext": 1
+    "special": "splice",
+    "type": "CDS"
    },
    "OG446": {
     "_note": "9 Dec 2026: bit_cutoff 25 -> 28, half the lowest best-per-genome call (56.6 over 23 audited genomes, audit5), cap 500.",
@@ -2452,10 +2495,10 @@
     "PMID_claude_generated": [
      "35105802"
     ],
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: called in both TRL and IRL copies in 10 genomes (distinct loci, opposite strands)",
     "_note": "9 Dec 2026: bit_cutoff 33 -> 67, half the lowest best-per-genome call (134.4 over 328 audited genomes, audit5), cap 500.",
     "anno": "SLFN11 degradation factor RL1",
     "bit_cutoff": 67,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2468,10 +2511,10 @@
     "upstream_ext": 1
    },
    "RL10": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 34 -> 75, half the lowest best-per-genome call (151.0 over 304 audited genomes, audit5), cap 500.",
     "anno": "Envelope glycoprotein RL10",
     "bit_cutoff": 75,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2484,10 +2527,10 @@
     "upstream_ext": 1
    },
    "RL11": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 54 -> 84, half the lowest best-per-genome call (169.9 over 303 audited genomes, audit5), cap 500.",
     "anno": "Membrane glycoprotein RL11",
     "bit_cutoff": 84,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2573,9 +2616,9 @@
     "upstream_ext": 1
    },
    "RL12": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "anno": "Membrane protein RL12",
     "bit_cutoff": 108,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2588,9 +2631,9 @@
     "upstream_ext": 1
    },
    "RL13": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions) | bit_cutoff 72 -> 120: human own-locus calls >=169.9; calls on the RL12 locus <=105.1 (128 genomes); drops 21 weak macaque calls (80-101 bits) inseparable from the RL12 shadow",
     "anno": "Membrane protein RL13",
-    "bit_cutoff": 72,
-    "copy_num": 1,
+    "bit_cutoff": 120,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2617,9 +2660,10 @@
     "upstream_ext": 1
    },
    "RL6": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 87 -> 227: removes 13 of 13 non-Met calls, keeps 176 of 178 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 76 -> 87, half the lowest best-per-genome call (175.3 over 188 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 87,
+    "bit_cutoff": 227,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2647,8 +2691,9 @@
     "upstream_ext": 1
    },
    "RL9A": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 25 -> 98: removes 3 of 3 non-Met calls, keeps 296 of 309 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 25,
+    "bit_cutoff": 98,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2803,10 +2848,10 @@
     "upstream_ext": 1
    },
    "TRS1": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: macaque-lineage calls (336-364 bits) are lost at the 1250 cutoff that clears the IRS1-locus shadow | bit_cutoff 313 -> 1250: human own-locus calls 392-1595 (293 of 300 >=1250); calls on the IRS1 locus 1110-1212 (289 genomes); drops 31 macaque-lineage calls (336-364)",
     "_note": "window widened to span the 691-812 aa deposited products after the 8 Dec 2026 re-audit flagged 121 calls that agree with those deposits.",
     "anno": "Tegument protein TRS1",
-    "bit_cutoff": 313,
-    "copy_num": 2,
+    "bit_cutoff": 1250,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -2834,10 +2879,10 @@
     "upstream_ext": 1
    },
    "UL10": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10) | bit_cutoff 78 -> 100: own-locus calls >=126.3 bits; calls on the UL11 locus <=79.7 (16 genomes, non-Met)",
     "_note": "window widened to span the 232-259 aa deposited products after the 8 Dec 2026 re-audit flagged 16 calls that agree with those deposits.",
     "anno": "Membrane protein UL10",
-    "bit_cutoff": 78,
-    "copy_num": 1,
+    "bit_cutoff": 100,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3092,19 +3137,15 @@
     "type": "CDS"
    },
    "UL123": {
+    "_fix10b_note": "10 Dec 2026 fix10b: converted to special:splice (was PSSM {'bit_cutoff': 78, 'copy_num': 1, 'min_len': 358, 'max_len': 591}; the PSSM call lacked the first exon and emitted a non-Met or truncated protein): 92 references; two introns, exon 2/3 junctions identical to the IE2 (UL122) references (SD 71, SA 188, SD 372), intron 2 89-170 nt; the owl-monkey reference (50290) has its own junction positions.",
     "anno": "Regulatory protein IE1",
-    "bit_cutoff": 78,
-    "copy_num": 1,
-    "coverage_cutoff": 0.65,
-    "downstream_ext": 1,
     "feature_type": "CDS",
     "gene_symbol": "UL123",
-    "kmers": 1,
-    "max_len": 591,
-    "min_len": 358,
+    "max_len": 510,
+    "min_len": 470,
     "segment": "Single DNA Segment",
-    "type": "CDS",
-    "upstream_ext": 1
+    "special": "splice",
+    "type": "CDS"
    },
    "UL124": {
     "anno": "Membrane protein UL124",
@@ -3133,8 +3174,9 @@
     "type": "CDS"
    },
    "UL13": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 41 -> 714: removes 3 of 3 non-Met calls, keeps 298 of 305 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 41,
+    "bit_cutoff": 714,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3147,10 +3189,10 @@
     "upstream_ext": 1
    },
    "UL130": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 40 -> 46, half the lowest best-per-genome call (92.4 over 315 audited genomes, audit5), cap 500.",
     "anno": "Envelope glycoprotein UL130",
     "bit_cutoff": 46,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3217,10 +3259,10 @@
      "30089695",
      "36747736"
     ],
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 59 -> 61 from the annotator trace (audit5): highest distant secondary hit 60.8, lowest best hit in a depositing taxon 468.8; 0 audited genome(s) lose a best hit below the new cutoff. 9 Dec 2026: bit_cutoff 61 -> 96, half the lowest best-per-genome call (192.2 over 290 audited genomes, audit5), cap 500.",
     "anno": "Reactivation determinant UL135",
     "bit_cutoff": 96,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3237,10 +3279,10 @@
      "26933055",
      "25878111"
     ],
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 28 -> 85, half the lowest best-per-genome call (171.8 over 290 audited genomes, audit5), cap 500.",
     "anno": "Latency and reactivation regulator UL136",
     "bit_cutoff": 85,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3257,10 +3299,10 @@
      "19297488",
      "27512069"
     ],
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "window widened to span the 168-169 aa deposited products after the 8 Dec 2026 re-audit flagged 1 calls that agree with those deposits. 9 Dec 2026: bit_cutoff 36 -> 72, half the lowest best-per-genome call (146.0 over 289 audited genomes, audit5), cap 500.",
     "anno": "Latency determinant UL138",
     "bit_cutoff": 72,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3273,16 +3315,16 @@
     "upstream_ext": 1
    },
    "UL139": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10) | min_len 125 -> 115: 49 human genomes call 116-121 aa, all Met-started",
     "anno": "Membrane glycoprotein UL139",
     "bit_cutoff": 50,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
     "gene_symbol": "UL139",
     "kmers": 1,
     "max_len": 155,
-    "min_len": 125,
+    "min_len": 115,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
@@ -3303,9 +3345,10 @@
     "upstream_ext": 1
    },
    "UL140": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 83 -> 339: removes 2 of 2 non-Met calls, keeps 282 of 282 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 28 -> 83, half the lowest best-per-genome call (167.9 over 286 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 83,
+    "bit_cutoff": 339,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3318,10 +3361,10 @@
     "upstream_ext": 1
    },
    "UL141": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "_note": "9 Dec 2026: bit_cutoff 106 -> 110 from the annotator trace (audit5): highest distant secondary hit 109.4, lowest best hit in a depositing taxon 478.0; 0 audited genome(s) lose a best hit below the new cutoff. 9 Dec 2026: bit_cutoff 110 -> 178, half the lowest best-per-genome call (357.5 over 315 audited genomes, audit5), cap 500.",
     "anno": "Membrane glycoprotein UL141",
     "bit_cutoff": 178,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3334,9 +3377,9 @@
     "upstream_ext": 1
    },
    "UL142": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "anno": "Membrane glycoprotein UL142",
     "bit_cutoff": 41,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3349,9 +3392,9 @@
     "upstream_ext": 1
    },
    "UL144": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "anno": "Membrane glycoprotein UL144",
     "bit_cutoff": 34,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3367,10 +3410,10 @@
     "PMID_claude_generated": [
      "32075763"
     ],
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "_note": "9 Dec 2026: bit_cutoff 29 -> 31 from the annotator trace (audit5): highest distant secondary hit 30.8, lowest best hit in a depositing taxon 73.6; 0 audited genome(s) lose a best hit below the new cutoff. 9 Dec 2026: bit_cutoff 31 -> 36, half the lowest best-per-genome call (73.6 over 320 audited genomes, audit5), cap 500.",
     "anno": "STAT2 degradation factor UL145",
     "bit_cutoff": 36,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3384,9 +3427,9 @@
    },
    "UL146": {
     "_fix10_note": "{'bit_cutoff': 35, 'coverage_cutoff': 0.65} -> {'bit_cutoff': 45, 'coverage_cutoff': 0.8}: 144 aa secondary calls at 37-45 bits; out-of-window 28->1. Cost: 7 genomes lose a 38-45-bit call (2 in-window: 188763.17, one 47929); UL146 is hypervariable; measured 10 Dec 2026 from the audit9 annotator trace (fix10/cut_eval.py, sweep.py, covsweep.py); Jim 10 Dec",
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "anno": "Chemokine vCXCL1",
     "bit_cutoff": 45,
-    "copy_num": 1,
     "coverage_cutoff": 0.8,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3443,9 +3486,9 @@
     "upstream_ext": 1
    },
    "UL147": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "anno": "Chemokine vCXCL2",
     "bit_cutoff": 47,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3458,26 +3501,26 @@
     "upstream_ext": 1
    },
    "UL147A": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions) | min_len 70 -> 62: 27 macaque-lineage genomes call 64-67 aa, all Met-started",
     "_note": "9 Dec 2026: bit_cutoff 29 -> 45, half the lowest best-per-genome call (90.1 over 296 audited genomes, audit5), cap 500.",
     "anno": "Membrane protein UL147A",
     "bit_cutoff": 45,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
     "gene_symbol": "UL147A",
     "kmers": 1,
     "max_len": 83,
-    "min_len": 70,
+    "min_len": 62,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
    },
    "UL148": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "_note": "window widened to span the 316-349 aa deposited products after the 8 Dec 2026 re-audit flagged 10 calls that agree with those deposits. 9 Dec 2026: bit_cutoff 25 -> 44, half the lowest best-per-genome call (89.4 over 325 audited genomes, audit5), cap 500.",
     "anno": "Membrane protein UL148",
     "bit_cutoff": 44,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3580,9 +3623,10 @@
     "upstream_ext": 1
    },
    "UL15A": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 32 -> 86: removes 2 of 2 non-Met calls, keeps 300 of 301 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 26 -> 32 from the annotator trace (audit5): highest distant secondary hit 31.6, lowest best hit in a depositing taxon 85.1; 0 audited genome(s) lose a best hit below the new cutoff.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 32,
+    "bit_cutoff": 86,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3595,10 +3639,10 @@
     "upstream_ext": 1
    },
    "UL16": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 33 -> 117, half the lowest best-per-genome call (235.0 over 304 audited genomes, audit5), cap 500.",
     "anno": "Membrane glycoprotein UL16",
     "bit_cutoff": 117,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3611,9 +3655,9 @@
     "upstream_ext": 1
    },
    "UL18": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "anno": "Membrane glycoprotein UL18",
     "bit_cutoff": 60,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3789,8 +3833,9 @@
     "type": "CDS"
    },
    "UL30": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 170: removes 4 of 4 non-Met calls, keeps 318 of 327 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 170,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -3803,6 +3848,7 @@
     "upstream_ext": 1
    },
    "UL30A": {
+    "_fix10b_note": "10 Dec 2026 fix10b: upstream_ext 1 -> 0 and start_to_met 1. UL30A initiates at an ACG codon (Gatherer et al. 2011, PMID 22109557; Merlin NC_006273 carries transl_except ACG->Met, 79 aa). upstream_ext walked past the ACG to a stop and emitted a 118 aa non-Met protein in 296 genomes; the protein now starts at the ACG and reads Met, as GenBank does. The profile was rebuilt with Thr (the genomic ACG) in column 1 in place of the depositors' Met, so the hit includes the start codon; the alignment shipped carries the same change (original in fix10b/ul30a/1.fa.orig). Verified on 2 HCMV genomes: 79 aa MACRDARW..., identical to the 39 deposited UL30A proteins.",
     "anno": "Uncharacterized lineage-specific protein",
     "bit_cutoff": 27,
     "coverage_cutoff": 0.65,
@@ -3813,8 +3859,9 @@
     "max_len": 106,
     "min_len": 73,
     "segment": "Single DNA Segment",
+    "start_to_met": 1,
     "type": "CDS",
-    "upstream_ext": 1
+    "upstream_ext": 0
    },
    "UL31": {
     "PMID_claude_generated": [
@@ -3852,20 +3899,16 @@
     "upstream_ext": 1
    },
    "UL33": {
+    "_fix10b_note": "10 Dec 2026 fix10b: converted to special:splice (was PSSM {'bit_cutoff': 169, 'copy_num': 1, 'min_len': 309, 'max_len': 437}; the PSSM call lacked the first exon and emitted a non-Met or truncated protein): 91 references from 4 taxa; one 76-122 nt intron after a 24- or 27-nt first exon (MDTIIHNT[T]).",
     "_note": "9 Dec 2026: bit_cutoff 88 -> 169, half the lowest best-per-genome call (339.7 over 337 audited genomes, audit5), cap 500.",
     "anno": "G protein-coupled receptor homolog UL33",
-    "bit_cutoff": 169,
-    "copy_num": 1,
-    "coverage_cutoff": 0.65,
-    "downstream_ext": 1,
     "feature_type": "CDS",
     "gene_symbol": "UL33",
-    "kmers": 1,
-    "max_len": 437,
-    "min_len": 309,
+    "max_len": 430,
+    "min_len": 380,
     "segment": "Single DNA Segment",
-    "type": "CDS",
-    "upstream_ext": 1
+    "special": "splice",
+    "type": "CDS"
    },
    "UL34": {
     "PMID_claude_generated": [
@@ -3956,9 +3999,9 @@
     "upstream_ext": 1
    },
    "UL40": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "anno": "Membrane glycoprotein UL40",
     "bit_cutoff": 26,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4163,10 +4206,10 @@
     "upstream_ext": 1
    },
    "UL51": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 30 -> 62, half the lowest best-per-genome call (124.0 over 308 audited genomes, audit5), cap 500.",
     "anno": "DNA packaging protein UL33",
     "bit_cutoff": 62,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4275,9 +4318,9 @@
     "upstream_ext": 1
    },
    "UL6": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "anno": "Membrane protein UL6",
     "bit_cutoff": 58,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4306,10 +4349,10 @@
     "upstream_ext": 1
    },
    "UL7": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "bit_cutoff raised from 60 to 60 on 8 Dec 2026: at 30 this profile called its paralogous neighbours across the tandem RL11 array. 60 removes every spurious call and costs the call in 31 non-human-primate CMV genomes, listed in findings/cmv_simian_clade.json, which deposit too few sequences to build a divergent-clade profile from.",
     "anno": "Membrane glycoprotein UL7",
     "bit_cutoff": 60,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4370,10 +4413,10 @@
     "upstream_ext": 1
    },
    "UL73": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "window widened to span the 103-138 aa deposited products after the 8 Dec 2026 re-audit flagged 3 calls that agree with those deposits.",
     "anno": "Envelope glycoprotein N",
     "bit_cutoff": 52,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4402,20 +4445,16 @@
     "upstream_ext": 1
    },
    "UL74A": {
+    "_fix10b_note": "10 Dec 2026 fix10b: converted to special:splice (was PSSM {'bit_cutoff': 29, 'copy_num': 1, 'min_len': 50, 'max_len': 77}; the PSSM call lacked the first exon and emitted a non-Met or truncated protein): 82 references; every human deposit reproduced byte for byte with a 14-nt first exon (MALT) and one 668-698 nt intron. The 4 macaque-lineage deposits (56 aa) are unspliced and are not modelled.",
     "_note": "length window set from the 17 deposited products (56-70), NOT from the called lengths; the calls are truncated and this feature is expected to fail the length audit until the profile's N-terminus is fixed.",
     "anno": "Envelope glycoprotein 24",
-    "bit_cutoff": 29,
-    "copy_num": 1,
-    "coverage_cutoff": 0.65,
-    "downstream_ext": 1,
     "feature_type": "CDS",
     "gene_symbol": "UL74A",
-    "kmers": 1,
-    "max_len": 77,
-    "min_len": 50,
+    "max_len": 80,
+    "min_len": 60,
     "segment": "Single DNA Segment",
-    "type": "CDS",
-    "upstream_ext": 1
+    "special": "splice",
+    "type": "CDS"
    },
    "UL75": {
     "_note": "window widened to span the 697-767 aa deposited products after the 8 Dec 2026 re-audit flagged 1 calls that agree with those deposits. 9 Dec 2026: bit_cutoff 29 -> 221, half the lowest best-per-genome call (443.4 over 337 audited genomes, audit5), cap 500.",
@@ -4586,9 +4625,9 @@
     "upstream_ext": 1
    },
    "UL83": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: two adjacent paralogues (540/544 aa) in 28 macaque-lineage genomes",
     "anno": "Tegument protein pp65",
     "bit_cutoff": 234,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4867,10 +4906,10 @@
     "upstream_ext": 1
    },
    "US10": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 26 -> 72, half the lowest best-per-genome call (144.1 over 296 audited genomes, audit5), cap 500.",
     "anno": "Membrane glycoprotein US10",
     "bit_cutoff": 72,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4883,10 +4922,10 @@
     "upstream_ext": 1
    },
    "US11": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "_note": "bit_cutoff 74->81: exact-span co-call, foreign score measured on audit3 (derive_cutoffs_from_panel, 9 Dec 2026).",
     "anno": "Membrane glycoprotein US11",
     "bit_cutoff": 81,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4899,9 +4938,9 @@
     "upstream_ext": 1
    },
    "US12": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "anno": "Membrane protein US12",
     "bit_cutoff": 77,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4929,10 +4968,10 @@
     "upstream_ext": 1
    },
    "US14": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 120 -> 151, half the lowest best-per-genome call (303.1 over 305 audited genomes, audit5), cap 500.",
     "anno": "Membrane protein US14",
     "bit_cutoff": 151,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4945,10 +4984,10 @@
     "upstream_ext": 1
    },
    "US15": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 89 -> 145, half the lowest best-per-genome call (290.8 over 305 audited genomes, audit5), cap 500.",
     "anno": "Membrane protein US15",
     "bit_cutoff": 145,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -4961,10 +5000,10 @@
     "upstream_ext": 1
    },
    "US16": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 91 -> 140, half the lowest best-per-genome call (281.2 over 301 audited genomes, audit5), cap 500. bit_cutoff 140->166: exact-span co-call, foreign score measured on audit3 (derive_cutoffs_from_panel, 9 Dec 2026).",
     "anno": "Membrane protein US16",
     "bit_cutoff": 166,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -5025,17 +5064,17 @@
     "upstream_ext": 1
    },
    "US2": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions) | min_len 184 -> 165: 16 macaque-lineage genomes call 167-170 aa, all Met-started",
     "_note": "bit_cutoff 55->56: exact-span co-call, foreign score measured on audit3 (derive_cutoffs_from_panel, 9 Dec 2026).",
     "anno": "Membrane glycoprotein US2",
     "bit_cutoff": 56,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
     "gene_symbol": "US2",
     "kmers": 1,
     "max_len": 241,
-    "min_len": 184,
+    "min_len": 165,
     "segment": "Single DNA Segment",
     "type": "CDS",
     "upstream_ext": 1
@@ -5121,9 +5160,10 @@
     "upstream_ext": 1
    },
    "US26": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 172 -> 1151: removes 6 of 6 non-Met calls, keeps 320 of 328 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 148 -> 172, half the lowest best-per-genome call (344.7 over 336 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 172,
+    "bit_cutoff": 1151,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -5136,10 +5176,10 @@
     "upstream_ext": 1
    },
    "US27": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: lineage-specific, called in <=30% of 32 non-human primate CMV genomes (audit10)",
     "_note": "9 Dec 2026: bit_cutoff 186 -> 210, half the lowest best-per-genome call (421.4 over 305 audited genomes, audit5), cap 500.",
     "anno": "Envelope glycoprotein US27",
     "bit_cutoff": 210,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -5241,10 +5281,10 @@
     "upstream_ext": 1
    },
    "US3": {
+    "_fix10b_note": "10 Dec 2026 fix10b: copy_num removed: absent from >=4 of 285 otherwise-complete human genomes, never annotated by the depositor there (passaged/BAC-strain deletions)",
     "_note": "bit_cutoff raised from 60 to 60 on 8 Dec 2026: at 30 this profile called its paralogous neighbours across the tandem RL11 array. 60 removes every spurious call and costs the call in 31 non-human-primate CMV genomes, listed in findings/cmv_simian_clade.json, which deposit too few sequences to build a divergent-clade profile from. 9 Dec 2026: bit_cutoff 60 -> 109, half the lowest best-per-genome call (218.4 over 289 audited genomes, audit5), cap 500.",
     "anno": "Membrane glycoprotein US3",
     "bit_cutoff": 109,
-    "copy_num": 1,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -5273,9 +5313,10 @@
     "upstream_ext": 1
    },
    "US31": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 105 -> 106: removes 2 of 2 non-Met calls, keeps 303 of 303 Met-started in-window calls (audit9 trace)",
     "_note": "bit_cutoff 84->105: exact-span co-call, foreign score measured on audit3 (derive_cutoffs_from_panel, 9 Dec 2026).",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 105,
+    "bit_cutoff": 106,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -5302,9 +5343,10 @@
     "upstream_ext": 1
    },
    "US33A": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 31 -> 86: removes 1 of 1 non-Met calls, keeps 303 of 303 Met-started in-window calls (audit9 trace)",
     "_note": "9 Dec 2026: bit_cutoff 25 -> 31, half the lowest best-per-genome call (63.9 over 303 audited genomes, audit5), cap 500.",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 31,
+    "bit_cutoff": 86,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",
@@ -5332,8 +5374,9 @@
     "upstream_ext": 1
    },
    "US34A": {
+    "_fix10b_note": "10 Dec 2026 fix10b: bit_cutoff 27 -> 90: removes 2 of 2 non-Met calls, keeps 303 of 304 Met-started in-window calls (audit9 trace)",
     "anno": "Uncharacterized lineage-specific protein",
-    "bit_cutoff": 27,
+    "bit_cutoff": 90,
     "coverage_cutoff": 0.65,
     "downstream_ext": 1,
     "feature_type": "CDS",

@@ -933,10 +933,89 @@ paged. `gate_pages.py` now fails a module whose map source is missing or older t
 ARTIFACTS.md. Nine modules ship at audit9. The seven fix10 modules (Percavirus, Muromegalovirus, Mardivirus,
 Rhadinovirus, Simplexvirus, Cytomegalovirus, Varicellovirus) ship at audit10, with maps built from audit10.
 Genome quality at audit10, good/poor: Percavirus 13/16, Muromegalovirus 15/12, Mardivirus 112/30,
-Rhadinovirus 62/41, Simplexvirus 232/167, Cytomegalovirus 0/337, Varicellovirus 211/242. PMIDs still carry the
+Rhadinovirus 62/41, Simplexvirus 232/167, Cytomegalovirus 0/337 (286/51 after fix10b, section 25), Varicellovirus 211/242. PMIDs still carry the
 claude-generated marker (Jim, 10 Dec: not a blocker).
 
-**Known limit at ship.** Cytomegalovirus is 0 good / 337 poor at both audit9 and audit10. The causes are the
-ULb' genes (UL133-UL142), which passaged lab strains have lost but which carry copy_num, plus feature length
-windows that flag 142 otherwise-clean genomes. The calls themselves are not affected; the verdict is. A fix by
-the fix10 procedure is proposed.
+**Superseded (fix10b, below).** At audit9 and audit10 Cytomegalovirus was 0 good / 337 poor. The diagnosis
+then was ULb' copy_num and length windows. The fix found a second, larger cause: spliced genes called as a lone
+second exon.
+
+## 25. fix10b: Cytomegalovirus (10 Dec)
+
+Jim: "go ahead and fix cytomegalovirus." Then: "There are real non-Met starting proteins in real-life, but those
+need literature verification." Work is in `~/lowvan_scratch/herpes/fix10b/`. The installed JSON was patched
+(`patch.py`), never regenerated. Every changed feature carries `_fix10b_note`.
+
+**Why the genomes were poor.** 7,349 CDS calls in audit10 began without a Met (6,028 of them on
+Uncharacterized features). Each named non-Met feature was classified against the deposits and the literature
+(`nonmet_table.tsv`, `nonmet_verdicts.tsv`, `lit_nonmet.tsv`).
+- gp24/UL74A, UL33, UL22A (OG428) and IE1 (UL123) are spliced. They had been called as exon 2 alone.
+- UL30A is a real ACG start (Gatherer 2011, PMID 22109557).
+- The rest were shadow calls (a profile calling a neighbouring gene's locus), strain deletions, or
+  copy-number variation.
+
+**Splice references by exact reconstruction** (`exact_splice_refs.py`). Find the fewest GT..AG introns that
+reproduce a depositor's .CDS. protein byte for byte, and keep the solution only if it is unique at that intron
+count. Parsimony was essential: without it, repeats gave hundreds of equivalent paths. `.peg.` ids (RAST's own
+calls) are never used.
+
+The old splice_build pipeline had silently SKIPped UL123 ("no intron count reproduced a deposit"; the refiner
+also choked on a 3-intron header). It never queued UL33 at all.
+
+**Growing the references** (`grow_refs.py`). Genomes without a deposit get references by carrying the closest
+reference's junctions through a blastn alignment. A candidate is accepted only with canonical sites, an ATG, a
+stop, the length window, and at least 90% aa identity. Held-out control: 328 exact, 0 wrong.
+
+The caller (get_splice_variant_features.pl) needs the 21-nt SD/SA windows to match a reference exactly, so one
+SNP in a window drops the call; growing is what restores those genomes.
+
+Reference counts: UL74A 98, UL33 117, OG428 78, UL123 106. The four PSSMs were parked in
+`retired_splice_pssms/Cytomegalovirus`.
+
+**OG027 retired.** A second "Glycoprotein UL22A" profile only ever called the human exon-2 fragment (217/217
+non-Met in audit10). The grower's miss list keyed on the function string, so OG027's fragment hid 10 genomes
+from it. Splice validation now keys on the splice caller's family_assignments tag.
+
+**UL30A** has upstream_ext 0 and start_to_met 1. The profile was rebuilt with Thr in column 1: without it,
+start_to_met gave MCRDARW (78 aa). It now emits MACRDARW (79 aa, the deposit), from ACG in every lineage. The
+control rebuild of the original profile was byte-identical.
+
+**copy_num** was removed from:
+- 23 lineage-specific features;
+- 13 strain-variable features (ULb' and US deletions confirmed by the deposits: 0 of ~150 missing gene-genome
+  pairs are annotated by the depositor);
+- pp65, RL1 and TRS1, which vary in copy number.
+
+**Cutoffs.**
+- UL10 100, RL13 120, TRS1 1250: these profiles were calling neighbouring loci.
+- 71 Uncharacterized cutoffs were raised (`unc_sweep.py`). Each removes at least 95% of that feature's non-Met
+  calls and keeps at least 95% of its Met-started in-window calls.
+
+**Windows.** min_len lowered for UL139 (115), UL147A (62) and US2 (165).
+
+**Result.**
+- audit11: 286 good / 51 poor (from 0/337). Non-Met CDS 7,349 -> 1,488.
+- audit12, with grown refs and UL30A: non-Met CDS 1,170.
+- audit13 (shipped), with OG027 retired and 9 more UL22A refs: 286 good / 51 poor, non-Met CDS 1,160. Human
+  genomes with no spliced call: UL74A 3, UL33 4, UL22A 4, IE1 8; all but one are Poor assemblies.
+- Every called genome with a deposit reproduces it exactly: UL74A 60/60, UL33 66/66, OG428 48/48, UL123 61/61.
+- The remaining poor genomes lack core genes (incomplete assemblies).
+
+**Known limits.**
+- UL74A in macaque-lineage CMVs is deposited unspliced (56 aa) and is not modelled.
+- TRS1 loses its macaque-lineage calls at the 1250 cutoff.
+- RL13 loses 21 weak macaque-lineage calls.
+- UL51 and UL73 are a macaque-lineage recall gap (copy_num dropped).
+- 28 Uncharacterized features have non-Met calls that no cutoff separates.
+- GRH38 (macaque-lineage UL22A homologue): 8 of 28 calls are non-Met. One deposit supports an internal Met
+  start 23 aa downstream. Open.
+
+**The rest of the family.** The same check on 22 more non-Met features found further spliced genes:
+- RTA and MTA (ORF50/ORF57) in Rhadino-, Perca- and Macavirus;
+- Muromegalovirus R36, E73_5 and R118;
+- Proboscivirus U12, U42, EE23 and E24B;
+- Scutavirus ORF13;
+- EBNA-LP, whose 2-nt first exon needs a literature-anchored reference.
+
+It also found ATG start errors in Simplexvirus UL9, Varicellovirus UL56 and Scutavirus UL5. All of these are
+proposed in DECISIONS_FOR_JIM.md and not yet done.
