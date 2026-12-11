@@ -1082,3 +1082,8 @@ any module.
   choice; the other is unchecked.
 - Mardivirus still has 2,091 non-Met CDS on other features, and Simplexvirus 14,274, mostly Uncharacterized.
   These are left for a later pass.
+
+**Measured limits on the pages.** After shipping, the coverage-audit pages for Rhadinovirus, Macavirus,
+Proboscivirus, Mardivirus and Simplexvirus gained the measured limits above. Rhadinovirus's stale "20 of 20" held-out figure was
+replaced. Of the remaining non-Met calls, 1,867 of 2,091 (Mardivirus) and 13,821 of 14,274 (Simplexvirus) are on
+Uncharacterized features.
