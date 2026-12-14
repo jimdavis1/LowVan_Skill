@@ -1,0 +1,397 @@
+<title>Epsilonentomopoxvirus String Collapse</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:1120px; margin:0 auto; padding:40px 22px 72px; display:flex; flex-direction:column; gap:30px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  .stand { max-width:70ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .stand b { color:var(--ink); font-weight:600; }
+
+  .figs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border-top:1px solid var(--base); border-bottom:1px solid var(--grid); }
+  .fig { padding:13px 16px 13px 0; }
+  .fig+.fig { padding-left:16px; border-left:1px solid var(--grid); }
+  .fig .n { font-family:var(--mono); font-variant-numeric:tabular-nums; font-size:23px; font-weight:500; display:block; letter-spacing:-.02em; }
+  .fig .k { font-size:12px; color:var(--ink2); }
+
+  .bar { display:flex; height:10px; border-radius:2px; overflow:hidden; gap:2px; background:transparent; }
+  .bar i,.bar b { display:block; height:10px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--ink2); align-items:center; }
+  .legend span { display:inline-flex; gap:6px; align-items:center; }
+  .sw { width:10px; height:10px; border-radius:2px; }
+
+  .ctrl { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+  .ctrl button { font-family:var(--sans); font-size:12.5px; padding:5px 11px; border-radius:3px;
+    border:1px solid var(--hair); background:var(--surface); color:var(--ink2); cursor:pointer; }
+  .ctrl button[aria-pressed="true"] { background:var(--ink); color:var(--plane); border-color:var(--ink); }
+  .ctrl button:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+
+  .tax { display:flex; flex-direction:column; gap:9px; }
+  .taxhd { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; border-bottom:1px solid var(--base); padding-bottom:7px; }
+  .taxhd h2 { font-family:var(--serif); font-weight:600; font-size:20px; margin:0; }
+  .taxmeta { display:flex; gap:14px; font-family:var(--mono); font-size:11.5px; color:var(--muted); flex-wrap:wrap; }
+  .taxmeta b { color:var(--ink2); font-weight:500; }
+  .taxnote { margin:0; font-size:13.5px; color:var(--ink2); max-width:82ch; }
+
+  .tw { overflow-x:auto; border:1px solid var(--hair); border-radius:4px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th,td { padding:7px 11px; text-align:left; border-bottom:1px solid var(--grid); vertical-align:top; }
+  thead th { font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted);
+    font-weight:500; white-space:nowrap; position:sticky; top:0; background:var(--surface); }
+  tbody tr:last-child td { border-bottom:0; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.anno { min-width:19ch; }
+  td.m { font-family:var(--mono); color:var(--ink2); white-space:nowrap; }
+  td.ty { font-size:11.5px; color:var(--muted); }
+  .num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  td.pss code { font-family:var(--mono); font-size:11px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .dash { color:var(--muted); }
+  .nd { color:var(--missed); font-size:13px; }
+
+  .covcell { white-space:nowrap; min-width:110px; }
+  .cov { display:inline-flex; width:74px; height:9px; border-radius:2px; overflow:hidden; gap:2px; vertical-align:middle; }
+  .cov i { background:var(--built); } .cov b { background:var(--missed); }
+  .covn { font-family:var(--mono); font-size:11px; color:var(--ink2); margin-left:7px; font-variant-numeric:tabular-nums; }
+
+  .chip { font-family:var(--mono); font-size:10.5px; padding:2px 7px; border-radius:9px; white-space:nowrap;
+    border:1px solid var(--hair); color:var(--ink2); }
+  .chip.s-built { border-color:var(--built); color:var(--built); }
+  .chip.s-derived { border-color:var(--base); color:var(--ink2); }
+  .chip.s-too-few { border-color:var(--missed); color:var(--missed); }
+  .chip.s-no-collection { color:var(--muted); }
+
+  .gap { border-left:2px solid var(--missed); padding:3px 0 3px 15px; max-width:84ch; }
+  .gap h2 { font-family:var(--serif); font-size:19px; margin:0 0 5px; }
+  .gap p { margin:0 0 10px; font-size:14px; color:var(--ink2); }
+  .gap p:last-of-type { margin-bottom:14px; }
+  .keys code { font-family:var(--mono); font-size:10.5px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .src { font-size:12px; color:var(--muted); border-top:1px solid var(--grid); padding-top:13px; }
+  .src code { font-family:var(--mono); }
+  @media (max-width:760px) { .figs { grid-template-columns:repeat(2,1fr); } h1 { font-size:25px; } }
+
+  .card { display:flex; flex-direction:column; gap:8px; }
+  .chd { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid var(--base); padding-bottom:6px; }
+  .key { font-family:var(--mono); font-size:15px; font-weight:500; }
+  .arrow { color:var(--muted); margin:0 2px; }
+  .target { font-family:var(--serif); font-size:17px; font-weight:600; }
+  .cmeta { display:flex; gap:13px; font-family:var(--mono); font-size:11.5px; color:var(--muted); align-items:center; flex-wrap:wrap; }
+  .cmeta b { color:var(--ink2); font-weight:500; }
+  td.src { font-family:var(--mono); font-size:12px; }
+  td.gen { font-size:11.5px; color:var(--muted); }
+  .tp { font-family:var(--mono); font-size:9.5px; color:var(--missed); border:1px solid var(--missed);
+        border-radius:8px; padding:0 5px; margin-left:5px; }
+  .chip.ok { border-color:var(--built); color:var(--built); }
+  .chip.no { border-color:var(--missed); color:var(--missed); }
+  .grid2 { display:grid; grid-template-columns:1fr; gap:26px; }
+</style>
+<div class="wrap">
+ <header>
+  <div class="eyebrow">LowVan &middot; Epsilonentomopoxvirus module &middot; 14 Dec 2026</div>
+  <h1>Epsilonentomopoxvirus</h1>
+  <h2 style="margin:8px 0 0;font-weight:500;font-size:20px;color:var(--ink2)">What the annotation cleanup actually collapsed</h2>
+  <p class="stand">The Epsilonentomopoxvirus dump uses <b>29 distinct product strings</b> for its proteins. <b>29 of them bind</b> to a feature and collapse into <b>29 controlled annotation strings</b> &mdash; a 1.0-fold reduction across 73 protein occurrences. The remaining <b>0 bind to nothing</b>, and are listed at the end rather than hidden.</p>
+ </header>
+ <div class="figs">
+  <div class="fig"><span class="n">29</span><span class="k">distinct BV-BRC strings</span></div>
+  <div class="fig"><span class="n">29</span><span class="k">strings that bind to a feature</span></div>
+  <div class="fig"><span class="n">29</span><span class="k">controlled strings emitted</span></div>
+  <div class="fig"><span class="n">73</span><span class="k">protein occurrences bound</span></div>
+  <div class="fig"><span class="n">0</span><span class="k">strings that never bind</span></div>
+ </div>
+<section class="card">
+ <div class="chd"><span class="key">putative_Bro_N_domain_containing_protein_3</span><span class="arrow">&rarr;</span><span class="target">BRO family protein 1/23 (gp003 = gp191), Bro-N domain, duplicated in the two 17 kb ITRs</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative Bro-N domain-containing protein 23</td><td class="m num">4</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp131</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D1R</span><span class="arrow">&rarr;</span><span class="target">mRNA capping enzyme large (catalytic) subunit D1 (orthologue of Orthopoxvirus D1R)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative mRNA capping enzyme large subunit</td><td class="m num">2</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_NAD_dependent_DNA_ligase</span><span class="arrow">&rarr;</span><span class="target">NAD-dependent DNA ligase</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative NAD-dependent DNA ligase</td><td class="m num">2</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp090</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp004</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp087</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_Bro_N_domain_containing_protein_2</span><span class="arrow">&rarr;</span><span class="target">BRO family proteins, Bro-N domain; gp096 plus the unannotated paralogue gp095</span><span class="cmeta">2 strings &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative Bro-N domain-containing protein 7</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A7L</span><span class="arrow">&rarr;</span><span class="target">Early transcription factor VETF large (82 kDa) subunit (orthologue of Orthopoxvirus A7L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative viral early transcription factor large subunit</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D5R</span><span class="arrow">&rarr;</span><span class="target">NTPase D5 (nucleic-acid-independent nucleoside triphosphatase, primase-helicase) (orthologue of Orthopoxvirus D5R)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative DNA primase</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp130</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">F10L</span><span class="arrow">&rarr;</span><span class="target">Serine/threonine-protein kinase 2 (VPK2, OPG054), essential morphogenesis kinase (orthologue of Orthopoxvirus F10L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative serine/threonine protein kinase</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D11L</span><span class="arrow">&rarr;</span><span class="target">Nucleoside triphosphate phosphohydrolase I (NPH-I, D11) (orthologue of Orthopoxvirus D11L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative nucleoside triphosphatase I</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_Bro_N_domain_containing_protein_16</span><span class="arrow">&rarr;</span><span class="target">BRO family protein 19 (DlEPV gp177), Bro-N domain, member of the DlEPV BRO expansion</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative Bro-N domain-containing protein 19</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A32L</span><span class="arrow">&rarr;</span><span class="target">DNA packaging ATPase A32 (orthologue of Orthopoxvirus A32L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative adenosine triphosphatase/DNA packaging protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_viral_membrane_formation_protei</span><span class="arrow">&rarr;</span><span class="target">Putative viral membrane formation protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative viral membrane formation protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">E1L</span><span class="arrow">&rarr;</span><span class="target">Poly(A) polymerase catalytic (large) subunit, VP55/E1L family</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative poly(A) polymerase large subunit</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp172</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp156</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp057</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp056</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_apoptosis_inhibitor</span><span class="arrow">&rarr;</span><span class="target">Inhibitor of apoptosis (IAP) family protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative apoptosis inhibitor</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_IMV_entry_fusion_membrane_prote</span><span class="arrow">&rarr;</span><span class="target">IMV membrane protein, entry/fusion complex component, vaccinia A21L family</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative IMV entry/fusion membrane protein 1</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp155</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp151</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">H4L</span><span class="arrow">&rarr;</span><span class="target">RNA polymerase-associated transcription-specificity factor RAP94 (H4) (orthologue of Orthopoxvirus H4L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative RNA polymerase-associated transcriptional specificity factor</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp070</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp116</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A28L</span><span class="arrow">&rarr;</span><span class="target">Envelope protein A28, entry-fusion complex component (orthologue of Orthopoxvirus A28L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative IMV entry/fusion membrane protein 3</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp005</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp027</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp108</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp033</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp184</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_RPO18_like_RNA_polymerase_subun</span><span class="arrow">&rarr;</span><span class="target">Putative 18 kDa RNA polymerase subunit</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative RPO18-like RNA polymerase subunit</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp043</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp068</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp048</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">E9L</span><span class="arrow">&rarr;</span><span class="target">DNA polymerase, catalytic subunit</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative DNA polymerase</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp153</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">J5L</span><span class="arrow">&rarr;</span><span class="target">Myristoylated entry/fusion complex component J5 (orthologue of Orthopoxvirus J5L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative late membrane protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">F9L</span><span class="arrow">&rarr;</span><span class="target">IMV membrane protein F9, structurally related to L1R (orthologue of Orthopoxvirus F9L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative lipid membrane protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp162</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp097</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp008</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_Bro_N_domain_containing_protein_5</span><span class="arrow">&rarr;</span><span class="target">BRO family protein 3 (DlEPV gp014), Bro-N domain, member of the DlEPV BRO expansion</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative Bro-N domain-containing protein 3</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp092</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A2L</span><span class="arrow">&rarr;</span><span class="target">Late transcription factor VLTF-3, intermediate gene product required for late (orthologue of Orthopoxvirus A2L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative viral late transcription factor 3</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp002</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">F2L</span><span class="arrow">&rarr;</span><span class="target">Deoxyuridine 5&#x27;-triphosphate nucleotidohydrolase (dUTPase, OPG046) (orthologue of Orthopoxvirus F2L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative deoxyuridine triphosphate nucleotidohydrolase 1</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp041</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp121</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp159</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp143</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp006</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp115</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_lysophospholipase</span><span class="arrow">&rarr;</span><span class="target">Alpha/beta fold hydrolase (DLEV038), also present in the fly poxvirus Yalta virus</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative lysophospholipase</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_F_box_protein</span><span class="arrow">&rarr;</span><span class="target">F-box protein (DLEV179), N-terminal F-box domain, lacking poxvirus ankyrin repeats</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative F-box protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_Bro_N_domain_containing_protein_15</span><span class="arrow">&rarr;</span><span class="target">BRO family protein 18 (DlEPV gp175), Bro-N domain, member of the DlEPV BRO expansion</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative Bro-N domain-containing protein 18</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_rab_interacting_lysosomal_prote</span><span class="arrow">&rarr;</span><span class="target">Putative nuclear gene-regulatory protein (DLEV080, RI-35-1), leucine-zipper-like and SPxx motifs</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative rab-interacting lysosomal protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp085</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">QKK69_gp137</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_Bro_N_domain_containing_protein_4</span><span class="arrow">&rarr;</span><span class="target">BRO family protein 2 (DlEPV gp012), Bro-N domain, member of the DlEPV BRO expansion</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative Bro-N domain-containing protein 2</td><td class="m num">1</td><td class="m">Epsilonentomopoxvirus</td></tr></tbody></table></div>
+</section>
+ <section class="gap">
+  <h2>Spelling variants folded in</h2>
+  <p>Source strings within two edits of the most common string for the same feature.
+  These are submission typos, not different proteins &mdash; the clearest evidence of
+  what the underlying vocabulary looks like.</p>
+  <div class="tw"><table><thead><tr><th>Variant</th><th class="num">Count</th>
+  <th>Most common form</th><th class="num">Edits</th><th>Genera</th></tr></thead>
+  <tbody><tr><td colspan="5" class="dash">none found</td></tr></tbody></table></div>
+ </section>
+ <section class="gap">
+  <h2>Strings that never bind</h2>
+  <p>Every product string that matched no binning rule. This is the honest measure of
+  what the module does not cover: some are proteins deliberately not modelled, some are
+  accessories with too few sequences, and some are rules still to be written.</p>
+  <div class="tw"><table><thead><tr><th>Unbound product string</th>
+  <th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td colspan="3" class="dash">every string binds</td></tr></tbody></table></div>
+ </section>
+ <div class="src">Generated from <code>synonyms.tsv</code> and the module JSON by
+ <code>collect_synmap.py</code> and <code>gen_collapse.py</code>. Counts are protein
+ occurrences (features), not unique sequences, so a protein shared by 40 genomes counts 40
+ times &mdash; that is the number a database user experiences.</div>
+</div>

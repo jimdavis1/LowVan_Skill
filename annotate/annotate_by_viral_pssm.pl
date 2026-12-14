@@ -1056,7 +1056,9 @@ foreach (@pssm_dirs)  #Each PSSM dir contains one or more PSSMs for a given homo
 				$non_pssm_feat->{$feat}->{SYMBOL}   = $options->{$virus}->{features}->{$feat}->{gene_symbol};
 			}
 		}
-			push @all_seqs, ([$best_results->[$i]->{contig}, $gene_begin, $gene_end, $anno, $strand, $best_pssm, $gene, $protein, $feature_type, $symbol]); 
+			#  element 10 is the HSP bit score: the collision step before output
+			#  keeps the best-scoring profile at any one set of coordinates.
+			push @all_seqs, ([$best_results->[$i]->{contig}, $gene_begin, $gene_end, $anno, $strand, $best_pssm, $gene, $protein, $feature_type, $symbol, $best_results->[$i]->{bit}]); 
 	}
 	print STDERR "-----------------------\n"; 
 }
@@ -1108,6 +1110,107 @@ foreach (@contig_order)
 	#  Varicellovirus UL3_5 237), none flagged, because the features that
 	#  repeat most carry no copy_num.  Identical contig, start, end, strand and
 	#  profile is the same call; anything else is kept.
+	#  ONE CALL PER LOCUS.  Paralogue profiles each clear their own cutoff on
+	#  the same ORF and emit calls under different names.  Poxviridae, 14 Dec
+	#  2026: 55% of Avipoxvirus and 60% of Entomopoxvirinae calls were such
+	#  copies, up to 117 names on one ORF.  No cutoff separates them in a
+	#  multi-species module (a profile's distant orthologue can score below its
+	#  paralogue in a close species), but within ONE genome the locus's own
+	#  profile out-scores the others.  Two rules, applied to scored calls only
+	#  (unscored anchored features are never dropped), keyed by feature type:
+	#
+	#   1. EXACT  -- same contig, start, end, strand: the best bit score names
+	#      the locus (tie: profile name, for a deterministic result).
+	#   2. SAME STOP, DIFFERENT START -- one ORF, several profiles placing its
+	#      start at different Mets.  The best-scoring call stands; among calls
+	#      within 10% of that score the longest start stands.  The rest are
+	#      dropped.  A feature declared
+	#      "alt_start": 1 in the JSON is a documented alternative-initiation
+	#      product (E3L 19 kDa form, ORFV020 sh20) and is never dropped.
+	#
+	#  A real duplicate or a gene broken into two HSPs sits at a different stop
+	#  and is untouched.  Every call in every collision is written to
+	#  <prefix>.paralogs.log with its coordinates, profile and bit score.
+	my %drop;          # tuple ref -> 1
+	my @plog;          # paralogs.log rows
+	my %is_alt;
+	foreach my $f (keys %{$options->{$virus}->{features}})
+	{
+		$is_alt{$options->{$virus}->{features}->{$f}->{anno}} = 1
+			if $options->{$virus}->{features}->{$f}->{alt_start};
+	}
+	my $pkey = sub { my $p = $_[0]; $p =~ s/^.*?\.//; $p =~ s/\.\d+\.pssm$//; $p };
+	#  rule 1
+	my %exact;
+	foreach (@sorted)
+	{
+		next unless defined $_->[10];
+		push @{$exact{join("\t", @{$_}[0, 1, 2, 4, 8])}}, $_;
+	}
+	foreach my $k (keys %exact)
+	{
+		my @c = sort { $b->[10] <=> $a->[10] || $a->[5] cmp $b->[5] } @{$exact{$k}};
+		next if @c < 2;
+		for my $i (0 .. $#c)
+		{
+			$drop{$c[$i]} = 1 if $i;
+			push @plog, [$c[$i], 'exact', ($i ? 'DROPPED' : 'KEPT'), $c[0]];
+		}
+	}
+	#  rule 2 -- over the calls rule 1 kept.  OPT-IN per module
+	#  ("same_stop_rule": 1 in the module block): most families carry real
+	#  3'-coterminal products that share a stop with a longer gene (polyoma
+	#  VP3, parvo VP2/VP3, AAV Rep52/40, HBV S/M/L, herpes UL26.5/UL80.5,
+	#  influenza PA-N155) and would lose them.  A module opts in only after
+	#  its documented short forms carry "alt_start": 1.
+	my %stop;
+	foreach (@sorted)
+	{
+		last unless $options->{$virus}->{same_stop_rule};
+		next unless defined $_->[10] && !$drop{$_};
+		push @{$stop{join("\t", @{$_}[0, 2, 4, 8])}}, $_;
+	}
+	foreach my $k (keys %stop)
+	{
+		my @c = @{$stop{$k}};
+		next if @c < 2;
+		#  score decides first: a paralogue profile that reaches an upstream
+		#  Met scores far below the true gene and must not take its locus.
+		#  Only among calls within 10% of the top score does the longer
+		#  start win (the same gene called from two Mets).
+		my ($top) = sort { $b <=> $a } map { $_->[10] } @c;
+		my @long = sort { ($b->[10] >= 0.9 * $top) <=> ($a->[10] >= 0.9 * $top)
+		               || abs($b->[2] - $b->[1]) <=> abs($a->[2] - $a->[1])
+		               || $b->[10] <=> $a->[10] || $a->[5] cmp $b->[5] } @c;
+		my $w = $long[0];
+		foreach my $t (@long)
+		{
+			my $st = ($t == $w) ? 'KEPT'
+			       : $is_alt{$t->[3]} ? 'PROTECTED_ALT_START'
+			       : 'DROPPED';
+			$drop{$t} = 1 if $st eq 'DROPPED';
+			push @plog, [$t, 'same_stop', $st, $w];
+		}
+	}
+	if (@plog)
+	{
+		if (open(my $PL, ">>", "$base/$prefix.paralogs.log"))
+		{
+			print $PL join("\t", qw(genome contig start end strand feature_type rule status
+				pssm feature anno bit aa_len winner_pssm winner_bit)), "\n"
+				unless -s "$base/$prefix.paralogs.log";
+			foreach my $r (sort { $a->[0][0] cmp $b->[0][0] || $a->[0][2] <=> $b->[0][2]
+			                      || $a->[1] cmp $b->[1] || $b->[0][10] <=> $a->[0][10] } @plog)
+			{
+				my ($t, $rule, $st, $w) = @$r;
+				printf $PL "%s\t%s\t%d\t%d\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%.1f\t%d\t%s\t%.1f\n",
+					$prefix, $t->[0], $t->[1], $t->[2], $t->[4], $t->[8], $rule, $st,
+					$t->[5], $pkey->($t->[5]), $t->[3], $t->[10], length($t->[7] // '') - (($t->[7] // '') =~ /\*$/ ? 1 : 0),
+					$w->[5], $w->[10];
+			}
+			close $PL;
+		}
+	}
 	my %emitted;
 	foreach(@sorted)
 	{
@@ -1115,6 +1218,12 @@ foreach (@contig_order)
 		if ($emitted{$dupkey}++)
 		{
 			print STDERR "\tduplicate call dropped: $_->[9] $_->[0] $_->[1]..$_->[2] $_->[4] ($_->[5])\n";
+			next;
+		}
+		if ($drop{$_})
+		{
+			printf STDERR "\tcollision dropped: %s score %.1f at %s %d..%d %s (see %s.paralogs.log)\n",
+				$_->[5], $_->[10], $_->[0], $_->[1], $_->[2], $_->[4], $prefix;
 			next;
 		}
 		#  On a doubled contig every real feature appears twice, so a profile

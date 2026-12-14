@@ -1,0 +1,82 @@
+{
+ "Molluscipoxvirus.1.dna": {
+  "genome_ids": "10280.180.con.0001",
+  "genome_name": "Molluscum contagiosum virus subtype 1 MCV1_MC349"
+ },
+ "Molluscipoxvirus.10.dna": {
+  "genome_ids": "10279.108.con.0001",
+  "genome_name": "Molluscum contagiosum virus SE2016"
+ },
+ "Molluscipoxvirus.11.dna": {
+  "genome_ids": "10279.109.con.0001",
+  "genome_name": "Molluscum contagiosum virus SE2014"
+ },
+ "Molluscipoxvirus.12.dna": {
+  "genome_ids": "10279.120.con.0001",
+  "genome_name": "Molluscum contagiosum virus 0015_S13"
+ },
+ "Molluscipoxvirus.13.dna": {
+  "genome_ids": "10279.63.con.0001",
+  "genome_name": "Molluscum contagiosum virus MCV2_MB101"
+ },
+ "Molluscipoxvirus.14.dna": {
+  "genome_ids": "10279.64.con.0001",
+  "genome_name": "Molluscum contagiosum virus MCV1_P05S02A"
+ },
+ "Molluscipoxvirus.15.dna": {
+  "genome_ids": "10279.65.con.0001",
+  "genome_name": "Molluscum contagiosum virus MCV1_P05S01A"
+ },
+ "Molluscipoxvirus.16.dna": {
+  "genome_ids": "10279.80.con.0001",
+  "genome_name": "Molluscum contagiosum virus MCV1_MET1715"
+ },
+ "Molluscipoxvirus.17.dna": {
+  "genome_ids": "10280.177.con.0001",
+  "genome_name": "Molluscum contagiosum virus subtype 1 MCV1_MB100"
+ },
+ "Molluscipoxvirus.18.dna": {
+  "genome_ids": "10280.178.con.0001",
+  "genome_name": "Molluscum contagiosum virus subtype 1 MCV1_MC340"
+ },
+ "Molluscipoxvirus.19.dna": {
+  "genome_ids": "10281.58.con.0001",
+  "genome_name": "Molluscum contagiosum virus subtype 2 MCV2_MC313"
+ },
+ "Molluscipoxvirus.2.dna": {
+  "genome_ids": "10280.100.con.0001",
+  "genome_name": "Molluscum contagiosum virus subtype 1"
+ },
+ "Molluscipoxvirus.20.dna": {
+  "genome_ids": "2676272.3.con.0001",
+  "genome_name": "Equine molluscum contagiosum-like virus Tanzania/2016"
+ },
+ "Molluscipoxvirus.3.dna": {
+  "genome_ids": "10281.59.con.0001",
+  "genome_name": "Molluscum contagiosum virus subtype 2 MCV2_MC316"
+ },
+ "Molluscipoxvirus.4.dna": {
+  "genome_ids": "10279.88.con.0001",
+  "genome_name": "Molluscum contagiosum virus MCV2_MET1825"
+ },
+ "Molluscipoxvirus.5.dna": {
+  "genome_ids": "10280.183.con.0001",
+  "genome_name": "Molluscum contagiosum virus subtype 1 Madrid 2016_6"
+ },
+ "Molluscipoxvirus.6.dna": {
+  "genome_ids": "10280.181.con.0001",
+  "genome_name": "Molluscum contagiosum virus subtype 1 MCV1_MC505"
+ },
+ "Molluscipoxvirus.7.dna": {
+  "genome_ids": "10279.101.con.0001",
+  "genome_name": "Molluscum contagiosum virus MCV1_MET1870"
+ },
+ "Molluscipoxvirus.8.dna": {
+  "genome_ids": "10279.106.con.0001",
+  "genome_name": "Molluscum contagiosum virus MCV1_MET2086"
+ },
+ "Molluscipoxvirus.9.dna": {
+  "genome_ids": "10279.107.con.0001",
+  "genome_name": "Molluscum contagiosum virus MCV1_MET2102"
+ }
+}

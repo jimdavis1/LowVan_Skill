@@ -1,0 +1,3939 @@
+{
+   "Centapoxvirus" : {
+      "close_genomes" : {
+         "Centapoxvirus.1.dna" : {
+            "genome_ids" : "1076255.5.con.0001",
+            "genome_name" : "Yokapox virus DakArB 4268"
+         },
+         "Centapoxvirus.2.dna" : {
+            "genome_ids" : "2025359.4.con.0001",
+            "genome_name" : "Murmansk poxvirus LEIV-11411"
+         },
+         "Centapoxvirus.3.dna" : {
+            "genome_ids" : "2025360.4.con.0001",
+            "genome_name" : "NY_014 poxvirus 2013"
+         }
+      },
+      "features" : {
+         "23_sialyltransferase" : {
+            "PMID_claude_generated" : [
+               "9971821"
+            ],
+            "_note" : "D76b: bit_cutoff 60->367, 0.8 x lowest surviving call (459.1) over 3 genomes. D75: window 282-319 -> 285-333 from 3 calls.",
+            "anno" : "Alpha-2,3-sialyltransferase homologue of the eukaryotic sialyltransferase family",
+            "bit_cutoff" : 367,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 333,
+            "min_len" : 285,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A10L" : {
+            "PMID_claude_generated" : [
+               "1853556"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1733.4) over 3 genomes. D75: window 843-958 -> 853-951 from 3 calls.",
+            "anno" : "Major core protein precursor P4a (orthologue of Orthopoxvirus A10L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A10L",
+            "kmers" : 1,
+            "max_len" : 951,
+            "min_len" : 853,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A11R" : {
+            "PMID_claude_generated" : [
+               "15890898"
+            ],
+            "_note" : "D76b: bit_cutoff 60->441, 0.8 x lowest surviving call (552.4) over 3 genomes. D75: window 297-334 -> 301-333 from 3 calls.",
+            "anno" : "Protein A11, nonstructural viral membrane formation factor (orthologue of Orthopoxvirus A11R)",
+            "bit_cutoff" : 441,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A11R",
+            "kmers" : 1,
+            "max_len" : 333,
+            "min_len" : 301,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A12L" : {
+            "PMID_claude_generated" : [
+               "17625005"
+            ],
+            "_note" : "D76b: bit_cutoff 30->237, 0.8 x lowest surviving call (296.6) over 3 genomes. D75: window 166-191 -> 169-192 from 3 calls.",
+            "anno" : "Virion core protein p17K, matured by proteolysis at an AG/A site",
+            "bit_cutoff" : 237,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A12L",
+            "kmers" : 1,
+            "max_len" : 192,
+            "min_len" : 169,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A13L" : {
+            "PMID_claude_generated" : [
+               "15280497"
+            ],
+            "_note" : "D76b: bit_cutoff 25->70, 0.8 x lowest surviving call (87.8) over 3 genomes. D75: window 57-65 -> 58-67 from 3 calls.",
+            "anno" : "IMV membrane phosphoprotein A13, required for mature virion assembly (orthologue of Orthopoxvirus A13L)",
+            "bit_cutoff" : 70,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A13L",
+            "kmers" : 1,
+            "max_len" : 67,
+            "min_len" : 58,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A14L" : {
+            "PMID_claude_generated" : [
+               "10729144"
+            ],
+            "_note" : "D76b: bit_cutoff 30->145, 0.8 x lowest surviving call (182.2) over 3 genomes. D75: window 85-96 -> 87-97 from 3 calls.",
+            "anno" : "IMV membrane phosphoprotein A14, essential morphogenesis protein (orthologue of Orthopoxvirus A14L)",
+            "bit_cutoff" : 145,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A14L",
+            "kmers" : 1,
+            "max_len" : 97,
+            "min_len" : 87,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A14_5L" : {
+            "PMID_claude_generated" : [
+               "10756020"
+            ],
+            "_note" : "D76b: bit_cutoff 29->90, 0.8 x lowest surviving call (113.2) over 3 genomes. D75: window 49-56 -> 51-57 from 3 calls.",
+            "anno" : "Hydrophobic 53-residue IMV membrane protein, virulence determinant",
+            "bit_cutoff" : 90,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A14.5L",
+            "kmers" : 1,
+            "max_len" : 57,
+            "min_len" : 51,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A15L" : {
+            "PMID_claude_generated" : [
+               "15567438"
+            ],
+            "_note" : "D76b: bit_cutoff 30->139, 0.8 x lowest surviving call (174.9) over 3 genomes. D75: window 88-99 -> 90-100 from 3 calls.",
+            "anno" : "Core protein A15 (OPG142), chordopoxvirus-conserved assembly protein",
+            "bit_cutoff" : 139,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A15L",
+            "kmers" : 1,
+            "max_len" : 100,
+            "min_len" : 90,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A16L" : {
+            "PMID_claude_generated" : [
+               "16352530"
+            ],
+            "_note" : "D76b: bit_cutoff 60->499, 0.8 x lowest surviving call (624.8) over 3 genomes. D75: window 350-395 -> 355-395 from 3 calls.",
+            "anno" : "Myristylated virion membrane protein A16, entry-fusion complex component (orthologue of Orthopoxvirus A16L)",
+            "bit_cutoff" : 499,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A16L",
+            "kmers" : 1,
+            "max_len" : 395,
+            "min_len" : 355,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A17L" : {
+            "PMID_claude_generated" : [
+               "7609028"
+            ],
+            "_note" : "D76b: bit_cutoff 30->303, 0.8 x lowest surviving call (379.0) over 3 genomes. D75: window 199-224 -> 198-224 from 3 calls.",
+            "anno" : "Virion membrane protein A17 precursor, 21 kDa IMV membrane phosphoprotein (orthologue of Orthopoxvirus A17L)",
+            "bit_cutoff" : 303,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A17L",
+            "kmers" : 1,
+            "max_len" : 224,
+            "min_len" : 198,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A18R" : {
+            "PMID_claude_generated" : [
+               "7545242"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (820.8) over 3 genomes. D75: window 452-509 -> 456-507 from 3 calls.",
+            "anno" : "DNA helicase A18 / postreplicative transcript release factor (orthologue of Orthopoxvirus A18R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A18R",
+            "kmers" : 1,
+            "max_len" : 507,
+            "min_len" : 456,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A19L" : {
+            "PMID_claude_generated" : [
+               "23885084"
+            ],
+            "_note" : "D76b: bit_cutoff 25->108, 0.8 x lowest surviving call (136.0) over 3 genomes. D75: window 68-78 -> 70-79 from 3 calls.",
+            "anno" : "Zinc-finger-like late protein A19 (OPG146)",
+            "bit_cutoff" : 108,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A19L",
+            "kmers" : 1,
+            "max_len" : 79,
+            "min_len" : 70,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A1L" : {
+            "PMID_claude_generated" : [
+               "2344616"
+            ],
+            "_note" : "D76b: bit_cutoff 30->222, 0.8 x lowest surviving call (278.5) over 3 genomes. D75: window 141-159 -> 143-159 from 3 calls.",
+            "anno" : "Late transcription factor VLTF-2",
+            "bit_cutoff" : 222,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A1L",
+            "kmers" : 1,
+            "max_len" : 159,
+            "min_len" : 143,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A20R" : {
+            "PMID_claude_generated" : [
+               "11711620"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (767.7) over 3 genomes. D75: window 400-451 -> 404-449 from 3 calls.",
+            "anno" : "DNA polymerase processivity factor A20 (orthologue of Orthopoxvirus A20R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A20R",
+            "kmers" : 1,
+            "max_len" : 449,
+            "min_len" : 404,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A21L" : {
+            "PMID_claude_generated" : [
+               "40118206"
+            ],
+            "_note" : "D76b: bit_cutoff 30->183, 0.8 x lowest surviving call (228.8) over 3 genomes. D75: window 109-122 -> 111-123 from 3 calls.",
+            "anno" : "Entry-fusion complex protein A21 (A21L, OPG147), conserved EFC membrane subunit",
+            "bit_cutoff" : 183,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A21L",
+            "kmers" : 1,
+            "max_len" : 123,
+            "min_len" : 111,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A22R" : {
+            "PMID_claude_generated" : [
+               "10890916"
+            ],
+            "_note" : "D76b: bit_cutoff 30->303, 0.8 x lowest surviving call (379.0) over 3 genomes. D75: window 175-199 -> 178-199 from 3 calls.",
+            "anno" : "Holliday junction resolvase A22, RuvC-like DNA resolvase (orthologue of Orthopoxvirus A22R)",
+            "bit_cutoff" : 303,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A22R",
+            "kmers" : 1,
+            "max_len" : 199,
+            "min_len" : 178,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A23R" : {
+            "PMID_claude_generated" : [
+               "10077573"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (710.7) over 3 genomes. D75: window 360-405 -> 363-404 from 3 calls.",
+            "anno" : "Intermediate transcription factor VITF-3 large (45 kDa) subunit (orthologue of Orthopoxvirus A23R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A23R",
+            "kmers" : 1,
+            "max_len" : 404,
+            "min_len" : 363,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A24R" : {
+            "PMID_claude_generated" : [
+               "1824607"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (2265.3) over 3 genomes. D75: window 1096-1235 -> 1108-1226 from 3 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO132'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO132",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A24R",
+            "kmers" : 1,
+            "max_len" : 1226,
+            "min_len" : 1108,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A26L" : {
+            "PMID_claude_generated" : [
+               "12388681"
+            ],
+            "_note" : "D76b: bit_cutoff 60->472, 0.8 x lowest surviving call (590.9) over 3 genomes. D75: window 484-545 -> 488-543 from 3 calls.",
+            "anno" : "A-type inclusion protein P4c (orthologue of Orthopoxvirus A26L)",
+            "bit_cutoff" : 472,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A26L",
+            "kmers" : 1,
+            "max_len" : 543,
+            "min_len" : 488,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A27L" : {
+            "PMID_claude_generated" : [
+               "3806791"
+            ],
+            "_note" : "D76b: bit_cutoff 30->101, 0.8 x lowest surviving call (126.3) over 3 genomes. D75: window 109-124 -> 97-126 from 3 calls.",
+            "anno" : "IMV surface fusion protein A27, 14 kDa trimeric fusion protein precursor (orthologue of Orthopoxvirus A27L)",
+            "bit_cutoff" : 101,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A27L",
+            "kmers" : 1,
+            "max_len" : 126,
+            "min_len" : 97,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A28L" : {
+            "PMID_claude_generated" : [
+               "14963132"
+            ],
+            "_note" : "D76b: bit_cutoff 30->231, 0.8 x lowest surviving call (289.7) over 3 genomes. D75: window 136-154 -> 138-155 from 3 calls.",
+            "anno" : "Envelope protein A28, entry-fusion complex component (orthologue of Orthopoxvirus A28L)",
+            "bit_cutoff" : 231,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A28L",
+            "kmers" : 1,
+            "max_len" : 155,
+            "min_len" : 138,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A29L" : {
+            "PMID_claude_generated" : [
+               "1856205"
+            ],
+            "_note" : "D76b: bit_cutoff 60->474, 0.8 x lowest surviving call (593.2) over 3 genomes. D75: window 283-321 -> 287-320 from 3 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO35'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO35",
+            "bit_cutoff" : 474,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A29L",
+            "kmers" : 1,
+            "max_len" : 320,
+            "min_len" : 287,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A2L" : {
+            "PMID_claude_generated" : [
+               "8523544"
+            ],
+            "_note" : "D76b: bit_cutoff 31->377, 0.8 x lowest surviving call (471.5) over 3 genomes. D75: window 210-237 -> 213-237 from 3 calls.",
+            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late (orthologue of Orthopoxvirus A2L)",
+            "bit_cutoff" : 377,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A2L",
+            "kmers" : 1,
+            "max_len" : 237,
+            "min_len" : 213,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A2_5L" : {
+            "PMID_claude_generated" : [
+               "11983854"
+            ],
+            "_note" : "D76b: bit_cutoff 25->104, 0.8 x lowest surviving call (130.2) over 3 genomes. D75: window 71-80 -> 72-81 from 3 calls.",
+            "anno" : "Thiol oxidoreductase A2.5, third component of the cytoplasmic disulfide bond (orthologue of Orthopoxvirus A2_5L)",
+            "bit_cutoff" : 104,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A2.5L",
+            "kmers" : 1,
+            "max_len" : 81,
+            "min_len" : 72,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A30L" : {
+            "PMID_claude_generated" : [
+               "11390577"
+            ],
+            "_note" : "D76b: bit_cutoff 25->90, 0.8 x lowest surviving call (113.6) over 3 genomes. D75: window 69-81 -> 71-82 from 3 calls.",
+            "anno" : "Virion morphogenesis protein A30 (OPG157), membrane-viroplasm association factor",
+            "bit_cutoff" : 90,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A30L",
+            "kmers" : 1,
+            "max_len" : 82,
+            "min_len" : 71,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A31R" : {
+            "_note" : "D76b: bit_cutoff 30->172, 0.8 x lowest surviving call (215.7) over 3 genomes. D75: window 125-151 -> 128-152 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 172,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A31R",
+            "kmers" : 1,
+            "max_len" : 152,
+            "min_len" : 128,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A32L" : {
+            "PMID_claude_generated" : [
+               "9621036"
+            ],
+            "_note" : "D76b: bit_cutoff 60->394, 0.8 x lowest surviving call (492.7) over 3 genomes. D75: window 253-286 -> 257-293 from 3 calls.",
+            "anno" : "DNA packaging ATPase A32 (orthologue of Orthopoxvirus A32L)",
+            "bit_cutoff" : 394,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A32L",
+            "kmers" : 1,
+            "max_len" : 293,
+            "min_len" : 257,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A33R" : {
+            "PMID_claude_generated" : [
+               "8648710"
+            ],
+            "_note" : "D76b: bit_cutoff 30->272, 0.8 x lowest surviving call (340.5) over 3 genomes. D75: window 170-196 -> 172-196 from 3 calls.",
+            "anno" : "EEV envelope glycoprotein A33 (orthologue of Orthopoxvirus A33R)",
+            "bit_cutoff" : 272,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A33R",
+            "kmers" : 1,
+            "max_len" : 196,
+            "min_len" : 172,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A34R" : {
+            "PMID_claude_generated" : [
+               "1738204"
+            ],
+            "_note" : "D76b: bit_cutoff 30->275, 0.8 x lowest surviving call (344.4) over 3 genomes. D75: window 157-179 -> 160-179 from 3 calls.",
+            "anno" : "EEV envelope glycoprotein A34 (orthologue of Orthopoxvirus A34R)",
+            "bit_cutoff" : 275,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A34R",
+            "kmers" : 1,
+            "max_len" : 179,
+            "min_len" : 160,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A35R" : {
+            "PMID_claude_generated" : [
+               "19954808"
+            ],
+            "_note" : "D76b: bit_cutoff 30->214, 0.8 x lowest surviving call (268.1) over 3 genomes. D75: window 164-185 -> 167-185 from 3 calls.",
+            "anno" : "MHC class II antigen presentation inhibitor A35 (orthologue of Orthopoxvirus A35R)",
+            "bit_cutoff" : 214,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A35R",
+            "kmers" : 1,
+            "max_len" : 185,
+            "min_len" : 167,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A36R" : {
+            "PMID_claude_generated" : [
+               "8091668"
+            ],
+            "_note" : "D76b: bit_cutoff 30->71, 0.8 x lowest surviving call (89.4) over 3 genomes. D75: window 150-248 -> 152-247 from 3 calls.",
+            "anno" : "IEV transmembrane phosphoprotein A36",
+            "bit_cutoff" : 71,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A36R",
+            "kmers" : 1,
+            "max_len" : 247,
+            "min_len" : 152,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A37R" : {
+            "_note" : "D76b: bit_cutoff 60->318, 0.8 x lowest surviving call (397.5) over 3 genomes. D75: window 240-278 -> 248-290 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 318,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A37R",
+            "kmers" : 1,
+            "max_len" : 290,
+            "min_len" : 248,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A38L" : {
+            "PMID_claude_generated" : [
+               "8525613"
+            ],
+            "_note" : "D76b: bit_cutoff 60->458, 0.8 x lowest surviving call (572.8) over 3 genomes. D75: window 257-291 -> 261-290 from 3 calls.",
+            "anno" : "CD47-like integral membrane glycoprotein A38, 33 kDa (orthologue of Orthopoxvirus A38L)",
+            "bit_cutoff" : 458,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A38L",
+            "kmers" : 1,
+            "max_len" : 290,
+            "min_len" : 261,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A39R" : {
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (833.6) over 1 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A39R",
+            "kmers" : 1,
+            "max_len" : 412,
+            "min_len" : 365,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A3L" : {
+            "PMID_claude_generated" : [
+               "2999438"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1230.7) over 3 genomes. D75: window 602-680 -> 609-680 from 3 calls.",
+            "anno" : "Major virion core protein precursor P4b (orthologue of Orthopoxvirus A3L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A3L",
+            "kmers" : 1,
+            "max_len" : 680,
+            "min_len" : 609,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A3L_4b" : {
+            "PMID_claude_generated" : [
+               "2999438"
+            ],
+            "_note" : "D72 (14 Dec): derived by similarity from A3L. Jim's gate -- pre-protein homologous and the I7L AG|X cleavage site conserved (motif AGA at master residue 60). Cut applied at the ALIGNMENT COLUMN so gapped members cut correctly. bit_cutoff 453 is the parent's 500 scaled by length and is PROVISIONAL -- measure it from the next pass trace.",
+            "anno" : "Mature major virion core protein 4b, AG/X-cleaved product of P4b (derived)",
+            "bit_cutoff" : 453,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 0,
+            "feature_type" : "mat_peptide",
+            "kmers" : 1,
+            "max_len" : 581,
+            "min_len" : 580,
+            "segment" : "Single DNA Segment",
+            "type" : "mat_peptide",
+            "upstream_ext" : 0
+         },
+         "A40R" : {
+            "PMID_claude_generated" : [
+               "10466813"
+            ],
+            "_note" : "D76b: bit_cutoff 30->142, 0.8 x lowest surviving call (178.7) over 3 genomes. D75: window 116-192 -> 118-193 from 3 calls.",
+            "anno" : "C-type lectin-like type-II membrane protein",
+            "bit_cutoff" : 142,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A40R",
+            "kmers" : 1,
+            "max_len" : 193,
+            "min_len" : 118,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A41L" : {
+            "PMID_claude_generated" : [
+               "11514718"
+            ],
+            "_note" : "D76b: bit_cutoff 30->393, 0.8 x lowest surviving call (491.5) over 1 genomes.",
+            "anno" : "Secreted glycoprotein",
+            "bit_cutoff" : 393,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A41L",
+            "kmers" : 1,
+            "max_len" : 244,
+            "min_len" : 217,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A42R" : {
+            "PMID_claude_generated" : [
+               "1870190"
+            ],
+            "_note" : "D76b: bit_cutoff 30->146, 0.8 x lowest surviving call (183.0) over 3 genomes. D75: window 125-140 -> 127-143 from 3 calls.",
+            "anno" : "Profilin homologue A42, viral mimic of the eukaryotic actin-binding protein (orthologue of Orthopoxvirus A42R)",
+            "bit_cutoff" : 146,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A42R",
+            "kmers" : 1,
+            "max_len" : 143,
+            "min_len" : 127,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A43R" : {
+            "PMID_claude_generated" : [
+               "19900687"
+            ],
+            "_note" : "D76b: bit_cutoff 30->160, 0.8 x lowest surviving call (201.1) over 3 genomes. D75: window 182-205 -> 181-205 from 3 calls.",
+            "anno" : "Orthopoxvirus-specific late type-I membrane glycoprotein A43 (orthologue of Orthopoxvirus A43R)",
+            "bit_cutoff" : 160,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A43R",
+            "kmers" : 1,
+            "max_len" : 205,
+            "min_len" : 181,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A44L" : {
+            "PMID_claude_generated" : [
+               "1582424"
+            ],
+            "_note" : "D76b: bit_cutoff 60->438, 0.8 x lowest surviving call (548.5) over 3 genomes. D75: window 326-380 -> 330-367 from 3 calls.",
+            "anno" : "3-beta-hydroxysteroid dehydrogenase/Delta5-->4-isomerase A44, steroidogenic (orthologue of Orthopoxvirus A44L)",
+            "bit_cutoff" : 438,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A44L",
+            "kmers" : 1,
+            "max_len" : 367,
+            "min_len" : 330,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A45R" : {
+            "PMID_claude_generated" : [
+               "11435582"
+            ],
+            "_note" : "D76b: bit_cutoff 30->151, 0.8 x lowest surviving call (189.1) over 3 genomes. D75: window 101-117 -> 103-118 from 3 calls.",
+            "anno" : "Copper/zinc superoxide dismutase-like protein A45, virion component (orthologue of Orthopoxvirus A45R)",
+            "bit_cutoff" : 151,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A45R",
+            "kmers" : 1,
+            "max_len" : 118,
+            "min_len" : 103,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A46R" : {
+            "PMID_claude_generated" : [
+               "10920188"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 30 -> 33 from the annotator trace (audit1): highest distant secondary hit 32.3, lowest best hit in a depositing taxon 475.3; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 213-240 -> 175-240 from 3 calls.",
+            "anno" : "TIR-domain TLR signalling antagonist",
+            "bit_cutoff" : 33,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A46R",
+            "kmers" : 1,
+            "max_len" : 240,
+            "min_len" : 175,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A47L" : {
+            "PMID_claude_generated" : [
+               "20668091"
+            ],
+            "_note" : "D76b: bit_cutoff 60->409, 0.8 x lowest surviving call (511.9) over 3 genomes. D75: window 234-306 -> 237-307 from 3 calls.",
+            "anno" : "Protein A47, immunoprevalent cytoplasmic protein and major CD8+ T-cell antigen (orthologue of Orthopoxvirus A47L)",
+            "bit_cutoff" : 409,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A47L",
+            "kmers" : 1,
+            "max_len" : 307,
+            "min_len" : 237,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A48R" : {
+            "PMID_claude_generated" : [
+               "2552411"
+            ],
+            "_note" : "D76b: bit_cutoff 30->256, 0.8 x lowest surviving call (321.2) over 3 genomes. D75: window 192-219 -> 195-219 from 3 calls.",
+            "anno" : "Thymidylate kinase (OPG178, EC 2.7.4.9) (orthologue of Orthopoxvirus A48R)",
+            "bit_cutoff" : 256,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A48R",
+            "kmers" : 1,
+            "max_len" : 219,
+            "min_len" : 195,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A49R" : {
+            "PMID_claude_generated" : [
+               "25605733"
+            ],
+            "_note" : "D76b: bit_cutoff 34->140, 0.8 x lowest surviving call (175.3) over 3 genomes. D75: window 149-168 -> 152-168 from 3 calls.",
+            "anno" : "Bcl-2-fold beta-TrCP inhibitor A49 (orthologue of Orthopoxvirus A49R)",
+            "bit_cutoff" : 140,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A49R",
+            "kmers" : 1,
+            "max_len" : 168,
+            "min_len" : 152,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A4L" : {
+            "PMID_claude_generated" : [
+               "10233918"
+            ],
+            "_note" : "D76b: bit_cutoff 33->200, 0.8 x lowest surviving call (250.4) over 3 genomes. D75: window 223-252 -> 227-326 from 3 calls.",
+            "anno" : "39 kDa immunodominant virion core protein A4/p39 (orthologue of Orthopoxvirus A4L)",
+            "bit_cutoff" : 200,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A4L",
+            "kmers" : 1,
+            "max_len" : 326,
+            "min_len" : 227,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A50R" : {
+            "PMID_claude_generated" : [
+               "2219723"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (886.3) over 3 genomes. D75: window 517-584 -> 523-580 from 3 calls.",
+            "anno" : "DNA ligase (A50) (orthologue of Orthopoxvirus A50R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A50R",
+            "kmers" : 1,
+            "max_len" : 580,
+            "min_len" : 523,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A51R" : {
+            "PMID_claude_generated" : [
+               "38457341"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (666.0) over 3 genomes. D75: window 313-352 -> 317-351 from 3 calls.",
+            "anno" : "Protein A51, microtubule-stabilising virulence factor (orthologue of Orthopoxvirus A51R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A51R",
+            "kmers" : 1,
+            "max_len" : 351,
+            "min_len" : 317,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A52R" : {
+            "PMID_claude_generated" : [
+               "10920188"
+            ],
+            "_note" : "D76b: bit_cutoff 30->198, 0.8 x lowest surviving call (248.4) over 3 genomes. D75: window 173-196 -> 175-196 from 3 calls.",
+            "anno" : "Bcl-2-fold IRAK2/TRAF6-binding protein A52 (orthologue of Orthopoxvirus A52R)",
+            "bit_cutoff" : 198,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A52R",
+            "kmers" : 1,
+            "max_len" : 196,
+            "min_len" : 175,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A53R" : {
+            "PMID_claude_generated" : [
+               "9032351",
+               "9520445"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 30 -> 140 from the annotator trace (audit1): highest distant secondary hit 139.0, lowest best hit in a depositing taxon 364.8; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 156-175 -> 121-176 from 3 calls.",
+            "anno" : "Secreted TNF-binding protein CrmC, third orthopoxvirus TNF receptor homologue (orthologue of Orthopoxvirus A53R)",
+            "bit_cutoff" : 140,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A53R",
+            "kmers" : 1,
+            "max_len" : 176,
+            "min_len" : 121,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A55R" : {
+            "PMID_claude_generated" : [
+               "30819806"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (752.3) over 3 genomes. D75: window 530-607 -> 536-603 from 3 calls.",
+            "anno" : "BTB/kelch Cullin-3 substrate adaptor A55 (orthologue of Orthopoxvirus A55R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A55R",
+            "kmers" : 1,
+            "max_len" : 603,
+            "min_len" : 536,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A55R_2" : {
+            "_note" : "D76b: bit_cutoff 116->346, 0.8 x lowest surviving call (432.6) over 3 genomes. D75: window 559-630 -> 388-626 from 3 calls.",
+            "anno" : "Kelch-like protein, paralogue 2",
+            "bit_cutoff" : 346,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A55R_2",
+            "kmers" : 1,
+            "max_len" : 626,
+            "min_len" : 388,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A55R_3" : {
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (638.3) over 2 genomes.",
+            "anno" : "BTB/kelch-domain protein, paralogue 3",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A55R_3",
+            "kmers" : 1,
+            "max_len" : 326,
+            "min_len" : 284,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A55R_4" : {
+            "_note" : "D76b: bit_cutoff 60->69, 0.8 x lowest surviving call (86.7) over 3 genomes. | D111 (14 Dec): bit_cutoff 69 -> 106.1, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 1 owned calls lost).",
+            "anno" : "Kelch-like protein, paralogue 4",
+            "bit_cutoff" : 106.1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A55R_4",
+            "kmers" : 1,
+            "max_len" : 602,
+            "min_len" : 533,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A5R" : {
+            "PMID_claude_generated" : [
+               "1731116"
+            ],
+            "_note" : "D76b: bit_cutoff 30->212, 0.8 x lowest surviving call (265.4) over 3 genomes. D75: window 154-174 -> 152-175 from 3 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO19'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO19",
+            "bit_cutoff" : 212,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A5R",
+            "kmers" : 1,
+            "max_len" : 175,
+            "min_len" : 152,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A6L" : {
+            "PMID_claude_generated" : [
+               "17108027"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (668.3) over 3 genomes. D75: window 349-394 -> 354-392 from 3 calls.",
+            "anno" : "Virion core protein A6, required for mature virion formation (orthologue of Orthopoxvirus A6L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A6L",
+            "kmers" : 1,
+            "max_len" : 392,
+            "min_len" : 354,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A7L" : {
+            "PMID_claude_generated" : [
+               "2190222"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1342.4) over 3 genomes. D75: window 675-762 -> 676-756 from 3 calls.",
+            "anno" : "Early transcription factor VETF large (82 kDa) subunit (orthologue of Orthopoxvirus A7L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A7L",
+            "kmers" : 1,
+            "max_len" : 756,
+            "min_len" : 676,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A8R" : {
+            "PMID_claude_generated" : [
+               "10077573"
+            ],
+            "_note" : "D76b: bit_cutoff 60->453, 0.8 x lowest surviving call (567.4) over 3 genomes. D75: window 269-306 -> 273-305 from 3 calls.",
+            "anno" : "Intermediate transcription factor VITF-3 small (32 kDa) subunit (orthologue of Orthopoxvirus A8R)",
+            "bit_cutoff" : 453,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A8R",
+            "kmers" : 1,
+            "max_len" : 305,
+            "min_len" : 273,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A9L" : {
+            "PMID_claude_generated" : [
+               "11000242"
+            ],
+            "_note" : "D76b: bit_cutoff 30->134, 0.8 x lowest surviving call (167.5) over 3 genomes. D75: window 87-110 -> 84-111 from 3 calls.",
+            "anno" : "IMV membrane protein A9, required for an early step in virion morphogenesis (orthologue of Orthopoxvirus A9L)",
+            "bit_cutoff" : 134,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A9L",
+            "kmers" : 1,
+            "max_len" : 111,
+            "min_len" : 84,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A_type_inclusion_protein" : {
+            "PMID_claude_generated" : [
+               "20484506"
+            ],
+            "_note" : "D76b: bit_cutoff 60->432, 0.8 x lowest surviving call (540.4) over 3 genomes.",
+            "anno" : "A-type inclusion protein (ATIp), matrix protein occluding mature virions in cytoplasmic inclusions",
+            "bit_cutoff" : 432,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 1270,
+            "min_len" : 1085,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B15R" : {
+            "PMID_claude_generated" : [
+               "18266467"
+            ],
+            "_note" : "D76b: bit_cutoff 130->261, 0.8 x lowest surviving call (327.4) over 2 genomes.",
+            "anno" : "Bcl-2-like protein B14, inhibitor of IKK-beta and NF-kappaB activation (CKM52_gp203 orthologue group)",
+            "bit_cutoff" : 261,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B15R",
+            "kmers" : 1,
+            "max_len" : 182,
+            "min_len" : 142,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B15R__g1" : {
+            "PMID_claude_generated" : [
+               "18266467"
+            ],
+            "_note" : "D76b: bit_cutoff 103->253, 0.8 x lowest surviving call (317.4) over 3 genomes. D75: window 142-162 -> 145-162 from 3 calls.",
+            "anno" : "Bcl-2-like protein B14, inhibitor of IKK-beta and NF-kappaB activation (CKM52_gp185 orthologue group)",
+            "bit_cutoff" : 253,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B15R__g1",
+            "kmers" : 1,
+            "max_len" : 162,
+            "min_len" : 145,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B17L" : {
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (633.6) over 2 genomes.",
+            "anno" : "Uncharacterized protein, VACV B17L (VACWR198) orthologue",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B17L",
+            "kmers" : 1,
+            "max_len" : 355,
+            "min_len" : 314,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B18R" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D76b: bit_cutoff 60->326, 0.8 x lowest surviving call (407.5) over 3 genomes.",
+            "anno" : "Ankyrin-repeat protein, paralogue 5",
+            "bit_cutoff" : 326,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B18R",
+            "kmers" : 1,
+            "max_len" : 596,
+            "min_len" : 529,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B18R_2" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D75: window 748-863 -> 685-857 from 4 calls. | D111 (14 Dec): bit_cutoff 60 -> 71.9, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Ankyrin-repeat protein, paralogue 2",
+            "bit_cutoff" : 71.9,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B18R_2",
+            "kmers" : 1,
+            "max_len" : 857,
+            "min_len" : 685,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B18R_3" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D76b: bit_cutoff 60->88, 0.8 x lowest surviving call (110.9) over 3 genomes. | D111 (14 Dec): bit_cutoff 88 -> 111.9, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Ankyrin-repeat protein, paralogue 3",
+            "bit_cutoff" : 111.9,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B18R_3",
+            "kmers" : 1,
+            "max_len" : 829,
+            "min_len" : 732,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B18R_5" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D76b: bit_cutoff 60->183, 0.8 x lowest surviving call (228.8) over 3 genomes.",
+            "anno" : "Ankyrin-repeat protein, paralogue 6",
+            "bit_cutoff" : 183,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B18R_5",
+            "kmers" : 1,
+            "max_len" : 639,
+            "min_len" : 566,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B19R" : {
+            "PMID_claude_generated" : [
+               "7758109"
+            ],
+            "_note" : "D76b: bit_cutoff 60->454, 0.8 x lowest surviving call (568.5) over 3 genomes. D75: window 329-378 -> 334-376 from 3 calls.",
+            "anno" : "Soluble type I interferon (alpha/beta) receptor-like protein",
+            "bit_cutoff" : 454,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B19R",
+            "kmers" : 1,
+            "max_len" : 376,
+            "min_len" : 334,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B1R__s1" : {
+            "PMID_claude_generated" : [
+               "1602551"
+            ],
+            "_note" : "D76b: bit_cutoff 60->413, 0.8 x lowest surviving call (516.9) over 3 genomes. D75: window 283-320 -> 286-319 from 3 calls.",
+            "anno" : "Ser/Thr protein kinase B1, essential for viral DNA replication",
+            "bit_cutoff" : 413,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B1R__s1",
+            "kmers" : 1,
+            "max_len" : 319,
+            "min_len" : 286,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B1R__s2" : {
+            "PMID_claude_generated" : [
+               "30768651"
+            ],
+            "_note" : "D76b: bit_cutoff 60->365, 0.8 x lowest surviving call (456.8) over 3 genomes. D75: window 271-306 -> 272-305 from 3 calls.",
+            "anno" : "B12 pseudokinase, nuclear paralogue of the B1 kinase",
+            "bit_cutoff" : 365,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B1R__s2",
+            "kmers" : 1,
+            "max_len" : 305,
+            "min_len" : 272,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B28R" : {
+            "PMID_claude_generated" : [
+               "8091665"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (684.1) over 1 genomes.",
+            "anno" : "Secreted TNF-alpha receptor-like protein CrmB (orthologue of Orthopoxvirus B28R)",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B28R",
+            "kmers" : 1,
+            "max_len" : 336,
+            "min_len" : 297,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B29R" : {
+            "PMID_claude_generated" : [
+               "9123853"
+            ],
+            "_note" : "D76b: bit_cutoff 60->469, 0.8 x lowest surviving call (587.0) over 2 genomes.",
+            "anno" : "35 kDa chemokine-binding protein (vCKBP family)",
+            "bit_cutoff" : 469,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B29R",
+            "kmers" : 1,
+            "max_len" : 297,
+            "min_len" : 263,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B2R" : {
+            "PMID_claude_generated" : [
+               "40066622"
+            ],
+            "_note" : "D76b: bit_cutoff 30->258, 0.8 x lowest surviving call (323.2) over 3 genomes. D75: window 181-204 -> 184-204 from 3 calls.",
+            "anno" : "Poxin-Schlafen homolog, partial",
+            "bit_cutoff" : 258,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B2R",
+            "kmers" : 1,
+            "max_len" : 204,
+            "min_len" : 184,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B5R" : {
+            "PMID_claude_generated" : [
+               "1585649"
+            ],
+            "_note" : "D76b: bit_cutoff 60->326, 0.8 x lowest surviving call (407.5) over 3 genomes. D75: window 299-342 -> 304-341 from 3 calls.",
+            "anno" : "EEV envelope type-I membrane glycoprotein with complement-control-protein repeats",
+            "bit_cutoff" : 326,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B5R",
+            "kmers" : 1,
+            "max_len" : 341,
+            "min_len" : 304,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B6R" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D76b: bit_cutoff 37->151, 0.8 x lowest surviving call (189.1) over 3 genomes. D75: window 172-193 -> 171-197 from 3 calls.",
+            "anno" : "Ankyrin-repeat protein, paralogue 7",
+            "bit_cutoff" : 151,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B6R",
+            "kmers" : 1,
+            "max_len" : 197,
+            "min_len" : 171,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B8R" : {
+            "PMID_claude_generated" : [
+               "7609027"
+            ],
+            "_note" : "D76b: bit_cutoff 60->269, 0.8 x lowest surviving call (337.0) over 3 genomes. D75: window 253-286 -> 249-287 from 3 calls.",
+            "anno" : "Soluble interferon-gamma receptor B8 (orthologue of Orthopoxvirus B8R)",
+            "bit_cutoff" : 269,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B8R",
+            "kmers" : 1,
+            "max_len" : 287,
+            "min_len" : 249,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "B9R" : {
+            "PMID_claude_generated" : [
+               "20078890"
+            ],
+            "_note" : "D76b: bit_cutoff 30->329, 0.8 x lowest surviving call (411.8) over 3 genomes. D75: window 203-237 -> 207-237 from 3 calls.",
+            "anno" : "Orthopoxvirus B9R-family protein, full-length form",
+            "bit_cutoff" : 329,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "B9R",
+            "kmers" : 1,
+            "max_len" : 237,
+            "min_len" : 207,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C10L" : {
+            "_note" : "D76b: bit_cutoff 60->484, 0.8 x lowest surviving call (605.1) over 3 genomes. D75: window 281-339 -> 285-338 from 3 calls.",
+            "anno" : "Uncharacterized protein, VACV C10L (VACWR209) orthologue, function not established",
+            "bit_cutoff" : 484,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C10L",
+            "kmers" : 1,
+            "max_len" : 338,
+            "min_len" : 285,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C11R" : {
+            "PMID_claude_generated" : [
+               "2410141"
+            ],
+            "_note" : "D76b: bit_cutoff 30->184, 0.8 x lowest surviving call (231.1) over 2 genomes.",
+            "anno" : "Vaccinia growth factor (orthologue of Orthopoxvirus C11R)",
+            "bit_cutoff" : 184,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C11R",
+            "kmers" : 1,
+            "max_len" : 126,
+            "min_len" : 111,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C12L__s1" : {
+            "PMID_claude_generated" : [
+               "12941906"
+            ],
+            "_note" : "D76b: bit_cutoff 60->395, 0.8 x lowest surviving call (493.8) over 3 genomes. D75: window 318-385 -> 322-357 from 3 calls.",
+            "anno" : "Serpin family protein",
+            "bit_cutoff" : 395,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C12L__s1",
+            "kmers" : 1,
+            "max_len" : 357,
+            "min_len" : 322,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C12L__s2" : {
+            "PMID_claude_generated" : [
+               "7494278"
+            ],
+            "_note" : "D76b: bit_cutoff 60->343, 0.8 x lowest surviving call (429.1) over 3 genomes. D75: window 330-373 -> 334-371 from 3 calls.",
+            "anno" : "Serine protease inhibitor SPI-1, host-range factor blocking apoptosis in restrictive cells",
+            "bit_cutoff" : 343,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C12L__s2",
+            "kmers" : 1,
+            "max_len" : 371,
+            "min_len" : 334,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C13L__s1" : {
+            "_note" : "D76b: bit_cutoff 30->308, 0.8 x lowest surviving call (386.0) over 2 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 308,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C13L__s1",
+            "kmers" : 1,
+            "max_len" : 198,
+            "min_len" : 175,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C13L__s2" : {
+            "_note" : "D76b: bit_cutoff 64->272, 0.8 x lowest surviving call (340.5) over 2 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 272,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C13L__s2",
+            "kmers" : 1,
+            "max_len" : 185,
+            "min_len" : 164,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C13L__s3" : {
+            "_note" : "D76b: bit_cutoff 92->299, 0.8 x lowest surviving call (374.4) over 1 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 299,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C13L__s3",
+            "kmers" : 1,
+            "max_len" : 184,
+            "min_len" : 163,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C13L__s4" : {
+            "_note" : "D76b: bit_cutoff 30->131, 0.8 x lowest surviving call (164.5) over 2 genomes. D75: window 159-180 -> 162-198 from 3 calls. | D111 (14 Dec): bit_cutoff 131 -> 165.5, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 1 owned calls lost).",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 165.5,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C13L__s4",
+            "kmers" : 1,
+            "max_len" : 198,
+            "min_len" : 162,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C1L" : {
+            "PMID_claude_generated" : [
+               "20230632"
+            ],
+            "_note" : "D76b: bit_cutoff 30->234, 0.8 x lowest surviving call (293.5) over 3 genomes. D75: window 192-217 -> 195-219 from 3 calls.",
+            "anno" : "Bcl-2-like immunomodulatory protein of the C1L orthologue group",
+            "bit_cutoff" : 234,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C1L",
+            "kmers" : 1,
+            "max_len" : 219,
+            "min_len" : 195,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C2L" : {
+            "PMID_claude_generated" : [
+               "12917467"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (779.2) over 3 genomes. D75: window 485-549 -> 491-545 from 3 calls.",
+            "anno" : "Kelch-like protein C2 (orthologue of Orthopoxvirus C2L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C2L",
+            "kmers" : 1,
+            "max_len" : 545,
+            "min_len" : 491,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C3L" : {
+            "PMID_claude_generated" : [
+               "3412473"
+            ],
+            "_note" : "D76b: bit_cutoff 104->435, 0.8 x lowest surviving call (544.3) over 2 genomes.",
+            "anno" : "Secreted complement-control protein (VCP), binds complement components",
+            "bit_cutoff" : 435,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C3L",
+            "kmers" : 1,
+            "max_len" : 272,
+            "min_len" : 241,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C7L" : {
+            "PMID_claude_generated" : [
+               "2171207"
+            ],
+            "_note" : "D76b: bit_cutoff 55->157, 0.8 x lowest surviving call (196.4) over 3 genomes. D75: window 139-162 -> 117-162 from 3 calls.",
+            "anno" : "Host range protein C7, SAMD9 antagonist (orthologue of Orthopoxvirus C7L)",
+            "bit_cutoff" : 157,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C7L",
+            "kmers" : 1,
+            "max_len" : 162,
+            "min_len" : 117,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C7L_2" : {
+            "PMID_claude_generated" : [
+               "2171207"
+            ],
+            "_note" : "D76b: bit_cutoff 30->54, 0.8 x lowest surviving call (68.2) over 3 genomes. D75: window 140-157 -> 117-162 from 4 calls. | D111 (14 Dec): bit_cutoff 54 -> 70.7, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Host range protein, SAMD9 antagonist",
+            "bit_cutoff" : 70.7,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C7L_2",
+            "kmers" : 1,
+            "max_len" : 162,
+            "min_len" : 117,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C8L" : {
+            "_note" : "D76b: bit_cutoff 30->32, 0.8 x lowest surviving call (40.4) over 2 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 32,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C8L",
+            "kmers" : 1,
+            "max_len" : 193,
+            "min_len" : 172,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C9L" : {
+            "PMID_claude_generated" : [
+               "29444943"
+            ],
+            "_note" : "D76b: bit_cutoff 60->155, 0.8 x lowest surviving call (194.1) over 3 genomes. D75: window 407-460 -> 396-571 from 4 calls, deposited 543.",
+            "anno" : "Ankyrin-repeat protein, paralogue 10",
+            "bit_cutoff" : 155,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C9L",
+            "kmers" : 1,
+            "max_len" : 571,
+            "min_len" : 396,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C9L_2" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D76b: bit_cutoff 60->121, 0.8 x lowest surviving call (152.1) over 3 genomes. | D111 (14 Dec): bit_cutoff 121 -> 192.4, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 3 owned calls lost).",
+            "anno" : "Ankyrin-repeat protein, paralogue 11",
+            "bit_cutoff" : 192.4,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "C9L_2",
+            "kmers" : 1,
+            "max_len" : 692,
+            "min_len" : 613,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "CKM51_gp016" : {
+            "_note" : "D76b: bit_cutoff 30->253, 0.8 x lowest surviving call (317.0) over 2 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 253,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "CKM51_gp016",
+            "kmers" : 1,
+            "max_len" : 182,
+            "min_len" : 161,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "CKM51_gp029" : {
+            "_note" : "D76b: bit_cutoff 30->209, 0.8 x lowest surviving call (262.3) over 2 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 209,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "CKM51_gp029",
+            "kmers" : 1,
+            "max_len" : 131,
+            "min_len" : 115,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "CKM51_gp044" : {
+            "_note" : "D76b: bit_cutoff 30->45, 0.8 x lowest surviving call (56.6) over 3 genomes. D75: window 161-186 -> 164-186 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 45,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "CKM51_gp044",
+            "kmers" : 1,
+            "max_len" : 186,
+            "min_len" : 164,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "CKM51_gp143" : {
+            "_note" : "D76b: bit_cutoff 25->48, 0.8 x lowest surviving call (60.1) over 3 genomes. D75: window 42-47 -> 42-50 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 48,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "CKM51_gp143",
+            "kmers" : 1,
+            "max_len" : 50,
+            "min_len" : 42,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "CKM51_gp154" : {
+            "_note" : "D76b: bit_cutoff 25->70, 0.8 x lowest surviving call (88.2) over 3 genomes. D75: window 58-65 -> 59-72 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 70,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "CKM51_gp154",
+            "kmers" : 1,
+            "max_len" : 72,
+            "min_len" : 59,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "CKM51_gp165" : {
+            "_note" : "D76b: bit_cutoff 30->298, 0.8 x lowest surviving call (373.2) over 2 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 298,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "CKM51_gp165",
+            "kmers" : 1,
+            "max_len" : 189,
+            "min_len" : 168,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "CKM52_gp016" : {
+            "_note" : "D76b: bit_cutoff 30->62, 0.8 x lowest surviving call (78.6) over 2 genomes. D75: window 111-126 -> 101-135 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 62,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "CKM52_gp016",
+            "kmers" : 1,
+            "max_len" : 135,
+            "min_len" : 101,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D10R" : {
+            "PMID_claude_generated" : [
+               "17283339"
+            ],
+            "_note" : "D76b: bit_cutoff 60->325, 0.8 x lowest surviving call (407.1) over 3 genomes. D75: window 243-274 -> 239-273 from 3 calls.",
+            "anno" : "mRNA-decapping enzyme D10, Nudix/MutT hydrolase (orthologue of Orthopoxvirus D10R)",
+            "bit_cutoff" : 325,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D10R",
+            "kmers" : 1,
+            "max_len" : 273,
+            "min_len" : 239,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D11L" : {
+            "PMID_claude_generated" : [
+               "9636376"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1283.5) over 3 genomes. D75: window 594-669 -> 601-665 from 3 calls.",
+            "anno" : "Nucleoside triphosphate phosphohydrolase I (NPH-I, D11) (orthologue of Orthopoxvirus D11L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D11L",
+            "kmers" : 1,
+            "max_len" : 665,
+            "min_len" : 601,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D12L" : {
+            "PMID_claude_generated" : [
+               "2552660"
+            ],
+            "_note" : "D76b: bit_cutoff 60->443, 0.8 x lowest surviving call (553.9) over 3 genomes. D75: window 269-304 -> 273-303 from 3 calls.",
+            "anno" : "mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit (orthologue of Orthopoxvirus D12L)",
+            "bit_cutoff" : 443,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D12L",
+            "kmers" : 1,
+            "max_len" : 303,
+            "min_len" : 273,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D13L" : {
+            "PMID_claude_generated" : [
+               "17055024"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1059.3) over 3 genomes. D75: window 515-581 -> 521-578 from 3 calls.",
+            "anno" : "Scaffold protein D13 (rifampicin-resistance protein) (orthologue of Orthopoxvirus D13L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D13L",
+            "kmers" : 1,
+            "max_len" : 578,
+            "min_len" : 521,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D1R" : {
+            "PMID_claude_generated" : [
+               "2164023"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1574.7) over 3 genomes. D75: window 788-889 -> 798-882 from 3 calls.",
+            "anno" : "mRNA capping enzyme large (catalytic) subunit D1 (orthologue of Orthopoxvirus D1R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D1R",
+            "kmers" : 1,
+            "max_len" : 882,
+            "min_len" : 798,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D2L" : {
+            "PMID_claude_generated" : [
+               "2024484"
+            ],
+            "_note" : "D76b: bit_cutoff 30->199, 0.8 x lowest surviving call (249.6) over 3 genomes. D75: window 135-152 -> 137-154 from 3 calls.",
+            "anno" : "Virion core protein D2, 17 kDa core structural protein (orthologue of Orthopoxvirus D2L)",
+            "bit_cutoff" : 199,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D2L",
+            "kmers" : 1,
+            "max_len" : 154,
+            "min_len" : 137,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D3R" : {
+            "PMID_claude_generated" : [
+               "2024484"
+            ],
+            "_note" : "D76b: bit_cutoff 30->323, 0.8 x lowest surviving call (404.1) over 3 genomes. D75: window 219-246 -> 222-246 from 3 calls.",
+            "anno" : "Virion core protein D3, 27 kDa core structural protein (orthologue of Orthopoxvirus D3R)",
+            "bit_cutoff" : 323,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D3R",
+            "kmers" : 1,
+            "max_len" : 246,
+            "min_len" : 222,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D4R" : {
+            "PMID_claude_generated" : [
+               "8389453"
+            ],
+            "_note" : "D76b: bit_cutoff 30->337, 0.8 x lowest surviving call (421.8) over 3 genomes. D75: window 204-231 -> 208-231 from 3 calls.",
+            "anno" : "Uracil-DNA glycosylase D4 (OPG116, EC 3.2.2.27), also the DNA polymerase processivity (orthologue of Orthopoxvirus D4R)",
+            "bit_cutoff" : 337,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D4R",
+            "kmers" : 1,
+            "max_len" : 231,
+            "min_len" : 208,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D5R" : {
+            "PMID_claude_generated" : [
+               "7636979"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1587.4) over 3 genomes. D75: window 737-835 -> 746-829 from 3 calls.",
+            "anno" : "NTPase D5 (nucleic-acid-independent nucleoside triphosphatase, primase-helicase) (orthologue of Orthopoxvirus D5R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D5R",
+            "kmers" : 1,
+            "max_len" : 829,
+            "min_len" : 746,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D6R" : {
+            "PMID_claude_generated" : [
+               "2190222"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1256.9) over 3 genomes. D75: window 597-674 -> 605-669 from 3 calls.",
+            "anno" : "Early transcription factor VETF small (70 kDa) subunit (orthologue of Orthopoxvirus D6R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D6R",
+            "kmers" : 1,
+            "max_len" : 669,
+            "min_len" : 605,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D7R" : {
+            "PMID_claude_generated" : [
+               "2335825"
+            ],
+            "_note" : "D76b: bit_cutoff 30->264, 0.8 x lowest surviving call (330.5) over 3 genomes. D75: window 151-170 -> 153-171 from 3 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO18'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO18",
+            "bit_cutoff" : 264,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D7R",
+            "kmers" : 1,
+            "max_len" : 171,
+            "min_len" : 153,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D8L" : {
+            "PMID_claude_generated" : [
+               "10482629"
+            ],
+            "_note" : "D76b: bit_cutoff 60->381, 0.8 x lowest surviving call (477.2) over 3 genomes. D75: window 286-323 -> 289-322 from 3 calls.",
+            "anno" : "Cell-surface-binding protein D8 (carbonic anhydrase homologue), binds chondroitin (orthologue of Orthopoxvirus D8L)",
+            "bit_cutoff" : 381,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D8L",
+            "kmers" : 1,
+            "max_len" : 322,
+            "min_len" : 289,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D9R" : {
+            "PMID_claude_generated" : [
+               "17881455"
+            ],
+            "_note" : "D76b: bit_cutoff 30->334, 0.8 x lowest surviving call (418.7) over 3 genomes. D75: window 196-222 -> 199-222 from 3 calls.",
+            "anno" : "mRNA-decapping enzyme D9, Nudix hydrolase (orthologue of Orthopoxvirus D9R)",
+            "bit_cutoff" : 334,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D9R",
+            "kmers" : 1,
+            "max_len" : 222,
+            "min_len" : 199,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E10R" : {
+            "PMID_claude_generated" : [
+               "11035794"
+            ],
+            "_note" : "D76b: bit_cutoff 30->165, 0.8 x lowest surviving call (207.2) over 3 genomes. D75: window 90-101 -> 92-102 from 3 calls.",
+            "anno" : "FAD-linked sulfhydryl oxidase E10 (OPG072, EC 1.8.3.2), ERV1/ALR family (orthologue of Orthopoxvirus E10R)",
+            "bit_cutoff" : 165,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E10R",
+            "kmers" : 1,
+            "max_len" : 102,
+            "min_len" : 92,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E11L" : {
+            "PMID_claude_generated" : [
+               "8614998"
+            ],
+            "_note" : "D76b: bit_cutoff 30->153, 0.8 x lowest surviving call (191.8) over 3 genomes. D75: window 121-136 -> 123-137 from 3 calls.",
+            "anno" : "Virion core protein E11, 15 kDa core component of the mature virion (orthologue of Orthopoxvirus E11L)",
+            "bit_cutoff" : 153,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E11L",
+            "kmers" : 1,
+            "max_len" : 137,
+            "min_len" : 123,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E1L" : {
+            "PMID_claude_generated" : [
+               "1670500"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (878.6) over 3 genomes. D75: window 443-500 -> 448-497 from 3 calls.",
+            "anno" : "Poly(A) polymerase catalytic subunit VP55 (E1) (orthologue of Orthopoxvirus E1L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E1L",
+            "kmers" : 1,
+            "max_len" : 497,
+            "min_len" : 448,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E2L" : {
+            "PMID_claude_generated" : [
+               "19207726"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1518.1) over 3 genomes. D75: window 690-780 -> 699-774 from 3 calls.",
+            "anno" : "IEV morphogenesis protein E2 (F12/E2 complex) (orthologue of Orthopoxvirus E2L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E2L",
+            "kmers" : 1,
+            "max_len" : 774,
+            "min_len" : 699,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E3L" : {
+            "PMID_claude_generated" : [
+               "1350676"
+            ],
+            "_note" : "D76b: bit_cutoff 30->167, 0.8 x lowest surviving call (209.9) over 3 genomes. D75: window 173-196 -> 175-200 from 3 calls.",
+            "anno" : "dsRNA-binding protein E3, inhibitor of the interferon-induced protein kinase PKR",
+            "bit_cutoff" : 167,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E3L",
+            "kmers" : 1,
+            "max_len" : 200,
+            "min_len" : 175,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E4L" : {
+            "PMID_claude_generated" : [
+               "2398897"
+            ],
+            "_note" : "D76b: bit_cutoff 60->329, 0.8 x lowest surviving call (411.4) over 3 genomes. D75: window 245-276 -> 243-276 from 3 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO30'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO30",
+            "bit_cutoff" : 329,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E4L",
+            "kmers" : 1,
+            "max_len" : 276,
+            "min_len" : 243,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E5R" : {
+            "PMID_claude_generated" : [
+               "37217469"
+            ],
+            "_note" : "D76b: bit_cutoff 60->409, 0.8 x lowest surviving call (511.9) over 3 genomes. D75: window 348-393 -> 350-393 from 3 calls.",
+            "anno" : "cGAS antagonist E5, BEN-domain protein that degrades cGAS (orthologue of Orthopoxvirus E5R)",
+            "bit_cutoff" : 409,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E5R",
+            "kmers" : 1,
+            "max_len" : 393,
+            "min_len" : 350,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E6R" : {
+            "PMID_claude_generated" : [
+               "20116821"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1128.6) over 3 genomes. D75: window 532-601 -> 538-597 from 3 calls.",
+            "anno" : "Virion membrane assembly protein E6 (orthologue of Orthopoxvirus E6R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E6R",
+            "kmers" : 1,
+            "max_len" : 597,
+            "min_len" : 538,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E8R" : {
+            "PMID_claude_generated" : [
+               "12208956"
+            ],
+            "_note" : "D76b: bit_cutoff 60->420, 0.8 x lowest surviving call (526.2) over 3 genomes. D75: window 252-285 -> 256-285 from 3 calls.",
+            "anno" : "Membrane protein E8, early membrane protein packaged into the virion core (orthologue of Orthopoxvirus E8R)",
+            "bit_cutoff" : 420,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E8R",
+            "kmers" : 1,
+            "max_len" : 285,
+            "min_len" : 256,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E9L" : {
+            "PMID_claude_generated" : [
+               "3012524"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1857.4) over 3 genomes. D75: window 946-1067 -> 957-1060 from 3 calls.",
+            "anno" : "DNA polymerase, catalytic subunit",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E9L",
+            "kmers" : 1,
+            "max_len" : 1060,
+            "min_len" : 957,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F10L" : {
+            "PMID_claude_generated" : [
+               "8052637"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (903.3) over 3 genomes. D75: window 411-466 -> 417-464 from 3 calls.",
+            "anno" : "Serine/threonine-protein kinase 2 (VPK2, OPG054), essential morphogenesis kinase (orthologue of Orthopoxvirus F10L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F10L",
+            "kmers" : 1,
+            "max_len" : 464,
+            "min_len" : 417,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F11L" : {
+            "PMID_claude_generated" : [
+               "16424340"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (702.6) over 2 genomes.",
+            "anno" : "Protein F11, RhoA signalling inhibitor that promotes virus-induced cell motility (orthologue of Orthopoxvirus F11L)",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F11L",
+            "kmers" : 1,
+            "max_len" : 369,
+            "min_len" : 328,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F12L" : {
+            "PMID_claude_generated" : [
+               "11090164"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1334.3) over 3 genomes. D75: window 599-682 -> 607-678 from 3 calls.",
+            "anno" : "EEV maturation protein F12 (orthologue of Orthopoxvirus F12L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F12L",
+            "kmers" : 1,
+            "max_len" : 678,
+            "min_len" : 607,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F13L" : {
+            "PMID_claude_generated" : [
+               "1920620"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (768.5) over 3 genomes. D75: window 350-395 -> 355-393 from 3 calls.",
+            "anno" : "Palmitoylated EEV membrane protein F13 (VP37 / p37K) (orthologue of Orthopoxvirus F13L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F13L",
+            "kmers" : 1,
+            "max_len" : 393,
+            "min_len" : 355,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F14_5L" : {
+            "_note" : "D76b: bit_cutoff 25->62, 0.8 x lowest surviving call (78.6) over 3 genomes. D75: window 46-51 -> 47-53 from 3 calls.",
+            "anno" : "IMV protein, paralogue 2",
+            "bit_cutoff" : 62,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F14.5L",
+            "kmers" : 1,
+            "max_len" : 53,
+            "min_len" : 47,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F15L" : {
+            "_note" : "D76b: bit_cutoff 30->254, 0.8 x lowest surviving call (318.2) over 3 genomes. D75: window 139-156 -> 141-157 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 254,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F15L",
+            "kmers" : 1,
+            "max_len" : 157,
+            "min_len" : 141,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F16L" : {
+            "PMID_claude_generated" : [
+               "21752417"
+            ],
+            "_note" : "D76b: bit_cutoff 30->252, 0.8 x lowest surviving call (315.1) over 3 genomes. D75: window 205-232 -> 209-234 from 3 calls.",
+            "anno" : "Protein F16, catalytically inactive serine recombinase superfamily member, nucleolar (orthologue of Orthopoxvirus F16L)",
+            "bit_cutoff" : 252,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F16L",
+            "kmers" : 1,
+            "max_len" : 234,
+            "min_len" : 209,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F17R" : {
+            "PMID_claude_generated" : [
+               "6319738"
+            ],
+            "_note" : "D76b: bit_cutoff 30->138, 0.8 x lowest surviving call (173.3) over 3 genomes. D75: window 90-106 -> 92-107 from 3 calls.",
+            "anno" : "Virion core DNA-binding phosphoprotein VP11",
+            "bit_cutoff" : 138,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F17R",
+            "kmers" : 1,
+            "max_len" : 107,
+            "min_len" : 92,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F1L" : {
+            "PMID_claude_generated" : [
+               "20022954"
+            ],
+            "_note" : "D76b: bit_cutoff 30->169, 0.8 x lowest surviving call (211.8) over 3 genomes. D75: window 155-174 -> 156-175 from 3 calls.",
+            "anno" : "Bcl-2-like apoptosis-inhibitor-family protein",
+            "bit_cutoff" : 169,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F1L",
+            "kmers" : 1,
+            "max_len" : 175,
+            "min_len" : 156,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F3L" : {
+            "PMID_claude_generated" : [
+               "17554022"
+            ],
+            "_note" : "D76b: bit_cutoff 60->86, 0.8 x lowest surviving call (108.2) over 3 genomes. | D111 (14 Dec): bit_cutoff 86 -> 109.2, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Kelch-like protein F3 (BTB/kelch), modulator of the innate immune response (orthologue of Orthopoxvirus F3L)",
+            "bit_cutoff" : 109.2,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F3L",
+            "kmers" : 1,
+            "max_len" : 500,
+            "min_len" : 443,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F4L" : {
+            "PMID_claude_generated" : [
+               "1309792"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (632.5) over 3 genomes. D75: window 301-340 -> 304-339 from 3 calls.",
+            "anno" : "Ribonucleotide reductase small subunit (F4) (orthologue of Orthopoxvirus F4L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F4L",
+            "kmers" : 1,
+            "max_len" : 339,
+            "min_len" : 304,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F5L" : {
+            "PMID_claude_generated" : [
+               "24889234"
+            ],
+            "_note" : "D76b: bit_cutoff 60->489, 0.8 x lowest surviving call (611.3) over 2 genomes.",
+            "anno" : "F5 membrane protein, determinant of normal plaque morphology",
+            "bit_cutoff" : 489,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F5L",
+            "kmers" : 1,
+            "max_len" : 346,
+            "min_len" : 285,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F6L" : {
+            "_note" : "D76b: bit_cutoff 25->96, 0.8 x lowest surviving call (120.6) over 3 genomes. D75: window 66-77 -> 63-78 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 96,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F6L",
+            "kmers" : 1,
+            "max_len" : 78,
+            "min_len" : 63,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F7L" : {
+            "_note" : "D76b: bit_cutoff 30->132, 0.8 x lowest surviving call (166.0) over 2 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 132,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F7L",
+            "kmers" : 1,
+            "max_len" : 87,
+            "min_len" : 77,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F8L" : {
+            "_note" : "D76b: bit_cutoff 25->65, 0.8 x lowest surviving call (82.0) over 3 genomes. D75: window 69-78 -> 61-79 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 65,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F8L",
+            "kmers" : 1,
+            "max_len" : 79,
+            "min_len" : 61,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F9L" : {
+            "PMID_claude_generated" : [
+               "11983854"
+            ],
+            "_note" : "D76b: bit_cutoff 72->315, 0.8 x lowest surviving call (394.8) over 3 genomes. D75: window 199-224 -> 202-224 from 3 calls.",
+            "anno" : "IMV membrane protein F9, structurally related to L1R (orthologue of Orthopoxvirus F9L)",
+            "bit_cutoff" : 315,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F9L",
+            "kmers" : 1,
+            "max_len" : 224,
+            "min_len" : 202,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G1L" : {
+            "PMID_claude_generated" : [
+               "15194761"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1178.3) over 3 genomes. D75: window 554-626 -> 561-622 from 3 calls.",
+            "anno" : "Metalloendopeptidase G1 (orthologue of Orthopoxvirus G1L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G1L",
+            "kmers" : 1,
+            "max_len" : 622,
+            "min_len" : 561,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G2R" : {
+            "PMID_claude_generated" : [
+               "8523560"
+            ],
+            "_note" : "D76b: bit_cutoff 30->315, 0.8 x lowest surviving call (394.4) over 3 genomes. D75: window 206-233 -> 209-233 from 3 calls.",
+            "anno" : "Late transcription elongation factor G2 (orthologue of Orthopoxvirus G2R)",
+            "bit_cutoff" : 315,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G2R",
+            "kmers" : 1,
+            "max_len" : 233,
+            "min_len" : 209,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G3L" : {
+            "PMID_claude_generated" : [
+               "16912291"
+            ],
+            "_note" : "D76b: bit_cutoff 30->174, 0.8 x lowest surviving call (218.4) over 3 genomes. D75: window 104-117 -> 106-118 from 3 calls.",
+            "anno" : "Entry-fusion complex component G3 (orthologue of Orthopoxvirus G3L)",
+            "bit_cutoff" : 174,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G3L",
+            "kmers" : 1,
+            "max_len" : 118,
+            "min_len" : 106,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G4L" : {
+            "PMID_claude_generated" : [
+               "1994586"
+            ],
+            "_note" : "D76b: bit_cutoff 30->168, 0.8 x lowest surviving call (210.7) over 3 genomes. D75: window 116-132 -> 118-133 from 3 calls.",
+            "anno" : "Virion-associated glutaredoxin (orthologue of Orthopoxvirus G4L)",
+            "bit_cutoff" : 168,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G4L",
+            "kmers" : 1,
+            "max_len" : 133,
+            "min_len" : 118,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G5R" : {
+            "PMID_claude_generated" : [
+               "19805122"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (679.1) over 3 genomes. D75: window 414-467 -> 418-465 from 3 calls.",
+            "anno" : "FEN1-like nuclease G5",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G5R",
+            "kmers" : 1,
+            "max_len" : 465,
+            "min_len" : 418,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G5_5R" : {
+            "PMID_claude_generated" : [
+               "1560534"
+            ],
+            "_note" : "D76b: bit_cutoff 25->98, 0.8 x lowest surviving call (123.6) over 3 genomes. D75: window 59-66 -> 60-68 from 3 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO7'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO7",
+            "bit_cutoff" : 98,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G5.5R",
+            "kmers" : 1,
+            "max_len" : 68,
+            "min_len" : 60,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G6R" : {
+            "PMID_claude_generated" : [
+               "18281072"
+            ],
+            "_note" : "D76b: bit_cutoff 30->213, 0.8 x lowest surviving call (266.9) over 3 genomes. D75: window 148-167 -> 151-167 from 3 calls.",
+            "anno" : "NlpC/P60 superfamily protein G6, virulence factor (orthologue of Orthopoxvirus G6R)",
+            "bit_cutoff" : 213,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G6R",
+            "kmers" : 1,
+            "max_len" : 167,
+            "min_len" : 151,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G7L" : {
+            "PMID_claude_generated" : [
+               "12610117"
+            ],
+            "_note" : "D76b: bit_cutoff 60->491, 0.8 x lowest surviving call (614.0) over 3 genomes. D75: window 358-403 -> 359-402 from 3 calls.",
+            "anno" : "Virion assembly protein G7 (orthologue of Orthopoxvirus G7L)",
+            "bit_cutoff" : 491,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G7L",
+            "kmers" : 1,
+            "max_len" : 402,
+            "min_len" : 359,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G8R" : {
+            "PMID_claude_generated" : [
+               "2344616"
+            ],
+            "_note" : "D76b: bit_cutoff 60->435, 0.8 x lowest surviving call (544.3) over 3 genomes. D75: window 244-275 -> 247-275 from 3 calls.",
+            "anno" : "Late transcription factor VLTF-1",
+            "bit_cutoff" : 435,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G8R",
+            "kmers" : 1,
+            "max_len" : 275,
+            "min_len" : 247,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G9R" : {
+            "PMID_claude_generated" : [
+               "9188589"
+            ],
+            "_note" : "D76b: bit_cutoff 60->441, 0.8 x lowest surviving call (552.4) over 3 genomes. D75: window 317-358 -> 322-357 from 3 calls.",
+            "anno" : "Myristoylated entry/fusion complex component G9 (orthologue of Orthopoxvirus G9R)",
+            "bit_cutoff" : 441,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G9R",
+            "kmers" : 1,
+            "max_len" : 357,
+            "min_len" : 322,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H1L" : {
+            "PMID_claude_generated" : [
+               "1848923"
+            ],
+            "_note" : "D76b: bit_cutoff 30->256, 0.8 x lowest surviving call (321.2) over 3 genomes. D75: window 160-181 -> 163-181 from 3 calls.",
+            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (H1L, OPG106, EC 3.1.3.48) (orthologue of Orthopoxvirus H1L)",
+            "bit_cutoff" : 256,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H1L",
+            "kmers" : 1,
+            "max_len" : 181,
+            "min_len" : 163,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H2R" : {
+            "PMID_claude_generated" : [
+               "15795260"
+            ],
+            "_note" : "D76b: bit_cutoff 30->298, 0.8 x lowest surviving call (373.6) over 3 genomes. D75: window 180-203 -> 183-204 from 3 calls.",
+            "anno" : "Entry-fusion complex essential component H2 (orthologue of Orthopoxvirus H2R)",
+            "bit_cutoff" : 298,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H2R",
+            "kmers" : 1,
+            "max_len" : 204,
+            "min_len" : 183,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H3L" : {
+            "PMID_claude_generated" : [
+               "10708453"
+            ],
+            "_note" : "D76b: bit_cutoff 60->411, 0.8 x lowest surviving call (515.0) over 3 genomes. D75: window 303-342 -> 307-342 from 3 calls.",
+            "anno" : "IMV heparin-binding surface protein H3, p35 envelope protein (orthologue of Orthopoxvirus H3L)",
+            "bit_cutoff" : 411,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H3L",
+            "kmers" : 1,
+            "max_len" : 342,
+            "min_len" : 307,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H4L" : {
+            "PMID_claude_generated" : [
+               "19759131"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1479.5) over 3 genomes. D75: window 747-842 -> 756-837 from 3 calls.",
+            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H4L",
+            "kmers" : 1,
+            "max_len" : 837,
+            "min_len" : 756,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H5R" : {
+            "PMID_claude_generated" : [
+               "20206959"
+            ],
+            "_note" : "D76b: bit_cutoff 31->179, 0.8 x lowest surviving call (224.6) over 3 genomes. D75: window 187-210 -> 177-214 from 3 calls.",
+            "anno" : "Late transcription factor VLTF-4",
+            "bit_cutoff" : 179,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H5R",
+            "kmers" : 1,
+            "max_len" : 214,
+            "min_len" : 177,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H6R" : {
+            "PMID_claude_generated" : [
+               "2823264"
+            ],
+            "_note" : "D76b: bit_cutoff 60->457, 0.8 x lowest surviving call (572.0) over 3 genomes. D75: window 294-331 -> 298-330 from 3 calls.",
+            "anno" : "DNA topoisomerase type IB (H6) (orthologue of Orthopoxvirus H6R)",
+            "bit_cutoff" : 457,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H6R",
+            "kmers" : 1,
+            "max_len" : 330,
+            "min_len" : 298,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H7R" : {
+            "PMID_claude_generated" : [
+               "19553304"
+            ],
+            "_note" : "D76b: bit_cutoff 30->245, 0.8 x lowest surviving call (307.0) over 3 genomes. D75: window 135-152 -> 137-153 from 3 calls.",
+            "anno" : "Late protein H7, crescent membrane precursor formation factor (orthologue of Orthopoxvirus H7R)",
+            "bit_cutoff" : 245,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H7R",
+            "kmers" : 1,
+            "max_len" : 153,
+            "min_len" : 137,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I1L" : {
+            "PMID_claude_generated" : [
+               "9371587"
+            ],
+            "_note" : "D76b: bit_cutoff 60->479, 0.8 x lowest surviving call (599.0) over 3 genomes. D75: window 291-330 -> 295-329 from 3 calls.",
+            "anno" : "Telomere-binding protein I1, DNA-binding virion core protein (orthologue of Orthopoxvirus I1L)",
+            "bit_cutoff" : 479,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I1L",
+            "kmers" : 1,
+            "max_len" : 329,
+            "min_len" : 295,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I2L" : {
+            "PMID_claude_generated" : [
+               "18701587"
+            ],
+            "_note" : "D76b: bit_cutoff 25->80, 0.8 x lowest surviving call (100.5) over 3 genomes. D75: window 63-73 -> 65-74 from 3 calls.",
+            "anno" : "Virion membrane protein I2 (I2L, OPG078), essential for virion entry",
+            "bit_cutoff" : 80,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I2L",
+            "kmers" : 1,
+            "max_len" : 74,
+            "min_len" : 65,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I3L" : {
+            "PMID_claude_generated" : [
+               "9525612"
+            ],
+            "_note" : "D76b: bit_cutoff 60->309, 0.8 x lowest surviving call (386.3) over 3 genomes. D75: window 251-284 -> 253-284 from 3 calls.",
+            "anno" : "Single-stranded DNA-binding phosphoprotein I3 (OPG079), chordopoxvirus-conserved SSB",
+            "bit_cutoff" : 309,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I3L",
+            "kmers" : 1,
+            "max_len" : 284,
+            "min_len" : 253,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I4L" : {
+            "PMID_claude_generated" : [
+               "8349665"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1516.1) over 3 genomes. D75: window 715-808 -> 723-803 from 3 calls.",
+            "anno" : "Ribonucleotide reductase large subunit (I4) (orthologue of Orthopoxvirus I4L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I4L",
+            "kmers" : 1,
+            "max_len" : 803,
+            "min_len" : 723,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I5L" : {
+            "PMID_claude_generated" : [
+               "18701595"
+            ],
+            "_note" : "D76b: bit_cutoff 25->128, 0.8 x lowest surviving call (160.6) over 3 genomes. D75: window 73-82 -> 75-83 from 3 calls.",
+            "anno" : "IMV membrane protein I5, small hydrophobic virion membrane protein (orthologue of Orthopoxvirus I5L)",
+            "bit_cutoff" : 128,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I5L",
+            "kmers" : 1,
+            "max_len" : 83,
+            "min_len" : 75,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I6L" : {
+            "PMID_claude_generated" : [
+               "14512543"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (767.7) over 3 genomes. D75: window 360-407 -> 364-405 from 3 calls.",
+            "anno" : "Telomere-binding protein I6, genome encapsidation factor (orthologue of Orthopoxvirus I6L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I6L",
+            "kmers" : 1,
+            "max_len" : 405,
+            "min_len" : 364,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I7L" : {
+            "PMID_claude_generated" : [
+               "12163618"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (891.3) over 3 genomes. D75: window 396-447 -> 401-445 from 3 calls.",
+            "anno" : "Core cysteine proteinase I7, AG/X maturational protease (orthologue of Orthopoxvirus I7L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I7L",
+            "kmers" : 1,
+            "max_len" : 445,
+            "min_len" : 401,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I8R" : {
+            "PMID_claude_generated" : [
+               "1332061"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1173.7) over 3 genomes. D75: window 632-713 -> 639-708 from 3 calls.",
+            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8) (orthologue of Orthopoxvirus I8R)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I8R",
+            "kmers" : 1,
+            "max_len" : 708,
+            "min_len" : 639,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "IL_1_recelptor_type_2" : {
+            "_note" : "D76b: bit_cutoff 33->388, 0.8 x lowest surviving call (486.1) over 2 genomes.",
+            "anno" : "Interleukin-1-receptor-family protein",
+            "bit_cutoff" : 388,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 248,
+            "min_len" : 219,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J1R" : {
+            "PMID_claude_generated" : [
+               "12208937"
+            ],
+            "_note" : "D76b: bit_cutoff 30->237, 0.8 x lowest surviving call (297.4) over 3 genomes. D75: window 138-161 -> 140-161 from 3 calls.",
+            "anno" : "Virion assembly protein J1, IMV membrane protein (orthologue of Orthopoxvirus J1R)",
+            "bit_cutoff" : 237,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J1R",
+            "kmers" : 1,
+            "max_len" : 161,
+            "min_len" : 140,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J2R" : {
+            "PMID_claude_generated" : [
+               "6842679"
+            ],
+            "_note" : "D76b: bit_cutoff 30->257, 0.8 x lowest surviving call (322.0) over 3 genomes. D75: window 166-187 -> 169-191 from 3 calls.",
+            "anno" : "Thymidine kinase (OPG101, EC 2.7.1.21) (orthologue of Orthopoxvirus J2R)",
+            "bit_cutoff" : 257,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J2R",
+            "kmers" : 1,
+            "max_len" : 191,
+            "min_len" : 169,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J3R" : {
+            "PMID_claude_generated" : [
+               "1313572"
+            ],
+            "_note" : "D76b: bit_cutoff 60->489, 0.8 x lowest surviving call (611.7) over 3 genomes. D75: window 313-352 -> 317-351 from 3 calls.",
+            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase (orthologue of Orthopoxvirus J3R)",
+            "bit_cutoff" : 489,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J3R",
+            "kmers" : 1,
+            "max_len" : 351,
+            "min_len" : 317,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J4R" : {
+            "PMID_claude_generated" : [
+               "3517852"
+            ],
+            "_note" : "D76b: bit_cutoff 30->295, 0.8 x lowest surviving call (369.4) over 3 genomes. D75: window 173-196 -> 176-196 from 3 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO22'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO22",
+            "bit_cutoff" : 295,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J4R",
+            "kmers" : 1,
+            "max_len" : 196,
+            "min_len" : 176,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J5L" : {
+            "PMID_claude_generated" : [
+               "16339313"
+            ],
+            "_note" : "D76b: bit_cutoff 37->202, 0.8 x lowest surviving call (253.4) over 3 genomes. D75: window 125-140 -> 127-141 from 3 calls.",
+            "anno" : "Myristoylated entry/fusion complex component J5 (orthologue of Orthopoxvirus J5L)",
+            "bit_cutoff" : 202,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J5L",
+            "kmers" : 1,
+            "max_len" : 141,
+            "min_len" : 127,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J6R" : {
+            "PMID_claude_generated" : [
+               "3517852"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (2596.2) over 3 genomes. D75: window 1207-1363 -> 1221-1352 from 3 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO147'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO147",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J6R",
+            "kmers" : 1,
+            "max_len" : 1352,
+            "min_len" : 1221,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "K1L" : {
+            "PMID_claude_generated" : [
+               "20089642"
+            ],
+            "_note" : "D76b: bit_cutoff 60->76, 0.8 x lowest surviving call (95.5) over 3 genomes. D75: window 258-292 -> 262-369 from 4 calls. | D111 (14 Dec): bit_cutoff 76 -> 96.5, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Host range ankyrin repeat protein K1 (orthologue of Orthopoxvirus K1L)",
+            "bit_cutoff" : 96.5,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "K1L",
+            "kmers" : 1,
+            "max_len" : 369,
+            "min_len" : 262,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "K1L_2" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D76b: bit_cutoff 60->73, 0.8 x lowest surviving call (92.4) over 3 genomes. D75: window 326-371 -> 262-369 from 4 calls. | D111 (14 Dec): bit_cutoff 73 -> 93.4, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Ankyrin-repeat/NF-kappaB-inhibitor-family protein, paralogue 2",
+            "bit_cutoff" : 93.4,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "K1L_2",
+            "kmers" : 1,
+            "max_len" : 369,
+            "min_len" : 262,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "K3L" : {
+            "PMID_claude_generated" : [
+               "1711259"
+            ],
+            "_note" : "D76b: bit_cutoff 30->97, 0.8 x lowest surviving call (122.5) over 3 genomes. D75: window 78-89 -> 76-90 from 3 calls.",
+            "anno" : "eIF2-alpha mimic PKR inhibitor K3 (orthologue of Orthopoxvirus K3L)",
+            "bit_cutoff" : 97,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "K3L",
+            "kmers" : 1,
+            "max_len" : 90,
+            "min_len" : 76,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "K4L" : {
+            "PMID_claude_generated" : [
+               "16306579"
+            ],
+            "_note" : "D76b: bit_cutoff 133->500, 0.8 x lowest surviving call (879.0) over 2 genomes.",
+            "anno" : "Nicking-joining enzyme K4 (phospholipase D superfamily) (orthologue of Orthopoxvirus K4L)",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "K4L",
+            "kmers" : 1,
+            "max_len" : 445,
+            "min_len" : 393,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "K6L" : {
+            "_note" : "D76b: bit_cutoff 60->454, 0.8 x lowest surviving call (568.2) over 2 genomes.",
+            "anno" : "Esterase/lipase-family protein, full-length form",
+            "bit_cutoff" : 454,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "K6L",
+            "kmers" : 1,
+            "max_len" : 295,
+            "min_len" : 262,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "Kila_N_RING_finger_protein" : {
+            "_note" : "9 Dec 2026: bit_cutoff 30 -> 80 from the annotator trace (audit1): highest distant secondary hit 79.3, lowest best hit in a depositing taxon 547.0; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 232-261 -> 218-261 from 3 calls.",
+            "anno" : "KilA-N/RING-finger protein of the N1R/p28 family, lineage-specific paralogue",
+            "bit_cutoff" : 80,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 261,
+            "min_len" : 218,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L1R" : {
+            "PMID_claude_generated" : [
+               "8083978"
+            ],
+            "_note" : "D76b: bit_cutoff 70->391, 0.8 x lowest surviving call (489.2) over 3 genomes. D75: window 234-265 -> 237-264 from 3 calls.",
+            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated (orthologue of Orthopoxvirus L1R)",
+            "bit_cutoff" : 391,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L1R",
+            "kmers" : 1,
+            "max_len" : 264,
+            "min_len" : 237,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L2R" : {
+            "PMID_claude_generated" : [
+               "21917978"
+            ],
+            "_note" : "D76b: bit_cutoff 31->94, 0.8 x lowest surviving call (117.9) over 3 genomes. D75: window 82-93 -> 84-109 from 3 calls.",
+            "anno" : "Crescent membrane and immature virion formation protein L2 (orthologue of Orthopoxvirus L2R)",
+            "bit_cutoff" : 94,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L2R",
+            "kmers" : 1,
+            "max_len" : 109,
+            "min_len" : 84,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L3L" : {
+            "PMID_claude_generated" : [
+               "16282472"
+            ],
+            "_note" : "D76b: bit_cutoff 60->456, 0.8 x lowest surviving call (571.2) over 3 genomes. D75: window 311-350 -> 315-395 from 3 calls.",
+            "anno" : "Internal virion protein L3/FP4, required for early gene transcription (orthologue of Orthopoxvirus L3L)",
+            "bit_cutoff" : 456,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L3L",
+            "kmers" : 1,
+            "max_len" : 395,
+            "min_len" : 315,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L4R" : {
+            "PMID_claude_generated" : [
+               "8009841"
+            ],
+            "_note" : "D76b: bit_cutoff 60->351, 0.8 x lowest surviving call (439.9) over 3 genomes. D75: window 235-265 -> 238-265 from 3 calls.",
+            "anno" : "Nucleic acid binding virion core protein VP8, 25 kDa core protein precursor (orthologue of Orthopoxvirus L4R)",
+            "bit_cutoff" : 351,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L4R",
+            "kmers" : 1,
+            "max_len" : 265,
+            "min_len" : 238,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L4R_VP8" : {
+            "PMID_claude_generated" : [
+               "8009841"
+            ],
+            "_note" : "D72 (14 Dec): derived by similarity from L4R. Jim's gate -- pre-protein homologous and the I7L AG|X cleavage site conserved (motif AGA at master residue 31). Cut applied at the ALIGNMENT COLUMN so gapped members cut correctly. bit_cutoff 306 is the parent's 351 scaled by length and is PROVISIONAL -- measure it from the next pass trace.",
+            "anno" : "DNA-binding virion core protein VP8, mature form (derived)",
+            "bit_cutoff" : 306,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 0,
+            "feature_type" : "mat_peptide",
+            "kmers" : 1,
+            "max_len" : 218,
+            "min_len" : 218,
+            "segment" : "Single DNA Segment",
+            "type" : "mat_peptide",
+            "upstream_ext" : 0
+         },
+         "L5R" : {
+            "PMID_claude_generated" : [
+               "16103150"
+            ],
+            "_note" : "D76b: bit_cutoff 30->183, 0.8 x lowest surviving call (229.6) over 3 genomes. D75: window 120-135 -> 122-136 from 3 calls.",
+            "anno" : "Entry-fusion complex membrane protein L5 (orthologue of Orthopoxvirus L5R)",
+            "bit_cutoff" : 183,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L5R",
+            "kmers" : 1,
+            "max_len" : 136,
+            "min_len" : 122,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "M1L" : {
+            "PMID_claude_generated" : [
+               "28904196"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (731.1) over 3 genomes. D75: window 436-499 -> 441-495 from 3 calls.",
+            "anno" : "Ankyrin repeat protein M1, inhibitor of apoptosis (apoptosome-associated) (orthologue of Orthopoxvirus M1L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "M1L",
+            "kmers" : 1,
+            "max_len" : 495,
+            "min_len" : 441,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "M2L" : {
+            "PMID_claude_generated" : [
+               "16912315"
+            ],
+            "_note" : "D76b: bit_cutoff 30->201, 0.8 x lowest surviving call (251.5) over 3 genomes. D75: window 208-235 -> 210-235 from 3 calls.",
+            "anno" : "M2-like NF-kappaB inhibitor (OPG038 homolog)",
+            "bit_cutoff" : 201,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "M2L",
+            "kmers" : 1,
+            "max_len" : 235,
+            "min_len" : 210,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "M2L_2" : {
+            "PMID_claude_generated" : [
+               "16912315"
+            ],
+            "_note" : "D76b: bit_cutoff 30->48, 0.8 x lowest surviving call (61.2) over 3 genomes. | D111 (14 Dec): bit_cutoff 48 -> 62.2, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "NF-kappaB-inhibitor-family protein, M2L group, paralogue 2",
+            "bit_cutoff" : 62.2,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "M2L_2",
+            "kmers" : 1,
+            "max_len" : 240,
+            "min_len" : 209,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MHC_I_H_chain_homolog__s1" : {
+            "PMID_claude_generated" : [
+               "28762208"
+            ],
+            "_note" : "D111 (14 Dec): bit_cutoff 60 -> 194, above its highest score at a locus another feature owns (separable; 5 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "MHC class I heavy-chain homologue 1, a gene novel to NY_014 and Murmansk poxviruses",
+            "bit_cutoff" : 194,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 340,
+            "min_len" : 300,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MHC_I_H_chain_homolog__s2" : {
+            "PMID_claude_generated" : [
+               "28762208"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (717.6) over 2 genomes.",
+            "anno" : "MHC class I heavy-chain homologue 2, a gene novel to NY_014 and Murmansk poxviruses",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 356,
+            "min_len" : 313,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MHC_class_I_protein" : {
+            "PMID_claude_generated" : [
+               "9792850"
+            ],
+            "_note" : "D76b: bit_cutoff 60->310, 0.8 x lowest surviving call (387.9) over 3 genomes. D75: window 316-365 -> 321-364 from 3 calls.",
+            "anno" : "MHC class I-fold protein, conserved across the genus",
+            "bit_cutoff" : 310,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 364,
+            "min_len" : 321,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "N1L" : {
+            "PMID_claude_generated" : [
+               "15215253"
+            ],
+            "_note" : "D76b: bit_cutoff 30->124, 0.8 x lowest surviving call (156.0) over 3 genomes. D75: window 111-126 -> 114-128 from 3 calls.",
+            "anno" : "Bcl-2-like apoptosis and NF-kB inhibitor N1 (orthologue of Orthopoxvirus N1L)",
+            "bit_cutoff" : 124,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "N1L",
+            "kmers" : 1,
+            "max_len" : 128,
+            "min_len" : 114,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "N2L__s1" : {
+            "PMID_claude_generated" : [
+               "23138003"
+            ],
+            "_note" : "D76b: bit_cutoff 30->117, 0.8 x lowest surviving call (147.1) over 3 genomes. | D111 (14 Dec): bit_cutoff 117 -> 188.6, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Bcl-2-like protein of the CPXV010 orthologue group, paralogue 1",
+            "bit_cutoff" : 188.6,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "N2L__s1",
+            "kmers" : 1,
+            "max_len" : 222,
+            "min_len" : 193,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "N2L__s2" : {
+            "PMID_claude_generated" : [
+               "23138003"
+            ],
+            "_note" : "D76b: bit_cutoff 30->157, 0.8 x lowest surviving call (197.2) over 3 genomes. | D111 (14 Dec): bit_cutoff 157 -> 198.2, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Bcl-2-like protein of the CPXV010 orthologue group, paralogue 2",
+            "bit_cutoff" : 198.2,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "N2L__s2",
+            "kmers" : 1,
+            "max_len" : 235,
+            "min_len" : 208,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "N2L__s3" : {
+            "PMID_claude_generated" : [
+               "23138003"
+            ],
+            "_note" : "D76b: bit_cutoff 30->156, 0.8 x lowest surviving call (195.7) over 3 genomes. D75: window 195-220 -> 198-235 from 3 calls.",
+            "anno" : "Bcl-2-like protein of the CPXV010 orthologue group, paralogue 3",
+            "bit_cutoff" : 156,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "N2L__s3",
+            "kmers" : 1,
+            "max_len" : 235,
+            "min_len" : 198,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "O1L" : {
+            "PMID_claude_generated" : [
+               "22171261"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1346.3) over 3 genomes. D75: window 616-701 -> 624-697 from 3 calls.",
+            "anno" : "Membrane protein O1, sustains ERK1/2 activation (orthologue of Orthopoxvirus O1L)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "O1L",
+            "kmers" : 1,
+            "max_len" : 697,
+            "min_len" : 624,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "O2L" : {
+            "PMID_claude_generated" : [
+               "1496000"
+            ],
+            "_note" : "D76b: bit_cutoff 30->145, 0.8 x lowest surviving call (182.2) over 3 genomes. D75: window 103-116 -> 105-117 from 3 calls.",
+            "anno" : "Glutaredoxin-1, virion-associated thioltransferase (orthologue of Orthopoxvirus O2L)",
+            "bit_cutoff" : 145,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "O2L",
+            "kmers" : 1,
+            "max_len" : 117,
+            "min_len" : 105,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "TNF_alpha_receptor_like_protein" : {
+            "PMID_claude_generated" : [
+               "12034885"
+            ],
+            "_note" : "D76b: bit_cutoff 38->115, 0.8 x lowest surviving call (144.1) over 2 genomes.",
+            "anno" : "Soluble secreted CD30 homologue (vCD30), TNF-receptor-family protein that binds CD153",
+            "bit_cutoff" : 115,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 114,
+            "min_len" : 101,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "VACWR_B15R" : {
+            "PMID_claude_generated" : [
+               "1394428"
+            ],
+            "_note" : "D76b: bit_cutoff 60->465, 0.8 x lowest surviving call (581.3) over 1 genomes.",
+            "anno" : "Soluble interleukin-1-beta receptor/binding protein B15 (WR) (orthologue of Orthopoxvirus VACWR_B15R)",
+            "bit_cutoff" : 465,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 288,
+            "min_len" : 255,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "Virus_entry_fusion_complex_component" : {
+            "PMID_claude_generated" : [
+               "19812151"
+            ],
+            "_note" : "D76b: bit_cutoff 25->64, 0.8 x lowest surviving call (80.9) over 3 genomes. D75: window 31-34 -> 32-36 from 3 calls.",
+            "anno" : "Entry/fusion complex component O3, 33-residue membrane protein required for virus entry",
+            "bit_cutoff" : 64,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 36,
+            "min_len" : 32,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV005" : {
+            "_note" : "D76b: bit_cutoff 25->74, 0.8 x lowest surviving call (93.6) over 3 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 74,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV005",
+            "kmers" : 1,
+            "max_len" : 65,
+            "min_len" : 58,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV007c" : {
+            "_note" : "D76b: bit_cutoff 25->41, 0.8 x lowest surviving call (52.4) over 2 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 41,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV007c",
+            "kmers" : 1,
+            "max_len" : 46,
+            "min_len" : 41,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV021" : {
+            "_note" : "D76b: bit_cutoff 29->53, 0.8 x lowest surviving call (67.0) over 3 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 53,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV021",
+            "kmers" : 1,
+            "max_len" : 43,
+            "min_len" : 38,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV028" : {
+            "_note" : "D76b: bit_cutoff 25->73, 0.8 x lowest surviving call (91.3) over 3 genomes. D75: window 67-76 -> 69-90 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 73,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV028",
+            "kmers" : 1,
+            "max_len" : 90,
+            "min_len" : 69,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV042c" : {
+            "_note" : "D76b: bit_cutoff 25->110, 0.8 x lowest surviving call (138.3) over 1 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 110,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV042c",
+            "kmers" : 1,
+            "max_len" : 69,
+            "min_len" : 62,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV064" : {
+            "_note" : "D76b: bit_cutoff 30->140, 0.8 x lowest surviving call (176.0) over 3 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 140,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV064",
+            "kmers" : 1,
+            "max_len" : 100,
+            "min_len" : 89,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV091c" : {
+            "_note" : "D76b: bit_cutoff 30->199, 0.8 x lowest surviving call (248.8) over 1 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 199,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV091c",
+            "kmers" : 1,
+            "max_len" : 126,
+            "min_len" : 111,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV098" : {
+            "_note" : "D76b: bit_cutoff 25->75, 0.8 x lowest surviving call (94.4) over 3 genomes. D75: window 51-58 -> 53-66 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 75,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV098",
+            "kmers" : 1,
+            "max_len" : 66,
+            "min_len" : 53,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV109" : {
+            "_note" : "D76b: bit_cutoff 25->117, 0.8 x lowest surviving call (146.7) over 1 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 117,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV109",
+            "kmers" : 1,
+            "max_len" : 76,
+            "min_len" : 67,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV113" : {
+            "_note" : "D76b: bit_cutoff 25->110, 0.8 x lowest surviving call (137.5) over 1 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 110,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV113",
+            "kmers" : 1,
+            "max_len" : 68,
+            "min_len" : 61,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "YKV138" : {
+            "_note" : "D76b: bit_cutoff 25->68, 0.8 x lowest surviving call (85.9) over 3 genomes. D75: window 45-50 -> 46-53 from 3 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 68,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "YKV138",
+            "kmers" : 1,
+            "max_len" : 53,
+            "min_len" : 46,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "ankyrin_like_protein" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D76b: bit_cutoff 60->95, 0.8 x lowest surviving call (119.0) over 3 genomes. | D111 (14 Dec): bit_cutoff 95 -> 284.5, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 1 owned calls lost).",
+            "anno" : "Ankyrin-repeat protein, paralogue 8",
+            "bit_cutoff" : 284.5,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 788,
+            "min_len" : 699,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "ankyrin_like_protein_2" : {
+            "PMID_claude_generated" : [
+               "25690795"
+            ],
+            "_note" : "D111 (14 Dec): bit_cutoff 60 -> 259.1, above its highest score at a locus another feature owns (separable; 4 shadow calls, 0 of 1 owned calls lost).",
+            "anno" : "Ankyrin-repeat protein, paralogue 9",
+            "bit_cutoff" : 259.1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 854,
+            "min_len" : 757,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "guanylate_kinase" : {
+            "_note" : "D76b: bit_cutoff 30->318, 0.8 x lowest surviving call (397.5) over 2 genomes.",
+            "anno" : "Guanylate kinase homologue",
+            "bit_cutoff" : 318,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 208,
+            "min_len" : 185,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "ornithine_decarboxylase" : {
+            "_note" : "D76b: bit_cutoff 60->452, 0.8 x lowest surviving call (566.2) over 3 genomes. D75: window 377-426 -> 363-426 from 3 calls.",
+            "anno" : "Ornithine decarboxylase homologue",
+            "bit_cutoff" : 452,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 426,
+            "min_len" : 363,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "soluble_IL_18_binding_protein" : {
+            "PMID_claude_generated" : [
+               "10769064"
+            ],
+            "_note" : "D76b: bit_cutoff 30->53, 0.8 x lowest surviving call (67.4) over 3 genomes. D75: window 94-134 -> 96-135 from 4 calls. | D111 (14 Dec): bit_cutoff 53 -> 68.4, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 2 owned calls lost).",
+            "anno" : "Secreted interleukin-18-binding protein, blocks IL-18-induced IFN-gamma",
+            "bit_cutoff" : 68.4,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 135,
+            "min_len" : 96,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "surface_glycoprotein" : {
+            "PMID_claude_generated" : [
+               "24832205"
+            ],
+            "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (2631.7) over 3 genomes. D75: window 1762-1987 -> 1760-1970 from 3 calls.",
+            "anno" : "B22 family T-cell inactivating protein (orthologue of Orthopoxvirus surface_glycoprotein)",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 1970,
+            "min_len" : 1760,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "zinc_finger_protein" : {
+            "PMID_claude_generated" : [
+               "8259647"
+            ],
+            "_note" : "D76b: bit_cutoff 83->404, 0.8 x lowest surviving call (505.8) over 3 genomes. D75: window 215-263 -> 218-263 from 3 calls.",
+            "anno" : "N1R/p28-family protein with a C3HC4 RING zinc finger, intact here but disrupted in vaccinia",
+            "bit_cutoff" : 404,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 263,
+            "min_len" : 218,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         }
+      },
+      "same_stop_rule" : 1,
+      "segments" : {
+         "Single DNA Segment" : {
+            "max_len" : 214257,
+            "min_len" : 166914,
+            "replicon_geometry" : "linear"
+         }
+      }
+   }
+}

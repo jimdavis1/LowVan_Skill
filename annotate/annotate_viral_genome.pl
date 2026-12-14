@@ -31,6 +31,7 @@ chain themselves, each one slightly differently, and every one of them stopped
 after three:
 
     annotate_by_viral_pssm-GTO.pl | get_transcript_edited_features.pl
+                                  | get_selenoprotein_features.pl
                                   | get_splice_variant_features.pl
 
 That chain is correct and incomplete.  The missing fourth stage is
@@ -77,9 +78,10 @@ this is the right driver for a linear taxon too:
 
     1. annotate_by_viral_pssm-GTO.pl      profile-based CDS/mat_peptide calling
     2. get_transcript_edited_features.pl  features needing an RNA edit
-    3. get_splice_variant_features.pl     features called from spliced references
-    4. fold_circular_features.pl          undo the doubling (no-op if not doubled)
-    5. viral_genome_quality.pl            only with -q
+    3. get_selenoprotein_features.pl      features whose in-frame UGA is Sec
+    4. get_splice_variant_features.pl     features called from spliced references
+    5. fold_circular_features.pl          undo the doubling (no-op if not doubled)
+    6. viral_genome_quality.pl            only with -q
 
 WHY STAGED FILES AND NOT LITERAL PIPES.  Every stage reads its whole GTO through
 GenomeTypeObject->create_from_file and writes it whole, so nothing streams and a
@@ -212,6 +214,11 @@ if ($opt->from eq 'annotate')
 	#  across the machine then drove the load average to 139 and made the
 	#  run SLOWER than 7 genomes at a time.
 	$cur = run_stage("get_transcript_edited_features.pl", $cur, "edited",
+	                 "--threads", $opt->threads, @json);
+	#  D9: selenoproteins. An in-frame UGA that is selenocysteine, not a stop.
+	#  Same shape as the transcript-edit stage -- curated reference DNA, blastn,
+	#  then a correction -- because Jim asked for exactly that.
+	$cur = run_stage("get_selenoprotein_features.pl", $cur, "selenoprotein",
 	                 "--threads", $opt->threads, @json);
 	$cur = run_stage("get_splice_variant_features.pl",   $cur, "spliced",
 	                 "--threads", $opt->threads, @json);

@@ -1,0 +1,102 @@
+{
+ "Orthopoxvirus.1.dna": {
+  "genome_ids": "10244.3755.con.0001",
+  "genome_name": "Monkeypox virus Slovenia-MPXV-45-2022"
+ },
+ "Orthopoxvirus.10.dna": {
+  "genome_ids": "10243.708.con.0001",
+  "genome_name": "Cowpox virus CPXV/Rat Koelle strain CPXV Rat Koelle"
+ },
+ "Orthopoxvirus.11.dna": {
+  "genome_ids": "10243.750.con.0001",
+  "genome_name": "Cowpox virus Ger/2010/Rat"
+ },
+ "Orthopoxvirus.12.dna": {
+  "genome_ids": "10245.1166.con.0001",
+  "genome_name": "Vaccinia virus"
+ },
+ "Orthopoxvirus.13.dna": {
+  "genome_ids": "10244.11322.con.0001",
+  "genome_name": "Monkeypox virus 24MPX5016V"
+ },
+ "Orthopoxvirus.14.dna": {
+  "genome_ids": "10244.15423.con.0001",
+  "genome_name": "Monkeypox virus 25MPX1072V"
+ },
+ "Orthopoxvirus.15.dna": {
+  "genome_ids": "10244.15750.con.0001",
+  "genome_name": "Monkeypox virus 25MPX0452V"
+ },
+ "Orthopoxvirus.16.dna": {
+  "genome_ids": "10245.714.con.0001",
+  "genome_name": "Vaccinia virus L-IVP"
+ },
+ "Orthopoxvirus.17.dna": {
+  "genome_ids": "10255.424.con.0001",
+  "genome_name": "Variola virus Congo 1970 v70-60"
+ },
+ "Orthopoxvirus.18.dna": {
+  "genome_ids": "10243.805.con.0001",
+  "genome_name": "Cowpox virus strain recombinant Brighton Red"
+ },
+ "Orthopoxvirus.19.dna": {
+  "genome_ids": "10244.15360.con.0001",
+  "genome_name": "Monkeypox virus MPXV_USA_2026_CA-1M1001051"
+ },
+ "Orthopoxvirus.2.dna": {
+  "genome_ids": "10244.9326.con.0001",
+  "genome_name": "Monkeypox virus Monkeypox virus/Human/Thailand/DDCBIDI-002/2024"
+ },
+ "Orthopoxvirus.20.dna": {
+  "genome_ids": "10243.212.con.0001",
+  "genome_name": "Cowpox virus Germany_1980_EP4"
+ },
+ "Orthopoxvirus.21.dna": {
+  "genome_ids": "10245.1679.con.0001",
+  "genome_name": "Vaccinia virus Wyeth"
+ },
+ "Orthopoxvirus.22.dna": {
+  "genome_ids": "10243.725.con.0001",
+  "genome_name": "Cowpox virus FM2292"
+ },
+ "Orthopoxvirus.23.dna": {
+  "genome_ids": "10244.8530.con.0001",
+  "genome_name": "Monkeypox virus 24MPX0198V"
+ },
+ "Orthopoxvirus.24.dna": {
+  "genome_ids": "10245.751.con.0001",
+  "genome_name": "Vaccinia virus MVA-CR19.GFP"
+ },
+ "Orthopoxvirus.25.dna": {
+  "genome_ids": "10244.13830.con.0001",
+  "genome_name": "Monkeypox virus Monkeypox_PT1010_2027"
+ },
+ "Orthopoxvirus.3.dna": {
+  "genome_ids": "10244.6658.con.0001",
+  "genome_name": "Monkeypox virus MPXV/Sudan/2022/RKI630"
+ },
+ "Orthopoxvirus.4.dna": {
+  "genome_ids": "10244.15474.con.0001",
+  "genome_name": "Monkeypox virus 25MPX1341C"
+ },
+ "Orthopoxvirus.5.dna": {
+  "genome_ids": "10244.1740.con.0001",
+  "genome_name": "Monkeypox virus DRC 07-0104"
+ },
+ "Orthopoxvirus.6.dna": {
+  "genome_ids": "10244.11519.con.0001",
+  "genome_name": "Monkeypox virus 24MPX2076C_ont"
+ },
+ "Orthopoxvirus.7.dna": {
+  "genome_ids": "3431483.669.con.0001",
+  "genome_name": "Orthopoxvirus monkeypox MPXV/Cercocebus_agilis/Cameroon/2024"
+ },
+ "Orthopoxvirus.8.dna": {
+  "genome_ids": "10244.11194.con.0001",
+  "genome_name": "Monkeypox virus 24MPX5258V"
+ },
+ "Orthopoxvirus.9.dna": {
+  "genome_ids": "10244.11546.con.0001",
+  "genome_name": "Monkeypox virus 24MPX3044V"
+ }
+}

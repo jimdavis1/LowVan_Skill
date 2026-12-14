@@ -1,0 +1,805 @@
+<title>Salmonpoxvirus String Collapse</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:1120px; margin:0 auto; padding:40px 22px 72px; display:flex; flex-direction:column; gap:30px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  .stand { max-width:70ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .stand b { color:var(--ink); font-weight:600; }
+
+  .figs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border-top:1px solid var(--base); border-bottom:1px solid var(--grid); }
+  .fig { padding:13px 16px 13px 0; }
+  .fig+.fig { padding-left:16px; border-left:1px solid var(--grid); }
+  .fig .n { font-family:var(--mono); font-variant-numeric:tabular-nums; font-size:23px; font-weight:500; display:block; letter-spacing:-.02em; }
+  .fig .k { font-size:12px; color:var(--ink2); }
+
+  .bar { display:flex; height:10px; border-radius:2px; overflow:hidden; gap:2px; background:transparent; }
+  .bar i,.bar b { display:block; height:10px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--ink2); align-items:center; }
+  .legend span { display:inline-flex; gap:6px; align-items:center; }
+  .sw { width:10px; height:10px; border-radius:2px; }
+
+  .ctrl { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+  .ctrl button { font-family:var(--sans); font-size:12.5px; padding:5px 11px; border-radius:3px;
+    border:1px solid var(--hair); background:var(--surface); color:var(--ink2); cursor:pointer; }
+  .ctrl button[aria-pressed="true"] { background:var(--ink); color:var(--plane); border-color:var(--ink); }
+  .ctrl button:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+
+  .tax { display:flex; flex-direction:column; gap:9px; }
+  .taxhd { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; border-bottom:1px solid var(--base); padding-bottom:7px; }
+  .taxhd h2 { font-family:var(--serif); font-weight:600; font-size:20px; margin:0; }
+  .taxmeta { display:flex; gap:14px; font-family:var(--mono); font-size:11.5px; color:var(--muted); flex-wrap:wrap; }
+  .taxmeta b { color:var(--ink2); font-weight:500; }
+  .taxnote { margin:0; font-size:13.5px; color:var(--ink2); max-width:82ch; }
+
+  .tw { overflow-x:auto; border:1px solid var(--hair); border-radius:4px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th,td { padding:7px 11px; text-align:left; border-bottom:1px solid var(--grid); vertical-align:top; }
+  thead th { font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted);
+    font-weight:500; white-space:nowrap; position:sticky; top:0; background:var(--surface); }
+  tbody tr:last-child td { border-bottom:0; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.anno { min-width:19ch; }
+  td.m { font-family:var(--mono); color:var(--ink2); white-space:nowrap; }
+  td.ty { font-size:11.5px; color:var(--muted); }
+  .num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  td.pss code { font-family:var(--mono); font-size:11px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .dash { color:var(--muted); }
+  .nd { color:var(--missed); font-size:13px; }
+
+  .covcell { white-space:nowrap; min-width:110px; }
+  .cov { display:inline-flex; width:74px; height:9px; border-radius:2px; overflow:hidden; gap:2px; vertical-align:middle; }
+  .cov i { background:var(--built); } .cov b { background:var(--missed); }
+  .covn { font-family:var(--mono); font-size:11px; color:var(--ink2); margin-left:7px; font-variant-numeric:tabular-nums; }
+
+  .chip { font-family:var(--mono); font-size:10.5px; padding:2px 7px; border-radius:9px; white-space:nowrap;
+    border:1px solid var(--hair); color:var(--ink2); }
+  .chip.s-built { border-color:var(--built); color:var(--built); }
+  .chip.s-derived { border-color:var(--base); color:var(--ink2); }
+  .chip.s-too-few { border-color:var(--missed); color:var(--missed); }
+  .chip.s-no-collection { color:var(--muted); }
+
+  .gap { border-left:2px solid var(--missed); padding:3px 0 3px 15px; max-width:84ch; }
+  .gap h2 { font-family:var(--serif); font-size:19px; margin:0 0 5px; }
+  .gap p { margin:0 0 10px; font-size:14px; color:var(--ink2); }
+  .gap p:last-of-type { margin-bottom:14px; }
+  .keys code { font-family:var(--mono); font-size:10.5px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .src { font-size:12px; color:var(--muted); border-top:1px solid var(--grid); padding-top:13px; }
+  .src code { font-family:var(--mono); }
+  @media (max-width:760px) { .figs { grid-template-columns:repeat(2,1fr); } h1 { font-size:25px; } }
+
+  .card { display:flex; flex-direction:column; gap:8px; }
+  .chd { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid var(--base); padding-bottom:6px; }
+  .key { font-family:var(--mono); font-size:15px; font-weight:500; }
+  .arrow { color:var(--muted); margin:0 2px; }
+  .target { font-family:var(--serif); font-size:17px; font-weight:600; }
+  .cmeta { display:flex; gap:13px; font-family:var(--mono); font-size:11.5px; color:var(--muted); align-items:center; flex-wrap:wrap; }
+  .cmeta b { color:var(--ink2); font-weight:500; }
+  td.src { font-family:var(--mono); font-size:12px; }
+  td.gen { font-size:11.5px; color:var(--muted); }
+  .tp { font-family:var(--mono); font-size:9.5px; color:var(--missed); border:1px solid var(--missed);
+        border-radius:8px; padding:0 5px; margin-left:5px; }
+  .chip.ok { border-color:var(--built); color:var(--built); }
+  .chip.no { border-color:var(--missed); color:var(--missed); }
+  .grid2 { display:grid; grid-template-columns:1fr; gap:26px; }
+</style>
+<div class="wrap">
+ <header>
+  <div class="eyebrow">LowVan &middot; Salmonpoxvirus module &middot; 14 Dec 2026</div>
+  <h1>Salmonpoxvirus</h1>
+  <h2 style="margin:8px 0 0;font-weight:500;font-size:20px;color:var(--ink2)">What the annotation cleanup actually collapsed</h2>
+  <p class="stand">The Salmonpoxvirus dump uses <b>62 distinct product strings</b> for its proteins. <b>62 of them bind</b> to a feature and collapse into <b>61 controlled annotation strings</b> &mdash; a 1.0-fold reduction across 361 protein occurrences. The remaining <b>0 bind to nothing</b>, and are listed at the end rather than hidden.</p>
+ </header>
+ <div class="figs">
+  <div class="fig"><span class="n">62</span><span class="k">distinct BV-BRC strings</span></div>
+  <div class="fig"><span class="n">62</span><span class="k">strings that bind to a feature</span></div>
+  <div class="fig"><span class="n">61</span><span class="k">controlled strings emitted</span></div>
+  <div class="fig"><span class="n">361</span><span class="k">protein occurrences bound</span></div>
+  <div class="fig"><span class="n">0</span><span class="k">strings that never bind</span></div>
+ </div>
+<section class="card">
+ <div class="chd"><span class="key"></span><span class="arrow">&rarr;</span><span class="target">not modelled</span><span class="cmeta">1 string &middot; 26 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">26</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp049</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 6 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">6</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp131</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 5 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">5</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp013</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 5 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">5</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp029</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">L1R</span><span class="arrow">&rarr;</span><span class="target">Myristylated IMV membrane protein L1, entry-fusion complex associated (orthologue of Orthopoxvirus L1R)</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">myristylated IMV envelope protein L1R</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp008</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp122</span><span class="arrow">&rarr;</span><span class="target">Entry-fusion complex membrane protein A21 homologue (AL387_gp122), salmon gill poxvirus</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">A21 Protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp176</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp130</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp184</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D13L</span><span class="arrow">&rarr;</span><span class="target">Scaffold protein D13 (rifampicin-resistance protein) (orthologue of Orthopoxvirus D13L)</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">major capsid protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp201</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp109</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp006</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein (AL387_gp006 orthologue group)</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp179</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp058</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp073</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">4</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">DNA_binding_virion_core_protein_VP8_L4R</span><span class="arrow">&rarr;</span><span class="target">DNA-binding virion core protein VP8 (L4) homologue (AL387_gp065), salmon gill poxvirus</span><span class="cmeta">2 strings &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA-binding virion core protein VP8|L4R</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr><tr><td class="tp">DNA-binding virion core protein VP8/L4R</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">Myristylated_protein_G9R</span><span class="arrow">&rarr;</span><span class="target">Myristylated entry-fusion complex protein G9 homologue (AL387_gp141), salmon gill poxvirus</span><span class="cmeta">2 strings &middot; 4 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">Myristylated protein G9R</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr><tr><td class="tp">myristylated protein G9R</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp019</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp166</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">myristylated_IMV_envelope_protein_F9L</span><span class="arrow">&rarr;</span><span class="target">Myristylated IMV envelope protein F9 homologue (AL387_gp092), entry-complex-associated</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">myristylated IMV envelope protein F9L</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">RING_finger_containing_E3_ubiquitin_liga</span><span class="arrow">&rarr;</span><span class="target">RING-finger-containing E3 ubiquitin ligase (AL387_gp139), salmon gill poxvirus</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">RING-finger-containing E3 ubiquitin ligase</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">I7L</span><span class="arrow">&rarr;</span><span class="target">Core cysteine proteinase I7, AG/X maturational protease (orthologue of Orthopoxvirus I7L)</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">virion core cysteine protease</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp055</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">N_myristoyltransferase</span><span class="arrow">&rarr;</span><span class="target">N-myristoyltransferase (AL387_gp032), virus-encoded NMT of salmon gill poxvirus</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">N-myristoyltransferase</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">trimeric_dUTPase</span><span class="arrow">&rarr;</span><span class="target">Trimeric dUTPase (AL387_gp045), deoxyuridine 5&#x27;-triphosphate nucleotidohydrolase</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">trimeric dUTPase</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">J6R</span><span class="arrow">&rarr;</span><span class="target">DNA-dependent RNA polymerase subunit RPO147</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA-directed RNA polymerase subunit alpha</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">B22R_protein_2</span><span class="arrow">&rarr;</span><span class="target">B22R-family protein AL387_gp159, salmon gill poxvirus paralogue, function unknown</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">B22R protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp012</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D5R</span><span class="arrow">&rarr;</span><span class="target">NTPase D5 (nucleic-acid-independent nucleoside triphosphatase, primase-helicase) (orthologue of Orthopoxvirus D5R)</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">D5-like helicase-primase</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D1R</span><span class="arrow">&rarr;</span><span class="target">mRNA capping enzyme large (catalytic) subunit D1 (orthologue of Orthopoxvirus D1R)</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">m-RNA capping enzyme large subunit</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp157</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp163</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp057</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp178</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp003</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">I8R</span><span class="arrow">&rarr;</span><span class="target">RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8) (orthologue of Orthopoxvirus I8R)</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">RNA-helicase DExH-NPH-II</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp156</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">3</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">serine_threonine_kinase</span><span class="arrow">&rarr;</span><span class="target">Serine/threonine protein kinase (AL387_gp043), probable eukaryotic-origin kinase</span><span class="cmeta">2 strings &middot; 3 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">serine/threonine protein kinase; probable eukaryotic origin</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr><tr><td class="tp">serine|threonine protein kinase; probable eukaryotic origin</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A8R</span><span class="arrow">&rarr;</span><span class="target">Intermediate transcription factor VITF-3 small subunit (A8 homologue, AL387_gp106)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">VITF-3 subunit protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A28L</span><span class="arrow">&rarr;</span><span class="target">Envelope protein A28, entry-fusion complex component (orthologue of Orthopoxvirus A28L)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">A28R protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A23R</span><span class="arrow">&rarr;</span><span class="target">Intermediate transcription factor VITF-3 large (45 kDa) subunit (orthologue of Orthopoxvirus A23R)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">intermediate transcription factor</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp183</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp035</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D6R</span><span class="arrow">&rarr;</span><span class="target">Early transcription factor VETF small (70 kDa) subunit (orthologue of Orthopoxvirus D6R)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DEAD/SNF2-like helicase</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp004</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp113</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">H6R</span><span class="arrow">&rarr;</span><span class="target">DNA topoisomerase type IB (H6) (orthologue of Orthopoxvirus H6R)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA topoisomerase I</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">H4L</span><span class="arrow">&rarr;</span><span class="target">RNA polymerase-associated transcription-specificity factor RAP94 (H4) (orthologue of Orthopoxvirus H4L)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">RNA polymerase-associated transcription specificity factor Rap94</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp021</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A7L</span><span class="arrow">&rarr;</span><span class="target">Early transcription factor VETF large (82 kDa) subunit (orthologue of Orthopoxvirus A7L)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">early transcription factor (VETF) large subunit</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">E4L</span><span class="arrow">&rarr;</span><span class="target">transcription factor S-II (TFIIS) E4L</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">transcription factor S-II (TFIIS) E4L</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp172</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp164</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp028</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">F10L</span><span class="arrow">&rarr;</span><span class="target">Serine/threonine-protein kinase 2 (VPK2, OPG054), essential morphogenesis kinase (orthologue of Orthopoxvirus F10L)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">F10-like kinase</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp196</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp180</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp204</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp050</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp025</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp084</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">J4R</span><span class="arrow">&rarr;</span><span class="target">DNA-dependent RNA polymerase subunit RPO22</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA-dependent RNA polymerase subunit rpo22</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp017</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp016</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp192</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp048</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp081</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A10L</span><span class="arrow">&rarr;</span><span class="target">Major virion core protein precursor P4a (A10 homologue, AL387_gp108), proteolytically matured</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">virion core protein P4a</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp044</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">putative_apurinic_apyrimidinic_endonucle</span><span class="arrow">&rarr;</span><span class="target">Putative apurinic/apyrimidinic endonuclease 1 (AL387_gp121), salmon gill poxvirus</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">putative apurinic-apyrimidinic endonuclease 1</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp129</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp198</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">B22R_family_protein</span><span class="arrow">&rarr;</span><span class="target">B22R-family protein AL387_gp162, salmon gill poxvirus paralogue, function unknown</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">B22R family protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp107</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D12L</span><span class="arrow">&rarr;</span><span class="target">mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit (orthologue of Orthopoxvirus D12L)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">mRNA capping enzyme, small subunit</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">DNA_topoisomerase_II</span><span class="arrow">&rarr;</span><span class="target">DNA topoisomerase II-like GyrB/ATPase protein (AL387_gp095), salmon gill poxvirus</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA topoisomerase 2</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp202</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">Immunoglobulin_domain_containing_protein</span><span class="arrow">&rarr;</span><span class="target">Immunoglobulin-domain protein AL387_gp040, salmon gill poxvirus, function unknown</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">Immunoglobulin domain containing protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp002</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp083</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">G1L</span><span class="arrow">&rarr;</span><span class="target">Metalloendopeptidase G1 (orthologue of Orthopoxvirus G1L)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">G1L metaloprotease-like protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp193</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp039</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp036</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp185</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp007</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp177</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp037</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">E1L</span><span class="arrow">&rarr;</span><span class="target">Poly(A) polymerase catalytic subunit VP55 (E1) (orthologue of Orthopoxvirus E1L)</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">poly(A) polymerase catalytic subunit</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp155</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">E9L</span><span class="arrow">&rarr;</span><span class="target">DNA polymerase, catalytic subunit</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA polymerase elongation subunit family B</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp200</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp030</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp191</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp135</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp089</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp174</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp005</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp023</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">late_transcription_factor_VLTF_1</span><span class="arrow">&rarr;</span><span class="target">Late transcription factor VLTF-1 (G8) homologue (AL387_gp142), intermediate-stage gene product</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">late transcription factor VLTF-1</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp188</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp015</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp075</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp014</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">2</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">L3L</span><span class="arrow">&rarr;</span><span class="target">Internal virion protein L3/FP4, required for early gene transcription (orthologue of Orthopoxvirus L3L)</span><span class="cmeta">2 strings &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">L3/FP4 protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr><tr><td class="tp">L3|FP4 protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D7R</span><span class="arrow">&rarr;</span><span class="target">DNA-directed RNA polymerase, 18 kD subunit</span><span class="cmeta">2 strings &middot; 2 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA-directed RNA polymerase, 18 kD subunit</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr><tr><td class="tp">DNA-directed RNA polymerase 18 kD subunit</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp161</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp197</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp194</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">divergent_Flap_Endonuclease</span><span class="arrow">&rarr;</span><span class="target">Divergent flap endonuclease AL387_gp115, salmon gill poxvirus</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">divergent Flap endonuclease</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A22R</span><span class="arrow">&rarr;</span><span class="target">Holliday junction resolvase A22, RuvC-like DNA resolvase (orthologue of Orthopoxvirus A22R)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">RuvC</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">IMV_envelope_protein_p35</span><span class="arrow">&rarr;</span><span class="target">IMV envelope protein p35 (AL387_gp119), salmon gill poxvirus, H3 homology not detectable</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">IMV envelope protein p35</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp110</span><span class="arrow">&rarr;</span><span class="target">not modelled</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">NAD_dependent_DNA_ligase</span><span class="arrow">&rarr;</span><span class="target">NAD+-dependent DNA ligase (AL387_gp123), bacterial-type ligase of salmon gill poxvirus</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">NAD+ dependent DNA ligase</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp181</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp001</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A16L</span><span class="arrow">&rarr;</span><span class="target">Myristylated virion membrane protein A16, entry-fusion complex component (orthologue of Orthopoxvirus A16L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">myristylated protein A16L</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp020</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D4R</span><span class="arrow">&rarr;</span><span class="target">Uracil-DNA glycosylase D4 (OPG116, EC 3.2.2.27), also the DNA polymerase processivity (orthologue of Orthopoxvirus D4R)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">uracil-DNA glycosylase</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">deoxynucleotide_monophosphate_dNMP_kinas</span><span class="arrow">&rarr;</span><span class="target">Deoxynucleotide monophosphate (dNMP) kinase AL387_gp094, salmon gill poxvirus</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">deoxynucleotide monophosphate (dNMP) kinase</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">B22R_protein</span><span class="arrow">&rarr;</span><span class="target">B22R-family protein AL387_gp154, largest salmon gill poxvirus paralogue, function unknown</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">B22R protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp148</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp186</span><span class="arrow">&rarr;</span><span class="target">Predicted DNA/RNA methyltransferase</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp027</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp152</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">H2R</span><span class="arrow">&rarr;</span><span class="target">not modelled</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">viral late protein H2</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp133</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp153</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A32L</span><span class="arrow">&rarr;</span><span class="target">DNA packaging ATPase A32 (orthologue of Orthopoxvirus A32L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">packaging ATPase A32</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp175</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp060</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp022</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp144</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp046</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp024</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A3L</span><span class="arrow">&rarr;</span><span class="target">Major virion core protein precursor P4b (orthologue of Orthopoxvirus A3L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">P4B major core protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp018</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">low_complexity_protein_3</span><span class="arrow">&rarr;</span><span class="target">Low-complexity protein AL387_gp087, salmon gill poxvirus, function unknown</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">low complexity protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp026</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp056</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp114</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">Peptidase_M60_like_family</span><span class="arrow">&rarr;</span><span class="target">not modelled</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">Peptidase M60-like family</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">E10R</span><span class="arrow">&rarr;</span><span class="target">FAD-linked sulfhydryl oxidase E10 (OPG072, EC 1.8.3.2), ERV1/ALR family (orthologue of Orthopoxvirus E10R)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">disulfide (thiol) oxidoreductase</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp069</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp041</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp072</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp182</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp047</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">divergent_RING_finger_protein</span><span class="arrow">&rarr;</span><span class="target">Divergent RING-finger protein AL387_gp034, putative E3 ubiquitin ligase component</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">divergent RING-finger protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp042</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A29L</span><span class="arrow">&rarr;</span><span class="target">DNA-dependent RNA polymerase subunit RPO35</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA-directed RNA polymerase 35 kD subunit</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">J3R</span><span class="arrow">&rarr;</span><span class="target">Cap-specific mRNA (nucleoside-2&#x27;-O-)-methyltransferase / poly(A) polymerase (orthologue of Orthopoxvirus J3R)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">poly(A) polymerase small subunit PAPS</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp054</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp195</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp132</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">D11L</span><span class="arrow">&rarr;</span><span class="target">Nucleoside triphosphate phosphohydrolase I (NPH-I, D11) (orthologue of Orthopoxvirus D11L)</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DEAD-like helicases superfamily D11</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">low_complexity_protein_6</span><span class="arrow">&rarr;</span><span class="target">Low-complexity repeat protein AL387_gp111, tandem-expanded 251-residue variant</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">low complexity protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp117</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">A24R</span><span class="arrow">&rarr;</span><span class="target">DNA-dependent RNA polymerase subunit RPO132</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">DNA-directed RNA polymerase subunit beta</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp033</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">low_complexity_protein_5</span><span class="arrow">&rarr;</span><span class="target">Low-complexity protein AL387_gp102, salmon gill poxvirus, function unknown</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">low complexity protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+<section class="card">
+ <div class="chd"><span class="key">AL387_gp190</span><span class="arrow">&rarr;</span><span class="target">Uncharacterized lineage-specific protein</span><span class="cmeta">1 string &middot; 1 occurrences</span></div>
+ <div class="tw"><table><thead><tr><th>BV-BRC product string</th><th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td class="tp">hypothetical protein</td><td class="m num">1</td><td class="m">Salmonpoxvirus</td></tr></tbody></table></div>
+</section>
+ <section class="gap">
+  <h2>Spelling variants folded in</h2>
+  <p>Source strings within two edits of the most common string for the same feature.
+  These are submission typos, not different proteins &mdash; the clearest evidence of
+  what the underlying vocabulary looks like.</p>
+  <div class="tw"><table><thead><tr><th>Variant</th><th class="num">Count</th>
+  <th>Most common form</th><th class="num">Edits</th><th>Genera</th></tr></thead>
+  <tbody><tr><td colspan="5" class="dash">none found</td></tr></tbody></table></div>
+ </section>
+ <section class="gap">
+  <h2>Strings that never bind</h2>
+  <p>Every product string that matched no binning rule. This is the honest measure of
+  what the module does not cover: some are proteins deliberately not modelled, some are
+  accessories with too few sequences, and some are rules still to be written.</p>
+  <div class="tw"><table><thead><tr><th>Unbound product string</th>
+  <th class="num">Count</th><th>Genera</th></tr></thead><tbody><tr><td colspan="3" class="dash">every string binds</td></tr></tbody></table></div>
+ </section>
+ <div class="src">Generated from <code>synonyms.tsv</code> and the module JSON by
+ <code>collect_synmap.py</code> and <code>gen_collapse.py</code>. Counts are protein
+ occurrences (features), not unique sequences, so a protein shared by 40 genomes counts 40
+ times &mdash; that is the number a database user experiences.</div>
+</div>

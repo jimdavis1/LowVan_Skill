@@ -1,0 +1,86 @@
+{
+ "Avipoxvirus.1.dna": {
+  "genome_ids": "10261.360.con.0001",
+  "genome_name": "Fowlpox virus FWPV-MN00.2"
+ },
+ "Avipoxvirus.10.dna": {
+  "genome_ids": "10261.226.con.0001",
+  "genome_name": "Fowlpox virus NX10"
+ },
+ "Avipoxvirus.11.dna": {
+  "genome_ids": "10261.513.con.0001",
+  "genome_name": "Fowlpox virus PA18/24608"
+ },
+ "Avipoxvirus.12.dna": {
+  "genome_ids": "10261.514.con.0001",
+  "genome_name": "Fowlpox virus PA19/1236"
+ },
+ "Avipoxvirus.13.dna": {
+  "genome_ids": "10261.666.con.0001",
+  "genome_name": "Fowlpox virus"
+ },
+ "Avipoxvirus.14.dna": {
+  "genome_ids": "1928336.288.con.0001",
+  "genome_name": "Avipoxvirus sp. crane-1"
+ },
+ "Avipoxvirus.15.dna": {
+  "genome_ids": "1928336.340.con.0001",
+  "genome_name": "Avipoxvirus sp. POX1"
+ },
+ "Avipoxvirus.16.dna": {
+  "genome_ids": "1974596.3.con.0001",
+  "genome_name": "Shearwaterpox virus SWPV-2"
+ },
+ "Avipoxvirus.17.dna": {
+  "genome_ids": "1974596.4.con.0001",
+  "genome_name": "Shearwaterpox virus SWPV-1"
+ },
+ "Avipoxvirus.18.dna": {
+  "genome_ids": "2670734.3.con.0001",
+  "genome_name": "Magpiepox virus"
+ },
+ "Avipoxvirus.19.dna": {
+  "genome_ids": "2874139.3.con.0001",
+  "genome_name": "Magpiepox virus 2 62-11-06-2000-ANU"
+ },
+ "Avipoxvirus.2.dna": {
+  "genome_ids": "10261.530.con.0001",
+  "genome_name": "Fowlpox virus V_kr"
+ },
+ "Avipoxvirus.20.dna": {
+  "genome_ids": "3049969.3.con.0001",
+  "genome_name": "Apapanepox virus APAPVX9"
+ },
+ "Avipoxvirus.21.dna": {
+  "genome_ids": "3049970.3.con.0001",
+  "genome_name": "Condorpox virus CDPV99"
+ },
+ "Avipoxvirus.3.dna": {
+  "genome_ids": "10264.17.con.0001",
+  "genome_name": "Pigeonpox virus FeP2"
+ },
+ "Avipoxvirus.4.dna": {
+  "genome_ids": "44088.12.con.0001",
+  "genome_name": "Canarypox virus ATCC VR-111"
+ },
+ "Avipoxvirus.5.dna": {
+  "genome_ids": "10264.140.con.0001",
+  "genome_name": "Pigeonpox virus no. 20 TW2022_Taichung"
+ },
+ "Avipoxvirus.6.dna": {
+  "genome_ids": "2059380.4.con.0001",
+  "genome_name": "Flamingopox virus FGPVKD09"
+ },
+ "Avipoxvirus.7.dna": {
+  "genome_ids": "336486.4.con.0001",
+  "genome_name": "Turkeypox virus TKPV-HU1124/2011"
+ },
+ "Avipoxvirus.8.dna": {
+  "genome_ids": "648998.4.con.0001",
+  "genome_name": "Penguinpox virus PSan92"
+ },
+ "Avipoxvirus.9.dna": {
+  "genome_ids": "10261.144.con.0001",
+  "genome_name": "Fowlpox virus 282E4"
+ }
+}

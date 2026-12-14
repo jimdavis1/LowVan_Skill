@@ -243,7 +243,8 @@ def validate(workdir, mod_json):
         #  copy loop is skipped without comment. Both layouts are accepted
         #  here, exactly as the installer accepts them.
         SPECIAL_KIND = {"splice": "Splice-Variants",
-                        "transcript_edit": "Transcript-Editing"}
+                        "transcript_edit": "Transcript-Editing",
+                        "selenoprotein": "Selenoproteins"}
         norefs = []
         for f in sorted(special):
             kind = SPECIAL_KIND.get(
@@ -573,6 +574,7 @@ def sync_callers(repo, dry=False, sync=True):
                 "annotate_by_viral_pssm-GTO.pl", "fold_circular_features.pl",
                 "get_splice_variant_features.pl",
                 "get_transcript_edited_features.pl",
+                "get_selenoprotein_features.pl",
                 "viral_genome_quality.pl")
     drift = []
     for f in sorted(glob.glob(os.path.join(src, "*.pl"))):
@@ -723,7 +725,9 @@ def install(workdir, repo, modules, mod_json, dry=False):
         #  fire, and nothing reports it: the programs warn on stderr and exit
         #  0. Merhavirus L_SPLICED sat in exactly that state in
         #  Alpharhabdovirinae for the life of that module.
-        for kind in ("Splice-Variants", "Transcript-Editing"):
+        #  Selenoproteins (pox D9): get_selenoprotein_features.pl reads
+        #  <repo>/Selenoproteins/<Module>/<FEAT>.fasta, same layout.
+        for kind in ("Splice-Variants", "Transcript-Editing", "Selenoproteins"):
             src = os.path.join(workdir, kind)
             #  accept both the module-scoped layout used under modules/ and
             #  the runtime layout <kind>/<Module>/

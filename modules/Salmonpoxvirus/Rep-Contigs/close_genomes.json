@@ -1,0 +1,26 @@
+{
+ "Salmonpoxvirus.1.dna": {
+  "genome_ids": "1680908.427.con.0001",
+  "genome_name": "Salmon gill poxvirus E1"
+ },
+ "Salmonpoxvirus.2.dna": {
+  "genome_ids": "1680908.12.con.0001",
+  "genome_name": "Salmon gill poxvirus 2012-04-F277-L3G"
+ },
+ "Salmonpoxvirus.3.dna": {
+  "genome_ids": "1680908.411.con.0001",
+  "genome_name": "Salmon gill poxvirus H2015/91"
+ },
+ "Salmonpoxvirus.4.dna": {
+  "genome_ids": "1680908.426.con.0001",
+  "genome_name": "Salmon gill poxvirus F4"
+ },
+ "Salmonpoxvirus.5.dna": {
+  "genome_ids": "1680908.428.con.0001",
+  "genome_name": "Salmon gill poxvirus K2"
+ },
+ "Salmonpoxvirus.6.dna": {
+  "genome_ids": "1680908.430.con.0001",
+  "genome_name": "Salmon gill poxvirus A3"
+ }
+}

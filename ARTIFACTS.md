@@ -34,6 +34,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Avian Orthoreovirus** | [live](https://claude.ai/artifact/2CfEd31Y8bvE6jVxVWBnQ1) | [live](https://claude.ai/artifact/GaQucYQdx9YJ1cPotbhr1V) | [live](https://claude.ai/artifact/AsPEXfHmr2noPAraHssXbS) | [live](https://claude.ai/artifact/2bSDj7BTvk8cuWeLGVdaEi) | — |
 | **Avihepadnavirus** | [live](https://claude.ai/artifact/DedsJecMLtThCNSifQHyr3) | [live](https://claude.ai/artifact/4XfY95bQj3NwSdrEkGWidE) | [live](https://claude.ai/artifact/AEgQkNu8g9q9e5hE496f37) | [live](https://claude.ai/artifact/H1G8vj4VHeFHBjaD2hSz5C) | [src only](reports/avihepadnavirus-genome-map.html) |
 | **Avihepatovirus** | [live](https://claude.ai/artifact/6RHPEZykKvhFBP9wrrH1qU) | [live](https://claude.ai/artifact/JFVvSbRmU1Fv6nq7Wqi7gC) | [live](https://claude.ai/artifact/P3wF6BgumacJUGYqZ4v7X8) | [live](https://claude.ai/artifact/AUmXPWzEr4vCreQShkZsrz) | — |
+| **Avipoxvirus** | [live](https://claude.ai/artifact/SZphzSgYuCKBMoRnmsmNsq) | [live](https://claude.ai/artifact/7rXVBPRZdqv2AMNAiHtdJi) | [live](https://claude.ai/artifact/Qos71MHgeSYmtsnF9Yvaro) | [live](https://claude.ai/artifact/BDRMAVMP98CKwKwnotdR9m) | [src only](reports/avipoxvirus-genome-map.html) |
 | **Barthadenovirus** | [src only](reports/barthadenovirus-string-collapse.html) | [src only](reports/barthadenovirus-pssm-registry.html) | [src only](reports/barthadenovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/9shXBryhfpqZGUzPBsDjJR) | [src only](reports/barthadenovirus-genome-map.html) |
 | **Bavovirus** | [live](https://claude.ai/artifact/VRpn8EkqAkz2sMjzYFEDS9) | [live](https://claude.ai/artifact/RqkxTXZnGNWALpiyXz7t9d) | [live](https://claude.ai/artifact/RqWLqqQPpCtJC7ZHpPxPxZ) | [live](https://claude.ai/artifact/88JpWMU5nBSfQXczr3X2ZX) | — |
 | **Betanodavirus** | [live](https://claude.ai/artifact/NqwBHL2Ne4NTjHhi2TUWXR) | [live](https://claude.ai/artifact/QgLtUWKCLfex2v9rMvmwey) | [live](https://claude.ai/artifact/WkqJy9BUfEiPXjLbp9RDSq) | [live](https://claude.ai/artifact/7X5Vphm7iMdNTbnqnxyJKb) | [src only](reports/betanodavirus-genome-map.html) |
@@ -47,13 +48,16 @@ per-taxon tables below carry the dates and the source paths.
 | **Bossavirus** | [live](https://claude.ai/artifact/P4vsD5wLWSxFRjPoLx5Gme) | [live](https://claude.ai/artifact/SmJuYckqj26fdr2nt5951X) | [live](https://claude.ai/artifact/KsN45Pmc3PAWdZsrwwdt1i) | [live](https://claude.ai/artifact/P8y9hzkonnsQX3rheTHjZr) | [live](https://claude.ai/artifact/Rvtayf27y7h3YD28PV52f6) |
 | **Bromoviridae** | [live](https://claude.ai/artifact/1wZ4m4Ri6VarEWj6vGB8UT) | [live](https://claude.ai/artifact/VtS14XFKWG1BtzBiX1f193) | [live](https://claude.ai/artifact/LLVpuYZWg7GbRrFbcBMpiK) | [live](https://claude.ai/artifact/MLcThSnPEmReaR28vFsLN5) | — |
 | **Capillovirus** | [live](https://claude.ai/artifact/UxFYYiPSxUmVHpnfZvttL6) | [live](https://claude.ai/artifact/2MhyYGJDyaiuKpH8dT8DMP) | [live](https://claude.ai/artifact/KRCGhYahtrFrXhC66FMCDG) | [live](https://claude.ai/artifact/72Tkge2qkTd5sc5eumHUtP) | — |
+| **CapriGroup** | [live](https://claude.ai/artifact/GDFSBSxLFbMocandTmAUPg) | [live](https://claude.ai/artifact/6sAgxK2rCptWb2F8cDmVaS) | [live](https://claude.ai/artifact/8RrSSmbtxykWLZWnUip4UH) | [live](https://claude.ai/artifact/Kn8QK2zW9s53S7YBBxPMdq) | [src only](reports/caprigroup-genome-map.html) |
 | **Cardiovirus** | [live](https://claude.ai/artifact/44d26MFMAYpvzfoKyDjqS7) | [live](https://claude.ai/artifact/WuCYigqaWqd7yeoyQ4PMN5) | [live](https://claude.ai/artifact/SiYcBoWrvoLUSpYcuBk47P) | [live](https://claude.ai/artifact/CWpYjvdg3sbjLaRp68LFti) | — |
 | **Carlavirus** | [live](https://claude.ai/artifact/DMcy8JVZfFPimPkWsXTMQ1) | [live](https://claude.ai/artifact/8X8vzYkkKzKaGhL5Z35kgd) | [live](https://claude.ai/artifact/CanGWVzZ16524CDkMgP3P3) | [live](https://claude.ai/artifact/NmFkgdqungA9QQqwo4vnxk) | — |
+| **Centapoxvirus** | [live](https://claude.ai/artifact/VvKpHRU7xGYfbQowLHERhY) | [live](https://claude.ai/artifact/TLZneBDWH8ostEk2nmKpfg) | [live](https://claude.ai/artifact/PU27a5P6BqW6Y79rNdNgox) | [live](https://claude.ai/artifact/47FyRHWZxaWkh3bKXS8Dti) | [src only](reports/centapoxvirus-genome-map.html) |
 | **Chipapillomavirus** | [live](https://claude.ai/artifact/CNnhBFv8gMRM7iG9nKNnRQ) | [live](https://claude.ai/artifact/E9poUxiDWn7aWoAHcbxRhy) | [live](https://claude.ai/artifact/FUwqY13TNRqeTkqqvVbE5g) | [live](https://claude.ai/artifact/JXuLQ9yHgnMw2xz9WnPu6a) | — |
 | **Circovirus** | [live](https://claude.ai/artifact/3F3Gk2mNYZLYqQy6mFQ3QR) | [live](https://claude.ai/artifact/67pEKLuoifqcbdyNyL6mp7) | [live](https://claude.ai/artifact/6f9edkkZJGCSbNAtRK5YZX) | [live](https://claude.ai/artifact/DArYdkRhvq5JoSUMhdSd4t) | [live](https://claude.ai/artifact/VaHMykD6D24xk5gmEoHAjQ) |
 | **Closterovirus** | [live](https://claude.ai/artifact/R7s4HEWxG7uE5rUVP45bFE) | [live](https://claude.ai/artifact/6ZfGY1KaXuL3cYbY8fuMUN) | [live](https://claude.ai/artifact/8yJX7hSR2qhznPkQYXq4pj) | [live](https://claude.ai/artifact/Ab6k6zYW9YHdrXhhk893kc) | — |
 | **Coltivirus** | [live](https://claude.ai/artifact/Hin8atCqQSiVD4jULeJpYm) | [live](https://claude.ai/artifact/1CpdzQZ1oXpXoCzP2Nmf8p) | [live](https://claude.ai/artifact/F1uth59wRRvzMvXdY4LAp2) | [live](https://claude.ai/artifact/NkZzioHk36fSX3H8dq1L6j) | — |
 | **Crinivirus** | [live](https://claude.ai/artifact/9vSCiWfRo6gZzrfYcvWzYQ) | [live](https://claude.ai/artifact/NvZDJv9BTWvY2B4dz1F1dQ) | [live](https://claude.ai/artifact/FNs7pvEmyyGY3KjHdooNV1) | [live](https://claude.ai/artifact/8sUQEueUJmA6CkFU4nziGF) | — |
+| **Crocodylidpoxvirus** | [live](https://claude.ai/artifact/UuFAqwjySpmfumGPGuyMtC) | [live](https://claude.ai/artifact/UPciYAnuRimAL1mrJAdEU8) | [live](https://claude.ai/artifact/YKN57JJPXYwZWtUEfDowo7) | [live](https://claude.ai/artifact/R246QtKcrbgrsBsT1EgDPa) | [src only](reports/crocodylidpoxvirus-genome-map.html) |
 | **Cyclovirus** | [live](https://claude.ai/artifact/GpqetyKGgaDZwrXhkKCjwu) | [live](https://claude.ai/artifact/J8G91Ny4VC74HDVtf39S7i) | [live](https://claude.ai/artifact/83CX8ymhveWaBXuw4rv2Fd) | [live](https://claude.ai/artifact/WMG6D5DmyhFxwNe9kWXbxV) | [live](https://claude.ai/artifact/K8duaQ4X5M4VH7LPrwrUZV) |
 | **Cytomegalovirus** | [live](https://claude.ai/artifact/W39u8fuZQJofewvVxzpx1L) | [live](https://claude.ai/artifact/WuHchDfL7K9jw1RHyjGKUW) | [live](https://claude.ai/artifact/U8iziLrCzC55ALY45nLopa) | [live](https://claude.ai/artifact/KRoyVFXygMuom8PxigyLBT) | [live](https://claude.ai/artifact/NxSqtutXUjKjYU8RpAaAWG) |
 | **Deltapapillomavirus** | [live](https://claude.ai/artifact/QGWtAfjoDwPXE2S55vdunD) | [live](https://claude.ai/artifact/JcBYKmDtnMMfX7c25oRYAa) | [live](https://claude.ai/artifact/RkKPFa1QM4z5xsxzCBpbHp) | [live](https://claude.ai/artifact/9FS6gDAqbYa9ZJ3pWfqdTC) | — |
@@ -66,6 +70,8 @@ per-taxon tables below carry the dates and the source paths.
 | **Dyoiotapapillomavirus** | [live](https://claude.ai/artifact/Jk3G6d7LRqkzwkcTPrJ3Yn) | [live](https://claude.ai/artifact/DcFdWiDpbpMB6R7NtjsfJZ) | [live](https://claude.ai/artifact/Sk28TPZM24tMA24Ea5VWgg) | [live](https://claude.ai/artifact/4qVHzGWc18reheha6TAbmA) | — |
 | **EIAV** | [live](https://claude.ai/artifact/DQXCqiqr1tfpqnk8XL4GNP) | [live](https://claude.ai/artifact/XLLxyNv5KE6HYkH5cZxby6) | [live](https://claude.ai/artifact/Y7TcE3b757coYzcJbXyVbc) | [live](https://claude.ai/artifact/7yuZ1wHaM3ksJTmMcePeUU) | [src only](reports/eiav-genome-map.html) |
 | **Enterovirus** | [live](https://claude.ai/artifact/6iXjyobG19rthE7t53XumV) | [live](https://claude.ai/artifact/U5iDzUcPAhDqpGXnv1qEiQ) | [live](https://claude.ai/artifact/MwEpMLxryNdhDAyzvpvyC2) | [live](https://claude.ai/artifact/ABCfyDMkAY9UscvKzVQBkk) | — |
+| **Entomopoxvirinae** | [live](https://claude.ai/artifact/6CiLtTqCCiMQvF58uNUdAL) | [live](https://claude.ai/artifact/VXXoB5eJSzxzezMHHSnybd) | [live](https://claude.ai/artifact/XaUQKemRW2yXWZGeFxonH8) | [live](https://claude.ai/artifact/36hbVufwbuy62V7oUcAMMd) | [src only](reports/entomopoxvirinae-genome-map.html) |
+| **Epsilonentomopoxvirus** | [live](https://claude.ai/artifact/GXLMe4XDzSEEmmjaCUBH7Q) | [live](https://claude.ai/artifact/4AkottMvopLN9hHqvXZdYj) | [live](https://claude.ai/artifact/5wVgs7yEFTs6BEwacc6KXj) | [live](https://claude.ai/artifact/JAK2FC9bjumfjzTJpZRrDB) | [src only](reports/epsilonentomopoxvirus-genome-map.html) |
 | **Epsilonpolyomavirus** | [live](https://claude.ai/artifact/EszuDSW3j5foe3UmD1Vs4P) | [live](https://claude.ai/artifact/RJMcGpQ714LHTMHUQvPQQL) | [live](https://claude.ai/artifact/Q2TAib8VoLewESjow6dGvx) | [live](https://claude.ai/artifact/J58PzPHoW2GtHm49MDkaks) | [live](https://claude.ai/artifact/V8RVGLUWucpeFA3acuT9pB) |
 | **Erythroparvovirus** | [live](https://claude.ai/artifact/3MvexZCs6HE9mQQpADMAyd) | [live](https://claude.ai/artifact/WDMKiEgje5D3zPZFQnKVkL) | [live](https://claude.ai/artifact/CmWhNFFMrSNrwfu7QLvRUQ) | [live](https://claude.ai/artifact/RZgn2R3Jjfwuk25Utfkbng) | [src only](reports/erythroparvovirus-genome-map.html) |
 | **FIV** | [live](https://claude.ai/artifact/3WRzchSem6DgBohmYFQMmL) | [live](https://claude.ai/artifact/AWyo7NzappF7JBEySanNcS) | [live](https://claude.ai/artifact/QsKfmM4MTshtERZAeNqZHJ) | [live](https://claude.ai/artifact/TJB72xxwVzDbucGM97yN6A) | [src only](reports/fiv-genome-map.html) |
@@ -100,6 +106,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Mastadenovirus_MultiFiber** | [src only](reports/mastadenovirus-multifiber-string-collapse.html) | [src only](reports/mastadenovirus-multifiber-pssm-registry.html) | [src only](reports/mastadenovirus-multifiber-vocabulary-saturation.html) | [live](https://claude.ai/artifact/A1Ls5wqAxTfgTfH8zqtZa7) | [src only](reports/mastadenovirus-multifiber-genome-map.html) |
 | **Matonaviridae** | [src only](reports/matonaviridae-string-collapse.html) | [live](https://claude.ai/artifact/Pg9oPLPEMsSJwVX1cNaZkj) | [live](https://claude.ai/artifact/Py71icixnS8G7aHoRekJ4B) | [live](https://claude.ai/artifact/AxuNuwq21AAiGws5JvQoWo) | — |
 | **Melianvirus** | [live](https://claude.ai/artifact/DGYY6bVV9rwCyCGNa5ToEB) | [live](https://claude.ai/artifact/8av8aHD28mZot8Bpe6UDxc) | [live](https://claude.ai/artifact/8PEgAspxvpfgAMqzSA2wB9) | [live](https://claude.ai/artifact/CSC6G3awCvCKnjag6JnMVL) | [live](https://claude.ai/artifact/7oodnB7o4HhqDpnwTVf34X) |
+| **Molluscipoxvirus** | [live](https://claude.ai/artifact/7GoLa6PTNuQ4b7umrKTfBR) | [live](https://claude.ai/artifact/6EtN7jN41GAmaT84BfEMqT) | [live](https://claude.ai/artifact/7ZeWkHhvtR2XCa7XwCVBNi) | [live](https://claude.ai/artifact/VKVjFTsMz5McAscaGs711k) | [src only](reports/molluscipoxvirus-genome-map.html) |
 | **Muromegalovirus** | [live](https://claude.ai/artifact/GN3kDwqNt5hAAkKVsAr2Ax) | [live](https://claude.ai/artifact/Xhe8ku3RhdB6vJmMibo2zK) | [live](https://claude.ai/artifact/1RJyCn9SdH4iN2qAmi219c) | [live](https://claude.ai/artifact/FZzgiV3ZTA1xPJdUt2WZX8) | [live](https://claude.ai/artifact/K5DDtzjka7rzQkKa8XTzhi) |
 | **Nebovirus** | [live](https://claude.ai/artifact/UM2uLTVXGZJimoJhruyBsz) | [live](https://claude.ai/artifact/1bdXnM1rCLsXkbtxWZggJ5) | [live](https://claude.ai/artifact/FFj8ghLrhRcUrA6StNwJXA) | [live](https://claude.ai/artifact/DFYiHRbbnEhBn5ASPREF4Z) | — |
 | **Nimanivirus** | [live](https://claude.ai/artifact/YU11Sb1gMRB2HVYKZEdq3q) | [live](https://claude.ai/artifact/My8KGt3TRWj3bcaysQXDtz) | [live](https://claude.ai/artifact/X92kGPhWcnMyuTBPTRjS7A) | [live](https://claude.ai/artifact/1tXfu2bE7AKJYnDWjrRY72) | [src only](reports/nimanivirus-genome-map.html) |
@@ -108,6 +115,8 @@ per-taxon tables below carry the dates and the source paths.
 | **Orbivirus** | [live](https://claude.ai/artifact/9nzf4UVDgZbLaGG6JHAbmy) | [live](https://claude.ai/artifact/LFgehfnnk7LAVmPsi3YFFL) | [live](https://claude.ai/artifact/2YqPhZurQTMYVv9oFWUfMP) | [live](https://claude.ai/artifact/VDx2X7pCFMv8azLSUjsnqW) | — |
 | **Orthoflavivirus** | [live](https://claude.ai/artifact/MFXjT53roYWz1ymQkrh1ur) | [live](https://claude.ai/artifact/AkjDvmo28d4bVZCndjymXP) | [live](https://claude.ai/artifact/9c5gUBxFf4jHNfYizWHw7m) | [live](https://claude.ai/artifact/RokLyf9pujJnw37CAri2DR) | — |
 | **Orthohepadnavirus** | [live](https://claude.ai/artifact/P2wNPGuDaFzPmoLPxWEz7E) | [live](https://claude.ai/artifact/WBZ6gMhZmjdLi4rjTEH6yQ) | [live](https://claude.ai/artifact/MDap5Qy7hQomabuketWN2S) | [live](https://claude.ai/artifact/4BoA4AoWy3T4diXEtfHZSR) | [src only](reports/orthohepadnavirus-genome-map.html) |
+| **Orthopoxvirus** | [live](https://claude.ai/artifact/UBoVBAFf1D8deKArh1vSZ8) | [live](https://claude.ai/artifact/4EzQVr4LTdUgjX7XGMURG7) | [live](https://claude.ai/artifact/KucrKei7X7CUZBebz8XNfn) | [live](https://claude.ai/artifact/Y5GwNLLbTgg2tr61kXwtnq) | [src only](reports/orthopoxvirus-genome-map.html) |
+| **Parapoxvirus** | [live](https://claude.ai/artifact/XUBd6THDmJA7vBbLrzh4Hq) | [live](https://claude.ai/artifact/4sg7rxhipEhsUiVUTFkAri) | [live](https://claude.ai/artifact/HBVkNQYarbAJ2zYcyFJLY6) | [live](https://claude.ai/artifact/V7XcwnYfn5g1RLvnsmNpGP) | [src only](reports/parapoxvirus-genome-map.html) |
 | **Parechovirus** | [live](https://claude.ai/artifact/EUx6FLSssTPNRWJ7FcDyL6) | [live](https://claude.ai/artifact/GYiXCX6ammFZUqqK7MbNWs) | [live](https://claude.ai/artifact/6xMJKTWE3i5FXH8yFXBUBf) | [live](https://claude.ai/artifact/V6xRs6ePghUPkaTX1SyuBL) | — |
 | **Pegivirus** | [live](https://claude.ai/artifact/K2iJfd8E9rtDErhCeDHWix) | [live](https://claude.ai/artifact/GhMTLt7Rd19Ek3mJL7JFWr) | [live](https://claude.ai/artifact/1KUB1A9tKmxJaEHKZbWzYM) | [live](https://claude.ai/artifact/Gy9STnMecUF9MaByUNmugx) | — |
 | **Percavirus** | [live](https://claude.ai/artifact/8arjmBzXhJjd9rTCpeT6UR) | [live](https://claude.ai/artifact/HzcAa6xkpuyYYYp1MYAeLk) | [live](https://claude.ai/artifact/FYcJe44zvdaibicmdW34nn) | [live](https://claude.ai/artifact/EUPRmkjf8voX9qgsHtayg3) | [live](https://claude.ai/artifact/EzRefwuJp2EbzThyidiL3Q) |
@@ -131,6 +140,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Rhadinovirus** | [live](https://claude.ai/artifact/FGSRpM3PC9noaTCN7esUyV) | [live](https://claude.ai/artifact/8C1r8BwZzLhApRRQcytbrB) | [live](https://claude.ai/artifact/42ETBQxy8NzC9Z2kwLw8dq) | [live](https://claude.ai/artifact/5kuVNduBxxDmE4drLiwePN) | [live](https://claude.ai/artifact/J3QQqTb6NahPqzkptWttXM) |
 | **Roseolovirus** | [live](https://claude.ai/artifact/9UA4qrheUXbJxhmpe9pQ7o) | [live](https://claude.ai/artifact/NmEUhoVNNtEaMj1osTCc3o) | [live](https://claude.ai/artifact/MxVi1iwSy9LJTBJd5X6bqA) | [live](https://claude.ai/artifact/JebwCQaUXhqYTpcD1bKKZN) | [live](https://claude.ai/artifact/6QensAtxUH5PCNFhzMhbuE) |
 | **Rotavirus** | [live](https://claude.ai/artifact/FdTKR7uwQR5XcGrCfxEzR6) | [live](https://claude.ai/artifact/EtkrQXYZs7E7vhcMmXLjmk) | [live](https://claude.ai/artifact/9cUHtecmAb91ck6yPe2Z86) | [live](https://claude.ai/artifact/WT969iLo1sBDk7HTbAYc7D) | — |
+| **Salmonpoxvirus** | [live](https://claude.ai/artifact/KfV9WxrFa1P5LKvnhPQ4nj) | [live](https://claude.ai/artifact/5JztV1gXNUA8g2Yo21T1nq) | [live](https://claude.ai/artifact/LTrvj5EE8RN5moMgs1cL1a) | [live](https://claude.ai/artifact/PYohf7yWMpfdzU1kyDLDgS) | [src only](reports/salmonpoxvirus-genome-map.html) |
 | **Sapelovirus** | [live](https://claude.ai/artifact/57VNf18a2R6sdpqC3k3JAR) | [live](https://claude.ai/artifact/R3NPTkzAW38A1af9UtGrT1) | [live](https://claude.ai/artifact/5pNjSX9oLvh83MCHYMoC6z) | [live](https://claude.ai/artifact/88yMxbSKFycQvTt6m6NvZ2) | — |
 | **Sapovirus** | [live](https://claude.ai/artifact/UNtWhKpxTqpVARrDf8NuMB) | [live](https://claude.ai/artifact/3GHxASgkwBjDdLYVsJwDiT) | [live](https://claude.ai/artifact/9tuiHSAv4PLNeCiQM4B2h2) | [live](https://claude.ai/artifact/NFom3ZyTgwJgtjrZ2xFTAX) | — |
 | **Scutavirus** | [live](https://claude.ai/artifact/DNChB7A9KT875jGYKSHopT) | [live](https://claude.ai/artifact/Ai5TT1mEXTBAHsB6suA2JL) | [live](https://claude.ai/artifact/9mxQNxEcE74d4ExLEuuJjW) | [live](https://claude.ai/artifact/Lcs55ZDyG1d12vsPK76GLa) | [live](https://claude.ai/artifact/8mXssQPgzi5NBcKvPuYv3R) |
@@ -140,6 +150,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Siadenovirus** | [src only](reports/siadenovirus-string-collapse.html) | [src only](reports/siadenovirus-pssm-registry.html) | [src only](reports/siadenovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/UTYPduDXNR14X5MbdYzww4) | [src only](reports/siadenovirus-genome-map.html) |
 | **Simarterivirinae** | [live](https://claude.ai/artifact/VjzDv9qYihqYz11JF7kHDM) | [live](https://claude.ai/artifact/G9g5jddfjUnZG98qL5oZgm) | [live](https://claude.ai/artifact/3s5Vk73ZD8ZPQJyv25Jf8U) | [live](https://claude.ai/artifact/HVGqUko1vMpuwEL7pzf5by) | [src only](reports/simarterivirinae-genome-map.html) |
 | **Simplexvirus** | [live](https://claude.ai/artifact/SVsQpp5w3njMrjzuLQsfzj) | [live](https://claude.ai/artifact/Xr773gLcyTUEkFVRYr9LLN) | [live](https://claude.ai/artifact/KWwBeVc74FuNcAqd3TsiWf) | [live](https://claude.ai/artifact/MPQBu8hcEkn6yMRSikaDek) | [live](https://claude.ai/artifact/2QLuWd4XU81zhB3ceKhyZR) |
+| **SmallMammalpox** | [live](https://claude.ai/artifact/PZsgrQbVgJDrggdfYSxgbY) | [live](https://claude.ai/artifact/HYvYrCj82fkmNYZzukdFvj) | [live](https://claude.ai/artifact/9WAwXDk8ePUyCMReWA1G81) | [live](https://claude.ai/artifact/YT3hjbWVH6koWQBPgxq2jo) | [src only](reports/smallmammalpox-genome-map.html) |
 | **Spumaretrovirinae** | [live](https://claude.ai/artifact/PY1Bk6CcSTSjPRPeamnCRE) | [live](https://claude.ai/artifact/GGyut8ufvAFnzHX1reqtji) | [live](https://claude.ai/artifact/85pk6ypS9YZ9Gy3iQXidRM) | [live](https://claude.ai/artifact/SsPLLYtdqDgPaDo6ZrstiU) | [src only](reports/spumaretrovirinae-genome-map.html) |
 | **SRLV** | [live](https://claude.ai/artifact/Pr3iQ2LZY6i9cAaiWAGRkr) | [live](https://claude.ai/artifact/2WAMM78cuxKVqKvybvLrho) | [live](https://claude.ai/artifact/Y4AoZKWNjBFUMeYy5B65Dz) | [live](https://claude.ai/artifact/GJuFbu4oLdcUQeHyysoG71) | [src only](reports/srlv-genome-map.html) |
 | **Taupapillomavirus** | [live](https://claude.ai/artifact/KnDk44HLPd33y8oeWTSiaX) | [live](https://claude.ai/artifact/KMSCnrxF3E8zgoDm3jj7n6) | [live](https://claude.ai/artifact/RKPhU8YP63GoAgu1ft9xC2) | [live](https://claude.ai/artifact/LTrUoEDJRqKkXDjniCMACh) | — |
@@ -347,6 +358,17 @@ Built but never published, source is here: [genome map](reports/avihepadnavirus-
 
 Not made: genome map.
 
+### Avipoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Avipoxvirus Coverage Audit | [open](https://claude.ai/artifact/BDRMAVMP98CKwKwnotdR9m) | [source](reports/avipoxvirus-coverage-audit.html) | 2026-12-14 |
+| Avipoxvirus PSSM Registry | [open](https://claude.ai/artifact/7rXVBPRZdqv2AMNAiHtdJi) | [source](reports/avipoxvirus-pssm-registry.html) | 2026-12-14 |
+| Avipoxvirus String Collapse | [open](https://claude.ai/artifact/SZphzSgYuCKBMoRnmsmNsq) | [source](reports/avipoxvirus-string-collapse.html) | 2026-12-14 |
+| Avipoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/Qos71MHgeSYmtsnF9Yvaro) | [source](reports/avipoxvirus-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/avipoxvirus-genome-map.html).
+
 ### Barthadenovirus
 
 | page | live | source | updated |
@@ -480,6 +502,17 @@ Not made: genome map.
 
 Not made: genome map.
 
+### CapriGroup
+
+| page | live | source | updated |
+|---|---|---|---|
+| CapriGroup Coverage Audit | [open](https://claude.ai/artifact/Kn8QK2zW9s53S7YBBxPMdq) | [source](reports/caprigroup-coverage-audit.html) | 2026-12-14 |
+| CapriGroup PSSM Registry | [open](https://claude.ai/artifact/6sAgxK2rCptWb2F8cDmVaS) | [source](reports/caprigroup-pssm-registry.html) | 2026-12-14 |
+| CapriGroup String Collapse | [open](https://claude.ai/artifact/GDFSBSxLFbMocandTmAUPg) | [source](reports/caprigroup-string-collapse.html) | 2026-12-14 |
+| CapriGroup Vocabulary Saturation | [open](https://claude.ai/artifact/8RrSSmbtxykWLZWnUip4UH) | [source](reports/caprigroup-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/caprigroup-genome-map.html).
+
 ### Cardiovirus
 
 | page | live | source | updated |
@@ -501,6 +534,17 @@ Not made: genome map.
 | Carlavirus Vocabulary Saturation | [open](https://claude.ai/artifact/CanGWVzZ16524CDkMgP3P3) | [source](reports/carlavirus-vocabulary-saturation.html) | 2026-09-29 |
 
 Not made: genome map.
+
+### Centapoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Centapoxvirus Coverage Audit | [open](https://claude.ai/artifact/47FyRHWZxaWkh3bKXS8Dti) | [source](reports/centapoxvirus-coverage-audit.html) | 2026-12-14 |
+| Centapoxvirus PSSM Registry | [open](https://claude.ai/artifact/TLZneBDWH8ostEk2nmKpfg) | [source](reports/centapoxvirus-pssm-registry.html) | 2026-12-14 |
+| Centapoxvirus String Collapse | [open](https://claude.ai/artifact/VvKpHRU7xGYfbQowLHERhY) | [source](reports/centapoxvirus-string-collapse.html) | 2026-12-14 |
+| Centapoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/PU27a5P6BqW6Y79rNdNgox) | [source](reports/centapoxvirus-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/centapoxvirus-genome-map.html).
 
 ### Chipapillomavirus
 
@@ -555,6 +599,17 @@ Not made: genome map.
 | Crinivirus Vocabulary Saturation | [open](https://claude.ai/artifact/FNs7pvEmyyGY3KjHdooNV1) | [source](reports/crinivirus-vocabulary-saturation.html) | 2026-09-29 |
 
 Not made: genome map.
+
+### Crocodylidpoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Crocodylidpoxvirus Coverage Audit | [open](https://claude.ai/artifact/R246QtKcrbgrsBsT1EgDPa) | [source](reports/crocodylidpoxvirus-coverage-audit.html) | 2026-12-14 |
+| Crocodylidpoxvirus PSSM Registry | [open](https://claude.ai/artifact/UPciYAnuRimAL1mrJAdEU8) | [source](reports/crocodylidpoxvirus-pssm-registry.html) | 2026-12-14 |
+| Crocodylidpoxvirus String Collapse | [open](https://claude.ai/artifact/UuFAqwjySpmfumGPGuyMtC) | [source](reports/crocodylidpoxvirus-string-collapse.html) | 2026-12-14 |
+| Crocodylidpoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/YKN57JJPXYwZWtUEfDowo7) | [source](reports/crocodylidpoxvirus-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/crocodylidpoxvirus-genome-map.html).
 
 ### Cyclovirus
 
@@ -681,6 +736,28 @@ Built but never published, source is here: [genome map](reports/eiav-genome-map.
 | Enterovirus Vocabulary Saturation | [open](https://claude.ai/artifact/MwEpMLxryNdhDAyzvpvyC2) | [source](reports/enterovirus-vocabulary-saturation.html) | 2026-10-05 |
 
 Not made: genome map.
+
+### Entomopoxvirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Entomopoxvirinae Coverage Audit | [open](https://claude.ai/artifact/36hbVufwbuy62V7oUcAMMd) | [source](reports/entomopoxvirinae-coverage-audit.html) | 2026-12-14 |
+| Entomopoxvirinae PSSM Registry | [open](https://claude.ai/artifact/VXXoB5eJSzxzezMHHSnybd) | [source](reports/entomopoxvirinae-pssm-registry.html) | 2026-12-14 |
+| Entomopoxvirinae String Collapse | [open](https://claude.ai/artifact/6CiLtTqCCiMQvF58uNUdAL) | [source](reports/entomopoxvirinae-string-collapse.html) | 2026-12-14 |
+| Entomopoxvirinae Vocabulary Saturation | [open](https://claude.ai/artifact/XaUQKemRW2yXWZGeFxonH8) | [source](reports/entomopoxvirinae-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/entomopoxvirinae-genome-map.html).
+
+### Epsilonentomopoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Epsilonentomopoxvirus Coverage Audit | [open](https://claude.ai/artifact/JAK2FC9bjumfjzTJpZRrDB) | [source](reports/epsilonentomopoxvirus-coverage-audit.html) | 2026-12-14 |
+| Epsilonentomopoxvirus PSSM Registry | [open](https://claude.ai/artifact/4AkottMvopLN9hHqvXZdYj) | [source](reports/epsilonentomopoxvirus-pssm-registry.html) | 2026-12-14 |
+| Epsilonentomopoxvirus String Collapse | [open](https://claude.ai/artifact/GXLMe4XDzSEEmmjaCUBH7Q) | [source](reports/epsilonentomopoxvirus-string-collapse.html) | 2026-12-14 |
+| Epsilonentomopoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/5wVgs7yEFTs6BEwacc6KXj) | [source](reports/epsilonentomopoxvirus-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/epsilonentomopoxvirus-genome-map.html).
 
 ### Epsilonpolyomavirus
 
@@ -1025,6 +1102,17 @@ Not made: genome map.
 | Melianvirus Vocabulary Saturation | [open](https://claude.ai/artifact/8PEgAspxvpfgAMqzSA2wB9) | [source](reports/melianvirus-vocabulary-saturation.html) | 2026-12-02 |
 | Melianvirus Genome Map | [open](https://claude.ai/artifact/7oodnB7o4HhqDpnwTVf34X) | [source](reports/melianvirus-genome-map.html) | 2026-12-02 |
 
+### Molluscipoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Molluscipoxvirus Coverage Audit | [open](https://claude.ai/artifact/VKVjFTsMz5McAscaGs711k) | [source](reports/molluscipoxvirus-coverage-audit.html) | 2026-12-14 |
+| Molluscipoxvirus PSSM Registry | [open](https://claude.ai/artifact/6EtN7jN41GAmaT84BfEMqT) | [source](reports/molluscipoxvirus-pssm-registry.html) | 2026-12-14 |
+| Molluscipoxvirus String Collapse | [open](https://claude.ai/artifact/7GoLa6PTNuQ4b7umrKTfBR) | [source](reports/molluscipoxvirus-string-collapse.html) | 2026-12-14 |
+| Molluscipoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/7ZeWkHhvtR2XCa7XwCVBNi) | [source](reports/molluscipoxvirus-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/molluscipoxvirus-genome-map.html).
+
 ### Muromegalovirus
 
 | page | live | source | updated |
@@ -1111,6 +1199,28 @@ Not made: genome map.
 | Orthohepadnavirus Vocabulary Saturation | [open](https://claude.ai/artifact/MDap5Qy7hQomabuketWN2S) | [source](reports/orthohepadnavirus-saturation.html) | 2026-11-23 |
 
 Built but never published, source is here: [genome map](reports/orthohepadnavirus-genome-map.html).
+
+### Orthopoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Orthopoxvirus Coverage Audit | [open](https://claude.ai/artifact/Y5GwNLLbTgg2tr61kXwtnq) | [source](reports/orthopoxvirus-coverage-audit.html) | 2026-12-14 |
+| Orthopoxvirus PSSM Registry | [open](https://claude.ai/artifact/4EzQVr4LTdUgjX7XGMURG7) | [source](reports/orthopoxvirus-pssm-registry.html) | 2026-12-14 |
+| Orthopoxvirus String Collapse | [open](https://claude.ai/artifact/UBoVBAFf1D8deKArh1vSZ8) | [source](reports/orthopoxvirus-string-collapse.html) | 2026-12-14 |
+| Orthopoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/KucrKei7X7CUZBebz8XNfn) | [source](reports/orthopoxvirus-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/orthopoxvirus-genome-map.html).
+
+### Parapoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Parapoxvirus Coverage Audit | [open](https://claude.ai/artifact/V7XcwnYfn5g1RLvnsmNpGP) | [source](reports/parapoxvirus-coverage-audit.html) | 2026-12-14 |
+| Parapoxvirus PSSM Registry | [open](https://claude.ai/artifact/4sg7rxhipEhsUiVUTFkAri) | [source](reports/parapoxvirus-pssm-registry.html) | 2026-12-14 |
+| Parapoxvirus String Collapse | [open](https://claude.ai/artifact/XUBd6THDmJA7vBbLrzh4Hq) | [source](reports/parapoxvirus-string-collapse.html) | 2026-12-14 |
+| Parapoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/HBVkNQYarbAJ2zYcyFJLY6) | [source](reports/parapoxvirus-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/parapoxvirus-genome-map.html).
 
 ### Parechovirus
 
@@ -1348,6 +1458,17 @@ Not made: string collapse, vocabulary saturation, genome map.
 
 Not made: genome map.
 
+### Salmonpoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Salmonpoxvirus Coverage Audit | [open](https://claude.ai/artifact/PYohf7yWMpfdzU1kyDLDgS) | [source](reports/salmonpoxvirus-coverage-audit.html) | 2026-12-14 |
+| Salmonpoxvirus PSSM Registry | [open](https://claude.ai/artifact/5JztV1gXNUA8g2Yo21T1nq) | [source](reports/salmonpoxvirus-pssm-registry.html) | 2026-12-14 |
+| Salmonpoxvirus String Collapse | [open](https://claude.ai/artifact/KfV9WxrFa1P5LKvnhPQ4nj) | [source](reports/salmonpoxvirus-string-collapse.html) | 2026-12-14 |
+| Salmonpoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/LTrvj5EE8RN5moMgs1cL1a) | [source](reports/salmonpoxvirus-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/salmonpoxvirus-genome-map.html).
+
 ### Sapelovirus
 
 | page | live | source | updated |
@@ -1438,6 +1559,17 @@ Built but never published, source is here: [genome map](reports/simarterivirinae
 | Simplexvirus String Collapse | [open](https://claude.ai/artifact/SVsQpp5w3njMrjzuLQsfzj) | [source](reports/simplexvirus-string-collapse.html) | 2026-12-10 |
 | Simplexvirus Vocabulary Saturation | [open](https://claude.ai/artifact/KWwBeVc74FuNcAqd3TsiWf) | [source](reports/simplexvirus-vocabulary-saturation.html) | 2026-12-10 |
 | Simplexvirus Genome Map | [open](https://claude.ai/artifact/2QLuWd4XU81zhB3ceKhyZR) | [source](reports/simplexvirus-genome-map.html) | 2026-12-10 |
+
+### SmallMammalpox
+
+| page | live | source | updated |
+|---|---|---|---|
+| SmallMammalpox Coverage Audit | [open](https://claude.ai/artifact/YT3hjbWVH6koWQBPgxq2jo) | [source](reports/smallmammalpox-coverage-audit.html) | 2026-12-14 |
+| SmallMammalpox PSSM Registry | [open](https://claude.ai/artifact/HYvYrCj82fkmNYZzukdFvj) | [source](reports/smallmammalpox-pssm-registry.html) | 2026-12-14 |
+| SmallMammalpox String Collapse | [open](https://claude.ai/artifact/PZsgrQbVgJDrggdfYSxgbY) | [source](reports/smallmammalpox-string-collapse.html) | 2026-12-14 |
+| SmallMammalpox Vocabulary Saturation | [open](https://claude.ai/artifact/9WAwXDk8ePUyCMReWA1G81) | [source](reports/smallmammalpox-vocabulary-saturation.html) | 2026-12-14 |
+
+Built but never published, source is here: [genome map](reports/smallmammalpox-genome-map.html).
 
 ### Spumaretrovirinae
 

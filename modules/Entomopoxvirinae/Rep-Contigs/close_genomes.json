@@ -1,0 +1,30 @@
+{
+ "Entomopoxvirinae.1.dna": {
+  "genome_ids": "10288.4.con.0001",
+  "genome_name": "Choristoneura biennis entomopoxvirus"
+ },
+ "Entomopoxvirinae.2.dna": {
+  "genome_ids": "1293539.4.con.0001",
+  "genome_name": "Choristoneura rosaceana entomopoxvirus 'L'"
+ },
+ "Entomopoxvirinae.3.dna": {
+  "genome_ids": "1293540.4.con.0001",
+  "genome_name": "Adoxophyes honmai entomopoxvirus 'L' Tokyo"
+ },
+ "Entomopoxvirinae.4.dna": {
+  "genome_ids": "1293572.4.con.0001",
+  "genome_name": "Mythimna separata entomopoxvirus 'L'"
+ },
+ "Entomopoxvirinae.5.dna": {
+  "genome_ids": "2083191.3.con.0001",
+  "genome_name": "Melanoplus sanguinipes entomopoxvirus 'O' Tucson"
+ },
+ "Entomopoxvirinae.6.dna": {
+  "genome_ids": "28321.5.con.0001",
+  "genome_name": "Amsacta moorei entomopoxvirus"
+ },
+ "Entomopoxvirinae.7.dna": {
+  "genome_ids": "62099.10.con.0001",
+  "genome_name": "Anomala cuprea entomopoxvirus CV6M"
+ }
+}

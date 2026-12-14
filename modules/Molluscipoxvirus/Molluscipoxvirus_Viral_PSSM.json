@@ -1,0 +1,3364 @@
+{
+   "Molluscipoxvirus" : {
+      "close_genomes" : {
+         "Molluscipoxvirus.1.dna" : {
+            "genome_ids" : "10280.180.con.0001",
+            "genome_name" : "Molluscum contagiosum virus subtype 1 MCV1_MC349"
+         },
+         "Molluscipoxvirus.10.dna" : {
+            "genome_ids" : "10279.108.con.0001",
+            "genome_name" : "Molluscum contagiosum virus SE2016"
+         },
+         "Molluscipoxvirus.11.dna" : {
+            "genome_ids" : "10279.109.con.0001",
+            "genome_name" : "Molluscum contagiosum virus SE2014"
+         },
+         "Molluscipoxvirus.12.dna" : {
+            "genome_ids" : "10279.120.con.0001",
+            "genome_name" : "Molluscum contagiosum virus 0015_S13"
+         },
+         "Molluscipoxvirus.13.dna" : {
+            "genome_ids" : "10279.63.con.0001",
+            "genome_name" : "Molluscum contagiosum virus MCV2_MB101"
+         },
+         "Molluscipoxvirus.14.dna" : {
+            "genome_ids" : "10279.64.con.0001",
+            "genome_name" : "Molluscum contagiosum virus MCV1_P05S02A"
+         },
+         "Molluscipoxvirus.15.dna" : {
+            "genome_ids" : "10279.65.con.0001",
+            "genome_name" : "Molluscum contagiosum virus MCV1_P05S01A"
+         },
+         "Molluscipoxvirus.16.dna" : {
+            "genome_ids" : "10279.80.con.0001",
+            "genome_name" : "Molluscum contagiosum virus MCV1_MET1715"
+         },
+         "Molluscipoxvirus.17.dna" : {
+            "genome_ids" : "10280.177.con.0001",
+            "genome_name" : "Molluscum contagiosum virus subtype 1 MCV1_MB100"
+         },
+         "Molluscipoxvirus.18.dna" : {
+            "genome_ids" : "10280.178.con.0001",
+            "genome_name" : "Molluscum contagiosum virus subtype 1 MCV1_MC340"
+         },
+         "Molluscipoxvirus.19.dna" : {
+            "genome_ids" : "10281.58.con.0001",
+            "genome_name" : "Molluscum contagiosum virus subtype 2 MCV2_MC313"
+         },
+         "Molluscipoxvirus.2.dna" : {
+            "genome_ids" : "10280.100.con.0001",
+            "genome_name" : "Molluscum contagiosum virus subtype 1"
+         },
+         "Molluscipoxvirus.20.dna" : {
+            "genome_ids" : "2676272.3.con.0001",
+            "genome_name" : "Equine molluscum contagiosum-like virus Tanzania/2016"
+         },
+         "Molluscipoxvirus.3.dna" : {
+            "genome_ids" : "10281.59.con.0001",
+            "genome_name" : "Molluscum contagiosum virus subtype 2 MCV2_MC316"
+         },
+         "Molluscipoxvirus.4.dna" : {
+            "genome_ids" : "10279.88.con.0001",
+            "genome_name" : "Molluscum contagiosum virus MCV2_MET1825"
+         },
+         "Molluscipoxvirus.5.dna" : {
+            "genome_ids" : "10280.183.con.0001",
+            "genome_name" : "Molluscum contagiosum virus subtype 1 Madrid 2016_6"
+         },
+         "Molluscipoxvirus.6.dna" : {
+            "genome_ids" : "10280.181.con.0001",
+            "genome_name" : "Molluscum contagiosum virus subtype 1 MCV1_MC505"
+         },
+         "Molluscipoxvirus.7.dna" : {
+            "genome_ids" : "10279.101.con.0001",
+            "genome_name" : "Molluscum contagiosum virus MCV1_MET1870"
+         },
+         "Molluscipoxvirus.8.dna" : {
+            "genome_ids" : "10279.106.con.0001",
+            "genome_name" : "Molluscum contagiosum virus MCV1_MET2086"
+         },
+         "Molluscipoxvirus.9.dna" : {
+            "genome_ids" : "10279.107.con.0001",
+            "genome_name" : "Molluscum contagiosum virus MCV1_MET2102"
+         }
+      },
+      "features" : {
+         "A10L" : {
+            "PMID_claude_generated" : [
+               "5269234"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1326.2 over 39 audited genomes, audit1), cap 500. D75: window 835-942 -> 840-935 from 39 calls.",
+            "anno" : "Virion core protein P4a",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A10L",
+            "kmers" : 1,
+            "max_len" : 935,
+            "min_len" : 840,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A11R" : {
+            "PMID_claude_generated" : [
+               "15890898"
+            ],
+            "_note" : "D76b: bit_cutoff 202->324, 0.8 x lowest surviving call (405.6) over 40 genomes. D75: window 285-338 -> 270-336 from 40 calls.",
+            "anno" : "Viral membrane formation protein",
+            "bit_cutoff" : 324,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A11R",
+            "kmers" : 1,
+            "max_len" : 336,
+            "min_len" : 270,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A12L" : {
+            "PMID_claude_generated" : [
+               "8030247"
+            ],
+            "_note" : "D76b: bit_cutoff 58->118, 0.8 x lowest surviving call (148.3) over 39 genomes. D75: window 167-188 -> 170-262 from 39 calls.",
+            "anno" : "25 kDa virion core protein A12, AG/A-cleaved assembly protein",
+            "bit_cutoff" : 118,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A12L",
+            "kmers" : 1,
+            "max_len" : 262,
+            "min_len" : 170,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A14L" : {
+            "PMID_claude_generated" : [
+               "9445029"
+            ],
+            "_note" : "D76b: bit_cutoff 71->114, 0.8 x lowest surviving call (143.3) over 40 genomes. D75: window 88-99 -> 90-101 from 40 calls.",
+            "anno" : "Essential IMV membrane protein",
+            "bit_cutoff" : 114,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A14L",
+            "kmers" : 1,
+            "max_len" : 101,
+            "min_len" : 90,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A14_5L" : {
+            "PMID_claude_generated" : [
+               "10756020"
+            ],
+            "_note" : "D76b: bit_cutoff 61->98, 0.8 x lowest surviving call (122.9) over 40 genomes. D75: window 49-56 -> 51-57 from 40 calls.",
+            "anno" : "Hydrophobic IMV membrane protein, virulence enhancer",
+            "bit_cutoff" : 98,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A14.5L",
+            "kmers" : 1,
+            "max_len" : 57,
+            "min_len" : 51,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A15L" : {
+            "PMID_claude_generated" : [
+               "15567438"
+            ],
+            "_note" : "D76b: bit_cutoff 63->101, 0.8 x lowest surviving call (126.3) over 40 genomes. D75: window 90-101 -> 92-102 from 40 calls.",
+            "anno" : "Core protein A15",
+            "bit_cutoff" : 101,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A15L",
+            "kmers" : 1,
+            "max_len" : 102,
+            "min_len" : 92,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A16L" : {
+            "PMID_claude_generated" : [
+               "16339313"
+            ],
+            "_note" : "D76b: bit_cutoff 253->405, 0.8 x lowest surviving call (507.3) over 40 genomes. D75: window 342-385 -> 346-386 from 40 calls.",
+            "anno" : "Myristoylated entry/fusion complex component A16",
+            "bit_cutoff" : 405,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A16L",
+            "kmers" : 1,
+            "max_len" : 386,
+            "min_len" : 346,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A17L" : {
+            "PMID_claude_generated" : [
+               "8497059"
+            ],
+            "_note" : "D76b: bit_cutoff 136->218, 0.8 x lowest surviving call (273.5) over 40 genomes. D75: window 168-189 -> 171-189 from 40 calls.",
+            "anno" : "IMV membrane protein P21",
+            "bit_cutoff" : 218,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A17L",
+            "kmers" : 1,
+            "max_len" : 189,
+            "min_len" : 171,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A18R" : {
+            "PMID_claude_generated" : [
+               "1321883"
+            ],
+            "_note" : "D76b: bit_cutoff 364->500, 0.8 x lowest surviving call (729.2) over 40 genomes. D75: window 629-885 -> 534-878 from 40 calls.",
+            "anno" : "DNA helicase A18 postreplicative transcript release factor",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A18R",
+            "kmers" : 1,
+            "max_len" : 878,
+            "min_len" : 534,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A19L" : {
+            "PMID_claude_generated" : [
+               "23885081"
+            ],
+            "_note" : "D76b: bit_cutoff 41->66, 0.8 x lowest surviving call (83.2) over 40 genomes. D75: window 73-82 -> 75-89 from 40 calls.",
+            "anno" : "Zinc finger-like virion maturation protein",
+            "bit_cutoff" : 66,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A19L",
+            "kmers" : 1,
+            "max_len" : 89,
+            "min_len" : 75,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A1L" : {
+            "PMID_claude_generated" : [
+               "2344616"
+            ],
+            "_note" : "D76b: bit_cutoff 109->175, 0.8 x lowest surviving call (219.9) over 40 genomes. D75: window 158-179 -> 144-179 from 40 calls.",
+            "anno" : "late transcription factor VLTF-2",
+            "bit_cutoff" : 175,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A1L",
+            "kmers" : 1,
+            "max_len" : 179,
+            "min_len" : 144,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A20R" : {
+            "PMID_claude_generated" : [
+               "11711620"
+            ],
+            "_note" : "D76b: bit_cutoff 251->402, 0.8 x lowest surviving call (503.1) over 40 genomes. D75: window 410-504 -> 429-511 from 40 calls.",
+            "anno" : "DNA polymerase processivity factor",
+            "bit_cutoff" : 402,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A20R",
+            "kmers" : 1,
+            "max_len" : 511,
+            "min_len" : 429,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A21L" : {
+            "PMID_claude_generated" : [
+               "16339313"
+            ],
+            "_note" : "D76b: bit_cutoff 88->142, 0.8 x lowest surviving call (177.9) over 40 genomes. D75: window 107-120 -> 109-166 from 40 calls.",
+            "anno" : "IMV membrane protein A21",
+            "bit_cutoff" : 142,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A21L",
+            "kmers" : 1,
+            "max_len" : 166,
+            "min_len" : 109,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A22R" : {
+            "PMID_claude_generated" : [
+               "11413313"
+            ],
+            "_note" : "D76b: bit_cutoff 181->290, 0.8 x lowest surviving call (363.6) over 39 genomes. D75: window 247-298 -> 247-313 from 39 calls.",
+            "anno" : "Holliday junction resolvase A22, putative RuvC DNA resolvase",
+            "bit_cutoff" : 290,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A22R",
+            "kmers" : 1,
+            "max_len" : 313,
+            "min_len" : 247,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A23R" : {
+            "PMID_claude_generated" : [
+               "10077573"
+            ],
+            "_note" : "D76b: bit_cutoff 308->494, 0.8 x lowest surviving call (617.8) over 40 genomes. D75: window 360-405 -> 364-404 from 40 calls.",
+            "anno" : "Intermediate transcription factor VITF-3 45 kDa subunit",
+            "bit_cutoff" : 494,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A23R",
+            "kmers" : 1,
+            "max_len" : 404,
+            "min_len" : 364,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A24R" : {
+            "PMID_claude_generated" : [
+               "1824607"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (2189.1 over 39 audited genomes, audit1), cap 500. D75: window 1086-1234 -> 1107-1225 from 38 calls.",
+            "anno" : "DNA-dependent RNA polymerase subunit rpo132",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A24R",
+            "kmers" : 1,
+            "max_len" : 1225,
+            "min_len" : 1107,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A26L" : {
+            "PMID_claude_generated" : [
+               "17166913"
+            ],
+            "_note" : "D76b: bit_cutoff 152->243, 0.8 x lowest surviving call (304.7) over 40 genomes. D75: window 423-480 -> 429-482 from 40 calls.",
+            "anno" : "Putative A-type inclusion",
+            "bit_cutoff" : 243,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A26L",
+            "kmers" : 1,
+            "max_len" : 482,
+            "min_len" : 429,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A26L_2" : {
+            "PMID_claude_generated" : [
+               "17166913"
+            ],
+            "_note" : "D76b: bit_cutoff 168->269, 0.8 x lowest surviving call (337.4) over 40 genomes. D75: window 482-564 -> 488-647 from 40 calls.",
+            "anno" : "P4c-family protein",
+            "bit_cutoff" : 269,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A26L_2",
+            "kmers" : 1,
+            "max_len" : 647,
+            "min_len" : 488,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A26L_3" : {
+            "PMID_claude_generated" : [
+               "17166913"
+            ],
+            "_note" : "D76b: bit_cutoff 242->388, 0.8 x lowest surviving call (485.7) over 40 genomes. D75: window 513-616 -> 519-725 from 40 calls.",
+            "anno" : "P4c precursor",
+            "bit_cutoff" : 388,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A26L_3",
+            "kmers" : 1,
+            "max_len" : 758,
+            "min_len" : 344,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A28L" : {
+            "PMID_claude_generated" : [
+               "16339313"
+            ],
+            "_note" : "D76b: bit_cutoff 117->188, 0.8 x lowest surviving call (235.3) over 40 genomes. D75: window 132-149 -> 134-150 from 40 calls.",
+            "anno" : "Envelope protein A28 homolog",
+            "bit_cutoff" : 188,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A28L",
+            "kmers" : 1,
+            "max_len" : 150,
+            "min_len" : 134,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A29L" : {
+            "PMID_claude_generated" : [
+               "1856205"
+            ],
+            "_note" : "D76b: bit_cutoff 203->326, 0.8 x lowest surviving call (407.5) over 40 genomes. D75: window 284-321 -> 287-320 from 40 calls.",
+            "anno" : "DNA-directed RNA polymerase 35 kDa subunit",
+            "bit_cutoff" : 326,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A29L",
+            "kmers" : 1,
+            "max_len" : 320,
+            "min_len" : 287,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A2L" : {
+            "PMID_claude_generated" : [
+               "2344616"
+            ],
+            "_note" : "D76b: bit_cutoff 229->367, 0.8 x lowest surviving call (458.8) over 40 genomes. D75: window 211-241 -> 214-238 from 40 calls.",
+            "anno" : "late transcription factor VLTF-3",
+            "bit_cutoff" : 367,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A2L",
+            "kmers" : 1,
+            "max_len" : 238,
+            "min_len" : 214,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A2_5L" : {
+            "PMID_claude_generated" : [
+               "11983854"
+            ],
+            "_note" : "D76b: bit_cutoff 58->93, 0.8 x lowest surviving call (116.3) over 40 genomes. D75: window 65-74 -> 67-75 from 40 calls.",
+            "anno" : "Thiol oxidoreductase A2.5, disulfide bond formation pathway",
+            "bit_cutoff" : 93,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A2.5L",
+            "kmers" : 1,
+            "max_len" : 75,
+            "min_len" : 67,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A30L" : {
+            "PMID_claude_generated" : [
+               "11390577"
+            ],
+            "_note" : "D76b: bit_cutoff 39->62, 0.8 x lowest surviving call (78.2) over 40 genomes. D75: window 62-71 -> 63-72 from 40 calls.",
+            "anno" : "IMV membrane protein A30",
+            "bit_cutoff" : 62,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A30L",
+            "kmers" : 1,
+            "max_len" : 72,
+            "min_len" : 63,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A31R" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 76->121, 0.8 x lowest surviving call (152.1) over 40 genomes. D75: window 109-124 -> 112-124 from 40 calls.",
+            "anno" : "Protein A31 homologue MC138R, uncharacterized conserved chordopoxvirus protein",
+            "bit_cutoff" : 121,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A31R",
+            "kmers" : 1,
+            "max_len" : 124,
+            "min_len" : 112,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A32L" : {
+            "PMID_claude_generated" : [
+               "9621036"
+            ],
+            "_note" : "D76b: bit_cutoff 230->369, 0.8 x lowest surviving call (461.8) over 40 genomes. D75: window 234-263 -> 237-269 from 40 calls.",
+            "anno" : "FtsK/HerA-family packaging ATPase",
+            "bit_cutoff" : 369,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A32L",
+            "kmers" : 1,
+            "max_len" : 269,
+            "min_len" : 237,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A33R" : {
+            "PMID_claude_generated" : [
+               "8648710"
+            ],
+            "_note" : "D76b: bit_cutoff 49->79, 0.8 x lowest surviving call (99.8) over 40 genomes. D75: window 172-193 -> 168-194 from 40 calls.",
+            "anno" : "EEV envelope glycoprotein A33",
+            "bit_cutoff" : 79,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A33R",
+            "kmers" : 1,
+            "max_len" : 194,
+            "min_len" : 168,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A34R" : {
+            "PMID_claude_generated" : [
+               "23255618"
+            ],
+            "_note" : "D76b: bit_cutoff 64->102, 0.8 x lowest surviving call (128.3) over 40 genomes. D75: window 149-168 -> 152-216 from 40 calls.",
+            "anno" : "EEV envelope glycoprotein A34",
+            "bit_cutoff" : 102,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A34R",
+            "kmers" : 1,
+            "max_len" : 216,
+            "min_len" : 152,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A35R" : {
+            "PMID_claude_generated" : [
+               "19954808"
+            ],
+            "_note" : "D76b: bit_cutoff 144->230, 0.8 x lowest surviving call (288.1) over 40 genomes. D75: window 216-246 -> 181-246 from 40 calls.",
+            "anno" : "MHC class II antigen presentation inhibitor A35",
+            "bit_cutoff" : 230,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A35R",
+            "kmers" : 1,
+            "max_len" : 246,
+            "min_len" : 181,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A37R" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 158->252, 0.8 x lowest surviving call (316.2) over 40 genomes. D75: window 289-326 -> 285-387 from 40 calls.",
+            "anno" : "Putative enveloped-virion protein MC149R, vaccinia A37 homologue",
+            "bit_cutoff" : 252,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A37R",
+            "kmers" : 1,
+            "max_len" : 387,
+            "min_len" : 285,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A3L" : {
+            "PMID_claude_generated" : [
+               "4250367"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1070.8 over 40 audited genomes, audit1), cap 500. D75: window 634-715 -> 637-751 from 40 calls.",
+            "anno" : "virion core protein P4b",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A3L",
+            "kmers" : 1,
+            "max_len" : 751,
+            "min_len" : 637,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A3L_4b" : {
+            "PMID_claude_generated" : [
+               "4250367"
+            ],
+            "_note" : "D72 (14 Dec): derived by similarity from A3L. Jim's gate -- pre-protein homologous and the I7L AG|X cleavage site conserved (motif AGA at master residue 62). Cut applied at the ALIGNMENT COLUMN so gapped members cut correctly. bit_cutoff 453 is the parent's 500 scaled by length and is PROVISIONAL -- measure it from the next pass trace.",
+            "anno" : "Mature major virion core protein 4b, AG/X-cleaved product of P4b (derived)",
+            "bit_cutoff" : 453,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 0,
+            "feature_type" : "mat_peptide",
+            "kmers" : 1,
+            "max_len" : 674,
+            "min_len" : 543,
+            "segment" : "Single DNA Segment",
+            "type" : "mat_peptide",
+            "upstream_ext" : 0
+         },
+         "A44L" : {
+            "PMID_claude_generated" : [
+               "12756265"
+            ],
+            "_note" : "D76b: bit_cutoff 233->374, 0.8 x lowest surviving call (467.6) over 40 genomes. D75: window 331-375 -> 336-373 from 40 calls.",
+            "anno" : "Hydroxysteroid dehydrogenase",
+            "bit_cutoff" : 374,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A44L",
+            "kmers" : 1,
+            "max_len" : 373,
+            "min_len" : 336,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A5R" : {
+            "PMID_claude_generated" : [
+               "1731116"
+            ],
+            "_note" : "D76b: bit_cutoff 108->173, 0.8 x lowest surviving call (216.9) over 40 genomes. D75: window 155-175 -> 123-176 from 40 calls. | D78 (14 Dec): annotation text was 'RNA polymerase subunit RPO19'.",
+            "anno" : "RNA polymerase subunit RPO19",
+            "bit_cutoff" : 173,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A5R",
+            "kmers" : 1,
+            "max_len" : 176,
+            "min_len" : 123,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A6L" : {
+            "PMID_claude_generated" : [
+               "17108027"
+            ],
+            "_note" : "D76b: bit_cutoff 265->424, 0.8 x lowest surviving call (531.2) over 40 genomes. D75: window 420-488 -> 398-486 from 40 calls.",
+            "anno" : "Virion morphogenesis protein",
+            "bit_cutoff" : 424,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A6L",
+            "kmers" : 1,
+            "max_len" : 486,
+            "min_len" : 398,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A7L" : {
+            "PMID_claude_generated" : [
+               "2190222"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1394.4 over 40 audited genomes, audit1), cap 500. D75: window 664-750 -> 672-745 from 40 calls.",
+            "anno" : "Early transcription factor 82 kDa subunit",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A7L",
+            "kmers" : 1,
+            "max_len" : 745,
+            "min_len" : 672,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A8R" : {
+            "PMID_claude_generated" : [
+               "10077573"
+            ],
+            "_note" : "D76b: bit_cutoff 225->361, 0.8 x lowest surviving call (451.8) over 40 genomes. D75: window 408-514 -> 317-465 from 40 calls.",
+            "anno" : "Intermediate transcription factor A8",
+            "bit_cutoff" : 361,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A8R",
+            "kmers" : 1,
+            "max_len" : 465,
+            "min_len" : 317,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "A9L" : {
+            "PMID_claude_generated" : [
+               "11000242"
+            ],
+            "_note" : "D76b: bit_cutoff 101->161, 0.8 x lowest surviving call (202.2) over 39 genomes. D75: window 106-135 -> 108-140 from 39 calls.",
+            "anno" : "IMV membrane protein A9",
+            "bit_cutoff" : 161,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "A9L",
+            "kmers" : 1,
+            "max_len" : 140,
+            "min_len" : 108,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D10R" : {
+            "PMID_claude_generated" : [
+               "17283339"
+            ],
+            "_note" : "D76b: bit_cutoff 220->353, 0.8 x lowest surviving call (441.8) over 40 genomes. D75: window 215-246 -> 218-246 from 40 calls.",
+            "anno" : "mRNA-decapping enzyme D10, Nudix/MutT hydrolase",
+            "bit_cutoff" : 353,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D10R",
+            "kmers" : 1,
+            "max_len" : 246,
+            "min_len" : 218,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D11L" : {
+            "PMID_claude_generated" : [
+               "4364421"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1263.8 over 40 audited genomes, audit1), cap 500. D75: window 594-672 -> 601-667 from 40 calls.",
+            "anno" : "Nucleoside triphosphatase I",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D11L",
+            "kmers" : 1,
+            "max_len" : 667,
+            "min_len" : 601,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D12L" : {
+            "PMID_claude_generated" : [
+               "2552660"
+            ],
+            "_note" : "D76b: bit_cutoff 239->382, 0.8 x lowest surviving call (478.0) over 39 genomes. D75: window 277-312 -> 281-311 from 39 calls.",
+            "anno" : "mRNA capping enzyme small subunit",
+            "bit_cutoff" : 382,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D12L",
+            "kmers" : 1,
+            "max_len" : 311,
+            "min_len" : 281,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D13L" : {
+            "PMID_claude_generated" : [
+               "16144903"
+            ],
+            "_note" : "D76b: bit_cutoff 465->500, 0.8 x lowest surviving call (930.6) over 40 genomes. D75: window 514-601 -> 520-576 from 40 calls.",
+            "anno" : "Rifampicin resistance protein",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D13L",
+            "kmers" : 1,
+            "max_len" : 576,
+            "min_len" : 520,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D1R" : {
+            "PMID_claude_generated" : [
+               "6254974"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1374.0 over 40 audited genomes, audit1), cap 500. D75: window 853-1009 -> 863-1004 from 40 calls.",
+            "anno" : "mRNA capping enzyme large subunit",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D1R",
+            "kmers" : 1,
+            "max_len" : 1004,
+            "min_len" : 863,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D2L" : {
+            "PMID_claude_generated" : [
+               "2024484"
+            ],
+            "_note" : "D76b: bit_cutoff 91->146, 0.8 x lowest surviving call (183.3) over 40 genomes. D75: window 138-238 -> 140-183 from 40 calls.",
+            "anno" : "Virion protein D2",
+            "bit_cutoff" : 146,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D2L",
+            "kmers" : 1,
+            "max_len" : 183,
+            "min_len" : 140,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D3R" : {
+            "PMID_claude_generated" : [
+               "2024484"
+            ],
+            "_note" : "D76b: bit_cutoff 128->274, 0.8 x lowest surviving call (343.6) over 39 genomes. D75: window 251-284 -> 255-283 from 39 calls.",
+            "anno" : "Virion core protein D3",
+            "bit_cutoff" : 274,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D3R",
+            "kmers" : 1,
+            "max_len" : 283,
+            "min_len" : 255,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D4R" : {
+            "PMID_claude_generated" : [
+               "8389453"
+            ],
+            "_note" : "D76b: bit_cutoff 175->280, 0.8 x lowest surviving call (350.1) over 39 genomes. D75: window 212-239 -> 209-239 from 39 calls.",
+            "anno" : "Uracil-DNA glycosylase",
+            "bit_cutoff" : 280,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D4R",
+            "kmers" : 1,
+            "max_len" : 239,
+            "min_len" : 209,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D5R" : {
+            "PMID_claude_generated" : [
+               "7636979"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1277.7 over 40 audited genomes, audit1), cap 500. D75: window 741-838 -> 748-863 from 40 calls.",
+            "anno" : "Primase and DNA-independent NTPase",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D5R",
+            "kmers" : 1,
+            "max_len" : 863,
+            "min_len" : 748,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D6R" : {
+            "PMID_claude_generated" : [
+               "2190222"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1285.0 over 40 audited genomes, audit1), cap 500. D75: window 596-673 -> 604-668 from 40 calls.",
+            "anno" : "Early transcription factor 70 kDa subunit",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D6R",
+            "kmers" : 1,
+            "max_len" : 668,
+            "min_len" : 604,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D7R" : {
+            "PMID_claude_generated" : [
+               "2335825"
+            ],
+            "_note" : "D76b: bit_cutoff 124->198, 0.8 x lowest surviving call (248.4) over 40 genomes. D75: window 151-170 -> 132-171 from 40 calls.",
+            "anno" : "DNA-dependent RNA polymerase subunit",
+            "bit_cutoff" : 198,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D7R",
+            "kmers" : 1,
+            "max_len" : 171,
+            "min_len" : 132,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "D9R" : {
+            "PMID_claude_generated" : [
+               "17881455"
+            ],
+            "_note" : "D76b: bit_cutoff 170->272, 0.8 x lowest surviving call (340.5) over 40 genomes. D75: window 199-224 -> 202-224 from 40 calls.",
+            "anno" : "mRNA decapping enzyme",
+            "bit_cutoff" : 272,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "D9R",
+            "kmers" : 1,
+            "max_len" : 224,
+            "min_len" : 202,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E10R" : {
+            "PMID_claude_generated" : [
+               "11983854"
+            ],
+            "_note" : "D76b: bit_cutoff 86->137, 0.8 x lowest surviving call (172.2) over 40 genomes. D75: window 94-107 -> 94-108 from 40 calls.",
+            "anno" : "Sulfhydryl oxidase of the cytoplasmic disulfide-bond pathway",
+            "bit_cutoff" : 137,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E10R",
+            "kmers" : 1,
+            "max_len" : 108,
+            "min_len" : 94,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E11L" : {
+            "PMID_claude_generated" : [
+               "8614998"
+            ],
+            "_note" : "D76b: bit_cutoff 101->162, 0.8 x lowest surviving call (203.0) over 39 genomes. D75: window 123-139 -> 125-141 from 39 calls.",
+            "anno" : "Virion core protein",
+            "bit_cutoff" : 162,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E11L",
+            "kmers" : 1,
+            "max_len" : 141,
+            "min_len" : 125,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E1L" : {
+            "PMID_claude_generated" : [
+               "4517048"
+            ],
+            "_note" : "D76b: bit_cutoff 353->500, 0.8 x lowest surviving call (707.2) over 40 genomes. D75: window 441-499 -> 361-496 from 40 calls.",
+            "anno" : "Poly(A) polymerase catalytic subunit VP55",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E1L",
+            "kmers" : 1,
+            "max_len" : 496,
+            "min_len" : 361,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E2L" : {
+            "PMID_claude_generated" : [
+               "18287229"
+            ],
+            "_note" : "D76b: bit_cutoff 454->500, 0.8 x lowest surviving call (908.7) over 40 genomes. D75: window 703-792 -> 560-788 from 40 calls.",
+            "anno" : "IEV morphogenesis protein E2",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E2L",
+            "kmers" : 1,
+            "max_len" : 788,
+            "min_len" : 560,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E4L" : {
+            "PMID_claude_generated" : [
+               "2398897"
+            ],
+            "_note" : "D76b: bit_cutoff 164->285, 0.8 x lowest surviving call (357.5) over 39 genomes. D75: window 397-481 -> 339-478 from 39 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO30'.",
+            "anno" : "DNA-dependent RNA polymerase 30 kDa subunit",
+            "bit_cutoff" : 285,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E4L",
+            "kmers" : 1,
+            "max_len" : 478,
+            "min_len" : 339,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E6R" : {
+            "PMID_claude_generated" : [
+               "19217136"
+            ],
+            "_note" : "D76b: bit_cutoff 477->500, 0.8 x lowest surviving call (955.7) over 40 genomes. D75: window 531-601 -> 481-597 from 40 calls.",
+            "anno" : "IMV membrane protein E6",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E6R",
+            "kmers" : 1,
+            "max_len" : 597,
+            "min_len" : 481,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E8R" : {
+            "PMID_claude_generated" : [
+               "12208956"
+            ],
+            "_note" : "D76b: bit_cutoff 210->336, 0.8 x lowest surviving call (421.0) over 40 genomes. D75: window 259-292 -> 257-291 from 40 calls.",
+            "anno" : "Membrane protein E8",
+            "bit_cutoff" : 336,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E8R",
+            "kmers" : 1,
+            "max_len" : 291,
+            "min_len" : 257,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "E9L" : {
+            "PMID_claude_generated" : [
+               "3012524"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1548.1 over 39 audited genomes, audit1), cap 500. D75: window 942-1072 -> 953-1056 from 39 calls.",
+            "anno" : "DNA polymerase",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "E9L",
+            "kmers" : 1,
+            "max_len" : 1056,
+            "min_len" : 953,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F10L" : {
+            "PMID_claude_generated" : [
+               "7666563"
+            ],
+            "_note" : "D76b: bit_cutoff 407->500, 0.8 x lowest surviving call (815.8) over 40 genomes. D75: window 416-469 -> 420-467 from 40 calls.",
+            "anno" : "Serine/threonine-protein kinase",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F10L",
+            "kmers" : 1,
+            "max_len" : 467,
+            "min_len" : 420,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F11L" : {
+            "PMID_claude_generated" : [
+               "16424340"
+            ],
+            "_note" : "D76b: bit_cutoff 158->253, 0.8 x lowest surviving call (317.0) over 40 genomes. D75: window 624-735 -> 505-734 from 40 calls.",
+            "anno" : "Protein F11 homologue MC018L, RhoA-signalling-inhibitor family, N-terminally extended",
+            "bit_cutoff" : 253,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F11L",
+            "kmers" : 1,
+            "max_len" : 734,
+            "min_len" : 505,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F12L" : {
+            "PMID_claude_generated" : [
+               "11090164"
+            ],
+            "_note" : "D76b: bit_cutoff 312->499, 0.8 x lowest surviving call (624.0) over 40 genomes. D75: window 623-702 -> 626-698 from 40 calls.",
+            "anno" : "EEV maturation protein F12",
+            "bit_cutoff" : 499,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F12L",
+            "kmers" : 1,
+            "max_len" : 698,
+            "min_len" : 626,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F13L" : {
+            "PMID_claude_generated" : [
+               "11017799"
+            ],
+            "_note" : "D76b: bit_cutoff 287->459, 0.8 x lowest surviving call (574.3) over 39 genomes. D75: window 364-432 -> 363-409 from 39 calls.",
+            "anno" : "palmitylated EEV membrane glycoprotein",
+            "bit_cutoff" : 459,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F13L",
+            "kmers" : 1,
+            "max_len" : 409,
+            "min_len" : 363,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F15L" : {
+            "_note" : "D76b: bit_cutoff 136->218, 0.8 x lowest surviving call (273.5) over 40 genomes. D75: window 139-156 -> 141-157 from 40 calls.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 218,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F15L",
+            "kmers" : 1,
+            "max_len" : 157,
+            "min_len" : 141,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F16L" : {
+            "PMID_claude_generated" : [
+               "21752417"
+            ],
+            "_note" : "D76b: bit_cutoff 144->230, 0.8 x lowest surviving call (288.5) over 40 genomes. D75: window 216-255 -> 219-251 from 40 calls.",
+            "anno" : "Protein F16, catalytically inactive serine recombinase superfamily member, nucleolar (orthologue of Orthopoxvirus F16L)",
+            "bit_cutoff" : 230,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F16L",
+            "kmers" : 1,
+            "max_len" : 251,
+            "min_len" : 219,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F17R" : {
+            "PMID_claude_generated" : [
+               "6319738"
+            ],
+            "_note" : "D76b: bit_cutoff 59->94, 0.8 x lowest surviving call (118.6) over 40 genomes. D75: window 86-97 -> 88-99 from 40 calls.",
+            "anno" : "Virion core DNA-binding phosphoprotein VP11",
+            "bit_cutoff" : 94,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F17R",
+            "kmers" : 1,
+            "max_len" : 99,
+            "min_len" : 88,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "F9L" : {
+            "PMID_claude_generated" : [
+               "11983854"
+            ],
+            "_note" : "D76b: bit_cutoff 132->212, 0.8 x lowest surviving call (265.4) over 40 genomes. D75: window 198-225 -> 201-225 from 40 calls.",
+            "anno" : "L1-related IMV membrane protein",
+            "bit_cutoff" : 212,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "F9L",
+            "kmers" : 1,
+            "max_len" : 225,
+            "min_len" : 201,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G1L" : {
+            "PMID_claude_generated" : [
+               "15194761"
+            ],
+            "_note" : "D76b: bit_cutoff 492->500, 0.8 x lowest surviving call (984.6) over 40 genomes. D75: window 557-632 -> 564-628 from 40 calls.",
+            "anno" : "Metalloendopeptidase",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G1L",
+            "kmers" : 1,
+            "max_len" : 628,
+            "min_len" : 564,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G2R" : {
+            "PMID_claude_generated" : [
+               "8523560"
+            ],
+            "_note" : "D76b: bit_cutoff 150->241, 0.8 x lowest surviving call (301.6) over 40 genomes. D75: window 231-267 -> 224-266 from 40 calls.",
+            "anno" : "Late transcription elongation factor",
+            "bit_cutoff" : 241,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G2R",
+            "kmers" : 1,
+            "max_len" : 266,
+            "min_len" : 224,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G3L" : {
+            "PMID_claude_generated" : [
+               "16912291"
+            ],
+            "_note" : "D76b: bit_cutoff 62->99, 0.8 x lowest surviving call (124.0) over 40 genomes. D75: window 101-114 -> 103-117 from 40 calls.",
+            "anno" : "Entry/fusion complex component",
+            "bit_cutoff" : 99,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G3L",
+            "kmers" : 1,
+            "max_len" : 117,
+            "min_len" : 103,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G4L" : {
+            "PMID_claude_generated" : [
+               "1994586"
+            ],
+            "_note" : "D76b: bit_cutoff 96->154, 0.8 x lowest surviving call (193.7) over 40 genomes. D75: window 118-133 -> 117-134 from 40 calls.",
+            "anno" : "Virion-associated glutaredoxin",
+            "bit_cutoff" : 154,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G4L",
+            "kmers" : 1,
+            "max_len" : 134,
+            "min_len" : 117,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G5R" : {
+            "PMID_claude_generated" : [
+               "15367589"
+            ],
+            "_note" : "D76b: bit_cutoff 264->422, 0.8 x lowest surviving call (528.5) over 40 genomes. D75: window 407-463 -> 412-480 from 40 calls.",
+            "anno" : "FEN1-like nuclease",
+            "bit_cutoff" : 422,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G5R",
+            "kmers" : 1,
+            "max_len" : 480,
+            "min_len" : 412,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G5_5R" : {
+            "PMID_claude_generated" : [
+               "1560534"
+            ],
+            "_note" : "D76b: bit_cutoff 56->90, 0.8 x lowest surviving call (113.2) over 40 genomes. D75: window 59-66 -> 60-68 from 40 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO7'.",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO7",
+            "bit_cutoff" : 90,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G5.5R",
+            "kmers" : 1,
+            "max_len" : 68,
+            "min_len" : 60,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G6R" : {
+            "PMID_claude_generated" : [
+               "18281072"
+            ],
+            "_note" : "D76b: bit_cutoff 125->200, 0.8 x lowest surviving call (251.1) over 40 genomes. D75: window 183-206 -> 186-207 from 40 calls.",
+            "anno" : "Nlpc/p60 superfamily protein",
+            "bit_cutoff" : 200,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G6R",
+            "kmers" : 1,
+            "max_len" : 207,
+            "min_len" : 186,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G7L" : {
+            "PMID_claude_generated" : [
+               "8030247"
+            ],
+            "_note" : "D76b: bit_cutoff 266->427, 0.8 x lowest surviving call (533.9) over 40 genomes. D75: window 377-426 -> 377-424 from 40 calls.",
+            "anno" : "Virion assembly protein G7, core protein precursor",
+            "bit_cutoff" : 427,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G7L",
+            "kmers" : 1,
+            "max_len" : 424,
+            "min_len" : 377,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G8R" : {
+            "PMID_claude_generated" : [
+               "2344616"
+            ],
+            "_note" : "D76b: bit_cutoff 266->427, 0.8 x lowest surviving call (533.9) over 40 genomes. D75: window 244-293 -> 247-275 from 40 calls.",
+            "anno" : "Late transcription factor VLTF-1",
+            "bit_cutoff" : 427,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G8R",
+            "kmers" : 1,
+            "max_len" : 275,
+            "min_len" : 247,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "G9R" : {
+            "PMID_claude_generated" : [
+               "9188589"
+            ],
+            "_note" : "D76b: bit_cutoff 227->363, 0.8 x lowest surviving call (454.5) over 40 genomes. D75: window 321-362 -> 325-363 from 40 calls.",
+            "anno" : "Myristoylated entry/fusion complex component",
+            "bit_cutoff" : 363,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "G9R",
+            "kmers" : 1,
+            "max_len" : 363,
+            "min_len" : 325,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H1L" : {
+            "PMID_claude_generated" : [
+               "7494294"
+            ],
+            "_note" : "D76b: bit_cutoff 145->233, 0.8 x lowest surviving call (291.6) over 40 genomes. D75: window 158-179 -> 161-179 from 40 calls.",
+            "anno" : "Tyr/ser protein phosphatase",
+            "bit_cutoff" : 233,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H1L",
+            "kmers" : 1,
+            "max_len" : 179,
+            "min_len" : 161,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H2R" : {
+            "PMID_claude_generated" : [
+               "15795260"
+            ],
+            "_note" : "D76b: bit_cutoff 160->256, 0.8 x lowest surviving call (320.9) over 40 genomes. D75: window 179-202 -> 182-202 from 40 calls.",
+            "anno" : "Entry-fusion complex essential component",
+            "bit_cutoff" : 256,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H2R",
+            "kmers" : 1,
+            "max_len" : 202,
+            "min_len" : 182,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H3L" : {
+            "PMID_claude_generated" : [
+               "10708453"
+            ],
+            "_note" : "D76b: bit_cutoff 139->223, 0.8 x lowest surviving call (278.9) over 40 genomes. D75: window 280-319 -> 276-318 from 40 calls.",
+            "anno" : "IMV heparin binding surface protein",
+            "bit_cutoff" : 223,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H3L",
+            "kmers" : 1,
+            "max_len" : 318,
+            "min_len" : 276,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H4L" : {
+            "PMID_claude_generated" : [
+               "19759131"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1370.5 over 40 audited genomes, audit1), cap 500. D75: window 743-838 -> 752-833 from 40 calls.",
+            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H4L",
+            "kmers" : 1,
+            "max_len" : 833,
+            "min_len" : 752,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H5R" : {
+            "PMID_claude_generated" : [
+               "20206959"
+            ],
+            "_note" : "D76b: bit_cutoff 70->112, 0.8 x lowest surviving call (140.2) over 40 genomes. D75: window 201-233 -> 204-256 from 40 calls.",
+            "anno" : "Late transcription factor VLTF-4",
+            "bit_cutoff" : 112,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H5R",
+            "kmers" : 1,
+            "max_len" : 256,
+            "min_len" : 204,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H6R" : {
+            "PMID_claude_generated" : [
+               "2823264"
+            ],
+            "_note" : "D76b: bit_cutoff 250->400, 0.8 x lowest surviving call (501.1) over 40 genomes. D75: window 303-342 -> 305-355 from 40 calls.",
+            "anno" : "DNA topoisomerase type I",
+            "bit_cutoff" : 400,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H6R",
+            "kmers" : 1,
+            "max_len" : 355,
+            "min_len" : 305,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "H7R" : {
+            "PMID_claude_generated" : [
+               "19553304"
+            ],
+            "_note" : "D76b: bit_cutoff 88->142, 0.8 x lowest surviving call (177.9) over 40 genomes. D75: window 134-151 -> 136-152 from 40 calls.",
+            "anno" : "Late protein H7",
+            "bit_cutoff" : 142,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "H7R",
+            "kmers" : 1,
+            "max_len" : 152,
+            "min_len" : 136,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I1L" : {
+            "PMID_claude_generated" : [
+               "11581377"
+            ],
+            "_note" : "D76b: bit_cutoff 263->420, 0.8 x lowest surviving call (526.2) over 40 genomes. D75: window 291-328 -> 295-328 from 40 calls.",
+            "anno" : "Telomere-binding protein I1",
+            "bit_cutoff" : 420,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I1L",
+            "kmers" : 1,
+            "max_len" : 328,
+            "min_len" : 295,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I2L" : {
+            "PMID_claude_generated" : [
+               "18701587"
+            ],
+            "_note" : "D76b: bit_cutoff 52->83, 0.8 x lowest surviving call (104.8) over 40 genomes. D75: window 67-76 -> 68-77 from 40 calls.",
+            "anno" : "IMV membrane protein I2",
+            "bit_cutoff" : 83,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I2L",
+            "kmers" : 1,
+            "max_len" : 77,
+            "min_len" : 68,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I3L" : {
+            "PMID_claude_generated" : [
+               "7678464"
+            ],
+            "_note" : "D76b: bit_cutoff 165->264, 0.8 x lowest surviving call (330.5) over 40 genomes. D75: window 270-305 -> 267-304 from 40 calls.",
+            "anno" : "Single-stranded DNA-binding phosphoprotein",
+            "bit_cutoff" : 264,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I3L",
+            "kmers" : 1,
+            "max_len" : 304,
+            "min_len" : 267,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I5L" : {
+            "PMID_claude_generated" : [
+               "18701595"
+            ],
+            "_note" : "D76b: bit_cutoff 52->84, 0.8 x lowest surviving call (105.5) over 40 genomes. D75: window 77-86 -> 76-88 from 40 calls.",
+            "anno" : "IMV membrane protein I5",
+            "bit_cutoff" : 84,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I5L",
+            "kmers" : 1,
+            "max_len" : 88,
+            "min_len" : 76,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I6L" : {
+            "PMID_claude_generated" : [
+               "11581377"
+            ],
+            "_note" : "D76b: bit_cutoff 257->412, 0.8 x lowest surviving call (515.8) over 40 genomes. D75: window 379-430 -> 369-428 from 40 calls.",
+            "anno" : "Telomere-binding protein",
+            "bit_cutoff" : 412,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I6L",
+            "kmers" : 1,
+            "max_len" : 428,
+            "min_len" : 369,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I7L" : {
+            "PMID_claude_generated" : [
+               "8386272"
+            ],
+            "_note" : "D76b: bit_cutoff 378->500, 0.8 x lowest surviving call (756.5) over 40 genomes. D75: window 396-545 -> 401-542 from 40 calls.",
+            "anno" : "Viral core cysteine proteinase",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I7L",
+            "kmers" : 1,
+            "max_len" : 542,
+            "min_len" : 401,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "I8R" : {
+            "PMID_claude_generated" : [
+               "1321883"
+            ],
+            "_note" : "D76b: bit_cutoff 493->500, 0.8 x lowest surviving call (987.6) over 40 genomes. D75: window 640-725 -> 647-720 from 40 calls.",
+            "anno" : "RNA helicase NPH-II",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "I8R",
+            "kmers" : 1,
+            "max_len" : 720,
+            "min_len" : 647,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J1R" : {
+            "PMID_claude_generated" : [
+               "12208937"
+            ],
+            "_note" : "D76b: bit_cutoff 134->214, 0.8 x lowest surviving call (268.1) over 40 genomes. D75: window 156-193 -> 158-214 from 40 calls.",
+            "anno" : "IMV membrane protein J1",
+            "bit_cutoff" : 214,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J1R",
+            "kmers" : 1,
+            "max_len" : 214,
+            "min_len" : 158,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J3R" : {
+            "PMID_claude_generated" : [
+               "4201186"
+            ],
+            "_note" : "D76b: bit_cutoff 230->368, 0.8 x lowest surviving call (460.3) over 40 genomes. D75: window 316-369 -> 321-368 from 40 calls.",
+            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase VP39",
+            "bit_cutoff" : 368,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J3R",
+            "kmers" : 1,
+            "max_len" : 384,
+            "min_len" : 214,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J4R" : {
+            "PMID_claude_generated" : [
+               "3517852"
+            ],
+            "_note" : "D76b: bit_cutoff 156->249, 0.8 x lowest surviving call (312.4) over 40 genomes. D75: window 175-198 -> 178-198 from 40 calls.",
+            "anno" : "RNA polymerase",
+            "bit_cutoff" : 249,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J4R",
+            "kmers" : 1,
+            "max_len" : 198,
+            "min_len" : 178,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J5L" : {
+            "PMID_claude_generated" : [
+               "16339313"
+            ],
+            "_note" : "D76b: bit_cutoff 95->153, 0.8 x lowest surviving call (191.8) over 40 genomes. D75: window 125-142 -> 128-157 from 40 calls.",
+            "anno" : "Myristoylated entry/fusion complex component J5L",
+            "bit_cutoff" : 153,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J5L",
+            "kmers" : 1,
+            "max_len" : 157,
+            "min_len" : 128,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "J6R" : {
+            "PMID_claude_generated" : [
+               "3517852"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (2590.1 over 40 audited genomes, audit1), cap 500. D75: window 1211-1368 -> 1225-1357 from 40 calls.",
+            "anno" : "DNA-dependent RNA polymerase subunit rpo147",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "J6R",
+            "kmers" : 1,
+            "max_len" : 1357,
+            "min_len" : 1225,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L1R" : {
+            "PMID_claude_generated" : [
+               "2243383"
+            ],
+            "_note" : "D76b: bit_cutoff 207->331, 0.8 x lowest surviving call (414.8) over 40 genomes. D75: window 228-257 -> 231-257 from 40 calls.",
+            "anno" : "Myristoylated IMV surface membrane protein",
+            "bit_cutoff" : 331,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L1R",
+            "kmers" : 1,
+            "max_len" : 257,
+            "min_len" : 231,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L3L" : {
+            "PMID_claude_generated" : [
+               "16282472"
+            ],
+            "_note" : "D76b: bit_cutoff 310->497, 0.8 x lowest surviving call (621.7) over 40 genomes. D75: window 283-328 -> 286-327 from 40 calls.",
+            "anno" : "Internal virion L3/FP4 protein",
+            "bit_cutoff" : 497,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L3L",
+            "kmers" : 1,
+            "max_len" : 327,
+            "min_len" : 286,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L4R" : {
+            "PMID_claude_generated" : [
+               "3201753"
+            ],
+            "_note" : "D76b: bit_cutoff 179->287, 0.8 x lowest surviving call (359.8) over 40 genomes. D75: window 238-269 -> 239-268 from 40 calls.",
+            "anno" : "Nucleic acid binding protein VP8/L4R",
+            "bit_cutoff" : 287,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L4R",
+            "kmers" : 1,
+            "max_len" : 268,
+            "min_len" : 239,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "L4R_VP8" : {
+            "PMID_claude_generated" : [
+               "3201753"
+            ],
+            "_note" : "D72 (14 Dec): derived by similarity from L4R. Jim's gate -- pre-protein homologous and the I7L AG|X cleavage site conserved (motif AGA at master residue 29). Cut applied at the ALIGNMENT COLUMN so gapped members cut correctly. bit_cutoff 253 is the parent's 287 scaled by length and is PROVISIONAL -- measure it from the next pass trace.",
+            "anno" : "DNA-binding virion core protein VP8, mature form (derived)",
+            "bit_cutoff" : 253,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 0,
+            "feature_type" : "mat_peptide",
+            "kmers" : 1,
+            "max_len" : 247,
+            "min_len" : 198,
+            "segment" : "Single DNA Segment",
+            "type" : "mat_peptide",
+            "upstream_ext" : 0
+         },
+         "L5R" : {
+            "PMID_claude_generated" : [
+               "16339313"
+            ],
+            "_note" : "D76b: bit_cutoff 65->105, 0.8 x lowest surviving call (131.7) over 40 genomes. D75: window 108-155 -> 110-156 from 40 calls.",
+            "anno" : "IMV membrane entry/fusion complex component L5",
+            "bit_cutoff" : 105,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "L5R",
+            "kmers" : 1,
+            "max_len" : 156,
+            "min_len" : 110,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "M159_1" : {
+            "_note" : "D76b: bit_cutoff 30->39, 0.8 x lowest surviving call (49.7) over 40 genomes. | D102 (14 Dec): bit 39->56, set just above this profile's own noise ceiling measured on the audit8 trace (3.0 calls/genome before; keeps 38/40 genomes).",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC159.1R, post-1996 ORF revision",
+            "bit_cutoff" : 56,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "M159_1",
+            "kmers" : 1,
+            "max_len" : 148,
+            "min_len" : 107,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC001R" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 60->110, 0.8 x lowest surviving call (137.5) over 27 genomes. D75: window 435-621 -> 402-693 from 37 calls.",
+            "anno" : "Putative non-globular protein MC001R, inverted-terminal-repeat copy of MC164L",
+            "bit_cutoff" : 110,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC001R",
+            "kmers" : 1,
+            "max_len" : 693,
+            "min_len" : 402,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC002L" : {
+            "PMID_claude_generated" : [
+               "11129634"
+            ],
+            "_note" : "D76b: bit_cutoff 109->175, 0.8 x lowest surviving call (219.6) over 40 genomes. D75: window 423-484 -> 429-545 from 40 calls.",
+            "anno" : "SLAM-family putative membrane receptor MC002L, Ig-domain surface glycoprotein",
+            "bit_cutoff" : 175,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC002L",
+            "kmers" : 1,
+            "max_len" : 545,
+            "min_len" : 429,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC003L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 85->136, 0.8 x lowest surviving call (170.6) over 40 genomes. D75: window 417-472 -> 422-476 from 40 calls.",
+            "anno" : "Putative membrane receptor MC003L, CEA-like Ig-domain protein of the MC003L/MC157R pair",
+            "bit_cutoff" : 136,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC003L",
+            "kmers" : 1,
+            "max_len" : 476,
+            "min_len" : 422,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC004L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 152->244, 0.8 x lowest surviving call (305.8) over 39 genomes. D75: window 138-155 -> 140-156 from 39 calls.",
+            "anno" : "Putative membrane protein MC004L with predicted signal peptide and transmembrane helix",
+            "bit_cutoff" : 244,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC004L",
+            "kmers" : 1,
+            "max_len" : 156,
+            "min_len" : 140,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC004_1L" : {
+            "_note" : "D76b: bit_cutoff 43->69, 0.8 x lowest surviving call (86.3) over 39 genomes. D75: window 39-44 -> 40-46 from 39 calls.",
+            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein MC004.1L",
+            "bit_cutoff" : 69,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 46,
+            "min_len" : 40,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC005L" : {
+            "PMID_claude_generated" : [
+               "28490597"
+            ],
+            "_note" : "D76b: bit_cutoff 64->102, 0.8 x lowest surviving call (128.6) over 39 genomes. D75: window 73-90 -> 75-91 from 39 calls.",
+            "anno" : "NF-kB inhibitor MC005, blocks NEMO-regulated IKK activation",
+            "bit_cutoff" : 102,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC005L",
+            "kmers" : 1,
+            "max_len" : 91,
+            "min_len" : 75,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC006L" : {
+            "_note" : "D76b: bit_cutoff 136->217, 0.8 x lowest surviving call (272.3) over 39 genomes. D75: window 1090-1429 -> 1052-1258 from 39 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC006L, Q/A-repeat non-globular protein",
+            "bit_cutoff" : 217,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC006L",
+            "kmers" : 1,
+            "max_len" : 1258,
+            "min_len" : 1052,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC006_1R" : {
+            "_note" : "D76b: bit_cutoff 25->54, 0.8 x lowest surviving call (68.6) over 38 genomes. D75: window 69-78 -> 54-79 from 38 calls.",
+            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein MC006.1R",
+            "bit_cutoff" : 54,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 79,
+            "min_len" : 54,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC007L" : {
+            "PMID_claude_generated" : [
+               "18701596"
+            ],
+            "_note" : "D76b: bit_cutoff 56->89, 0.8 x lowest surviving call (112.1) over 40 genomes. D75: window 203-231 -> 207-254 from 40 calls.",
+            "anno" : "Retinoblastoma-protein-binding mitochondrial protein MC007L, LxCxE-motif pRb sequestrator",
+            "bit_cutoff" : 89,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC007L",
+            "kmers" : 1,
+            "max_len" : 254,
+            "min_len" : 207,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC008L" : {
+            "PMID_claude_generated" : [
+               "36916940"
+            ],
+            "_note" : "D76b: bit_cutoff 78->125, 0.8 x lowest surviving call (156.8) over 40 genomes. D75: window 165-186 -> 165-195 from 40 calls.",
+            "anno" : "NF-kB inhibitor MC008, binds NEMO and blocks its early ubiquitin-mediated activation",
+            "bit_cutoff" : 125,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC008L",
+            "kmers" : 1,
+            "max_len" : 195,
+            "min_len" : 165,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC009L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 69->111, 0.8 x lowest surviving call (139.0) over 40 genomes. D75: window 172-195 -> 156-195 from 40 calls.",
+            "anno" : "Putative secreted protein MC009L with predicted signal peptide",
+            "bit_cutoff" : 111,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC009L",
+            "kmers" : 1,
+            "max_len" : 195,
+            "min_len" : 156,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC009_1" : {
+            "_note" : "D76b: bit_cutoff 72->116, 0.8 x lowest surviving call (146.0) over 38 genomes. D75: window 95-108 -> 70-109 from 38 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC009.1, post-1996 ORF revision",
+            "bit_cutoff" : 116,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC009_1",
+            "kmers" : 1,
+            "max_len" : 109,
+            "min_len" : 70,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC009_2R" : {
+            "_note" : "9 Dec 2026: bit_cutoff 25 -> 31 from the annotator trace (audit1): highest distant secondary hit 30.8, lowest best hit in a depositing taxon 71.6; 0 audited genome(s) lose a best hit below the new cutoff. | D111 (14 Dec): bit_cutoff 31 -> 32.2, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 39 owned calls lost).",
+            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein MC009.2R",
+            "bit_cutoff" : 32.2,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 76,
+            "min_len" : 67,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC010R" : {
+            "_note" : "D76b: bit_cutoff 44->70, 0.8 x lowest surviving call (88.2) over 39 genomes. D75: window 68-77 -> 52-78 from 39 calls. | D87: gene_symbol none -> MC010R; 100.0% id over all 73 aa of deposited MC010R",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC010R",
+            "bit_cutoff" : 70,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC010R",
+            "kmers" : 1,
+            "max_len" : 78,
+            "min_len" : 52,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC010R_frameshift_ORF" : {
+            "_note" : "D76b: bit_cutoff 36->353, 0.8 x lowest surviving call (442.2) over 13 genomes. D75: window 181-204 -> 184-204 from 13 calls.",
+            "anno" : "Uncharacterized MCV subtype 2 ORF spanning the frameshifted MC010R locus; carries MC010R residues 37-63 in frame 1",
+            "bit_cutoff" : 353,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 204,
+            "min_len" : 184,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC011L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 232->371, 0.8 x lowest surviving call (464.9) over 39 genomes. D75: window 263-315 -> 263-314 from 39 calls.",
+            "anno" : "Putative secreted protein MC011L with predicted N-terminal signal peptide",
+            "bit_cutoff" : 371,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC011L",
+            "kmers" : 1,
+            "max_len" : 314,
+            "min_len" : 263,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC012L" : {
+            "_note" : "9 Dec 2026: bit_cutoff 30 -> 51 from the annotator trace (audit1): highest distant secondary hit 50.8, lowest best hit in a depositing taxon 241.9; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 147-218 -> 150-218 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus ORF at the MC012L locus, longer than the RefSeq call",
+            "bit_cutoff" : 51,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC012L",
+            "kmers" : 1,
+            "max_len" : 218,
+            "min_len" : 150,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC013L" : {
+            "PMID_claude_generated" : [
+               "10936084"
+            ],
+            "_note" : "D76b: bit_cutoff 146->235, 0.8 x lowest surviving call (293.9) over 40 genomes. D75: window 212-239 -> 205-239 from 40 calls.",
+            "anno" : "Nuclear receptor antagonist MC013L, DnaJ-like inhibitor of glucocorticoid and vitamin D receptors",
+            "bit_cutoff" : 235,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC013L",
+            "kmers" : 1,
+            "max_len" : 239,
+            "min_len" : 205,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC014R" : {
+            "_note" : "D76b: bit_cutoff 37->99, 0.8 x lowest surviving call (124.8) over 38 genomes.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC014R, predicted non-globular protein",
+            "bit_cutoff" : 99,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC014R",
+            "kmers" : 1,
+            "max_len" : 155,
+            "min_len" : 135,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC014_1L" : {
+            "_note" : "D76b: bit_cutoff 30->38, 0.8 x lowest surviving call (47.8) over 40 genomes. D75: window 78-89 -> 80-91 from 40 calls.",
+            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein MC014.1L",
+            "bit_cutoff" : 38,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 91,
+            "min_len" : 80,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC015L" : {
+            "_note" : "D76b: bit_cutoff 100->160, 0.8 x lowest surviving call (200.3) over 40 genomes. D75: window 141-165 -> 143-165 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC015L, predicted non-globular",
+            "bit_cutoff" : 160,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC015L",
+            "kmers" : 1,
+            "max_len" : 165,
+            "min_len" : 143,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC017_1" : {
+            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein MC017.1; not the MC017L protein kinase",
+            "bit_cutoff" : 25,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC017_1",
+            "kmers" : 1,
+            "max_len" : 83,
+            "min_len" : 70,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC020L" : {
+            "_note" : "D76b: bit_cutoff 47->168, 0.8 x lowest surviving call (210.3) over 39 genomes. D75: window 130-147 -> 133-204 from 39 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC020L",
+            "bit_cutoff" : 168,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC020L",
+            "kmers" : 1,
+            "max_len" : 204,
+            "min_len" : 133,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC022L" : {
+            "_note" : "D76b: bit_cutoff 128->204, 0.8 x lowest surviving call (256.1) over 40 genomes. D75: window 232-270 -> 212-269 from 40 calls.",
+            "anno" : "Uncharacterized conserved chordopoxvirus protein MC022L, kangaroopox KM540_gp032 family",
+            "bit_cutoff" : 204,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC022L",
+            "kmers" : 1,
+            "max_len" : 269,
+            "min_len" : 212,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC022_1L" : {
+            "anno" : "Uncharacterized molluscipoxvirus protein MC022.1L, post-1996 ORF revision",
+            "bit_cutoff" : 25,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 72,
+            "min_len" : 56,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC023L" : {
+            "_note" : "D76b: bit_cutoff 53->85, 0.8 x lowest surviving call (106.7) over 40 genomes. D75: window 195-222 -> 194-223 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC023L",
+            "bit_cutoff" : 85,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC023L",
+            "kmers" : 1,
+            "max_len" : 223,
+            "min_len" : 194,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC024L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 30->39, 0.8 x lowest surviving call (49.7) over 40 genomes. D75: window 80-98 -> 82-99 from 40 calls.",
+            "anno" : "Putative secreted protein MC024L with predicted signal peptide",
+            "bit_cutoff" : 39,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC024L",
+            "kmers" : 1,
+            "max_len" : 99,
+            "min_len" : 82,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC024_1R" : {
+            "_note" : "D76b: bit_cutoff 30->44, 0.8 x lowest surviving call (55.1) over 38 genomes.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC024.1R, post-1996 ORF revision",
+            "bit_cutoff" : 44,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 120,
+            "min_len" : 98,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC026L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 68->109, 0.8 x lowest surviving call (137.1) over 40 genomes. D75: window 78-94 -> 79-89 from 40 calls.",
+            "anno" : "Putative modified-RING-finger protein MC026L, novel poxvirus RING family",
+            "bit_cutoff" : 109,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC026L",
+            "kmers" : 1,
+            "max_len" : 89,
+            "min_len" : 79,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC027L" : {
+            "_note" : "D76b: bit_cutoff 331->500, 0.8 x lowest surviving call (663.3) over 40 genomes. D75: window 501-566 -> 508-565 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC027L, large non-globular region",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC027L",
+            "kmers" : 1,
+            "max_len" : 565,
+            "min_len" : 508,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC028L" : {
+            "_note" : "D76b: bit_cutoff 92->148, 0.8 x lowest surviving call (185.7) over 40 genomes. D75: window 251-294 -> 251-314 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC028L, predicted non-globular domain",
+            "bit_cutoff" : 148,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC028L",
+            "kmers" : 1,
+            "max_len" : 314,
+            "min_len" : 251,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC033L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 128->205, 0.8 x lowest surviving call (257.3) over 40 genomes. D75: window 544-665 -> 551-613 from 40 calls.",
+            "anno" : "Putative secreted Ig-domain protein MC033L, MHC-class-I-related",
+            "bit_cutoff" : 205,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC033L",
+            "kmers" : 1,
+            "max_len" : 613,
+            "min_len" : 551,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC035R" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1532.7 over 40 audited genomes, audit1), cap 500. D75: window 1968-2301 -> 2027-2309 from 38 calls.",
+            "anno" : "Large B22/B26R-family integral membrane protein MC035R, CPXV219 orthologue",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC035R",
+            "kmers" : 1,
+            "max_len" : 2309,
+            "min_len" : 2027,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC036R" : {
+            "PMID_claude_generated" : [
+               "38640730"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1437.2 over 39 audited genomes, audit1), cap 500. D75: window 766-1210 -> 922-1139 from 39 calls.",
+            "anno" : "BEN-domain DNA-binding protein MC036R, four-BEN BEND3-like nuclear factor",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC036R",
+            "kmers" : 1,
+            "max_len" : 1139,
+            "min_len" : 922,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC040_1L" : {
+            "_note" : "D76b: bit_cutoff 30->32, 0.8 x lowest surviving call (40.4) over 40 genomes.",
+            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein MC040.1L; not the MC040R sulfhydryl oxidase",
+            "bit_cutoff" : 32,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 113,
+            "min_len" : 100,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC042_1R" : {
+            "_note" : "D76b: bit_cutoff 40->64, 0.8 x lowest surviving call (80.1) over 39 genomes. D75: window 66-83 -> 68-90 from 39 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC042.1R, post-1996 ORF revision",
+            "bit_cutoff" : 64,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 90,
+            "min_len" : 68,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC043L" : {
+            "_note" : "D76b: bit_cutoff 481->500, 0.8 x lowest surviving call (962.6) over 40 genomes. D75: window 725-818 -> 733-812 from 40 calls.",
+            "anno" : "Uncharacterized conserved chordopoxvirus protein MC043L, SQPV_0350 / KM540_gp054 family",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC043L",
+            "kmers" : 1,
+            "max_len" : 812,
+            "min_len" : 733,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC043_1" : {
+            "PMID_claude_generated" : [
+               "22114343"
+            ],
+            "_note" : "D76b: bit_cutoff 25->39, 0.8 x lowest surviving call (48.9) over 40 genomes. D75: window 38-43 -> 30-45 from 40 calls.",
+            "anno" : "Virion membrane entry/fusion complex component, vaccinia O3 orthologue (MC043.1L)",
+            "bit_cutoff" : 39,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC043_1",
+            "kmers" : 1,
+            "max_len" : 45,
+            "min_len" : 30,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC051L" : {
+            "PMID_claude_generated" : [
+               "10329540"
+            ],
+            "_note" : "D76b: bit_cutoff 127->204, 0.8 x lowest surviving call (255.8) over 39 genomes. D75: window 112-127 -> 114-128 from 39 calls.",
+            "anno" : "Secreted Ig-domain glycoprotein MC51L of the MC51L-53L-54L family",
+            "bit_cutoff" : 204,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC051L",
+            "kmers" : 1,
+            "max_len" : 128,
+            "min_len" : 114,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC052R" : {
+            "_note" : "D76b: bit_cutoff 30->55, 0.8 x lowest surviving call (68.9) over 26 genomes. D75: window 94-106 -> 95-142 from 26 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC052R",
+            "bit_cutoff" : 55,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC052R",
+            "kmers" : 1,
+            "max_len" : 142,
+            "min_len" : 95,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC053L" : {
+            "PMID_claude_generated" : [
+               "10500212"
+            ],
+            "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (46.2) over 40 genomes. | D102 (14 Dec): bit 36->84, set just above this profile's own noise ceiling measured on the audit8 trace (2.9 calls/genome before; keeps 39/40 genomes).",
+            "anno" : "Secreted IL-18-binding glycoprotein MC53L (MC51L-53L-54L family), Ig domain",
+            "bit_cutoff" : 84,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC053L",
+            "kmers" : 1,
+            "max_len" : 140,
+            "min_len" : 125,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC053_2R" : {
+            "_note" : "D76b: bit_cutoff 35->87, 0.8 x lowest surviving call (109.4) over 25 genomes. D75: window 68-80 -> 70-93 from 25 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC053.2R, post-1996 ORF revision",
+            "bit_cutoff" : 87,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 93,
+            "min_len" : 70,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC054L" : {
+            "PMID_claude_generated" : [
+               "12552001"
+            ],
+            "_note" : "D76b: bit_cutoff 231->370, 0.8 x lowest surviving call (463.4) over 38 genomes. D75: window 220-265 -> 224-264 from 38 calls.",
+            "anno" : "Interleukin-18 binding protein",
+            "bit_cutoff" : 370,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC054L",
+            "kmers" : 1,
+            "max_len" : 264,
+            "min_len" : 224,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC055R" : {
+            "_note" : "D76b: bit_cutoff 44->147, 0.8 x lowest surviving call (184.9) over 14 genomes. D75: window 203-228 -> 157-239 from 14 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC055R",
+            "bit_cutoff" : 147,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC055R",
+            "kmers" : 1,
+            "max_len" : 239,
+            "min_len" : 157,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC063L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D75: window 63-102 -> 65-93 from 39 calls.",
+            "anno" : "Putative DNA-binding protein MC063L, HMGI-C-like non-histone chromatin protein",
+            "bit_cutoff" : 30,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC063L",
+            "kmers" : 1,
+            "max_len" : 93,
+            "min_len" : 65,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC064R" : {
+            "_note" : "D76b: bit_cutoff 60->418, 0.8 x lowest surviving call (522.7) over 11 genomes. D75: window 296-389 -> 250-387 from 11 calls. | D80 (Jim, 14 Dec): \"that is a different protein, drop the symbol\". gene_symbol 'MC064R' removed - this profile does not model the gene that symbol names.",
+            "anno" : "Uncharacterized molluscipoxvirus ORF at the MC064R locus, longer than the RefSeq call",
+            "bit_cutoff" : 418,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 387,
+            "min_len" : 250,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC066L" : {
+            "PMID_claude_generated" : [
+               "9417017"
+            ],
+            "_note" : "D76b: bit_cutoff 151->242, 0.8 x lowest surviving call (302.8) over 39 genomes. D75: window 200-240 -> 209-231 from 38 calls.",
+            "anno" : "Glutathione peroxidase, selenoprotein",
+            "bit_cutoff" : 242,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC066L",
+            "max_len" : 231,
+            "min_len" : 209,
+            "sec_codon" : 64,
+            "segment" : "Single DNA Segment",
+            "special" : "selenoprotein",
+            "type" : "CDS"
+         },
+         "MC070R" : {
+            "PMID_claude_generated" : [
+               "21917978"
+            ],
+            "_note" : "D76b: bit_cutoff 72->116, 0.8 x lowest surviving call (145.2) over 40 genomes. D75: window 87-98 -> 86-99 from 40 calls.",
+            "anno" : "Crescent-membrane protein MC070R, vaccinia L2 homologue",
+            "bit_cutoff" : 116,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC070R",
+            "kmers" : 1,
+            "max_len" : 99,
+            "min_len" : 86,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC071R" : {
+            "_note" : "D76b: bit_cutoff 59->94, 0.8 x lowest surviving call (118.2) over 40 genomes. D75: window 94-106 -> 95-112 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC071R",
+            "bit_cutoff" : 94,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC071R",
+            "kmers" : 1,
+            "max_len" : 112,
+            "min_len" : 95,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC080R" : {
+            "PMID_claude_generated" : [
+               "9792850"
+            ],
+            "_note" : "D76b: bit_cutoff 386->500, 0.8 x lowest surviving call (773.9) over 39 genomes. D75: window 371-430 -> 376-416 from 39 calls.",
+            "anno" : "MHC class I homologue",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC080R",
+            "kmers" : 1,
+            "max_len" : 416,
+            "min_len" : 376,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC081R" : {
+            "_note" : "D76b: bit_cutoff 59->95, 0.8 x lowest surviving call (119.4) over 40 genomes. D75: window 104-117 -> 79-118 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC081R, predicted non-globular",
+            "bit_cutoff" : 95,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC081R",
+            "kmers" : 1,
+            "max_len" : 118,
+            "min_len" : 79,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC089L" : {
+            "_note" : "D76b: bit_cutoff 58->93, 0.8 x lowest surviving call (116.7) over 40 genomes. D75: window 107-120 -> 100-121 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC089L",
+            "bit_cutoff" : 93,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC089L",
+            "kmers" : 1,
+            "max_len" : 121,
+            "min_len" : 100,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC096L" : {
+            "_note" : "D76b: bit_cutoff 44->293, 0.8 x lowest surviving call (367.5) over 39 genomes.",
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 293,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC096L",
+            "kmers" : 1,
+            "max_len" : 221,
+            "min_len" : 196,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC107L" : {
+            "PMID_claude_generated" : [
+               "10233918"
+            ],
+            "_note" : "D76b: bit_cutoff 120->192, 0.8 x lowest surviving call (241.1) over 40 genomes. D75: window 344-487 -> 320-494 from 40 calls.",
+            "anno" : "Virion core protein MC107L, vaccinia A4L (p39 immunodominant core protein) homolog",
+            "bit_cutoff" : 192,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC107L",
+            "kmers" : 1,
+            "max_len" : 494,
+            "min_len" : 320,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC116R" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 25 -> 36 from the annotator trace (audit1): highest distant secondary hit 35.0, lowest best hit in a depositing taxon 108.6; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 62-109 -> 59-80 from 41 calls.",
+            "anno" : "Putative virion membrane protein MC116R with predicted signal peptide",
+            "bit_cutoff" : 36,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC116R",
+            "kmers" : 1,
+            "max_len" : 80,
+            "min_len" : 59,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC117L" : {
+            "PMID_claude_generated" : [
+               "15280497"
+            ],
+            "_note" : "D76b: bit_cutoff 38->61, 0.8 x lowest surviving call (77.0) over 40 genomes. D75: window 63-72 -> 65-75 from 40 calls.",
+            "anno" : "Virion membrane protein MC117L, vaccinia A13 homologue",
+            "bit_cutoff" : 61,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC117L",
+            "kmers" : 1,
+            "max_len" : 75,
+            "min_len" : 65,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC132L" : {
+            "PMID_claude_generated" : [
+               "26041281"
+            ],
+            "_note" : "D76b: bit_cutoff 206->330, 0.8 x lowest surviving call (413.7) over 39 genomes. D75: window 215-242 -> 217-242 from 39 calls.",
+            "anno" : "NF-kB inhibitor MC132, targets the p65/RelA subunit for Cullin-5-dependent degradation",
+            "bit_cutoff" : 330,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC132L",
+            "kmers" : 1,
+            "max_len" : 242,
+            "min_len" : 217,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC137L" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 27->44, 0.8 x lowest surviving call (55.5) over 40 genomes. D75: window 52-59 -> 54-60 from 40 calls.",
+            "anno" : "Putative secreted protein MC137L, short signal-peptide-bearing ORF",
+            "bit_cutoff" : 44,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC137L",
+            "kmers" : 1,
+            "max_len" : 60,
+            "min_len" : 54,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC139R" : {
+            "_note" : "D76b: bit_cutoff 51->82, 0.8 x lowest surviving call (102.8) over 40 genomes. D75: window 109-124 -> 112-131 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC139R, predicted non-globular",
+            "bit_cutoff" : 82,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC139R",
+            "kmers" : 1,
+            "max_len" : 131,
+            "min_len" : 112,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC141R" : {
+            "_note" : "D76b: bit_cutoff 87->140, 0.8 x lowest surviving call (175.3) over 40 genomes. D75: window 333-382 -> 337-457 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC141R, predicted non-globular",
+            "bit_cutoff" : 140,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC141R",
+            "kmers" : 1,
+            "max_len" : 457,
+            "min_len" : 337,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC144R" : {
+            "_note" : "D76b: bit_cutoff 152->500, 0.8 x lowest surviving call (1041.6) over 39 genomes. D75: window 603-680 -> 544-676 from 39 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC144R, C-terminal concanavalin A-like domain",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC144R",
+            "kmers" : 1,
+            "max_len" : 676,
+            "min_len" : 544,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC145_1" : {
+            "_note" : "D76b: bit_cutoff 46->80, 0.8 x lowest surviving call (100.9) over 25 genomes. D75: window 118-133 -> 120-139 from 25 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC145.1R, post-1996 ORF revision",
+            "bit_cutoff" : 80,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC145_1",
+            "kmers" : 1,
+            "max_len" : 139,
+            "min_len" : 120,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC146R" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 60->68, 0.8 x lowest surviving call (85.1) over 40 genomes. D75: window 381-450 -> 295-448 from 40 calls.",
+            "anno" : "Putative enveloped-virion membrane protein MC146R, vaccinia A36 homologue",
+            "bit_cutoff" : 68,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC146R",
+            "kmers" : 1,
+            "max_len" : 448,
+            "min_len" : 295,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC147R" : {
+            "_note" : "D76b: bit_cutoff 31->49, 0.8 x lowest surviving call (62.4) over 26 genomes. D75: window 92-116 -> 88-120 from 26 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC147R",
+            "bit_cutoff" : 49,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC147R",
+            "kmers" : 1,
+            "max_len" : 120,
+            "min_len" : 88,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC148R" : {
+            "PMID_claude_generated" : [
+               "21802105"
+            ],
+            "_note" : "D76b: bit_cutoff 107->172, 0.8 x lowest surviving call (215.3) over 39 genomes. D75: window 97-110 -> 99-111 from 39 calls.",
+            "anno" : "Chemokine-like CCR8 antagonist",
+            "bit_cutoff" : 172,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC148R",
+            "kmers" : 1,
+            "max_len" : 111,
+            "min_len" : 99,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC149_1R" : {
+            "anno" : "Uncharacterized molluscipoxvirus protein MC149.1R, post-1996 ORF revision",
+            "bit_cutoff" : 30,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 111,
+            "min_len" : 78,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC150R" : {
+            "_note" : "D76b: bit_cutoff 69->111, 0.8 x lowest surviving call (139.4) over 39 genomes. D75: window 63-140 -> 88-140 from 39 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC150R",
+            "bit_cutoff" : 111,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC150R",
+            "kmers" : 1,
+            "max_len" : 140,
+            "min_len" : 88,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC151L" : {
+            "_note" : "D76b: bit_cutoff 37->226, 0.8 x lowest surviving call (282.7) over 39 genomes. D75: window 142-212 -> 145-219 from 39 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC151L",
+            "bit_cutoff" : 226,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC151L",
+            "kmers" : 1,
+            "max_len" : 219,
+            "min_len" : 145,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC152_1R" : {
+            "_note" : "D76b: bit_cutoff 92->206, 0.8 x lowest surviving call (257.7) over 31 genomes. D75: window 156-310 -> 159-187 from 31 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC152.1R, post-1996 ORF revision",
+            "bit_cutoff" : 206,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 187,
+            "min_len" : 159,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC153R" : {
+            "_note" : "D76b: bit_cutoff 182->292, 0.8 x lowest surviving call (365.9) over 40 genomes. D75: window 351-456 -> 398-511 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC153R",
+            "bit_cutoff" : 292,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC153R",
+            "kmers" : 1,
+            "max_len" : 511,
+            "min_len" : 398,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC153_1" : {
+            "_note" : "D75: window 55-62 -> 55-63 from 40 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC153.1R, post-1996 ORF revision",
+            "bit_cutoff" : 25,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC153_1",
+            "kmers" : 1,
+            "max_len" : 63,
+            "min_len" : 55,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC154R" : {
+            "_note" : "D76b: bit_cutoff 148->237, 0.8 x lowest surviving call (297.4) over 40 genomes. D75: window 333-446 -> 338-443 from 40 calls, deposited 421.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC154R",
+            "bit_cutoff" : 237,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC154R",
+            "kmers" : 1,
+            "max_len" : 443,
+            "min_len" : 338,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC155R" : {
+            "PMID_claude_generated" : [
+               "28885709"
+            ],
+            "_note" : "D76b: bit_cutoff 281->500, 0.8 x lowest surviving call (653.3) over 25 genomes. D75: window 290-360 -> 320-359 from 25 calls.",
+            "anno" : "Predicted prenylated membrane-associated protein MC155R, non-globular",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC155R",
+            "kmers" : 1,
+            "max_len" : 359,
+            "min_len" : 320,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC156R" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 30->110, 0.8 x lowest surviving call (138.7) over 25 genomes.",
+            "anno" : "Putative secreted protein MC156R with predicted signal peptide",
+            "bit_cutoff" : 110,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC156R",
+            "kmers" : 1,
+            "max_len" : 87,
+            "min_len" : 67,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC157R" : {
+            "PMID_claude_generated" : [
+               "9201214"
+            ],
+            "_note" : "D76b: bit_cutoff 60->97, 0.8 x lowest surviving call (121.3) over 40 genomes. D75: window 420-479 -> 399-477 from 40 calls.",
+            "anno" : "Putative membrane receptor MC157R, Ig-domain partner of MC003L",
+            "bit_cutoff" : 97,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC157R",
+            "kmers" : 1,
+            "max_len" : 477,
+            "min_len" : 399,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC158R" : {
+            "_note" : "D76b: bit_cutoff 149->238, 0.8 x lowest surviving call (298.1) over 39 genomes. D75: window 168-192 -> 171-197 from 39 calls.",
+            "anno" : "Uncharacterized molluscipoxvirus protein MC158R",
+            "bit_cutoff" : 238,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC158R",
+            "kmers" : 1,
+            "max_len" : 197,
+            "min_len" : 171,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC159L" : {
+            "PMID_claude_generated" : [
+               "11259186"
+            ],
+            "_note" : "D76b: bit_cutoff 39->63, 0.8 x lowest surviving call (79.0) over 40 genomes.",
+            "anno" : "vFLIP, DED-containing apoptosis inhibitor",
+            "bit_cutoff" : 63,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC159L",
+            "kmers" : 1,
+            "max_len" : 421,
+            "min_len" : 205,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC160L" : {
+            "PMID_claude_generated" : [
+               "24379396"
+            ],
+            "_note" : "D76b: bit_cutoff 271->433, 0.8 x lowest surviving call (542.3) over 39 genomes. D75: window 329-420 -> 333-403 from 39 calls.",
+            "anno" : "DED-containing NF-kB modulator",
+            "bit_cutoff" : 433,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC160L",
+            "kmers" : 1,
+            "max_len" : 403,
+            "min_len" : 333,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC161R" : {
+            "PMID_claude_generated" : [
+               "11129634"
+            ],
+            "_note" : "D76b: bit_cutoff 413->500, 0.8 x lowest surviving call (826.6) over 39 genomes. D75: window 433-533 -> 438-530 from 39 calls.",
+            "anno" : "SLAM-family putative membrane receptor MC161R, third member of the MCV slam gene family",
+            "bit_cutoff" : 500,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC161R",
+            "kmers" : 1,
+            "max_len" : 530,
+            "min_len" : 438,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC162R" : {
+            "PMID_claude_generated" : [
+               "11129634"
+            ],
+            "_note" : "D76b: bit_cutoff 83->133, 0.8 x lowest surviving call (167.2) over 40 genomes. D75: window 500-598 -> 506-674 from 40 calls.",
+            "anno" : "SLAM-family putative membrane receptor MC162R, Ig-domain surface glycoprotein",
+            "bit_cutoff" : 133,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC162R",
+            "kmers" : 1,
+            "max_len" : 674,
+            "min_len" : 506,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "MC163R" : {
+            "PMID_claude_generated" : [
+               "28235685"
+            ],
+            "_note" : "D76b: bit_cutoff 77->124, 0.8 x lowest surviving call (156.0) over 40 genomes. D75: window 582-658 -> 435-654 from 40 calls.",
+            "anno" : "Anti-apoptotic mitochondrial protein MC163, superoxide-dismutase-like membrane protein",
+            "bit_cutoff" : 124,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "MC163R",
+            "kmers" : 1,
+            "max_len" : 654,
+            "min_len" : 435,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "O1L" : {
+            "PMID_claude_generated" : [
+               "22171261"
+            ],
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1557.3 over 30 audited genomes, audit1), cap 500. D75: window 736-854 -> 744-842 from 38 calls.",
+            "anno" : "Membrane protein O1 homologue",
+            "bit_cutoff" : 500,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "O1L",
+            "kmers" : 1,
+            "max_len" : 842,
+            "min_len" : 744,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         }
+      },
+      "same_stop_rule" : 1,
+      "segments" : {
+         "Single DNA Segment" : {
+            "max_len" : 206620,
+            "min_len" : 158500,
+            "replicon_geometry" : "linear"
+         }
+      }
+   }
+}

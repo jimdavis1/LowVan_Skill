@@ -107,7 +107,8 @@ my $usage = 'annotate_viral_taxon.pl [options]
 
     Notes:
       The annotation pipeline pipes annotate_by_viral_pssm-GTO.pl into
-      get_transcript_edited_features.pl and get_splice_variant_features.pl.
+      get_transcript_edited_features.pl, get_splice_variant_features.pl and
+      get_selenoprotein_features.pl.
       Both downstream programs skip their processing automatically when the
       viral family has no transcript-edited or splice-variant features.
 
@@ -657,6 +658,7 @@ run_parallel(
 		#   annotate_by_viral_pssm-GTO.pl  (PSSM-based feature calls)
 		#     -> get_transcript_edited_features.pl  (skips if family has none)
 		#     -> get_splice_variant_features.pl     (skips if family has none)
+		#     -> get_selenoprotein_features.pl      (skips if family has none)
 		#     -> fold_circular_features.pl          (no-op unless a contig was doubled)
 		#
 		# fold_circular_features.pl is LAST because a circular contig stays
@@ -678,6 +680,7 @@ run_parallel(
 		     . "< $base/$contig_gto/$id.contig.gto "
 		     . "| get_transcript_edited_features.pl "
 		     . "| get_splice_variant_features.pl "
+		     . "| get_selenoprotein_features.pl "
 		     . "| fold_circular_features.pl "
 		     . "> $base/$anno_gto/$id.anno.gto";
 

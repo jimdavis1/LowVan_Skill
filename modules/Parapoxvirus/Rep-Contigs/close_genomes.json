@@ -1,0 +1,102 @@
+{
+ "Parapoxvirus.1.dna": {
+  "genome_ids": "10258.2042.con.0001",
+  "genome_name": "Orf virus D1701"
+ },
+ "Parapoxvirus.10.dna": {
+  "genome_ids": "10258.1486.con.0001",
+  "genome_name": "Orf virus IHUMI-1"
+ },
+ "Parapoxvirus.11.dna": {
+  "genome_ids": "10258.1688.con.0001",
+  "genome_name": "Orf virus GZ18"
+ },
+ "Parapoxvirus.12.dna": {
+  "genome_ids": "10258.1689.con.0001",
+  "genome_name": "Orf virus CL18"
+ },
+ "Parapoxvirus.13.dna": {
+  "genome_ids": "10258.1838.con.0001",
+  "genome_name": "Orf virus S10"
+ },
+ "Parapoxvirus.14.dna": {
+  "genome_ids": "10258.1842.con.0001",
+  "genome_name": "Orf virus S21"
+ },
+ "Parapoxvirus.15.dna": {
+  "genome_ids": "10258.1843.con.0001",
+  "genome_name": "Orf virus S27"
+ },
+ "Parapoxvirus.16.dna": {
+  "genome_ids": "10258.1893.con.0001",
+  "genome_name": "Orf virus SC1"
+ },
+ "Parapoxvirus.17.dna": {
+  "genome_ids": "10258.1894.con.0001",
+  "genome_name": "Orf virus SC"
+ },
+ "Parapoxvirus.18.dna": {
+  "genome_ids": "10258.1936.con.0001",
+  "genome_name": "Orf virus CHB"
+ },
+ "Parapoxvirus.19.dna": {
+  "genome_ids": "10258.1937.con.0001",
+  "genome_name": "Orf virus HRE"
+ },
+ "Parapoxvirus.2.dna": {
+  "genome_ids": "129727.109.con.0001",
+  "genome_name": "Bovine papular stomatitis virus Iran"
+ },
+ "Parapoxvirus.20.dna": {
+  "genome_ids": "10258.2082.con.0001",
+  "genome_name": "Orf virus 1338085_S194|44"
+ },
+ "Parapoxvirus.21.dna": {
+  "genome_ids": "10258.2083.con.0001",
+  "genome_name": "Orf virus 1338087_S195|33"
+ },
+ "Parapoxvirus.22.dna": {
+  "genome_ids": "10258.2171.con.0001",
+  "genome_name": "Orf virus FX17"
+ },
+ "Parapoxvirus.23.dna": {
+  "genome_ids": "10258.2173.con.0001",
+  "genome_name": "Orf virus FX86"
+ },
+ "Parapoxvirus.24.dna": {
+  "genome_ids": "10258.2601.con.0001",
+  "genome_name": "Orf virus NCGM-4736-Human"
+ },
+ "Parapoxvirus.25.dna": {
+  "genome_ids": "129726.183.con.0001",
+  "genome_name": "Pseudocowpox virus CAYDCAT20"
+ },
+ "Parapoxvirus.3.dna": {
+  "genome_ids": "129726.116.con.0001",
+  "genome_name": "Pseudocowpox virus VR634"
+ },
+ "Parapoxvirus.4.dna": {
+  "genome_ids": "10258.42.con.0001",
+  "genome_name": "Orf virus NZ2"
+ },
+ "Parapoxvirus.5.dna": {
+  "genome_ids": "10258.2513.con.0001",
+  "genome_name": "Orf virus 28BD"
+ },
+ "Parapoxvirus.6.dna": {
+  "genome_ids": "10258.2599.con.0001",
+  "genome_name": "Orf virus HS/PT001/2025"
+ },
+ "Parapoxvirus.7.dna": {
+  "genome_ids": "2749928.3.con.0001",
+  "genome_name": "Red deerpox virus 23-MIK191411"
+ },
+ "Parapoxvirus.8.dna": {
+  "genome_ids": "129727.108.con.0001",
+  "genome_name": "Bovine papular stomatitis virus B177"
+ },
+ "Parapoxvirus.9.dna": {
+  "genome_ids": "187984.7.con.0001",
+  "genome_name": "Seal parapoxvirus AFK76s1"
+ }
+}

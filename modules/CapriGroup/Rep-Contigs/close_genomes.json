@@ -1,0 +1,82 @@
+{
+ "CapriGroup.1.dna": {
+  "genome_ids": "59509.3036.con.0001",
+  "genome_name": "Lumpy skin disease virus LSDV/NASAL SWAB 02/ICAR/NIVEDI/NAGALAND/INDIA/2024"
+ },
+ "CapriGroup.10.dna": {
+  "genome_ids": "10276.212.con.0001",
+  "genome_name": "Swinepox virus SwPV/India-Assam/16"
+ },
+ "CapriGroup.11.dna": {
+  "genome_ids": "1329402.14.con.0001",
+  "genome_name": "Eptesipox virus Saskatoon/01/2020"
+ },
+ "CapriGroup.12.dna": {
+  "genome_ids": "39444.12.con.0001",
+  "genome_name": "Cotia virus SPAn880"
+ },
+ "CapriGroup.13.dna": {
+  "genome_ids": "10271.6.con.0001",
+  "genome_name": "Rabbit fibroma virus Kasza"
+ },
+ "CapriGroup.14.dna": {
+  "genome_ids": "38804.11.con.0001",
+  "genome_name": "Yaba monkey tumor virus"
+ },
+ "CapriGroup.15.dna": {
+  "genome_ids": "67082.7.con.0001",
+  "genome_name": "BeAn 58058 virus BeAn58058"
+ },
+ "CapriGroup.16.dna": {
+  "genome_ids": "2067573.3.con.0001",
+  "genome_name": "White-tailed deer poxvirus OV179"
+ },
+ "CapriGroup.17.dna": {
+  "genome_ids": "59509.1708.con.0001",
+  "genome_name": "Lumpy skin disease virus LSDV_Karnataka_2020_02"
+ },
+ "CapriGroup.18.dna": {
+  "genome_ids": "59509.1709.con.0001",
+  "genome_name": "Lumpy skin disease virus LSDV_Karnataka_2021_01"
+ },
+ "CapriGroup.19.dna": {
+  "genome_ids": "59509.1710.con.0001",
+  "genome_name": "Lumpy skin disease virus LSDV_Maharashtra_2022_03"
+ },
+ "CapriGroup.2.dna": {
+  "genome_ids": "10273.739.con.0001",
+  "genome_name": "Myxoma virus AUT-SK358/25-Noe"
+ },
+ "CapriGroup.20.dna": {
+  "genome_ids": "59509.2566.con.0001",
+  "genome_name": "Lumpy skin disease virus SG/NParks/A-MAM-2022-03-00038"
+ },
+ "CapriGroup.3.dna": {
+  "genome_ids": "186805.125.con.0001",
+  "genome_name": "Goatpox virus V103"
+ },
+ "CapriGroup.4.dna": {
+  "genome_ids": "10273.381.con.0001",
+  "genome_name": "Myxoma virus California/San Francisco 1950"
+ },
+ "CapriGroup.5.dna": {
+  "genome_ids": "59509.2637.con.0001",
+  "genome_name": "Lumpy skin disease virus tuva23"
+ },
+ "CapriGroup.6.dna": {
+  "genome_ids": "10276.221.con.0001",
+  "genome_name": "Swinepox virus SWPV-NVSL"
+ },
+ "CapriGroup.7.dna": {
+  "genome_ids": "132475.5.con.0001",
+  "genome_name": "Yaba-like disease virus"
+ },
+ "CapriGroup.8.dna": {
+  "genome_ids": "305676.4.con.0001",
+  "genome_name": "Deerpox virus W-1170-84"
+ },
+ "CapriGroup.9.dna": {
+  "genome_ids": "59509.2375.con.0001",
+  "genome_name": "Lumpy skin disease virus NCL-BAIF-LSDV-09"
+ }
+}

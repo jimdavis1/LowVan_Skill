@@ -202,7 +202,7 @@ def main():
     #  not build output: Rem's were mapped from NCBI because the dump has no
     #  Rem at all, and Deltaretrovirus REX took five lineage queries and a
     #  de-duplication pass to assemble.
-    for kind in ("Splice-Variants", "Transcript-Editing"):
+    for kind in ("Splice-Variants", "Transcript-Editing", "Selenoproteins"):
         for cand in (os.path.join(W, kind, M), os.path.join(W, kind)):
             fs = glob.glob(os.path.join(cand, "*.fasta"))
             if not fs:
