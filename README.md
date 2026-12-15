@@ -104,6 +104,12 @@ BLAST_SPEEDUP.md       what changed to speed up the BLAST step, with measured ga
 WRAPPING.md            features that cross the ends of a deposited sequence:
                        circular doubling and folding, the wrapped view for
                        linear genomes, and HSP chaining
+PARALOGUE_ARBITRATION.md
+                       how one locus gets one name when several profiles call
+                       it: the two rules, the opt-in flag, and paralogs.log
+SELENOPROTEIN_FEATURES.md
+                       special:selenoprotein -- calling a gene whose in-frame
+                       UGA is selenocysteine, and what is checked first
 ```
 
 ## What you adapt, and what runs unchanged
