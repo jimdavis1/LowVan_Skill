@@ -92,7 +92,7 @@
                "1853556"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1300.0 over 27 audited genomes, audit1), cap 500. D75: window 837-944 -> 847-947 from 36 calls.",
-            "anno" : "Major core protein precursor P4a (orthologue of Orthopoxvirus A10L)",
+            "anno" : "Major core protein precursor P4a",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -129,7 +129,7 @@
                "17625005"
             ],
             "_note" : "D76b: bit_cutoff 80->129, 0.8 x lowest surviving call (161.8) over 27 genomes. D75: window 160-181 -> 159-185 from 36 calls.",
-            "anno" : "25 kDa virion core protein FPV176 (OPG138), vaccinia A12 orthologue, AG/A-cleaved precursor",
+            "anno" : "25 kDa virion core protein, vaccinia A12 orthologue, AG/A-cleaved precursor",
             "bit_cutoff" : 129,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -148,7 +148,7 @@
                "10729144"
             ],
             "_note" : "D76b: bit_cutoff 59->95, 0.8 x lowest surviving call (119.0) over 27 genomes. D75: window 85-96 -> 87-98 from 36 calls.",
-            "anno" : "IMV membrane phosphoprotein A14, essential morphogenesis protein (orthologue of Orthopoxvirus A14L)",
+            "anno" : "IMV membrane phosphoprotein A14, essential morphogenesis protein",
             "bit_cutoff" : 95,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -167,7 +167,7 @@
                "10756020"
             ],
             "_note" : "D76b: bit_cutoff 33->53, 0.8 x lowest surviving call (67.0) over 27 genomes. D75: window 49-56 -> 51-57 from 36 calls.",
-            "anno" : "Hydrophobic 53-residue virion membrane protein CNPV253, vaccinia A14.5 orthologue",
+            "anno" : "Hydrophobic 53-residue virion membrane protein, vaccinia A14.5 orthologue",
             "bit_cutoff" : 53,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -186,7 +186,7 @@
                "16352530"
             ],
             "_note" : "D76b: bit_cutoff 312->500, 0.8 x lowest surviving call (625.2) over 27 genomes. D75: window 344-391 -> 289-389 from 36 calls.",
-            "anno" : "Myristylated entry-fusion complex membrane protein A16 (OPG143), avipoxvirus orthologue",
+            "anno" : "Myristylated entry-fusion complex membrane protein A16, avipoxvirus orthologue",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -205,7 +205,7 @@
                "7609028"
             ],
             "_note" : "D76b: bit_cutoff 137->220, 0.8 x lowest surviving call (275.4) over 28 genomes. D75: window 177-209 -> 179-209 from 37 calls.",
-            "anno" : "Virion membrane protein A17 precursor, 21 kDa IMV membrane phosphoprotein (orthologue of Orthopoxvirus A17L)",
+            "anno" : "Virion membrane protein A17 precursor, 21 kDa IMV membrane phosphoprotein",
             "bit_cutoff" : 220,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -224,7 +224,7 @@
                "7545242"
             ],
             "_note" : "D76b: bit_cutoff 389->500, 0.8 x lowest surviving call (778.1) over 26 genomes. D75: window 434-489 -> 439-487 from 35 calls.",
-            "anno" : "DNA helicase A18 / postreplicative transcript release factor (orthologue of Orthopoxvirus A18R)",
+            "anno" : "DNA helicase A18 / postreplicative transcript release factor",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -261,7 +261,7 @@
                "8371339"
             ],
             "_note" : "D76b: bit_cutoff 123->197, 0.8 x lowest surviving call (246.9) over 27 genomes. D75: window 143-163 -> 146-164 from 36 calls.",
-            "anno" : "VLTF-2 late trans-activator (A1L, OPG126), one of the three late transcription factors",
+            "anno" : "VLTF-2 late trans-activator, one of the three late transcription factors",
             "bit_cutoff" : 197,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -280,7 +280,7 @@
                "11711620"
             ],
             "_note" : "D76b: bit_cutoff 269->430, 0.8 x lowest surviving call (538.5) over 27 genomes. D75: window 406-460 -> 349-458 from 36 calls.",
-            "anno" : "DNA polymerase processivity factor A20 (orthologue of Orthopoxvirus A20R)",
+            "anno" : "DNA polymerase processivity factor A20",
             "bit_cutoff" : 430,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -317,7 +317,7 @@
                "10890916"
             ],
             "_note" : "D76b: bit_cutoff 103->183, 0.8 x lowest surviving call (229.9) over 26 genomes. D75: window 141-170 -> 143-165 from 35 calls.",
-            "anno" : "Holliday junction resolvase A22, RuvC-like DNA resolvase (orthologue of Orthopoxvirus A22R)",
+            "anno" : "Holliday junction resolvase A22, RuvC-like DNA resolvase",
             "bit_cutoff" : 183,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -336,7 +336,7 @@
                "10077573"
             ],
             "_note" : "D76b: bit_cutoff 213->342, 0.8 x lowest surviving call (427.6) over 28 genomes. D75: window 360-405 -> 260-405 from 37 calls.",
-            "anno" : "Intermediate transcription factor VITF-3 large (45 kDa) subunit (orthologue of Orthopoxvirus A23R)",
+            "anno" : "Intermediate transcription factor VITF-3 large (45 kDa) subunit",
             "bit_cutoff" : 342,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -374,7 +374,7 @@
                "12388681"
             ],
             "_note" : "D76b: bit_cutoff 350->500, 0.8 x lowest surviving call (701.4) over 27 genomes. D75: window 569-657 -> 436-653 from 36 calls.",
-            "anno" : "A-type inclusion (ATI) like protein FPV190, vaccinia A25L-related by homology",
+            "anno" : "A-type inclusion (ATI) like protein, vaccinia A25L-related by homology",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -412,7 +412,7 @@
                "14963132"
             ],
             "_note" : "D76b: bit_cutoff 123->197, 0.8 x lowest surviving call (247.3) over 28 genomes. D75: window 131-149 -> 133-150 from 37 calls.",
-            "anno" : "Envelope protein A28, entry-fusion complex component (orthologue of Orthopoxvirus A28L)",
+            "anno" : "Envelope protein A28, entry-fusion complex component",
             "bit_cutoff" : 197,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -450,7 +450,7 @@
                "8523544"
             ],
             "_note" : "D76b: bit_cutoff 152->243, 0.8 x lowest surviving call (304.7) over 27 genomes. D75: window 211-238 -> 214-238 from 36 calls.",
-            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late (orthologue of Orthopoxvirus A2L)",
+            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late",
             "bit_cutoff" : 243,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -469,7 +469,7 @@
                "11983854"
             ],
             "_note" : "D76b: bit_cutoff 52->84, 0.8 x lowest surviving call (105.9) over 27 genomes. D75: window 67-76 -> 69-80 from 36 calls.",
-            "anno" : "Thiol oxidoreductase A2.5, third component of the cytoplasmic disulfide bond (orthologue of Orthopoxvirus A2_5L)",
+            "anno" : "Thiol oxidoreductase A2.5, third component of the cytoplasmic disulfide bond",
             "bit_cutoff" : 84,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -517,7 +517,7 @@
                "9621036"
             ],
             "_note" : "D76b: bit_cutoff 203->326, 0.8 x lowest surviving call (407.9) over 27 genomes. D75: window 276-322 -> 259-321 from 36 calls.",
-            "anno" : "DNA packaging ATPase A32 (orthologue of Orthopoxvirus A32L)",
+            "anno" : "DNA packaging ATPase A32",
             "bit_cutoff" : 326,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -536,7 +536,7 @@
                "1738204"
             ],
             "_note" : "D76b: bit_cutoff 110->177, 0.8 x lowest surviving call (221.9) over 27 genomes. D75: window 160-183 -> 163-183 from 36 calls.",
-            "anno" : "EEV envelope glycoprotein A34 (orthologue of Orthopoxvirus A34R)",
+            "anno" : "EEV envelope glycoprotein A34",
             "bit_cutoff" : 177,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -572,7 +572,7 @@
                "9586637"
             ],
             "_note" : "D76b: bit_cutoff 253->405, 0.8 x lowest surviving call (506.5) over 26 genomes. D75: window 547-648 -> 538-644 from 34 calls.",
-            "anno" : "Semaphorin homolog FPV047 (CNPV065), vaccinia A39R-like secreted semaphorin",
+            "anno" : "Semaphorin homolog, vaccinia A39R-like secreted semaphorin",
             "bit_cutoff" : 405,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -590,7 +590,7 @@
                "2999438"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1191.4 over 27 audited genomes, audit1), cap 500. D75: window 616-697 -> 624-696 from 36 calls.",
-            "anno" : "Major virion core protein precursor P4b (orthologue of Orthopoxvirus A3L)",
+            "anno" : "Major virion core protein precursor P4b",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -626,7 +626,7 @@
                "2836548"
             ],
             "_note" : "D78 (14 Dec): annotation text was 'Putative C-type lectin paralogue, BamHI-ORF2'. | D111 (14 Dec): bit_cutoff 30 -> 69.6, above its highest score at a locus another feature owns (separable; 65 shadow calls, 0 of 34 owned calls lost).",
-            "anno" : "C-type lectin-like protein FPV008/FPV253 (FPV239 paralogue), BamHI-ORF2 (FPV253 orthologue group)",
+            "anno" : "C-type lectin-like protein, BamHI-ORF2 (FPV253 orthologue group)",
             "bit_cutoff" : 69.6,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -641,7 +641,7 @@
          },
          "A40R_2" : {
             "_note" : "D75: window 188-217 -> 158-220 from 36 calls.",
-            "anno" : "C-type lectin family protein FPV001/FPV260, terminal-region lectin paralogue",
+            "anno" : "C-type lectin family protein, terminal-region lectin paralogue",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -658,7 +658,7 @@
             "PMID_claude_generated" : [
                "14671117"
             ],
-            "anno" : "C-type lectin-like protein CNPV029, A40R-like avipoxvirus lectin paralogue",
+            "anno" : "C-type lectin-like protein, A40R-like avipoxvirus lectin paralogue",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -676,7 +676,7 @@
                "2836548"
             ],
             "_note" : "D76b: bit_cutoff 69->113, 0.8 x lowest surviving call (141.4) over 24 genomes. D75: window 145-172 -> 111-175 from 32 calls. | D78 (14 Dec): annotation text was 'Putative C-type lectin paralogue, BamHI-ORF2'.",
-            "anno" : "C-type lectin-like protein FPV008/FPV253 (FPV239 paralogue), BamHI-ORF2 (FPV239 orthologue group)",
+            "anno" : "C-type lectin-like protein, BamHI-ORF2 (FPV239 orthologue group)",
             "bit_cutoff" : 113,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -694,7 +694,7 @@
                "1582424"
             ],
             "_note" : "D76b: bit_cutoff 69->338, 0.8 x lowest surviving call (423.3) over 26 genomes. D75: window 271-392 -> 275-390 from 35 calls.",
-            "anno" : "3-beta-hydroxysteroid dehydrogenase/Delta5-->4-isomerase A44, steroidogenic (orthologue of Orthopoxvirus A44L)",
+            "anno" : "3-beta-hydroxysteroid dehydrogenase/Delta5-->4-isomerase A44, steroidogenic",
             "bit_cutoff" : 338,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -713,7 +713,7 @@
                "2552411"
             ],
             "_note" : "D76b: bit_cutoff 169->286, 0.8 x lowest surviving call (358.6) over 11 genomes. D75: window 198-223 -> 182-229 from 19 calls.",
-            "anno" : "Thymidylate kinase (OPG178, EC 2.7.4.9) (orthologue of Orthopoxvirus A48R)",
+            "anno" : "Thymidylate kinase (EC 2.7.4.9)",
             "bit_cutoff" : 286,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -769,7 +769,7 @@
                "17108027"
             ],
             "_note" : "D76b: bit_cutoff 245->392, 0.8 x lowest surviving call (490.3) over 27 genomes. D75: window 351-396 -> 354-394 from 36 calls.",
-            "anno" : "Virion core protein A6, required for mature virion formation (orthologue of Orthopoxvirus A6L)",
+            "anno" : "Virion core protein A6, required for mature virion formation",
             "bit_cutoff" : 392,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -788,7 +788,7 @@
                "2190222"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1311.2 over 27 audited genomes, audit1), cap 500. D75: window 666-751 -> 673-746 from 36 calls.",
-            "anno" : "Early transcription factor VETF large (82 kDa) subunit (orthologue of Orthopoxvirus A7L)",
+            "anno" : "Early transcription factor VETF large (82 kDa) subunit",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -807,7 +807,7 @@
                "10077573"
             ],
             "_note" : "D76b: bit_cutoff 234->375, 0.8 x lowest surviving call (469.5) over 28 genomes. D75: window 227-319 -> 254-318 from 37 calls.",
-            "anno" : "Intermediate transcription factor VITF-3 small (32 kDa) subunit (orthologue of Orthopoxvirus A8R)",
+            "anno" : "Intermediate transcription factor VITF-3 small (32 kDa) subunit",
             "bit_cutoff" : 375,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -826,7 +826,7 @@
                "11000242"
             ],
             "_note" : "D76b: bit_cutoff 52->84, 0.8 x lowest surviving call (105.1) over 28 genomes. D75: window 55-80 -> 57-83 from 37 calls.",
-            "anno" : "Virion membrane protein A9 homolog FPV173, predicted IMV membrane protein",
+            "anno" : "Virion membrane protein A9 homolog, predicted IMV membrane protein",
             "bit_cutoff" : 84,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -842,7 +842,7 @@
          },
          "ASN15_gp001" : {
             "_note" : "D76b: bit_cutoff 210->336, 0.8 x lowest surviving call (420.2) over 26 genomes. D75: window 208-235 -> 171-303 from 44 calls.",
-            "anno" : "Uncharacterised ITR protein FPV002/FPV259 (CNPV324 orthologue), avipoxvirus terminal-region gene",
+            "anno" : "Uncharacterised ITR protein (CNPV324 orthologue), avipoxvirus terminal-region gene",
             "bit_cutoff" : 336,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -887,7 +887,7 @@
          },
          "ASN15_gp017" : {
             "_note" : "D76b: bit_cutoff 30->220, 0.8 x lowest surviving call (275.8) over 27 genomes. D75: window 149-173 -> 152-175 from 36 calls.",
-            "anno" : "Uncharacterised protein FPV037 (CNPV055 orthologue), predicted type-1 copper-like domain",
+            "anno" : "Uncharacterised protein (CNPV055 orthologue), predicted type-1 copper-like domain",
             "bit_cutoff" : 220,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -992,7 +992,7 @@
          },
          "ASN15_gp077" : {
             "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (45.4) over 26 genomes. D75: window 66-104 -> 63-92 from 35 calls.",
-            "anno" : "Uncharacterised small protein CNPV133 (FPV106 counterpart), avipoxvirus ORF",
+            "anno" : "Uncharacterised small protein, avipoxvirus ORF",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1159,7 +1159,7 @@
                "25690795"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 30 -> 68 from the annotator trace (audit1): highest distant secondary hit 67.4, lowest best hit in a depositing taxon 161.4; 4 audited genome(s) lose a best hit below the new cutoff. D76b: bit_cutoff 68->120, 0.8 x lowest surviving call (151.0) over 21 genomes. | D111 (14 Dec): bit_cutoff 120 -> 289.9, above its highest score at a locus another feature owns (separable; 16 shadow calls, 0 of 13 owned calls lost).",
-            "anno" : "Ankyrin repeat family protein FPV224, short avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat family protein, short avipoxvirus ANK paralogue",
             "bit_cutoff" : 289.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1176,7 +1176,7 @@
                "25690795"
             ],
             "_note" : "D76b: bit_cutoff 60->63, 0.8 x lowest surviving call (79.0) over 28 genomes. | D102 (14 Dec): bit 63->147, set just above this profile's own noise ceiling measured on the audit8 trace (7.5 calls/genome before; keeps 34/37 genomes). | D111 (14 Dec): bit_cutoff 147 -> 726.3, above its highest score at a locus another feature owns (separable; 30 shadow calls, 0 of 4 owned calls lost).",
-            "anno" : "Ankyrin repeat family protein FPV242, avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat family protein, avipoxvirus ANK paralogue",
             "bit_cutoff" : 726.3,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1193,7 +1193,7 @@
                "25690795"
             ],
             "_note" : "D102 (14 Dec): bit 60->105, set just above this profile's own noise ceiling measured on the audit8 trace (11.7 calls/genome before; keeps 34/37 genomes).",
-            "anno" : "Ankyrin repeat family protein FPV243, avipoxvirus ANK paralogue 2",
+            "anno" : "Ankyrin repeat family protein, avipoxvirus ANK paralogue 2",
             "bit_cutoff" : 105,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1209,7 +1209,7 @@
             "PMID_claude_generated" : [
                "2783466"
             ],
-            "anno" : "Serpin-like protein FPV251, truncated terminal-repeat copy of the FPV010 serpin",
+            "anno" : "Serpin-like protein, truncated terminal-repeat copy of the serpin",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1273,7 +1273,7 @@
          },
          "B22R_family_protein__s1" : {
             "_note" : "D76b: bit_cutoff 468->500, 0.8 x lowest surviving call (936.8) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 500->1770, set just above this profile's own noise ceiling measured on the audit8 trace (2.7 calls/genome before; keeps 35/36 genomes).",
-            "anno" : "Variola B22R/MC035R family protein FPV098 (CNPV125 orthologue), 1802-residue paralogue",
+            "anno" : "Variola B22R/MC035R family protein (CNPV125 orthologue), 1802-residue paralogue",
             "bit_cutoff" : 1770,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1287,7 +1287,7 @@
          },
          "B22R_family_protein__s10" : {
             "_note" : "D76b: bit_cutoff 443->500, 0.8 x lowest surviving call (886.3) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 500 -> 1160.4, above its highest score at a locus another feature owns (separable; 119 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "B22R/MC035R-family protein, turkeypox paralogue of the FPV099/CNPV126 group",
+            "anno" : "B22R/MC035R-family protein, turkeypox paralogue of the group",
             "bit_cutoff" : 1160.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1301,7 +1301,7 @@
          },
          "B22R_family_protein__s3" : {
             "_note" : "D76b: bit_cutoff 454->500, 0.8 x lowest surviving call (909.8) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 500->1337, set just above this profile's own noise ceiling measured on the audit8 trace (2.8 calls/genome before; keeps 34/36 genomes). | D111 (14 Dec): bit_cutoff 1337 -> 2121.9, above its highest score at a locus another feature owns (separable; 14 shadow calls, 0 of 20 owned calls lost).",
-            "anno" : "Variola B22R/MC035R family protein FPV107, 1777-residue avipoxvirus paralogue",
+            "anno" : "Variola B22R/MC035R family protein, 1777-residue avipoxvirus paralogue",
             "bit_cutoff" : 2121.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1318,7 +1318,7 @@
                "24832205"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1136.7 over 26 audited genomes, audit1), cap 500. D75: window 1832-2065 -> 1720-2077 from 40 calls. | D111 (14 Dec): bit_cutoff 500 -> 2292.2, above its highest score at a locus another feature owns (separable; 20 shadow calls, 0 of 20 owned calls lost).",
-            "anno" : "Variola B22R/MC035R family protein FPV099, 1949-residue avipoxvirus paralogue",
+            "anno" : "Variola B22R/MC035R family protein, 1949-residue avipoxvirus paralogue",
             "bit_cutoff" : 2292.2,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1332,7 +1332,7 @@
          },
          "B22R_family_protein__s5" : {
             "_note" : "D76b: bit_cutoff 429->500, 0.8 x lowest surviving call (859.4) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 500 -> 1787.5, above its highest score at a locus another feature owns (separable; 70 shadow calls, 0 of 22 owned calls lost).",
-            "anno" : "B22R/MC035R-family protein FPV123, large avipoxvirus surface-protein family member",
+            "anno" : "B22R/MC035R-family protein, large avipoxvirus surface-protein family member",
             "bit_cutoff" : 1787.5,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1346,7 +1346,7 @@
          },
          "B22R_family_protein__s6" : {
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1115.5 over 25 audited genomes, audit1), cap 500. | D111 (14 Dec): bit_cutoff 500 -> 1933.9, above its highest score at a locus another feature owns (separable; 44 shadow calls, 0 of 22 owned calls lost).",
-            "anno" : "Variola B22R/MC035R family protein FPV122, 1870-residue avipoxvirus paralogue",
+            "anno" : "Variola B22R/MC035R family protein, 1870-residue avipoxvirus paralogue",
             "bit_cutoff" : 1933.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1363,7 +1363,7 @@
                "24832205"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1065.1 over 26 audited genomes, audit1), cap 500. | D97 (14 Dec): repaired broken annotation text, was 'B22R-family protein, -related large avipoxvirus family member'. | D102 (14 Dec): bit 500->1046, set just above this profile's own noise ceiling measured on the audit8 trace (2.1 calls/genome before; keeps 35/35 genomes). | D109 (14 Dec): window 1833-2068 -> 1810-2068, emitted lengths within 0.7-1.3x median (1941 aa) over 35 intact-genome calls.",
-            "anno" : "B22R/MC035R-family protein CNPV126, FPV099-related large avipoxvirus family member",
+            "anno" : "B22R/MC035R-family protein, FPV099-related large avipoxvirus family member",
             "bit_cutoff" : 1046,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1377,7 +1377,7 @@
          },
          "B22R_family_protein__s9" : {
             "_note" : "D76b: bit_cutoff 454->500, 0.8 x lowest surviving call (908.3) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 500->1322, set just above this profile's own noise ceiling measured on the audit8 trace (2.7 calls/genome before; keeps 34/36 genomes). | D111 (14 Dec): bit_cutoff 1322 -> 2088, above its highest score at a locus another feature owns (separable; 20 shadow calls, 0 of 14 owned calls lost).",
-            "anno" : "B22R/MC035R-family protein CNPV134, FPV107-related large avipoxvirus family member",
+            "anno" : "B22R/MC035R-family protein, FPV107-related large avipoxvirus family member",
             "bit_cutoff" : 2088,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1408,7 +1408,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 42->90, 0.8 x lowest surviving call (113.2) over 10 genomes. D75: window 105-118 -> 102-132 from 16 calls.",
-            "anno" : "Putative TNF receptor-like protein CNPV086, C22L/CrmB-like cysteine-rich TNFR module",
+            "anno" : "Putative TNF receptor-like protein, C22L/CrmB-like cysteine-rich TNFR module",
             "bit_cutoff" : 90,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1444,7 +1444,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->93, 0.8 x lowest surviving call (117.1) over 28 genomes.",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV314 (FPV242-FPV243 group), avipoxvirus paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, avipoxvirus paralogue",
             "bit_cutoff" : 93,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1480,7 +1480,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 75->111, 0.8 x lowest surviving call (139.4) over 28 genomes.",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV223 (FPV162-related), 847-residue paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein (FPV162-related), 847-residue paralogue",
             "bit_cutoff" : 111,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1516,7 +1516,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->81, 0.8 x lowest surviving call (102.4) over 28 genomes. | D111 (14 Dec): bit_cutoff 81 -> 182, above its highest score at a locus another feature owns (separable; 341 shadow calls, 0 of 7 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV325/CNPV004, ITR-duplicated paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, ITR-duplicated paralogue",
             "bit_cutoff" : 182,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1534,7 +1534,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->73, 0.8 x lowest surviving call (92.4) over 28 genomes.",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV237, C9L-like avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, C9L-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 73,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1570,7 +1570,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 150->183, 0.8 x lowest surviving call (229.6) over 17 genomes. D75: window 372-419 -> 358-417 from 19 calls.",
-            "anno" : "Ankyrin repeat/F-box family protein, turkeypox ANK paralogue of the FPV026 group",
+            "anno" : "Ankyrin repeat/F-box family protein, turkeypox ANK paralogue of the group",
             "bit_cutoff" : 183,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1642,7 +1642,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->74, 0.8 x lowest surviving call (93.2) over 28 genomes.",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV028, B4R-like avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, B4R-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 74,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1660,7 +1660,7 @@
                "23427153"
             ],
             "_note" : "D76b: bit_cutoff 60->71, 0.8 x lowest surviving call (89.7) over 28 genomes. | D102 (14 Dec): bit 71->183, set just above this profile's own noise ceiling measured on the audit8 trace (9.1 calls/genome before; keeps 35/37 genomes). | D111 (14 Dec): bit_cutoff 183 -> 299.1, above its highest score at a locus another feature owns (separable; 21 shadow calls, 0 of 14 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box protein CNPV030, FPV012-like putative avian IFN-beta induction antagonist",
+            "anno" : "Ankyrin repeat/F-box protein, FPV012-like putative avian IFN-beta induction antagonist",
             "bit_cutoff" : 299.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1678,7 +1678,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->89, 0.8 x lowest surviving call (112.5) over 28 genomes.",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV151, FPV244-like avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, FPV244-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 89,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1696,7 +1696,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->78, 0.8 x lowest surviving call (97.8) over 28 genomes. | D102 (14 Dec): bit 78->185, set just above this profile's own noise ceiling measured on the audit8 trace (8.3 calls/genome before; keeps 35/37 genomes). | D111 (14 Dec): bit_cutoff 185 -> 225.6, above its highest score at a locus another feature owns (separable; 21 shadow calls, 0 of 14 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV308, M1L-like avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, M1L-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 225.6,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1750,7 +1750,7 @@
                "25690795"
             ],
             "_note" : "D76b: bit_cutoff 64->101, 0.8 x lowest surviving call (127.5) over 28 genomes. | D111 (14 Dec): bit_cutoff 101 -> 333, above its highest score at a locus another feature owns (separable; 336 shadow calls, 0 of 16 owned calls lost).",
-            "anno" : "Ankyrin repeat protein FPV115, vaccinia M1L-like avipoxvirus paralogue",
+            "anno" : "Ankyrin repeat protein, vaccinia M1L-like avipoxvirus paralogue",
             "bit_cutoff" : 333,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1768,7 +1768,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 63->101, 0.8 x lowest surviving call (126.3) over 28 genomes. | D111 (14 Dec): bit_cutoff 101 -> 335.7, above its highest score at a locus another feature owns (separable; 264 shadow calls, 0 of 13 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV144, FPV115-like avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, FPV115-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 335.7,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1786,7 +1786,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 96->154, 0.8 x lowest surviving call (193.0) over 27 genomes.",
-            "anno" : "Ankyrin repeat/F-box family protein, flamingopox ANK paralogue of the CNPV143 group",
+            "anno" : "Ankyrin repeat/F-box family protein, flamingopox ANK paralogue of the group",
             "bit_cutoff" : 154,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1858,7 +1858,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->83, 0.8 x lowest surviving call (104.8) over 28 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 83 -> 320.3, above its highest score at a locus another feature owns (separable; 720 shadow calls, 0 of 14 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV295, FPV218-like avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, FPV218-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 320.3,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1931,7 +1931,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->70, 0.8 x lowest surviving call (87.8) over 28 genomes.",
-            "anno" : "Ankyrin repeat/F-box family protein FPV018, large avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, large avipoxvirus ANK paralogue",
             "bit_cutoff" : 70,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1967,7 +1967,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->152, 0.8 x lowest surviving call (190.7) over 28 genomes. | D102 (14 Dec): bit 152->291, set just above this profile's own noise ceiling measured on the audit8 trace (8.6 calls/genome before; keeps 36/37 genomes).",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV042, FPV024-like avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, FPV024-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 291,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1985,7 +1985,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 77->123, 0.8 x lowest surviving call (154.5) over 28 genomes.",
-            "anno" : "Ankyrin repeat/F-box family protein, magpiepox orthologue of canarypox CNPV046",
+            "anno" : "Ankyrin repeat/F-box family protein, magpiepox orthologue of canarypox",
             "bit_cutoff" : 123,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2003,7 +2003,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->79, 0.8 x lowest surviving call (99.8) over 28 genomes. | D102 (14 Dec): bit 79->122, set just above this profile's own noise ceiling measured on the audit8 trace (19.2 calls/genome before; keeps 36/37 genomes).",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV050, FPV031-like avipoxvirus ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, FPV031-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 122,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2111,7 +2111,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->95, 0.8 x lowest surviving call (119.0) over 28 genomes. | D102 (14 Dec): bit 95->141, set just above this profile's own noise ceiling measured on the audit8 trace (10.4 calls/genome before; keeps 36/37 genomes). | D111 (14 Dec): bit_cutoff 141 -> 298.7, above its highest score at a locus another feature owns (separable; 15 shadow calls, 0 of 21 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box family protein FPV031, fowlpox ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, fowlpox ANK paralogue",
             "bit_cutoff" : 298.7,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2219,7 +2219,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->90, 0.8 x lowest surviving call (113.2) over 28 genomes. | D102 (14 Dec): bit 90->135, set just above this profile's own noise ceiling measured on the audit8 trace (13.7 calls/genome before; keeps 35/37 genomes).",
-            "anno" : "Ankyrin repeat/F-box family protein FPV231, short fowlpox ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, short fowlpox ANK paralogue",
             "bit_cutoff" : 135,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2237,7 +2237,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->77, 0.8 x lowest surviving call (96.7) over 28 genomes. | D102 (14 Dec): bit 77->150, set just above this profile's own noise ceiling measured on the audit8 trace (14.1 calls/genome before; keeps 36/37 genomes).",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV041, canarypox ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, canarypox ANK paralogue",
             "bit_cutoff" : 150,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2255,7 +2255,7 @@
                "17686864"
             ],
             "_note" : "D76b: bit_cutoff 56->92, 0.8 x lowest surviving call (115.5) over 27 genomes. D75: window 164-185 -> 164-193 from 36 calls.",
-            "anno" : "Apoptosis regulator Bcl-2 homologue FPV039, Bak/Bax-binding inhibitor of apoptosis",
+            "anno" : "Apoptosis regulator Bcl-2 homologue, Bak/Bax-binding inhibitor of apoptosis",
             "bit_cutoff" : 92,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2271,7 +2271,7 @@
          },
          "C10L" : {
             "_note" : "D76b: bit_cutoff 96->154, 0.8 x lowest surviving call (192.6) over 28 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 154->242, set just above this profile's own noise ceiling measured on the audit8 trace (2.3 calls/genome before; keeps 36/37 genomes).",
-            "anno" : "Vaccinia C4L/C10L-like family protein FPV020/FPV255 (CNPV038 orthologue) (FPV020 orthologue group)",
+            "anno" : "Vaccinia C4L/C10L-like family protein (CNPV038 orthologue) (FPV020 orthologue group)",
             "bit_cutoff" : 242,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2301,7 +2301,7 @@
          },
          "C10L__g1" : {
             "_note" : "D76b: bit_cutoff 96->154, 0.8 x lowest surviving call (192.6) over 28 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Vaccinia C4L/C10L-like family protein FPV020/FPV255 (CNPV038 orthologue) (FPV255 orthologue group)",
+            "anno" : "Vaccinia C4L/C10L-like family protein (CNPV038 orthologue) (FPV255 orthologue group)",
             "bit_cutoff" : 154,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2542,7 +2542,7 @@
                "2410141"
             ],
             "_note" : "D76b: bit_cutoff 54->87, 0.8 x lowest surviving call (109.4) over 27 genomes. D75: window 115-139 -> 111-140 from 36 calls.",
-            "anno" : "Vaccinia growth factor (orthologue of Orthopoxvirus C11R)",
+            "anno" : "Vaccinia growth factor",
             "bit_cutoff" : 87,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2576,7 +2576,7 @@
          },
          "C12L_2" : {
             "_note" : "D76b: bit_cutoff 174->279, 0.8 x lowest surviving call (349.4) over 27 genomes. D75: window 316-368 -> 257-367 from 36 calls.",
-            "anno" : "Serpin family protein FPV040, uncharacterised avipoxvirus serine proteinase inhibitor",
+            "anno" : "Serpin family protein, uncharacterised avipoxvirus serine proteinase inhibitor",
             "bit_cutoff" : 279,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2594,7 +2594,7 @@
                "2783466"
             ],
             "_note" : "D76b: bit_cutoff 65->104, 0.8 x lowest surviving call (130.2) over 27 genomes. | D102 (14 Dec): bit 104->255, set just above this profile's own noise ceiling measured on the audit8 trace (2.0 calls/genome before; keeps 34/36 genomes).",
-            "anno" : "Serpin family protein FPV010/CNPV022, full-length C12L/SPI-1-like proteinase inhibitor",
+            "anno" : "Serpin family protein, full-length SPI-1-like proteinase inhibitor",
             "bit_cutoff" : 255,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2663,7 +2663,7 @@
                "2165135"
             ],
             "_note" : "D75: window 102-136 -> 104-156 from 25 calls. | D111 (14 Dec): bit_cutoff 30 -> 38, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 24 owned calls lost).",
-            "anno" : "CC-type chemokine family protein FPV061, secreted chemokine homolog",
+            "anno" : "CC-type chemokine family protein, secreted chemokine homolog",
             "bit_cutoff" : 38,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2677,7 +2677,7 @@
          },
          "CC_chemokine_family_protein_3" : {
             "_note" : "D76b: bit_cutoff 87->139, 0.8 x lowest surviving call (174.5) over 18 genomes. D75: window 112-130 -> 101-131 from 21 calls.",
-            "anno" : "CC chemokine family protein FPV116, second avipoxvirus chemokine homolog",
+            "anno" : "CC chemokine family protein, second avipoxvirus chemokine homolog",
             "bit_cutoff" : 139,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2694,7 +2694,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->129, 0.8 x lowest surviving call (162.2) over 11 genomes. D75: window 101-117 -> 102-121 from 18 calls.",
-            "anno" : "CC chemokine-like protein CNPV283, secreted beta-chemokine homologue",
+            "anno" : "CC chemokine-like protein, secreted beta-chemokine homologue",
             "bit_cutoff" : 129,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2711,7 +2711,7 @@
                "10729156"
             ],
             "_note" : "D76b: bit_cutoff 39->63, 0.8 x lowest surviving call (79.3) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 63 -> 140.4, above its highest score at a locus another feature owns (separable; 56 shadow calls, 0 of 21 owned calls lost).",
-            "anno" : "CC chemokine family protein FPV060, secreted beta-chemokine homolog of fowlpox",
+            "anno" : "CC chemokine family protein, secreted beta-chemokine homolog of fowlpox",
             "bit_cutoff" : 140.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2725,7 +2725,7 @@
          },
          "CC_chemokine_family_protein__s2" : {
             "_note" : "D76b: bit_cutoff 30->69, 0.8 x lowest surviving call (87.0) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 69 -> 135.4, above its highest score at a locus another feature owns (separable; 63 shadow calls, 0 of 7 owned calls lost).",
-            "anno" : "CC chemokine-like protein, flamingopox/pigeonpox paralogue of the CNPV215/CNPV232 group",
+            "anno" : "CC chemokine-like protein, flamingopox/pigeonpox paralogue of the group",
             "bit_cutoff" : 135.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2770,7 +2770,7 @@
                "10729156"
             ],
             "_note" : "D76b: bit_cutoff 54->86, 0.8 x lowest surviving call (108.2) over 14 genomes. D75: window 113-128 -> 100-129 from 15 calls.",
-            "anno" : "CC chemokine-like protein FPV121, MIP-1alpha-related beta-chemokine homologue",
+            "anno" : "CC chemokine-like protein, MIP-1alpha-related beta-chemokine homologue",
             "bit_cutoff" : 86,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2831,7 +2831,7 @@
             "PMID_claude_generated" : [
                "14671117"
             ],
-            "anno" : "C-type lectin-like protein CNPV008, A40R-like avipoxvirus surface lectin",
+            "anno" : "C-type lectin-like protein, A40R-like avipoxvirus surface lectin",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2848,7 +2848,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 60->61, 0.8 x lowest surviving call (76.6) over 2 genomes. | D111 (14 Dec): bit_cutoff 61 -> 77.6, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV010, large canarypox ANK paralogue",
+            "anno" : "Ankyrin repeat/F-box family protein, large canarypox ANK paralogue",
             "bit_cutoff" : 77.6,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2863,7 +2863,7 @@
          },
          "CNPV024_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->195, 0.8 x lowest surviving call (244.2) over 3 genomes. D75: window 128-145 -> 124-145 from 7 calls.",
-            "anno" : "Uncharacterised protein CNPV024, conserved avipoxvirus ORF of unknown function",
+            "anno" : "Uncharacterised protein, conserved avipoxvirus ORF of unknown function",
             "bit_cutoff" : 195,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2983,7 +2983,7 @@
          },
          "CNPV064_TGF_beta_like_protein" : {
             "_note" : "D76b: bit_cutoff 117->265, 0.8 x lowest surviving call (331.6) over 4 genomes. D75: window 265-298 -> 237-299 from 8 calls.",
-            "anno" : "Transforming growth factor-beta-like protein CNPV064, one of five canarypox TGF-beta paralogues",
+            "anno" : "Transforming growth factor-beta-like protein, one of five canarypox TGF-beta paralogues",
             "bit_cutoff" : 265,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2997,7 +2997,7 @@
          },
          "CNPV066_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 147->235, 0.8 x lowest surviving call (294.7) over 5 genomes.",
-            "anno" : "Large tandem-repeat protein CNPV066, uncharacterised canarypox ORF",
+            "anno" : "Large tandem-repeat protein, uncharacterised canarypox ORF",
             "bit_cutoff" : 235,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3012,7 +3012,7 @@
          },
          "CNPV067_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 39->62, 0.8 x lowest surviving call (78.6) over 7 genomes. D75: window 53-60 -> 55-61 from 13 calls.",
-            "anno" : "Uncharacterised 57-residue protein CNPV067, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 57-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 62,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3027,7 +3027,7 @@
          },
          "CNPV072_CC_chemokine_like_protein" : {
             "_note" : "D76b: bit_cutoff 30->49, 0.8 x lowest surviving call (61.6) over 6 genomes.",
-            "anno" : "Amino-terminal fragment of the CC chemokine-like gene CNPV072, shearwaterpox SWPV2-ORF068",
+            "anno" : "Amino-terminal fragment of the CC chemokine-like gene, shearwaterpox SWPV2",
             "bit_cutoff" : 49,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3041,7 +3041,7 @@
          },
          "CNPV073_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->60, 0.8 x lowest surviving call (75.5) over 8 genomes. D75: window 102-115 -> 89-128 from 13 calls.",
-            "anno" : "Uncharacterised protein CNPV073, canarypox ORF absent from fowlpox",
+            "anno" : "Uncharacterised protein, canarypox ORF absent from fowlpox",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3056,7 +3056,7 @@
          },
          "CNPV077_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->136, 0.8 x lowest surviving call (170.2) over 1 genomes.",
-            "anno" : "Uncharacterised 78-residue protein CNPV077, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 78-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 136,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3085,7 +3085,7 @@
          },
          "CNPV085_putative_RNA_phosphatase" : {
             "_note" : "D76b: bit_cutoff 161->258, 0.8 x lowest surviving call (323.2) over 7 genomes.",
-            "anno" : "SWPV2-ORF080",
+            "anno" : "Uncharacterized avipoxvirus lineage-specific protein (CNPV085 orthologue group)",
             "bit_cutoff" : 258,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3118,7 +3118,7 @@
                "10729156"
             ],
             "_note" : "D76b: bit_cutoff 136->218, 0.8 x lowest surviving call (272.7) over 27 genomes. D75: window 256-289 -> 217-298 from 36 calls.",
-            "anno" : "T10-like protein FPV070/CNPV094, cellular T10 homologue of unknown function",
+            "anno" : "T10-like protein, cellular T10 homologue of unknown function",
             "bit_cutoff" : 218,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3147,7 +3147,7 @@
          },
          "CNPV098_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 78->125, 0.8 x lowest surviving call (156.4) over 6 genomes. D75: window 75-84 -> 76-86 from 11 calls.",
-            "anno" : "Uncharacterised 80-residue protein CNPV098, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 80-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 125,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3162,7 +3162,7 @@
          },
          "CNPV101_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->58, 0.8 x lowest surviving call (73.6) over 7 genomes. D75: window 79-90 -> 67-91 from 12 calls.",
-            "anno" : "Uncharacterised 85-residue protein CNPV101, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 85-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 58,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3191,7 +3191,7 @@
          },
          "CNPV107_hypothetical_protein" : {
             "_note" : "D75: window 72-81 -> 70-82 from 14 calls.",
-            "anno" : "Uncharacterised 77-residue protein CNPV107, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 77-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3209,7 +3209,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 138->296, 0.8 x lowest surviving call (370.9) over 5 genomes. D75: window 287-324 -> 288-323 from 11 calls.",
-            "anno" : "Thioredoxin-binding protein 2 (TBP-2/VDUP-1)-like protein CNPV149, predicted stress-response modulator",
+            "anno" : "Thioredoxin-binding protein 2 (TBP-2/VDUP-1)-like protein, predicted stress-response modulator",
             "bit_cutoff" : 296,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3227,7 +3227,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (861.7) over 4 genomes. D75: window 782-881 -> 760-1037 from 8 calls.",
-            "anno" : "Large tandem-repeat protein CNPV156, uncharacterised canarypox-specific ORF",
+            "anno" : "Large tandem-repeat protein, uncharacterised canarypox-specific ORF",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3245,7 +3245,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 33->50, 0.8 x lowest surviving call (63.5) over 24 genomes. D75: window 140-182 -> 133-382 from 41 calls, deposited 363.",
-            "anno" : "TGF-beta-like protein CNPV162, short secreted canarypox TGF-beta-family homologue",
+            "anno" : "TGF-beta-like protein, short secreted canarypox TGF-beta-family homologue",
             "bit_cutoff" : 50,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3259,7 +3259,7 @@
          },
          "CNPV163_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 34->54, 0.8 x lowest surviving call (68.2) over 5 genomes. | D111 (14 Dec): bit_cutoff 54 -> 93.4, above its highest score at a locus another feature owns (separable; 7 shadow calls, 0 of 3 owned calls lost).",
-            "anno" : "Uncharacterised 98-residue protein CNPV163, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 98-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 93.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3274,7 +3274,7 @@
          },
          "CNPV164_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->162, 0.8 x lowest surviving call (202.6) over 1 genomes.",
-            "anno" : "Uncharacterised 92-residue protein CNPV164, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 92-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 162,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3289,7 +3289,7 @@
          },
          "CNPV167_Ig_like_domain_protein" : {
             "_note" : "D76b: bit_cutoff 30->82, 0.8 x lowest surviving call (102.8) over 26 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Immunoglobulin-like domain protein, avipoxvirus 282E4 orthologue of canarypox CNPV167",
+            "anno" : "Immunoglobulin-like domain protein, avipoxvirus 282E4 orthologue of canarypox",
             "bit_cutoff" : 82,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3321,7 +3321,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 68->110, 0.8 x lowest surviving call (137.5) over 4 genomes. D75: window 308-347 -> 312-357 from 7 calls.",
-            "anno" : "Ankyrin repeat/F-box family protein CNPV185, canarypox ANK paralogue absent from fowlpox",
+            "anno" : "Ankyrin repeat/F-box family protein, canarypox ANK paralogue absent from fowlpox",
             "bit_cutoff" : 110,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3351,7 +3351,7 @@
          },
          "CNPV195_hypothetical_protein" : {
             "_note" : "9 Dec 2026: bit_cutoff 30 -> 32 from the annotator trace (audit1): highest distant secondary hit 31.6, lowest best hit in a depositing taxon 401.0; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 178-201 -> 137-201 from 20 calls. | D80 (Jim, 14 Dec): \"that is a different protein, drop the symbol\". gene_symbol 'CNPV195' removed - this profile does not model the gene that symbol names. | D111 (14 Dec): bit_cutoff 32 -> 63, above its highest score at a locus another feature owns (separable; 19 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterised protein ASN15_gp112, turkeypox ORF distantly related to canarypox CNPV195",
+            "anno" : "Uncharacterised protein ASN15_gp112, turkeypox ORF distantly related to canarypox",
             "bit_cutoff" : 63,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3383,7 +3383,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 59->95, 0.8 x lowest surviving call (119.8) over 7 genomes. | D111 (14 Dec): bit_cutoff 95 -> 123.1, above its highest score at a locus another feature owns (separable; 10 shadow calls, 0 of 13 owned calls lost).",
-            "anno" : "Circovirus replication-associated (Rep)-like protein CNPV200, P-loop-containing canarypox ORF",
+            "anno" : "Circovirus replication-associated (Rep)-like protein, P-loop-containing canarypox ORF",
             "bit_cutoff" : 123.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3397,7 +3397,7 @@
          },
          "CNPV204_conserved_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->39, 0.8 x lowest surviving call (49.7) over 8 genomes. D75: window 57-64 -> 51-66 from 14 calls.",
-            "anno" : "Uncharacterised 61-residue protein CNPV204, canarypox ORF fragmented in fowlpox",
+            "anno" : "Uncharacterised 61-residue protein, canarypox ORF fragmented in fowlpox",
             "bit_cutoff" : 39,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3429,7 +3429,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->37, 0.8 x lowest surviving call (47.4) over 27 genomes.",
-            "anno" : "Deoxycytidine/deoxyguanosine kinase-like protein, avipoxvirus orthologue of canarypox CNPV213",
+            "anno" : "Deoxycytidine/deoxyguanosine kinase-like protein, avipoxvirus orthologue of canarypox",
             "bit_cutoff" : 37,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3459,7 +3459,7 @@
          },
          "CNPV230_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 58->93, 0.8 x lowest surviving call (116.3) over 5 genomes. D75: window 61-68 -> 62-70 from 9 calls.",
-            "anno" : "Uncharacterised 65-residue protein CNPV230, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 65-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 93,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3491,7 +3491,7 @@
          },
          "CNPV250_conserved_hypothetical_protein" : {
             "_note" : "D75: window 93-104 -> 61-100 from 30 calls.",
-            "anno" : "Uncharacterised 99-residue protein CNPV250, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 99-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3524,7 +3524,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (45.1) over 12 genomes. D75: window 183-206 -> 150-223 from 20 calls. | D111 (14 Dec): bit_cutoff 36 -> 46.1, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 19 owned calls lost).",
-            "anno" : "Interleukin-18-binding-protein-family Ig-domain protein CNPV284, divergent at IL-18-binding residues",
+            "anno" : "Interleukin-18-binding-protein-family Ig-domain protein, divergent at IL-18-binding residues",
             "bit_cutoff" : 46.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3538,7 +3538,7 @@
             "upstream_ext" : 1
          },
          "CNPV288_C_type_lectin_like_protein" : {
-            "anno" : "C-type lectin-like protein CNPV288, canarypox lectin paralogue without a fowlpox orthologue",
+            "anno" : "C-type lectin-like protein, canarypox lectin paralogue without a fowlpox orthologue",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3566,7 +3566,7 @@
             "upstream_ext" : 1
          },
          "CNPV292_hypothetical_protein" : {
-            "anno" : "Uncharacterised 74-residue protein CNPV292, canarypox ORF of unknown function",
+            "anno" : "Uncharacterised 74-residue protein, canarypox ORF of unknown function",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3581,7 +3581,7 @@
          },
          "CNPV306_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->26, 0.8 x lowest surviving call (33.1) over 6 genomes. D75: window 67-76 -> 64-99 from 12 calls.",
-            "anno" : "Uncharacterised canarypox protein CNPV306, terminal-region ORF of unknown function",
+            "anno" : "Uncharacterised canarypox protein, terminal-region ORF of unknown function",
             "bit_cutoff" : 26,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3610,7 +3610,7 @@
             "upstream_ext" : 1
          },
          "CNPV317_hypothetical_protein" : {
-            "anno" : "Uncharacterised canarypox protein CNPV317, possible EFc/TM family fragment",
+            "anno" : "Uncharacterised canarypox protein, possible EFc/TM family fragment",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3642,7 +3642,7 @@
          },
          "C_type_lectin_like_protein" : {
             "_note" : "D75: window 115-131 -> 117-158 from 44 calls. | D111 (14 Dec): bit_cutoff 30 -> 63, above its highest score at a locus another feature owns (separable; 14 shadow calls, 0 of 30 owned calls lost).",
-            "anno" : "C-type lectin-like protein FPV003/FPV258, avipoxvirus terminal-region lectin paralogue",
+            "anno" : "C-type lectin-like protein, avipoxvirus terminal-region lectin paralogue",
             "bit_cutoff" : 63,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3659,7 +3659,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (45.1) over 21 genomes. D75: window 191-216 -> 158-220 from 35 calls.",
-            "anno" : "C-type lectin-like protein CNPV003/CNPV326, ITR-duplicated A40R-like lectin",
+            "anno" : "C-type lectin-like protein, ITR-duplicated A40R-like lectin",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3672,7 +3672,7 @@
             "upstream_ext" : 1
          },
          "C_type_lectin_like_protein_3" : {
-            "anno" : "C-type lectin-like protein CNPV035, avipoxvirus NK-receptor-like lectin paralogue",
+            "anno" : "C-type lectin-like protein, avipoxvirus NK-receptor-like lectin paralogue",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3689,7 +3689,7 @@
                "17283339"
             ],
             "_note" : "D76b: bit_cutoff 158->253, 0.8 x lowest surviving call (316.6) over 27 genomes. D75: window 209-239 -> 212-280 from 36 calls.",
-            "anno" : "mRNA-decapping enzyme D10, Nudix/MutT hydrolase (orthologue of Orthopoxvirus D10R)",
+            "anno" : "mRNA-decapping enzyme D10, Nudix/MutT hydrolase",
             "bit_cutoff" : 253,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3708,7 +3708,7 @@
                "9636376"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1068.9 over 27 audited genomes, audit1), cap 500. D75: window 596-675 -> 549-670 from 35 calls.",
-            "anno" : "Nucleoside triphosphate phosphohydrolase I (NPH-I, D11) (orthologue of Orthopoxvirus D11L)",
+            "anno" : "Nucleoside triphosphate phosphohydrolase I (NPH-I, D11)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3727,7 +3727,7 @@
                "2552660"
             ],
             "_note" : "D76b: bit_cutoff 238->381, 0.8 x lowest surviving call (476.9) over 27 genomes. D75: window 271-313 -> 268-312 from 36 calls.",
-            "anno" : "mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit (orthologue of Orthopoxvirus D12L)",
+            "anno" : "mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit",
             "bit_cutoff" : 381,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3746,7 +3746,7 @@
                "17055024"
             ],
             "_note" : "D76b: bit_cutoff 493->500, 0.8 x lowest surviving call (986.1) over 27 genomes. D75: window 518-586 -> 481-582 from 36 calls.",
-            "anno" : "Scaffold protein D13 (rifampicin-resistance protein) (orthologue of Orthopoxvirus D13L)",
+            "anno" : "Scaffold protein D13 (rifampicin-resistance protein)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3765,7 +3765,7 @@
                "2164023"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1359.0 over 27 audited genomes, audit1), cap 500. D75: window 795-903 -> 803-896 from 36 calls.",
-            "anno" : "mRNA capping enzyme large (catalytic) subunit D1 (orthologue of Orthopoxvirus D1R)",
+            "anno" : "mRNA capping enzyme large (catalytic) subunit D1",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3784,7 +3784,7 @@
                "2024484"
             ],
             "_note" : "D76b: bit_cutoff 75->120, 0.8 x lowest surviving call (150.2) over 27 genomes. D75: window 125-148 -> 127-150 from 36 calls.",
-            "anno" : "Virion core protein D2, 17 kDa core structural protein (orthologue of Orthopoxvirus D2L)",
+            "anno" : "Virion core protein D2, 17 kDa core structural protein",
             "bit_cutoff" : 120,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3803,7 +3803,7 @@
                "2024484"
             ],
             "_note" : "D76b: bit_cutoff 149->238, 0.8 x lowest surviving call (298.1) over 27 genomes. D75: window 253-286 -> 254-285 from 36 calls.",
-            "anno" : "Virion core protein D3, 27 kDa core structural protein (orthologue of Orthopoxvirus D3R)",
+            "anno" : "Virion core protein D3, 27 kDa core structural protein",
             "bit_cutoff" : 238,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3822,7 +3822,7 @@
                "8389453"
             ],
             "_note" : "D76b: bit_cutoff 137->220, 0.8 x lowest surviving call (275.4) over 28 genomes. D75: window 172-231 -> 149-233 from 37 calls.",
-            "anno" : "Uracil-DNA glycosylase D4 (OPG116, EC 3.2.2.27), also the DNA polymerase processivity (orthologue of Orthopoxvirus D4R)",
+            "anno" : "Uracil-DNA glycosylase D4 (EC 3.2.2.27), also the DNA polymerase processivity",
             "bit_cutoff" : 220,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3841,7 +3841,7 @@
                "7636979"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1399.4 over 27 audited genomes, audit1), cap 500. D75: window 743-838 -> 751-835 from 36 calls.",
-            "anno" : "NTPase D5 (nucleic-acid-independent nucleoside triphosphatase, primase-helicase) (orthologue of Orthopoxvirus D5R)",
+            "anno" : "NTPase D5 (nucleic-acid-independent nucleoside triphosphatase, primase-helicase)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3860,7 +3860,7 @@
                "2190222"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 63.8, above its highest score at a locus another feature owns (separable; 20 shadow calls, 0 of 35 owned calls lost).",
-            "anno" : "Early transcription factor VETF small (70 kDa) subunit (orthologue of Orthopoxvirus D6R)",
+            "anno" : "Early transcription factor VETF small (70 kDa) subunit",
             "bit_cutoff" : 63.8,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3898,7 +3898,7 @@
                "17881455"
             ],
             "_note" : "D76b: bit_cutoff 170->272, 0.8 x lowest surviving call (340.1) over 27 genomes. D75: window 200-244 -> 203-250 from 36 calls.",
-            "anno" : "mRNA-decapping enzyme D9, Nudix hydrolase (orthologue of Orthopoxvirus D9R)",
+            "anno" : "mRNA-decapping enzyme D9, Nudix hydrolase",
             "bit_cutoff" : 272,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3917,7 +3917,7 @@
                "11035794"
             ],
             "_note" : "D76b: bit_cutoff 72->116, 0.8 x lowest surviving call (146.0) over 28 genomes. D75: window 65-101 -> 67-138 from 37 calls.",
-            "anno" : "FAD-linked sulfhydryl oxidase E10 (OPG072, EC 1.8.3.2), ERV1/ALR family (orthologue of Orthopoxvirus E10R)",
+            "anno" : "FAD-linked sulfhydryl oxidase E10 (EC 1.8.3.2), ERV1/ALR family",
             "bit_cutoff" : 116,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3936,7 +3936,7 @@
                "8614998"
             ],
             "_note" : "D76b: bit_cutoff 79->126, 0.8 x lowest surviving call (158.3) over 28 genomes. D75: window 91-138 -> 93-139 from 37 calls.",
-            "anno" : "Virion core protein E11 (OPG073)",
+            "anno" : "Virion core protein E11",
             "bit_cutoff" : 126,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3955,7 +3955,7 @@
                "1670500"
             ],
             "_note" : "D76b: bit_cutoff 377->500, 0.8 x lowest surviving call (754.6) over 26 genomes. D75: window 443-500 -> 449-498 from 35 calls.",
-            "anno" : "Poly(A) polymerase catalytic subunit VP55 (E1) (orthologue of Orthopoxvirus E1L)",
+            "anno" : "Poly(A) polymerase catalytic subunit VP55 (E1)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3974,7 +3974,7 @@
                "19207726"
             ],
             "_note" : "D76b: bit_cutoff 397->500, 0.8 x lowest surviving call (794.7) over 27 genomes. D75: window 673-760 -> 668-781 from 36 calls.",
-            "anno" : "IEV morphogenesis protein E2 (F12/E2 complex) (orthologue of Orthopoxvirus E2L)",
+            "anno" : "IEV morphogenesis protein E2 (F12/E2 complex)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4012,7 +4012,7 @@
                "20116821"
             ],
             "_note" : "D76b: bit_cutoff 419->500, 0.8 x lowest surviving call (838.2) over 27 genomes. D75: window 534-605 -> 477-602 from 36 calls.",
-            "anno" : "Virion membrane assembly protein E6 (orthologue of Orthopoxvirus E6R)",
+            "anno" : "Virion membrane assembly protein E6",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4065,7 +4065,7 @@
          },
          "EFc_gene_family_protein" : {
             "_note" : "D76b: bit_cutoff 30->127, 0.8 x lowest surviving call (159.5) over 26 genomes. D75: window 114-136 -> 116-142 from 41 calls.",
-            "anno" : "EFc gene family protein (FPV247/FPV256 group), avipoxvirus-specific small gene family",
+            "anno" : "EFc gene family protein, avipoxvirus-specific small gene family",
             "bit_cutoff" : 127,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4082,7 +4082,7 @@
                "8052637"
             ],
             "_note" : "D76b: bit_cutoff 357->500, 0.8 x lowest surviving call (715.3) over 27 genomes. D75: window 416-470 -> 421-470 from 36 calls.",
-            "anno" : "Serine/threonine-protein kinase 2 (VPK2, OPG054), essential morphogenesis kinase (orthologue of Orthopoxvirus F10L)",
+            "anno" : "Serine/threonine-protein kinase 2 (VPK2), essential morphogenesis kinase",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4116,7 +4116,7 @@
                "11090164"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 299, half the lowest best-per-genome call (599.7 over 27 audited genomes, audit1), cap 500. D76b: bit_cutoff 299->479, 0.8 x lowest surviving call (599.7) over 27 genomes. D75: window 587-677 -> 552-672 from 36 calls.",
-            "anno" : "EEV maturation protein F12 (orthologue of Orthopoxvirus F12L)",
+            "anno" : "EEV maturation protein F12",
             "bit_cutoff" : 479,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4135,7 +4135,7 @@
                "1920620"
             ],
             "_note" : "D76b: bit_cutoff 339->500, 0.8 x lowest surviving call (678.3) over 27 genomes. D75: window 354-426 -> 359-424 from 36 calls.",
-            "anno" : "Palmitoylated EEV membrane protein F13 (VP37 / p37K) (orthologue of Orthopoxvirus F13L)",
+            "anno" : "Palmitoylated EEV membrane protein F13 (VP37 / p37K)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4169,7 +4169,7 @@
                "3617504"
             ],
             "_note" : "D76b: bit_cutoff 90->144, 0.8 x lowest surviving call (181.0) over 26 genomes. D75: window 107-120 -> 109-126 from 35 calls.",
-            "anno" : "DNA-binding virion phosphoprotein F17 (VP11, OPG062), 11 kDa",
+            "anno" : "DNA-binding virion phosphoprotein F17 (VP11), 11 kDa",
             "bit_cutoff" : 144,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4188,7 +4188,7 @@
                "8393252"
             ],
             "_note" : "D76b: bit_cutoff 98->158, 0.8 x lowest surviving call (198.0) over 27 genomes. D75: window 100-153 -> 125-164 from 36 calls.",
-            "anno" : "Deoxyuridine 5'-triphosphate nucleotidohydrolase (dUTPase, OPG046) (orthologue of Orthopoxvirus F2L)",
+            "anno" : "Deoxyuridine 5'-triphosphate nucleotidohydrolase",
             "bit_cutoff" : 158,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4207,7 +4207,7 @@
                "1309792"
             ],
             "_note" : "D76b: bit_cutoff 278->446, 0.8 x lowest surviving call (557.8) over 10 genomes. D75: window 283-342 -> 287-342 from 17 calls.",
-            "anno" : "Ribonucleotide reductase small subunit (F4) (orthologue of Orthopoxvirus F4L)",
+            "anno" : "Ribonucleotide reductase small subunit (F4)",
             "bit_cutoff" : 446,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4455,7 +4455,7 @@
                "15194761"
             ],
             "_note" : "D76b: bit_cutoff 348->500, 0.8 x lowest surviving call (696.0) over 28 genomes. D75: window 457-664 -> 475-671 from 37 calls.",
-            "anno" : "Metalloendopeptidase G1 (orthologue of Orthopoxvirus G1L)",
+            "anno" : "Metalloendopeptidase G1",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4474,7 +4474,7 @@
                "8523560"
             ],
             "_note" : "D76b: bit_cutoff 134->215, 0.8 x lowest surviving call (268.9) over 27 genomes. D75: window 211-249 -> 169-248 from 36 calls.",
-            "anno" : "Late transcription elongation factor G2 (orthologue of Orthopoxvirus G2R)",
+            "anno" : "Late transcription elongation factor G2",
             "bit_cutoff" : 215,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4493,7 +4493,7 @@
                "16912291"
             ],
             "_note" : "D76b: bit_cutoff 70->113, 0.8 x lowest surviving call (141.4) over 27 genomes. D75: window 72-109 -> 94-110 from 36 calls.",
-            "anno" : "Entry-fusion complex component G3 (orthologue of Orthopoxvirus G3L)",
+            "anno" : "Entry-fusion complex component G3",
             "bit_cutoff" : 113,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4512,7 +4512,7 @@
                "1994586"
             ],
             "_note" : "D76b: bit_cutoff 86->138, 0.8 x lowest surviving call (172.9) over 27 genomes. D75: window 117-132 -> 119-133 from 36 calls.",
-            "anno" : "Virion-associated glutaredoxin (orthologue of Orthopoxvirus G4L)",
+            "anno" : "Virion-associated glutaredoxin",
             "bit_cutoff" : 138,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4586,7 +4586,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 230->368, 0.8 x lowest surviving call (460.3) over 27 genomes. D75: window 322-379 -> 325-367 from 36 calls.",
-            "anno" : "SWPV2-ORF143",
+            "anno" : "Virion assembly protein G7, core protein precursor",
             "bit_cutoff" : 368,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4624,7 +4624,7 @@
                "9188589"
             ],
             "_note" : "D76b: bit_cutoff 208->334, 0.8 x lowest surviving call (417.5) over 27 genomes. D75: window 281-356 -> 285-369 from 35 calls.",
-            "anno" : "Myristoylated entry/fusion complex component G9 (orthologue of Orthopoxvirus G9R)",
+            "anno" : "Myristoylated entry/fusion complex component G9",
             "bit_cutoff" : 334,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4640,7 +4640,7 @@
          },
          "GNS1_SUR4" : {
             "_note" : "D76b: bit_cutoff 196->314, 0.8 x lowest surviving call (392.5) over 27 genomes. D75: window 169-321 -> 200-303 from 36 calls.",
-            "anno" : "GNS1/SUR4 (ELO family) elongase-like protein FPV048, CNPV068 orthologue",
+            "anno" : "GNS1/SUR4 (ELO family) elongase-like protein, CNPV068 orthologue",
             "bit_cutoff" : 314,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4655,7 +4655,7 @@
          },
          "G_protein_coupled_receptor_family_protei" : {
             "_note" : "D76b: bit_cutoff 148->237, 0.8 x lowest surviving call (297.0) over 28 genomes. D75: window 300-357 -> 300-355 from 50 calls.",
-            "anno" : "G protein-coupled receptor homolog FPV027/FPV021, 7TM chemokine-receptor-like protein",
+            "anno" : "G protein-coupled receptor homolog, 7TM chemokine-receptor-like protein",
             "bit_cutoff" : 237,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4669,7 +4669,7 @@
          },
          "G_protein_coupled_receptor_family_protei_2" : {
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 104 from the annotator trace (audit1): highest distant secondary hit 103.2, lowest best hit in a depositing taxon 472.2; 1 audited genome(s) lose a best hit below the new cutoff. D75: window 289-326 -> 293-344 from 36 calls.",
-            "anno" : "G protein-coupled chemokine receptor-like protein FPV206, 7TM protein",
+            "anno" : "G protein-coupled chemokine receptor-like protein, 7TM protein",
             "bit_cutoff" : 104,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4687,7 +4687,7 @@
                "1848923"
             ],
             "_note" : "D76b: bit_cutoff 138->221, 0.8 x lowest surviving call (276.6) over 28 genomes. D75: window 134-175 -> 134-176 from 37 calls.",
-            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (H1L, OPG106, EC 3.1.3.48) (orthologue of Orthopoxvirus H1L)",
+            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (EC 3.1.3.48)",
             "bit_cutoff" : 221,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4706,7 +4706,7 @@
                "15795260"
             ],
             "_note" : "D76b: bit_cutoff 132->303, 0.8 x lowest surviving call (379.8) over 27 genomes. D75: window 177-201 -> 180-201 from 36 calls.",
-            "anno" : "Entry-fusion complex essential component H2 (orthologue of Orthopoxvirus H2R)",
+            "anno" : "Entry-fusion complex essential component H2",
             "bit_cutoff" : 303,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4725,7 +4725,7 @@
                "10708453"
             ],
             "_note" : "D76b: bit_cutoff 209->334, 0.8 x lowest surviving call (418.3) over 27 genomes. D75: window 307-360 -> 311-359 from 36 calls.",
-            "anno" : "Immunodominant envelope protein p35 (Ag35) FPV140, vaccinia H3/OPG108 orthologue",
+            "anno" : "Immunodominant envelope protein p35 (Ag35), vaccinia H3 orthologue",
             "bit_cutoff" : 334,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4744,7 +4744,7 @@
                "1565650"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1393.2 over 26 audited genomes, audit1), cap 500. D75: window 750-846 -> 759-843 from 35 calls.",
-            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94 (H4) (orthologue of Orthopoxvirus H4L)",
+            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94 (H4)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4763,7 +4763,7 @@
                "8794318"
             ],
             "_note" : "D76b: bit_cutoff 78->125, 0.8 x lowest surviving call (157.1) over 27 genomes. D75: window 163-184 -> 161-191 from 36 calls.",
-            "anno" : "Viral late gene transcription factor 4 (H5R, OPG110), late transcription elongation factor",
+            "anno" : "Viral late gene transcription factor 4, late transcription elongation factor",
             "bit_cutoff" : 125,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4782,7 +4782,7 @@
                "2823264"
             ],
             "_note" : "D76b: bit_cutoff 222->356, 0.8 x lowest surviving call (445.7) over 27 genomes. D75: window 297-336 -> 301-335 from 36 calls.",
-            "anno" : "DNA topoisomerase type IB (H6) (orthologue of Orthopoxvirus H6R)",
+            "anno" : "DNA topoisomerase type IB (H6)",
             "bit_cutoff" : 356,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4801,7 +4801,7 @@
                "19553304"
             ],
             "_note" : "D76b: bit_cutoff 77->123, 0.8 x lowest surviving call (154.8) over 27 genomes. D75: window 142-162 -> 145-163 from 36 calls.",
-            "anno" : "Late protein H7, crescent membrane precursor formation factor (orthologue of Orthopoxvirus H7R)",
+            "anno" : "Late protein H7, crescent membrane precursor formation factor",
             "bit_cutoff" : 123,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4817,7 +4817,7 @@
          },
          "HAL3_domain_protein" : {
             "_note" : "D76b: bit_cutoff 123->219, 0.8 x lowest surviving call (273.9) over 26 genomes. D75: window 123-195 -> 166-195 from 35 calls.",
-            "anno" : "HAL3/PPCDC-like domain protein CNPV141, FPV114 orthologue",
+            "anno" : "HAL3/PPCDC-like domain protein, FPV114 orthologue",
             "bit_cutoff" : 219,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4906,7 +4906,7 @@
          },
          "HT_motif_family_protein_2__s3" : {
             "_note" : "D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 30->81, set just above this profile's own noise ceiling measured on the audit8 trace (2.6 calls/genome before; keeps 35/36 genomes). | D111 (14 Dec): bit_cutoff 81 -> 111.5, above its highest score at a locus another feature owns (separable; 21 shadow calls, 0 of 14 owned calls lost).",
-            "anno" : "HT-motif (His-X-X-Thr) gene family protein CNPV282, canarypox paralogue of FPV209",
+            "anno" : "HT-motif (His-X-X-Thr) gene family protein, canarypox paralogue of",
             "bit_cutoff" : 111.5,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4923,7 +4923,7 @@
                "10729156"
             ],
             "_note" : "D76b: bit_cutoff 54->87, 0.8 x lowest surviving call (109.4) over 26 genomes. D75: window 78-110 -> 80-111 from 34 calls.",
-            "anno" : "HT-motif (His-X-X-Thr) gene family protein FPV147, short avipoxvirus paralogue of unknown function",
+            "anno" : "HT-motif (His-X-X-Thr) gene family protein, short avipoxvirus paralogue of unknown function",
             "bit_cutoff" : 87,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4940,7 +4940,7 @@
                "10729156"
             ],
             "_note" : "D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 30 -> 65.7, above its highest score at a locus another feature owns (separable; 69 shadow calls, 0 of 21 owned calls lost).",
-            "anno" : "HT-motif (His-X-X-Thr) gene family protein FPV156, avipoxvirus-specific paralogue of unknown function",
+            "anno" : "HT-motif (His-X-X-Thr) gene family protein, avipoxvirus-specific paralogue of unknown function",
             "bit_cutoff" : 65.7,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4954,7 +4954,7 @@
          },
          "HT_motif_family_protein__s1" : {
             "_note" : "D76b: bit_cutoff 30->34, 0.8 x lowest surviving call (43.1) over 27 genomes. D75: window 79-98 -> 79-113 from 41 calls. | D111 (14 Dec): bit_cutoff 34 -> 44.1, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 35 owned calls lost).",
-            "anno" : "HT motif gene family protein FPV067, avipoxvirus paralogue",
+            "anno" : "HT motif gene family protein, avipoxvirus paralogue",
             "bit_cutoff" : 44.1,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5015,7 +5015,7 @@
                "9371587"
             ],
             "_note" : "D76b: bit_cutoff 263->421, 0.8 x lowest surviving call (526.6) over 27 genomes. D75: window 290-329 -> 252-331 from 36 calls.",
-            "anno" : "Telomere-binding protein I1, DNA-binding virion core protein (orthologue of Orthopoxvirus I1L)",
+            "anno" : "Telomere-binding protein I1, DNA-binding virion core protein",
             "bit_cutoff" : 421,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5052,7 +5052,7 @@
                "10419472"
             ],
             "_note" : "D76b: bit_cutoff 140->225, 0.8 x lowest surviving call (281.6) over 28 genomes. D75: window 266-315 -> 247-314 from 37 calls.",
-            "anno" : "Single-stranded DNA-binding phosphoprotein I3 (orthologue of Orthopoxvirus I3L)",
+            "anno" : "Single-stranded DNA-binding phosphoprotein I3",
             "bit_cutoff" : 225,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5071,7 +5071,7 @@
                "18701595"
             ],
             "_note" : "D76b: bit_cutoff 65->104, 0.8 x lowest surviving call (130.2) over 27 genomes. D75: window 75-85 -> 76-87 from 36 calls.",
-            "anno" : "Small hydrophobic virion membrane protein I5 (I5L, OPG081), enhances replication and virulence",
+            "anno" : "Small hydrophobic virion membrane protein I5, enhances replication and virulence",
             "bit_cutoff" : 104,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5090,7 +5090,7 @@
                "14512543"
             ],
             "_note" : "D76b: bit_cutoff 287->460, 0.8 x lowest surviving call (575.1) over 27 genomes. D75: window 366-414 -> 371-413 from 36 calls.",
-            "anno" : "Telomere-binding protein I6 (OPG082), genome encapsidation factor",
+            "anno" : "Telomere-binding protein I6, genome encapsidation factor",
             "bit_cutoff" : 460,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5109,7 +5109,7 @@
                "12163618"
             ],
             "_note" : "D76b: bit_cutoff 290->465, 0.8 x lowest surviving call (581.3) over 28 genomes. D75: window 253-446 -> 344-445 from 37 calls.",
-            "anno" : "Core cysteine proteinase I7 (OPG083), AG/X maturational protease",
+            "anno" : "Core cysteine proteinase I7, AG/X maturational protease",
             "bit_cutoff" : 465,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5128,7 +5128,7 @@
                "1332061"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1117.8) over 26 genomes. D75: window 638-722 -> 646-718 from 35 calls.",
-            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8) (orthologue of Orthopoxvirus I8R)",
+            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5144,7 +5144,7 @@
          },
          "Ig_like_domain_protein" : {
             "_note" : "D76b: bit_cutoff 73->89, 0.8 x lowest surviving call (112.5) over 27 genomes. D75: window 221-256 -> 218-256 from 36 calls.",
-            "anno" : "Immunoglobulin-like domain protein FPV016, predicted surface protein (CNPV032 counterpart)",
+            "anno" : "Immunoglobulin-like domain protein, predicted surface protein",
             "bit_cutoff" : 89,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5162,7 +5162,7 @@
                "12208937"
             ],
             "_note" : "D76b: bit_cutoff 99->158, 0.8 x lowest surviving call (198.4) over 28 genomes. D75: window 94-156 -> 139-157 from 37 calls.",
-            "anno" : "Virion assembly protein J1, IMV membrane protein (orthologue of Orthopoxvirus J1R)",
+            "anno" : "Virion assembly protein J1, IMV membrane protein",
             "bit_cutoff" : 158,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5181,7 +5181,7 @@
                "6842679"
             ],
             "_note" : "D76b: bit_cutoff 122->196, 0.8 x lowest surviving call (245.4) over 27 genomes. D75: window 168-197 -> 171-205 from 36 calls.",
-            "anno" : "Thymidine kinase (OPG101, EC 2.7.1.21) (orthologue of Orthopoxvirus J2R)",
+            "anno" : "Thymidine kinase (EC 2.7.1.21)",
             "bit_cutoff" : 196,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5200,7 +5200,7 @@
                "1313572"
             ],
             "_note" : "D76b: bit_cutoff 235->377, 0.8 x lowest surviving call (471.5) over 27 genomes. D75: window 282-326 -> 285-325 from 36 calls.",
-            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase (orthologue of Orthopoxvirus J3R)",
+            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase",
             "bit_cutoff" : 377,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5238,7 +5238,7 @@
                "42405773"
             ],
             "_note" : "D76b: bit_cutoff 71->185, 0.8 x lowest surviving call (232.3) over 27 genomes. D75: window 128-145 -> 130-145 from 36 calls.",
-            "anno" : "Entry-fusion complex component J5 (J5L, OPG104), late virion membrane protein",
+            "anno" : "Entry-fusion complex component J5, late virion membrane protein",
             "bit_cutoff" : 185,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5276,7 +5276,7 @@
                "1641985"
             ],
             "_note" : "D76b: bit_cutoff 283->453, 0.8 x lowest surviving call (566.6) over 27 genomes. D75: window 329-379 -> 315-377 from 36 calls.",
-            "anno" : "Serine proteinase inhibitor SPI-3 (K2), cell-cell fusion inhibitor (orthologue of Orthopoxvirus K2L)",
+            "anno" : "Serine proteinase inhibitor SPI-3 (K2), cell-cell fusion inhibitor",
             "bit_cutoff" : 453,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5295,7 +5295,7 @@
                "8083978"
             ],
             "_note" : "D76b: bit_cutoff 223->357, 0.8 x lowest surviving call (446.8) over 27 genomes. D75: window 228-257 -> 231-257 from 36 calls.",
-            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated (orthologue of Orthopoxvirus L1R)",
+            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated",
             "bit_cutoff" : 357,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5314,7 +5314,7 @@
                "16282472"
             ],
             "_note" : "D76b: bit_cutoff 142->430, 0.8 x lowest surviving call (538.5) over 27 genomes. D75: window 282-321 -> 283-320 from 36 calls.",
-            "anno" : "Internal virion protein L3/FP4, required for early gene transcription (orthologue of Orthopoxvirus L3L)",
+            "anno" : "Internal virion protein L3/FP4, required for early gene transcription",
             "bit_cutoff" : 430,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5333,7 +5333,7 @@
                "8009841"
             ],
             "_note" : "D76b: bit_cutoff 138->294, 0.8 x lowest surviving call (367.9) over 27 genomes. D75: window 237-269 -> 240-268 from 36 calls.",
-            "anno" : "Nucleic acid binding virion core protein VP8, 25 kDa core protein precursor (orthologue of Orthopoxvirus L4R)",
+            "anno" : "Nucleic acid binding virion core protein VP8, 25 kDa core protein precursor",
             "bit_cutoff" : 294,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5369,7 +5369,7 @@
                "16103150"
             ],
             "_note" : "D76b: bit_cutoff 88->141, 0.8 x lowest surviving call (177.2) over 27 genomes. D75: window 117-137 -> 91-139 from 36 calls.",
-            "anno" : "Entry-fusion complex membrane protein L5 (orthologue of Orthopoxvirus L5R)",
+            "anno" : "Entry-fusion complex membrane protein L5",
             "bit_cutoff" : 141,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5534,7 +5534,7 @@
                "25690795"
             ],
             "_note" : "D76b: bit_cutoff 30->57, 0.8 x lowest surviving call (72.0) over 28 genomes. | D102 (14 Dec): bit 57->106, set just above this profile's own noise ceiling measured on the audit8 trace (23.0 calls/genome before; keeps 34/37 genomes).",
-            "anno" : "Ankyrin repeat gene family protein FPV230, short fowlpox paralogue",
+            "anno" : "Ankyrin repeat gene family protein, short fowlpox paralogue",
             "bit_cutoff" : 106,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5714,7 +5714,7 @@
                "36014996"
             ],
             "_note" : "D76b: bit_cutoff 195->220, 0.8 x lowest surviving call (275.4) over 27 genomes. | D111 (14 Dec): bit_cutoff 220 -> 432.8, above its highest score at a locus another feature owns (separable; 50 shadow calls, 0 of 8 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box family protein, flamingopox/pigeonpox paralogue of the CNPV044 group",
+            "anno" : "Ankyrin repeat/F-box family protein, flamingopox/pigeonpox paralogue of the group",
             "bit_cutoff" : 432.8,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5768,7 +5768,7 @@
                "23427151"
             ],
             "_note" : "D76b: bit_cutoff 60->127, 0.8 x lowest surviving call (159.1) over 28 genomes.",
-            "anno" : "Ankyrin repeat/F-box protein CNPV019, FPV014-like Skp1/cullin-1-binding paralogue",
+            "anno" : "Ankyrin repeat/F-box protein, FPV014-like Skp1/cullin-1-binding paralogue",
             "bit_cutoff" : 127,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5822,7 +5822,7 @@
                "19812151"
             ],
             "_note" : "D76b: bit_cutoff 29->47, 0.8 x lowest surviving call (58.9) over 28 genomes. D75: window 31-36 -> 33-39 from 38 calls.",
-            "anno" : "Entry-fusion complex protein O3 (OPG076), 34-residue avipoxvirus orthologue",
+            "anno" : "Entry-fusion complex protein O3, 34-residue avipoxvirus orthologue",
             "bit_cutoff" : 47,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5840,7 +5840,7 @@
                "10729156"
             ],
             "_note" : "D76b: bit_cutoff 50->81, 0.8 x lowest surviving call (101.3) over 27 genomes. D75: window 96-110 -> 98-117 from 36 calls.",
-            "anno" : "MC089L-like protein FPV145/CNPV191, molluscum contagiosum MC089L homologue",
+            "anno" : "MC089L-like protein, molluscum contagiosum MC089L homologue",
             "bit_cutoff" : 81,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5855,7 +5855,7 @@
          },
          "N1R_p28_family_protein" : {
             "_note" : "D76b: bit_cutoff 83->134, 0.8 x lowest surviving call (167.9) over 28 genomes. | D102 (14 Dec): bit 134->165, set just above this profile's own noise ceiling measured on the audit8 trace (3.3 calls/genome before; keeps 37/37 genomes). | D111 (14 Dec): bit_cutoff 165 -> 168.9, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 36 owned calls lost).",
-            "anno" : "N1R/p28 KilA-N family protein (CNPV103 group), uncharacterised avipoxvirus paralogue",
+            "anno" : "N1R/p28 KilA-N family protein, uncharacterised avipoxvirus paralogue",
             "bit_cutoff" : 168.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5921,7 +5921,7 @@
                "2836548"
             ],
             "_note" : "D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 60->118, set just above this profile's own noise ceiling measured on the audit8 trace (7.7 calls/genome before; keeps 35/37 genomes).",
-            "anno" : "N1R/p28 KilA-N family protein FPV236 (BamHI-ORF10), CNPV305-related paralogue",
+            "anno" : "N1R/p28 KilA-N family protein, CNPV305-related paralogue",
             "bit_cutoff" : 118,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5935,7 +5935,7 @@
          },
          "N1R_p28_family_protein_5" : {
             "_note" : "D76b: bit_cutoff 30->78, 0.8 x lowest surviving call (98.2) over 28 genomes. | D102 (14 Dec): bit 78->151, set just above this profile's own noise ceiling measured on the audit8 trace (8.6 calls/genome before; keeps 35/37 genomes). | D109 (14 Dec): window 226-260 -> 173-260, emitted lengths within 0.7-1.3x median (241 aa) over 35 intact-genome calls.",
-            "anno" : "N1R/p28 KilA-N family protein FPV159, CNPV207-related avipoxvirus paralogue",
+            "anno" : "N1R/p28 KilA-N family protein, CNPV207-related avipoxvirus paralogue",
             "bit_cutoff" : 151,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5950,7 +5950,7 @@
          },
          "N1R_p28_family_protein_6" : {
             "_note" : "D76b: bit_cutoff 37->60, 0.8 x lowest surviving call (75.1) over 28 genomes. | D102 (14 Dec): bit 60->93, set just above this profile's own noise ceiling measured on the audit8 trace (10.0 calls/genome before; keeps 36/37 genomes). | D109 (14 Dec): copy_num withheld, emitted length incoherent (64% of 36 calls within 0.7-1.3x median 157 aa).",
-            "anno" : "N1R/p28 KilA-N family protein FPV161, short avipoxvirus p28-like paralogue",
+            "anno" : "N1R/p28 KilA-N family protein, short avipoxvirus p28-like paralogue",
             "bit_cutoff" : 93,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5964,7 +5964,7 @@
          },
          "N1R_p28_family_protein_7" : {
             "_note" : "D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "N1R/p28 KilA-N family protein CNPV202, canarypox-group avipoxvirus paralogue",
+            "anno" : "N1R/p28 KilA-N family protein, canarypox-group avipoxvirus paralogue",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5978,7 +5978,7 @@
          },
          "NGF" : {
             "_note" : "D76b: bit_cutoff 30->42, 0.8 x lowest surviving call (52.8) over 25 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Beta-nerve growth factor homolog FPV072, secreted neurotrophin-like protein (CNPV099)",
+            "anno" : "Beta-nerve growth factor homolog, secreted neurotrophin-like protein",
             "bit_cutoff" : 42,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6028,7 +6028,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 236->388, 0.8 x lowest surviving call (485.7) over 4 genomes. D75: window 293-330 -> 295-329 from 9 calls.",
-            "anno" : "Circovirus replication-associated (Rep)-like protein CNPV153, first Rep homologue found in a poxvirus",
+            "anno" : "Circovirus replication-associated (Rep)-like protein, first Rep homologue found in a poxvirus",
             "bit_cutoff" : 388,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6056,7 +6056,7 @@
          },
          "US_ORF2" : {
             "_note" : "D76b: bit_cutoff 127->203, 0.8 x lowest surviving call (254.2) over 14 genomes. D75: window 131-148 -> 113-149 from 18 calls.",
-            "anno" : "Uncharacterized protein FPV250, Marek's disease virus US ORF2-like terminal-region ORF",
+            "anno" : "Uncharacterized protein, Marek's disease virus US ORF2-like terminal-region ORF",
             "bit_cutoff" : 203,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6070,7 +6070,7 @@
          },
          "V_type_Ig_domain" : {
             "_note" : "D76b: bit_cutoff 30->48, 0.8 x lowest surviving call (61.2) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "V-type immunoglobulin-domain protein FPV199, avipoxvirus Ig-superfamily surface protein",
+            "anno" : "V-type immunoglobulin-domain protein, avipoxvirus Ig-superfamily surface protein",
             "bit_cutoff" : 48,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6084,7 +6084,7 @@
          },
          "V_type_Ig_domain_2" : {
             "_note" : "D76b: bit_cutoff 67->375, 0.8 x lowest surviving call (469.2) over 15 genomes. D75: window 224-280 -> 248-278 from 18 calls.",
-            "anno" : "V-type immunoglobulin domain protein FPV200, avipoxvirus Ig paralogue",
+            "anno" : "V-type immunoglobulin domain protein, avipoxvirus Ig paralogue",
             "bit_cutoff" : 375,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6101,7 +6101,7 @@
                "2165135"
             ],
             "_note" : "D76b: bit_cutoff 77->124, 0.8 x lowest surviving call (155.2) over 26 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Ig-like V-type domain protein FPV055, HindIII-D region surface protein",
+            "anno" : "Ig-like V-type domain protein, HindIII-D region surface protein",
             "bit_cutoff" : 124,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6118,7 +6118,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 95->153, 0.8 x lowest surviving call (191.8) over 25 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Ig-like domain protein CNPV166, B19R-like Ig-superfamily protein, canarypox-clade counterpart of FPV125",
+            "anno" : "Ig-like domain protein, B19R-like Ig-superfamily protein, canarypox-clade counterpart of",
             "bit_cutoff" : 153,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6135,7 +6135,7 @@
                "10729156"
             ],
             "_note" : "D76b: bit_cutoff 62->143, 0.8 x lowest surviving call (179.9) over 25 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 143 -> 450.9, above its highest score at a locus another feature owns (separable; 59 shadow calls, 0 of 11 owned calls lost).",
-            "anno" : "V-type Ig domain protein FPV125, fowlpox Ig-superfamily surface protein, FPV055 paralogue",
+            "anno" : "V-type Ig domain protein, fowlpox Ig-superfamily surface protein, paralogue",
             "bit_cutoff" : 450.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6177,7 +6177,7 @@
          },
          "V_type_Ig_domain_protein_3" : {
             "_note" : "D76b: bit_cutoff 60->217, 0.8 x lowest surviving call (272.3) over 12 genomes. D75: window 435-497 -> 437-597 from 26 calls. | D97 (14 Dec): repaired broken annotation text, was 'Putative Immunoglobulin domain protein, -related V-set paralogue'.",
-            "anno" : "Immunoglobulin-like domain protein CNPV320, FPV017-related V-set paralogue",
+            "anno" : "Immunoglobulin-like domain protein, FPV017-related V-set paralogue",
             "bit_cutoff" : 217,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6194,7 +6194,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 31->49, 0.8 x lowest surviving call (62.4) over 28 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 49->134, set just above this profile's own noise ceiling measured on the audit8 trace (3.2 calls/genome before; keeps 36/37 genomes). | D111 (14 Dec): bit_cutoff 134 -> 220.6, above its highest score at a locus another feature owns (separable; 16 shadow calls, 0 of 22 owned calls lost).",
-            "anno" : "V-type immunoglobulin domain protein FPV017, avipoxvirus Ig-domain paralogue",
+            "anno" : "V-type immunoglobulin domain protein, avipoxvirus Ig-domain paralogue",
             "bit_cutoff" : 220.6,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6211,7 +6211,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->82, 0.8 x lowest surviving call (103.2) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 82 -> 216.3, above its highest score at a locus another feature owns (separable; 58 shadow calls, 0 of 8 owned calls lost).",
-            "anno" : "Ig-like domain protein CNPV313, avipoxvirus Ig-superfamily paralogue",
+            "anno" : "Ig-like domain protein, avipoxvirus Ig-superfamily paralogue",
             "bit_cutoff" : 216.3,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6228,7 +6228,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->99, 0.8 x lowest surviving call (124.8) over 27 genomes. D75: window 231-260 -> 227-280 from 36 calls.",
-            "anno" : "Ig domain gene family protein CNPV033, canarypox group 1 terminal-region paralogue",
+            "anno" : "Ig domain gene family protein, canarypox group 1 terminal-region paralogue",
             "bit_cutoff" : 99,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6245,7 +6245,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->73, 0.8 x lowest surviving call (92.4) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 73 -> 214.4, above its highest score at a locus another feature owns (separable; 76 shadow calls, 0 of 14 owned calls lost).",
-            "anno" : "Ig domain gene family protein CNPV313, canarypox group 1 terminal-region paralogue of CNPV033",
+            "anno" : "Ig domain gene family protein, canarypox group 1 terminal-region paralogue of",
             "bit_cutoff" : 214.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6276,7 +6276,7 @@
                "9658122"
             ],
             "_note" : "D76b: bit_cutoff 312->500, 0.8 x lowest surviving call (625.5) over 27 genomes. D75: window 745-866 -> 740-866 from 36 calls.",
-            "anno" : "Alkaline phosphodiesterase I / PC-1 homolog FPV030 (EC 3.1.4.1), nonessential, early and late",
+            "anno" : "Alkaline phosphodiesterase I / PC-1 homolog (EC 3.1.4.1), nonessential, early and late",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -6345,7 +6345,7 @@
                "10729156"
             ],
             "_note" : "D76b: bit_cutoff 30->48, 0.8 x lowest surviving call (60.1) over 26 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 48 -> 66.1, above its highest score at a locus another feature owns (separable; 54 shadow calls, 0 of 17 owned calls lost).",
-            "anno" : "beta-NGF-like protein FPV076, venom-NGF-related secreted growth factor homologue",
+            "anno" : "beta-NGF-like protein, venom-NGF-related secreted growth factor homologue",
             "bit_cutoff" : 66.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6362,7 +6362,7 @@
                "8279127"
             ],
             "_note" : "D76b: bit_cutoff 30->189, 0.8 x lowest surviving call (237.3) over 27 genomes. D75: window 202-252 -> 205-254 from 37 calls.",
-            "anno" : "Deoxycytidine kinase FPV151 (EC 2.7.1.74), second avipoxvirus dCK paralogue",
+            "anno" : "Deoxycytidine kinase (EC 2.7.1.74), second avipoxvirus dCK paralogue",
             "bit_cutoff" : 189,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -6414,7 +6414,7 @@
                "2177084"
             ],
             "_note" : "D81 (14 Dec): merged from 2 over-split profiles [immunodominant_virion_protein,immunodominant_virion_protein_2]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (4 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 37->104, 0.8 x lowest surviving call (130.6) over 33 genomes.",
-            "anno" : "Immunodominant 39 kDa virion surface protein FPV168, serine-rich 12-residue repeats, A4L homolog",
+            "anno" : "Immunodominant 39 kDa virion surface protein, serine-rich 12-residue repeats, A4L homolog",
             "bit_cutoff" : 104,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6428,7 +6428,7 @@
          },
          "interleukin_10" : {
             "_note" : "D76b: bit_cutoff 35->196, 0.8 x lowest surviving call (245.7) over 13 genomes. D75: window 145-201 -> 148-204 from 21 calls.",
-            "anno" : "Interleukin-10-like protein CNPV018, secreted avipoxvirus IL-10 homolog",
+            "anno" : "Interleukin-10-like protein, secreted avipoxvirus IL-10 homolog",
             "bit_cutoff" : 196,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6442,7 +6442,7 @@
          },
          "interleukin_binding_protein" : {
             "_note" : "D76b: bit_cutoff 50->80, 0.8 x lowest surviving call (100.1) over 23 genomes. D75: window 151-184 -> 155-223 from 31 calls.",
-            "anno" : "Interleukin-binding protein FPV073, predicted secreted cytokine-binding protein (CNPV100)",
+            "anno" : "Interleukin-binding protein, predicted secreted cytokine-binding protein",
             "bit_cutoff" : 80,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6459,7 +6459,7 @@
                "11160666"
             ],
             "_note" : "D76b: bit_cutoff 370->500, 0.8 x lowest surviving call (741.1) over 24 genomes. D75: window 436-501 -> 441-518 from 33 calls.",
-            "anno" : "Class II cyclobutane pyrimidine dimer photolyase FPV158 (EC 4.1.99.3), UV damage repair enzyme",
+            "anno" : "Class II cyclobutane pyrimidine dimer photolyase (EC 4.1.99.3), UV damage repair enzyme",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6476,7 +6476,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 40->64, 0.8 x lowest surviving call (80.1) over 27 genomes. D75: window 64-75 -> 65-76 from 36 calls.",
-            "anno" : "Virion membrane protein A13 homolog FPV178, IMV membrane protein",
+            "anno" : "Virion membrane protein A13 homolog, IMV membrane protein",
             "bit_cutoff" : 64,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -6491,7 +6491,7 @@
          },
          "putative_interleukin_binding_protein" : {
             "_note" : "D76b: bit_cutoff 30->44, 0.8 x lowest surviving call (55.5) over 27 genomes. D75: window 116-146 -> 118-156 from 36 calls.",
-            "anno" : "Putative interleukin-binding protein FPV214 (13.7 kDa), CNPV289 counterpart",
+            "anno" : "Putative interleukin-binding protein (13.7 kDa), counterpart",
             "bit_cutoff" : 44,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -6506,7 +6506,7 @@
          },
          "transcriptional_regulator" : {
             "_note" : "D76b: bit_cutoff 60->77, 0.8 x lowest surviving call (97.1) over 28 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "KilA-N/p28 family protein CNPV159 group (CNPV227/CNPV228/FPV124), predicted DNA-binding",
+            "anno" : "KilA-N/p28 family protein group, predicted DNA-binding",
             "bit_cutoff" : 77,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6520,7 +6520,7 @@
          },
          "tyrosine_protein_kinase" : {
             "_note" : "D76b: bit_cutoff 71->202, 0.8 x lowest surviving call (253.1) over 27 genomes. D75: window 263-303 -> 256-315 from 36 calls.",
-            "anno" : "Tyrosine protein kinase-like protein FPV203, CNPV274 counterpart",
+            "anno" : "Tyrosine protein kinase-like protein, counterpart",
             "bit_cutoff" : 202,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -6538,7 +6538,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->117, 0.8 x lowest surviving call (146.4) over 11 genomes. D75: window 72-90 -> 74-91 from 18 calls.",
-            "anno" : "Ubiquitin homologue CNPV096, virus-encoded ubiquitin",
+            "anno" : "Ubiquitin homologue, virus-encoded ubiquitin",
             "bit_cutoff" : 117,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6552,7 +6552,7 @@
          },
          "vaccinia_B20R_homolog" : {
             "_note" : "D76b: bit_cutoff 30->39, 0.8 x lowest surviving call (48.9) over 28 genomes.",
-            "anno" : "Uncharacterised 104-residue fowlpox ORF in the terminal ankyrin region; B20R orthology unsupported",
+            "anno" : "Uncharacterised 104-residue fowlpox ORF in the terminal ankyrin region; orthology unsupported",
             "bit_cutoff" : 39,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,

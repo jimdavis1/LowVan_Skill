@@ -12,7 +12,7 @@
                "16352530"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (795.0) over 1 genomes.",
-            "anno" : "Myristylated virion membrane protein A16, entry-fusion complex component (orthologue of Orthopoxvirus A16L)",
+            "anno" : "Myristylated virion membrane protein A16, entry-fusion complex component",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -31,7 +31,7 @@
                "7545242"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (995.7) over 1 genomes.",
-            "anno" : "DNA helicase A18 / postreplicative transcript release factor (orthologue of Orthopoxvirus A18R)",
+            "anno" : "DNA helicase A18 / postreplicative transcript release factor",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -69,7 +69,7 @@
                "14963132"
             ],
             "_note" : "D76b: bit_cutoff 30->274, 0.8 x lowest surviving call (343.2) over 1 genomes.",
-            "anno" : "Envelope protein A28, entry-fusion complex component (orthologue of Orthopoxvirus A28L)",
+            "anno" : "Envelope protein A28, entry-fusion complex component",
             "bit_cutoff" : 274,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -88,7 +88,7 @@
                "8523544"
             ],
             "_note" : "D76b: bit_cutoff 30->366, 0.8 x lowest surviving call (458.4) over 1 genomes.",
-            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late (orthologue of Orthopoxvirus A2L)",
+            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late",
             "bit_cutoff" : 366,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -107,7 +107,7 @@
                "9621036"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (626.3) over 1 genomes.",
-            "anno" : "DNA packaging ATPase A32 (orthologue of Orthopoxvirus A32L)",
+            "anno" : "DNA packaging ATPase A32",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -126,7 +126,7 @@
                "2999438"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1325.5) over 1 genomes.",
-            "anno" : "Major virion core protein precursor P4b (orthologue of Orthopoxvirus A3L)",
+            "anno" : "Major virion core protein precursor P4b",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -145,7 +145,7 @@
                "2552411"
             ],
             "_note" : "D76b: bit_cutoff 30->359, 0.8 x lowest surviving call (449.1) over 1 genomes.",
-            "anno" : "Thymidylate kinase (OPG178, EC 2.7.4.9) (orthologue of Orthopoxvirus A48R)",
+            "anno" : "Thymidylate kinase (EC 2.7.4.9)",
             "bit_cutoff" : 359,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -164,7 +164,7 @@
                "2190222"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1659.4) over 1 genomes.",
-            "anno" : "Early transcription factor VETF large (82 kDa) subunit (orthologue of Orthopoxvirus A7L)",
+            "anno" : "Early transcription factor VETF large (82 kDa) subunit",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -183,7 +183,7 @@
                "9636376"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1384.0) over 1 genomes.",
-            "anno" : "Nucleoside triphosphate phosphohydrolase I (NPH-I, D11) (orthologue of Orthopoxvirus D11L)",
+            "anno" : "Nucleoside triphosphate phosphohydrolase I (NPH-I, D11)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -202,7 +202,7 @@
                "17055024"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1145.6) over 1 genomes.",
-            "anno" : "Scaffold protein D13 (rifampicin-resistance protein) (orthologue of Orthopoxvirus D13L)",
+            "anno" : "Scaffold protein D13 (rifampicin-resistance protein)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -221,7 +221,7 @@
                "2164023"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1691.0) over 1 genomes.",
-            "anno" : "mRNA capping enzyme large (catalytic) subunit D1 (orthologue of Orthopoxvirus D1R)",
+            "anno" : "mRNA capping enzyme large (catalytic) subunit D1",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -240,7 +240,7 @@
                "7636979"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1786.2) over 1 genomes.",
-            "anno" : "NTPase D5 (nucleic-acid-independent nucleoside triphosphatase, primase-helicase) (orthologue of Orthopoxvirus D5R)",
+            "anno" : "NTPase D5 (nucleic-acid-independent nucleoside triphosphatase, primase-helicase)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -259,7 +259,7 @@
                "2190222"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1390.6) over 1 genomes.",
-            "anno" : "Early transcription factor VETF small (70 kDa) subunit (orthologue of Orthopoxvirus D6R)",
+            "anno" : "Early transcription factor VETF small (70 kDa) subunit",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -278,7 +278,7 @@
                "11035794"
             ],
             "_note" : "D76b: bit_cutoff 30->199, 0.8 x lowest surviving call (248.8) over 1 genomes.",
-            "anno" : "FAD-linked sulfhydryl oxidase E10 (OPG072, EC 1.8.3.2), ERV1/ALR family (orthologue of Orthopoxvirus E10R)",
+            "anno" : "FAD-linked sulfhydryl oxidase E10 (EC 1.8.3.2), ERV1/ALR family",
             "bit_cutoff" : 199,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -335,7 +335,7 @@
                "8052637"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (908.3) over 1 genomes.",
-            "anno" : "Serine/threonine-protein kinase 2 (VPK2, OPG054), essential morphogenesis kinase (orthologue of Orthopoxvirus F10L)",
+            "anno" : "Serine/threonine-protein kinase 2 (VPK2), essential morphogenesis kinase",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -354,7 +354,7 @@
                "8393252"
             ],
             "_note" : "D76b: bit_cutoff 30->242, 0.8 x lowest surviving call (303.1) over 1 genomes.",
-            "anno" : "Deoxyuridine 5'-triphosphate nucleotidohydrolase (dUTPase, OPG046) (orthologue of Orthopoxvirus F2L)",
+            "anno" : "Deoxyuridine 5'-triphosphate nucleotidohydrolase",
             "bit_cutoff" : 242,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -372,7 +372,7 @@
                "1309792"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (699.5) over 1 genomes.",
-            "anno" : "Ribonucleotide reductase small subunit (F4) (orthologue of Orthopoxvirus F4L)",
+            "anno" : "Ribonucleotide reductase small subunit (F4)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -391,7 +391,7 @@
                "11983854"
             ],
             "_note" : "D76b: bit_cutoff 30->368, 0.8 x lowest surviving call (460.7) over 1 genomes.",
-            "anno" : "IMV membrane protein F9, structurally related to L1R (orthologue of Orthopoxvirus F9L)",
+            "anno" : "IMV membrane protein F9, structurally related to",
             "bit_cutoff" : 368,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -410,7 +410,7 @@
                "9188589"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (639.0) over 1 genomes.",
-            "anno" : "Myristoylated entry/fusion complex component G9 (orthologue of Orthopoxvirus G9R)",
+            "anno" : "Myristoylated entry/fusion complex component G9",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -429,7 +429,7 @@
                "15795260"
             ],
             "_note" : "D76b: bit_cutoff 30->329, 0.8 x lowest surviving call (411.8) over 1 genomes.",
-            "anno" : "Entry-fusion complex essential component H2 (orthologue of Orthopoxvirus H2R)",
+            "anno" : "Entry-fusion complex essential component H2",
             "bit_cutoff" : 329,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -448,7 +448,7 @@
                "1565650"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1567.8) over 1 genomes.",
-            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94 (H4) (orthologue of Orthopoxvirus H4L)",
+            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94 (H4)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -467,7 +467,7 @@
                "2823264"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (702.2) over 1 genomes.",
-            "anno" : "DNA topoisomerase type IB (H6) (orthologue of Orthopoxvirus H6R)",
+            "anno" : "DNA topoisomerase type IB (H6)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -486,7 +486,7 @@
                "8349665"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1738.4) over 1 genomes.",
-            "anno" : "Ribonucleotide reductase large subunit (I4) (orthologue of Orthopoxvirus I4L)",
+            "anno" : "Ribonucleotide reductase large subunit (I4)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -506,7 +506,7 @@
                "26136578"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (971.5) over 1 genomes.",
-            "anno" : "Core cysteine proteinase I7, AG/X maturational protease (orthologue of Orthopoxvirus I7L)",
+            "anno" : "Core cysteine proteinase I7, AG/X maturational protease",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -525,7 +525,7 @@
                "1332061"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1461.8) over 1 genomes.",
-            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8) (orthologue of Orthopoxvirus I8R)",
+            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -544,7 +544,7 @@
                "1313572"
             ],
             "_note" : "D76b: bit_cutoff 60->483, 0.8 x lowest surviving call (604.7) over 1 genomes.",
-            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase (orthologue of Orthopoxvirus J3R)",
+            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase",
             "bit_cutoff" : 483,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -563,7 +563,7 @@
                "16339313"
             ],
             "_note" : "D76b: bit_cutoff 46->250, 0.8 x lowest surviving call (313.2) over 1 genomes.",
-            "anno" : "Myristoylated entry/fusion complex component J5 (orthologue of Orthopoxvirus J5L)",
+            "anno" : "Myristoylated entry/fusion complex component J5",
             "bit_cutoff" : 250,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -601,7 +601,7 @@
                "8083978"
             ],
             "_note" : "D76b: bit_cutoff 30->399, 0.8 x lowest surviving call (499.6) over 1 genomes.",
-            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated (orthologue of Orthopoxvirus L1R)",
+            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated",
             "bit_cutoff" : 399,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2330,7 +2330,7 @@
                "33253317"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (2258.4) over 1 genomes.",
-            "anno" : "DNA topoisomerase type II (DLEV158), also present in the fly poxvirus Yalta virus",
+            "anno" : "DNA topoisomerase type II, also present in the fly poxvirus Yalta virus",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2363,7 +2363,7 @@
                "33253317"
             ],
             "_note" : "D76b: bit_cutoff 30->405, 0.8 x lowest surviving call (506.9) over 1 genomes.",
-            "anno" : "F-box protein (DLEV179), N-terminal F-box domain, lacking poxvirus ankyrin repeats",
+            "anno" : "F-box protein, N-terminal F-box domain, lacking poxvirus ankyrin repeats",
             "bit_cutoff" : 405,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2441,7 +2441,7 @@
                "15749105"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (776.2) over 1 genomes.",
-            "anno" : "Eukaryotic initiation factor 4A (eIF4A) homologue (DLEV058), DEAD-box ATP-dependent RNA helicase",
+            "anno" : "Eukaryotic initiation factor 4A (eIF4A) homologue, DEAD-box ATP-dependent RNA helicase",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2471,7 +2471,7 @@
          },
          "putative_RPO19_like_RNA_polymerase_subun" : {
             "_note" : "D76b: bit_cutoff 30->292, 0.8 x lowest surviving call (365.5) over 1 genomes. | D78 (14 Dec): annotation text was 'RNA polymerase subunit, RPO19 family (vaccinia A5R)'.",
-            "anno" : "RNA polymerase subunit, RPO19 family (vaccinia A5R)",
+            "anno" : "RNA polymerase subunit, RPO19 family",
             "bit_cutoff" : 292,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2504,7 +2504,7 @@
                "33253317"
             ],
             "_note" : "D76b: bit_cutoff 30->339, 0.8 x lowest surviving call (424.9) over 1 genomes.",
-            "anno" : "Deoxyribonucleoside kinase (DLEV178), insect dNK family; the genome paper calls it a thymidine kinase",
+            "anno" : "Deoxyribonucleoside kinase, insect dNK family; the genome paper calls it a thymidine kinase",
             "bit_cutoff" : 339,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2522,7 +2522,7 @@
                "15749105"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1039.2) over 1 genomes.",
-            "anno" : "Gamma-glutamyl transpeptidase (GGT) homologue (DLEV037), eukaryote/plant-type GGT",
+            "anno" : "Gamma-glutamyl transpeptidase (GGT) homologue, eukaryote/plant-type GGT",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2585,7 +2585,7 @@
                "33253317"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (699.9) over 1 genomes.",
-            "anno" : "Alpha/beta fold hydrolase (DLEV038), also present in the fly poxvirus Yalta virus",
+            "anno" : "Alpha/beta fold hydrolase, also present in the fly poxvirus Yalta virus",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2615,7 +2615,7 @@
          },
          "putative_mRNA_decapping_enzyme" : {
             "_note" : "D76b: bit_cutoff 60->470, 0.8 x lowest surviving call (588.2) over 1 genomes.",
-            "anno" : "mRNA decapping enzyme, Nudix/MutT family, vaccinia D9R-D10R type",
+            "anno" : "mRNA decapping enzyme, Nudix/MutT family, vaccinia type",
             "bit_cutoff" : 470,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2681,7 +2681,7 @@
                "12827471"
             ],
             "_note" : "D76b: bit_cutoff 30->305, 0.8 x lowest surviving call (382.1) over 1 genomes.",
-            "anno" : "Oligoribonuclease, DEDDh exoribonuclease family (DLEV076), RI-35-8 of the DlEPV EcoRI library",
+            "anno" : "Oligoribonuclease, DEDDh exoribonuclease family, RI-35-8 of the DlEPV EcoRI library",
             "bit_cutoff" : 305,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2699,7 +2699,7 @@
                "12827471"
             ],
             "_note" : "D76b: bit_cutoff 31->170, 0.8 x lowest surviving call (212.6) over 1 genomes.",
-            "anno" : "Putative nuclear gene-regulatory protein (DLEV080, RI-35-1), leucine-zipper-like and SPxx motifs",
+            "anno" : "Putative nuclear gene-regulatory protein (RI-35-1), leucine-zipper-like and SPxx motifs",
             "bit_cutoff" : 170,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2744,7 +2744,7 @@
          },
          "putative_transcription_factor" : {
             "_note" : "D76b: bit_cutoff 30->190, 0.8 x lowest surviving call (237.7) over 1 genomes.",
-            "anno" : "Putative transcription factor (DLEV079, RI-35-2)",
+            "anno" : "Putative transcription factor (RI-35-2)",
             "bit_cutoff" : 190,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,

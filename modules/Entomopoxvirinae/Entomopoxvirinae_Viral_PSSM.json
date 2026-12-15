@@ -36,7 +36,7 @@
                "1853556"
             ],
             "_note" : "D81 (14 Dec): merged from 2 over-split profiles [A10L,A10L_2]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 232->425, 0.8 x lowest surviving call (531.6) over 7 genomes. | D109 (14 Dec): window 1151-1306 -> 1149-1306, emitted lengths within 0.7-1.3x median (1154 aa) over 7 intact-genome calls.",
-            "anno" : "Major virion core protein precursor P4a (orthologue of Orthopoxvirus A10L)",
+            "anno" : "Major virion core protein precursor P4a",
             "bit_cutoff" : 425,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -54,7 +54,7 @@
                "15890898"
             ],
             "_note" : "D76b: bit_cutoff 84->134, 0.8 x lowest surviving call (168.3) over 7 genomes. D75: window 294-346 -> 298-345 from 7 calls.",
-            "anno" : "Protein A11, nonstructural viral membrane formation factor (orthologue of Orthopoxvirus A11R)",
+            "anno" : "Protein A11, nonstructural viral membrane formation factor",
             "bit_cutoff" : 134,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -73,7 +73,7 @@
                "16352530"
             ],
             "_note" : "D76b: bit_cutoff 257->411, 0.8 x lowest surviving call (514.2) over 7 genomes. D75: window 357-409 -> 361-407 from 7 calls.",
-            "anno" : "Myristylated virion membrane protein A16, entry-fusion complex component (orthologue of Orthopoxvirus A16L)",
+            "anno" : "Myristylated virion membrane protein A16, entry-fusion complex component",
             "bit_cutoff" : 411,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -92,7 +92,7 @@
                "7545242"
             ],
             "_note" : "D76b: bit_cutoff 205->329, 0.8 x lowest surviving call (411.8) over 7 genomes. D75: window 441-498 -> 441-502 from 7 calls.",
-            "anno" : "DNA helicase A18 / postreplicative transcript release factor (orthologue of Orthopoxvirus A18R)",
+            "anno" : "DNA helicase A18 / postreplicative transcript release factor",
             "bit_cutoff" : 329,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -111,7 +111,7 @@
                "8371339"
             ],
             "_note" : "D76b: bit_cutoff 106->171, 0.8 x lowest surviving call (213.8) over 7 genomes. D75: window 239-276 -> 243-276 from 7 calls.",
-            "anno" : "Late transcription factor VLTF-2 (orthologue of Orthopoxvirus A1L)",
+            "anno" : "Late transcription factor VLTF-2",
             "bit_cutoff" : 171,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -130,7 +130,7 @@
                "10890916"
             ],
             "_note" : "D76b: bit_cutoff 81->130, 0.8 x lowest surviving call (163.7) over 7 genomes. D75: window 149-168 -> 152-173 from 7 calls.",
-            "anno" : "Holliday junction resolvase A22, RuvC-like DNA resolvase (orthologue of Orthopoxvirus A22R)",
+            "anno" : "Holliday junction resolvase A22, RuvC-like DNA resolvase",
             "bit_cutoff" : 130,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -149,7 +149,7 @@
                "10077573"
             ],
             "_note" : "D76b: bit_cutoff 112->179, 0.8 x lowest surviving call (224.2) over 7 genomes. D75: window 331-374 -> 328-375 from 7 calls.",
-            "anno" : "Intermediate transcription factor VITF-3 large (45 kDa) subunit (orthologue of Orthopoxvirus A23R)",
+            "anno" : "Intermediate transcription factor VITF-3 large (45 kDa) subunit",
             "bit_cutoff" : 179,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -187,7 +187,7 @@
                "14963132"
             ],
             "_note" : "D76b: bit_cutoff 93->149, 0.8 x lowest surviving call (186.4) over 7 genomes. D75: window 134-151 -> 135-152 from 7 calls.",
-            "anno" : "Envelope protein A28, entry-fusion complex component (orthologue of Orthopoxvirus A28L)",
+            "anno" : "Envelope protein A28, entry-fusion complex component",
             "bit_cutoff" : 149,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -206,7 +206,7 @@
                "8523544"
             ],
             "_note" : "D76b: bit_cutoff 106->170, 0.8 x lowest surviving call (213.4) over 7 genomes. D75: window 204-241 -> 208-241 from 7 calls.",
-            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late (orthologue of Orthopoxvirus A2L)",
+            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late",
             "bit_cutoff" : 170,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -225,7 +225,7 @@
                "9621036"
             ],
             "_note" : "D76b: bit_cutoff 93->149, 0.8 x lowest surviving call (186.4) over 7 genomes. D75: window 223-268 -> 227-267 from 7 calls.",
-            "anno" : "DNA packaging ATPase A32 (orthologue of Orthopoxvirus A32L)",
+            "anno" : "DNA packaging ATPase A32",
             "bit_cutoff" : 149,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -244,7 +244,7 @@
                "2999438"
             ],
             "_note" : "D76b: bit_cutoff 263->420, 0.8 x lowest surviving call (526.2) over 7 genomes. D75: window 609-708 -> 616-703 from 7 calls.",
-            "anno" : "Major virion core protein precursor P4b (orthologue of Orthopoxvirus A3L)",
+            "anno" : "Major virion core protein precursor P4b",
             "bit_cutoff" : 420,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -263,7 +263,7 @@
                "11435582"
             ],
             "_note" : "D76b: bit_cutoff 70->112, 0.8 x lowest surviving call (141.0) over 6 genomes. D75: window 138-161 -> 140-161 from 6 calls.",
-            "anno" : "Copper/zinc superoxide dismutase-like protein A45, virion component (orthologue of Orthopoxvirus A45R)",
+            "anno" : "Copper/zinc superoxide dismutase-like protein A45, virion component",
             "bit_cutoff" : 112,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -281,7 +281,7 @@
                "2552411"
             ],
             "_note" : "D76b: bit_cutoff 30->350, 0.8 x lowest surviving call (438.7) over 1 genomes.",
-            "anno" : "Thymidylate kinase (OPG178, EC 2.7.4.9) (orthologue of Orthopoxvirus A48R)",
+            "anno" : "Thymidylate kinase (EC 2.7.4.9)",
             "bit_cutoff" : 350,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -318,7 +318,7 @@
                "2190222"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 467, half the lowest best-per-genome call (934.1 over 7 audited genomes, audit1), cap 500. D76b: bit_cutoff 467->500, 0.8 x lowest surviving call (934.1) over 7 genomes. D75: window 714-813 -> 722-807 from 7 calls.",
-            "anno" : "Early transcription factor VETF large (82 kDa) subunit (orthologue of Orthopoxvirus A7L)",
+            "anno" : "Early transcription factor VETF large (82 kDa) subunit",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -337,7 +337,7 @@
                "10936094"
             ],
             "_note" : "D81 (14 Dec): merged from 2 over-split profiles [ABC_transporter,ABC_transporter_2]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. | D78 (14 Dec): annotation text was 'Host-derived ABC transporter ACV025, Anomala cuprea entomopoxvirus, putative phospholipid transporter'. D76b: bit_cutoff 323->500, 0.8 x lowest surviving call (1998.0) over 2 genomes.",
-            "anno" : "ATP-binding cassette (ABC) transporter AMV130, Betaentomopoxvirus amoorei, 1384 aa",
+            "anno" : "ATP-binding cassette (ABC) transporter, Betaentomopoxvirus amoorei, 1384 aa",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3614,7 +3614,7 @@
          },
          "Ca2_BP" : {
             "_note" : "D76b: bit_cutoff 46->74, 0.8 x lowest surviving call (93.6) over 7 genomes. D75: window 130-172 -> 133-173 from 7 calls.",
-            "anno" : "Uncharacterized conserved entomopoxvirus protein, AMV228 orthogroup (no EF-hand detected)",
+            "anno" : "Uncharacterized conserved entomopoxvirus protein, orthogroup (no EF-hand detected)",
             "bit_cutoff" : 74,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3631,7 +3631,7 @@
                "17283339"
             ],
             "_note" : "D76b: bit_cutoff 82->132, 0.8 x lowest surviving call (165.2) over 7 genomes. D75: window 255-306 -> 254-305 from 7 calls.",
-            "anno" : "mRNA-decapping enzyme D10, Nudix/MutT hydrolase (orthologue of Orthopoxvirus D10R)",
+            "anno" : "mRNA-decapping enzyme D10, Nudix/MutT hydrolase",
             "bit_cutoff" : 132,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3650,7 +3650,7 @@
                "9636376"
             ],
             "_note" : "D76b: bit_cutoff 412->500, 0.8 x lowest surviving call (825.5) over 7 genomes. D75: window 606-686 -> 613-682 from 7 calls.",
-            "anno" : "Nucleoside triphosphate phosphohydrolase I (NPH-I, D11) (orthologue of Orthopoxvirus D11L)",
+            "anno" : "Nucleoside triphosphate phosphohydrolase I (NPH-I, D11)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3669,7 +3669,7 @@
                "2552660"
             ],
             "_note" : "D76b: bit_cutoff 111->179, 0.8 x lowest surviving call (223.8) over 7 genomes. D75: window 244-295 -> 247-294 from 7 calls.",
-            "anno" : "mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit (orthologue of Orthopoxvirus D12L)",
+            "anno" : "mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit",
             "bit_cutoff" : 179,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3688,7 +3688,7 @@
                "17055024"
             ],
             "_note" : "D76b: bit_cutoff 353->500, 0.8 x lowest surviving call (708.0) over 7 genomes. D75: window 532-609 -> 538-605 from 7 calls.",
-            "anno" : "Scaffold protein D13 (rifampicin-resistance protein) (orthologue of Orthopoxvirus D13L)",
+            "anno" : "Scaffold protein D13 (rifampicin-resistance protein)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3707,7 +3707,7 @@
                "2164023"
             ],
             "_note" : "D76b: bit_cutoff 410->500, 0.8 x lowest surviving call (820.1) over 7 genomes. D75: window 808-944 -> 817-937 from 7 calls.",
-            "anno" : "mRNA capping enzyme large (catalytic) subunit D1 (orthologue of Orthopoxvirus D1R)",
+            "anno" : "mRNA capping enzyme large (catalytic) subunit D1",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3744,7 +3744,7 @@
                "7636979"
             ],
             "_note" : "D76b: bit_cutoff 260->417, 0.8 x lowest surviving call (521.9) over 7 genomes. D75: window 682-893 -> 690-887 from 7 calls.",
-            "anno" : "D5 family DNA replication NTPase/primase (orthologue of Orthopoxvirus D5R)",
+            "anno" : "D5 family DNA replication NTPase/primase",
             "bit_cutoff" : 417,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3781,7 +3781,7 @@
                "2190222"
             ],
             "_note" : "D76b: bit_cutoff 434->500, 0.8 x lowest surviving call (868.2) over 7 genomes. D75: window 629-714 -> 637-709 from 7 calls.",
-            "anno" : "Early transcription factor VETF small (70 kDa) subunit (orthologue of Orthopoxvirus D6R)",
+            "anno" : "Early transcription factor VETF small (70 kDa) subunit",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3832,7 +3832,7 @@
                "11035794"
             ],
             "_note" : "D76b: bit_cutoff 64->103, 0.8 x lowest surviving call (129.4) over 7 genomes.",
-            "anno" : "FAD-linked sulfhydryl oxidase E10 (OPG072, EC 1.8.3.2), ERV1/ALR family (orthologue of Orthopoxvirus E10R)",
+            "anno" : "FAD-linked sulfhydryl oxidase E10 (EC 1.8.3.2), ERV1/ALR family",
             "bit_cutoff" : 103,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3868,7 +3868,7 @@
                "1670500"
             ],
             "_note" : "D76b: bit_cutoff 260->416, 0.8 x lowest surviving call (520.0) over 7 genomes. D75: window 536-605 -> 539-604 from 7 calls.",
-            "anno" : "Poly(A) polymerase catalytic subunit VP55 (E1) (orthologue of Orthopoxvirus E1L)",
+            "anno" : "Poly(A) polymerase catalytic subunit VP55 (E1)",
             "bit_cutoff" : 416,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3906,7 +3906,7 @@
                "8052637"
             ],
             "_note" : "D76b: bit_cutoff 211->338, 0.8 x lowest surviving call (422.9) over 7 genomes. D75: window 429-496 -> 435-493 from 7 calls.",
-            "anno" : "Serine/threonine-protein kinase 2 (VPK2, OPG054), essential morphogenesis kinase (orthologue of Orthopoxvirus F10L)",
+            "anno" : "Serine/threonine-protein kinase 2 (VPK2), essential morphogenesis kinase",
             "bit_cutoff" : 338,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3925,7 +3925,7 @@
                "8393252"
             ],
             "_note" : "D76b: bit_cutoff 65->105, 0.8 x lowest surviving call (131.3) over 5 genomes. D75: window 136-171 -> 138-172 from 5 calls.",
-            "anno" : "Deoxyuridine 5'-triphosphate nucleotidohydrolase, dUTPase (orthologue of Orthopoxvirus F2L)",
+            "anno" : "Deoxyuridine 5'-triphosphate nucleotidohydrolase, dUTPase",
             "bit_cutoff" : 105,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3943,7 +3943,7 @@
                "10936094"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 51.1, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "dUTPase AMV002 (EC 3.6.1.23), second Amsacta moorei entomopoxvirus dUTPase paralogue",
+            "anno" : "dUTPase (EC 3.6.1.23), second Amsacta moorei entomopoxvirus dUTPase paralogue",
             "bit_cutoff" : 51.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3979,7 +3979,7 @@
                "1309792"
             ],
             "_note" : "D76b: bit_cutoff 60->417, 0.8 x lowest surviving call (521.5) over 3 genomes. D75: window 302-341 -> 306-348 from 3 calls.",
-            "anno" : "Ribonucleotide reductase small subunit (F4) (orthologue of Orthopoxvirus F4L)",
+            "anno" : "Ribonucleotide reductase small subunit (F4)",
             "bit_cutoff" : 417,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3997,7 +3997,7 @@
                "11983854"
             ],
             "_note" : "D76b: bit_cutoff 102->163, 0.8 x lowest surviving call (204.9) over 7 genomes. D75: window 216-262 -> 219-262 from 7 calls.",
-            "anno" : "IMV membrane protein F9, structurally related to L1R (orthologue of Orthopoxvirus F9L)",
+            "anno" : "IMV membrane protein F9, structurally related to",
             "bit_cutoff" : 163,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4016,7 +4016,7 @@
                "15194761"
             ],
             "_note" : "D76b: bit_cutoff 100->157, 0.8 x lowest surviving call (196.8) over 7 genomes. D75: window 578-651 -> 579-656 from 7 calls.",
-            "anno" : "Metalloendopeptidase G1 (orthologue of Orthopoxvirus G1L)",
+            "anno" : "Metalloendopeptidase G1",
             "bit_cutoff" : 157,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4035,7 +4035,7 @@
                "19805122"
             ],
             "_note" : "D76b: bit_cutoff 84->134, 0.8 x lowest surviving call (168.3) over 7 genomes. D75: window 389-438 -> 394-523 from 7 calls.",
-            "anno" : "FEN1-like nuclease G5, required for recombination and double-strand break repair (orthologue of Orthopoxvirus G5R)",
+            "anno" : "FEN1-like nuclease G5, required for recombination and double-strand break repair",
             "bit_cutoff" : 134,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4069,7 +4069,7 @@
                "9188589"
             ],
             "_note" : "D76b: bit_cutoff 182->291, 0.8 x lowest surviving call (364.4) over 7 genomes. D75: window 313-356 -> 317-354 from 7 calls.",
-            "anno" : "Myristoylated entry/fusion complex component G9 (orthologue of Orthopoxvirus G9R)",
+            "anno" : "Myristoylated entry/fusion complex component G9",
             "bit_cutoff" : 291,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4088,7 +4088,7 @@
                "1848923"
             ],
             "_note" : "D76b: bit_cutoff 30->165, 0.8 x lowest surviving call (206.5) over 4 genomes. D75: window 144-183 -> 147-171 from 4 calls.",
-            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (H1L, OPG106, EC 3.1.3.48) (orthologue of Orthopoxvirus H1L)",
+            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (EC 3.1.3.48)",
             "bit_cutoff" : 165,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4121,7 +4121,7 @@
                "15795260"
             ],
             "_note" : "D76b: bit_cutoff 133->213, 0.8 x lowest surviving call (266.5) over 7 genomes. D75: window 183-206 -> 185-213 from 7 calls.",
-            "anno" : "Entry-fusion complex essential component H2 (orthologue of Orthopoxvirus H2R)",
+            "anno" : "Entry-fusion complex essential component H2",
             "bit_cutoff" : 213,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4140,7 +4140,7 @@
                "1565650"
             ],
             "_note" : "D76b: bit_cutoff 353->500, 0.8 x lowest surviving call (708.0) over 7 genomes. D75: window 758-872 -> 767-866 from 7 calls.",
-            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94 (H4) (orthologue of Orthopoxvirus H4L)",
+            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94 (H4)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4159,7 +4159,7 @@
                "2823264"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 200, half the lowest best-per-genome call (401.0 over 7 audited genomes, audit1), cap 500. D76b: bit_cutoff 200->320, 0.8 x lowest surviving call (401.0) over 7 genomes. D75: window 308-357 -> 312-355 from 7 calls.",
-            "anno" : "DNA topoisomerase type IB (H6) (orthologue of Orthopoxvirus H6R)",
+            "anno" : "DNA topoisomerase type IB (H6)",
             "bit_cutoff" : 320,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4179,7 +4179,7 @@
                "26136578"
             ],
             "_note" : "D76b: bit_cutoff 211->338, 0.8 x lowest surviving call (423.7) over 7 genomes. D75: window 423-483 -> 421-489 from 7 calls.",
-            "anno" : "Core cysteine proteinase I7, AG/X maturational protease (orthologue of Orthopoxvirus I7L)",
+            "anno" : "Core cysteine proteinase I7, AG/X maturational protease",
             "bit_cutoff" : 338,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4198,7 +4198,7 @@
                "1332061"
             ],
             "_note" : "D76b: bit_cutoff 349->500, 0.8 x lowest surviving call (699.9) over 7 genomes. D75: window 668-764 -> 676-761 from 7 calls.",
-            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8) (orthologue of Orthopoxvirus I8R)",
+            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4235,7 +4235,7 @@
                "16339313"
             ],
             "_note" : "D76b: bit_cutoff 71->114, 0.8 x lowest surviving call (143.7) over 7 genomes. D75: window 105-127 -> 107-128 from 7 calls.",
-            "anno" : "Entry-fusion complex membrane protein A21 (orthologue of Orthopoxvirus A21L)",
+            "anno" : "Entry-fusion complex membrane protein A21",
             "bit_cutoff" : 114,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4253,7 +4253,7 @@
                "6842679"
             ],
             "_note" : "D76b: bit_cutoff 64->102, 0.8 x lowest surviving call (128.3) over 6 genomes. D75: window 168-189 -> 171-204 from 6 calls.",
-            "anno" : "Thymidine kinase (OPG101, EC 2.7.1.21) (orthologue of Orthopoxvirus J2R)",
+            "anno" : "Thymidine kinase (EC 2.7.1.21)",
             "bit_cutoff" : 102,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4320,7 +4320,7 @@
                "16339313"
             ],
             "_note" : "D76b: bit_cutoff 88->142, 0.8 x lowest surviving call (177.9) over 7 genomes. D75: window 128-148 -> 131-149 from 7 calls.",
-            "anno" : "Myristoylated entry/fusion complex component J5 (orthologue of Orthopoxvirus J5L)",
+            "anno" : "Myristoylated entry/fusion complex component J5",
             "bit_cutoff" : 142,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4374,7 +4374,7 @@
                "8083978"
             ],
             "_note" : "D76b: bit_cutoff 153->244, 0.8 x lowest surviving call (306.2) over 7 genomes. D75: window 227-260 -> 230-260 from 7 calls.",
-            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated (orthologue of Orthopoxvirus L1R)",
+            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated",
             "bit_cutoff" : 244,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4393,7 +4393,7 @@
                "16282472"
             ],
             "_note" : "D76b: bit_cutoff 127->203, 0.8 x lowest surviving call (255.0) over 7 genomes. D75: window 330-373 -> 326-373 from 7 calls.",
-            "anno" : "Internal virion protein L3/FP4, required for early gene transcription (orthologue of Orthopoxvirus L3L)",
+            "anno" : "Internal virion protein L3/FP4, required for early gene transcription",
             "bit_cutoff" : 203,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4412,7 +4412,7 @@
                "8009841"
             ],
             "_note" : "D76b: bit_cutoff 64->102, 0.8 x lowest surviving call (128.6) over 7 genomes. D75: window 211-270 -> 214-269 from 7 calls.",
-            "anno" : "Nucleic-acid-binding virion core protein VP8 (orthologue of Orthopoxvirus L4R)",
+            "anno" : "Nucleic-acid-binding virion core protein VP8",
             "bit_cutoff" : 102,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5134,7 +5134,7 @@
          },
          "MYSEV_278" : {
             "_note" : "D76b: bit_cutoff 25->26, 0.8 x lowest surviving call (33.1) over 6 genomes. | D111 (14 Dec): bit_cutoff 26 -> 64.9, above its highest score at a locus another feature owns (separable; 13 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein MYSEV_278, AMEV013 orthologue group, N-terminal ORF of a frameshift-split gene",
+            "anno" : "Uncharacterized protein, AMEV013 orthologue group, N-terminal ORF of a frameshift-split gene",
             "bit_cutoff" : 64.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5236,7 +5236,7 @@
          },
          "N1R_p28_like_protein_10" : {
             "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (45.1) over 7 genomes.",
-            "anno" : "N1R/p28-family RING-finger host-range protein, Mythimna separata entomopoxvirus MYSEV_047",
+            "anno" : "N1R/p28-family RING-finger host-range protein, Mythimna separata entomopoxvirus",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5342,7 +5342,7 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
-            "anno" : "ALI motif gene family protein, Betaentomopoxvirus (AMEV257 group)",
+            "anno" : "ALI motif gene family protein, Betaentomopoxvirus",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5391,7 +5391,7 @@
                "18281072"
             ],
             "_note" : "D76b: bit_cutoff 108->172, 0.8 x lowest surviving call (216.1) over 7 genomes. D75: window 181-225 -> 184-225 from 7 calls.",
-            "anno" : "NlpC/P60 superfamily protein G6 (orthologue of Orthopoxvirus G6R)",
+            "anno" : "NlpC/P60 superfamily protein G6",
             "bit_cutoff" : 172,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5437,7 +5437,7 @@
          },
          "ORF_MSV005_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 68.8, above its highest score at a locus another feature owns (separable; 30 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein MSV005, Melanoplus sanguinipes entomopoxvirus, 246 aa",
+            "anno" : "Uncharacterized protein, Melanoplus sanguinipes entomopoxvirus, 246 aa",
             "bit_cutoff" : 68.8,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5455,7 +5455,7 @@
                "9847359"
             ],
             "_note" : "D76b: bit_cutoff 25->30, 0.8 x lowest surviving call (38.5) over 5 genomes.",
-            "anno" : "Short repeat-module protein pair MSV006/MSV007, Melanoplus sanguinipes entomopoxvirus",
+            "anno" : "Short repeat-module protein pair, Melanoplus sanguinipes entomopoxvirus",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5487,7 +5487,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV012_hypothetical_protein" : {
-            "anno" : "Uncharacterized small repeat-family protein, entomopoxvirus MSV012/MSV017 group",
+            "anno" : "Uncharacterized small repeat-family protein, entomopoxvirus group",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5501,7 +5501,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV020_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein MSV020, Melanoplus sanguinipes entomopoxvirus, 175 aa",
+            "anno" : "Uncharacterized protein, Melanoplus sanguinipes entomopoxvirus, 175 aa",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5518,7 +5518,7 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
-            "anno" : "MTG-motif gene family protein MSV021, MSEV, N1R/p28 superfamily",
+            "anno" : "MTG-motif gene family protein, MSEV, N1R/p28 superfamily",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5533,7 +5533,7 @@
          },
          "ORF_MSV022_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->139, 0.8 x lowest surviving call (174.9) over 1 genomes.",
-            "anno" : "Uncharacterized protein MSV022, Melanoplus sanguinipes entomopoxvirus, 73 aa",
+            "anno" : "Uncharacterized protein, Melanoplus sanguinipes entomopoxvirus, 73 aa",
             "bit_cutoff" : 139,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5547,7 +5547,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV025_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein MSV025 (MseVgp026), Melanoplus sanguinipes entomopoxvirus, 68 aa",
+            "anno" : "Uncharacterized protein (MseVgp026), Melanoplus sanguinipes entomopoxvirus, 68 aa",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5565,7 +5565,7 @@
                "9847359"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 126.9, above its highest score at a locus another feature owns (separable; 12 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Tryptophan-repeat gene family protein MSV029, Melanoplus sanguinipes entomopoxvirus",
+            "anno" : "Tryptophan-repeat gene family protein, Melanoplus sanguinipes entomopoxvirus",
             "bit_cutoff" : 126.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5580,7 +5580,7 @@
          },
          "ORF_MSV030_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 33.3, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein MSV030, Melanoplus sanguinipes entomopoxvirus, 198 aa",
+            "anno" : "Uncharacterized protein, Melanoplus sanguinipes entomopoxvirus, 198 aa",
             "bit_cutoff" : 33.3,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5595,7 +5595,7 @@
          },
          "ORF_MSV033_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->107, 0.8 x lowest surviving call (134.8) over 1 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV033, antisense to a 252-aa neighbour; no homologue",
+            "anno" : "Uncharacterized short ORF, MsEPV, antisense to a 252-aa neighbour; no homologue",
             "bit_cutoff" : 107,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5609,7 +5609,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV035_hypothetical_protein" : {
-            "anno" : "Uncharacterized conserved entomopoxvirus protein, MsEPV MSV035 (MYSEV_277/CHREV_256 group)",
+            "anno" : "Uncharacterized conserved entomopoxvirus protein, MsEPV",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5623,7 +5623,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV037_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV037; only sub-floor matches in 73 pox proteomes",
+            "anno" : "Uncharacterized protein, MsEPV; only sub-floor matches in 73 pox proteomes",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5638,7 +5638,7 @@
          },
          "ORF_MSV038_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 35.7, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein, MsEPV MSV038, orthopteran EPV; no hit above 35 bits",
+            "anno" : "Uncharacterized protein, MsEPV, orthopteran EPV; no hit above 35 bits",
             "bit_cutoff" : 35.7,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5653,7 +5653,7 @@
          },
          "ORF_MSV040_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (696.0) over 1 genomes.",
-            "anno" : "Uncharacterized protein, MsEPV MSV040; long sub-floor match to AMV253 surface protein",
+            "anno" : "Uncharacterized protein, MsEPV; long sub-floor match to surface protein",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5668,7 +5668,7 @@
          },
          "ORF_MSV042_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->154, 0.8 x lowest surviving call (193.7) over 1 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV042, antisense-nested in the RNA polymerase large subunit gene",
+            "anno" : "Uncharacterized short ORF, MsEPV, antisense-nested in the RNA polymerase large subunit gene",
             "bit_cutoff" : 154,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5682,7 +5682,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV045_hypothetical_protein" : {
-            "anno" : "Tandem ~110-aa repeat protein, MsEPV MSV045 (two copies of the MSV233/MSV234 module)",
+            "anno" : "Tandem ~110-aa repeat protein, MsEPV (two copies of the module)",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5697,7 +5697,7 @@
          },
          "ORF_MSV046_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (853.2) over 1 genomes.",
-            "anno" : "Uncharacterized repeat-containing protein, MsEPV MSV046 (MSV156/MSV230 repeat family)",
+            "anno" : "Uncharacterized repeat-containing protein, MsEPV (MSV156/MSV230 repeat family)",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5712,7 +5712,7 @@
          },
          "ORF_MSV047_hypothetical_protein" : {
             "_note" : "D75: window 311-350 -> 271-471 from 3 calls, deposited 448. | D111 (14 Dec): bit_cutoff 60 -> 66.5, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV047, AMEV238/N1R-p28-like family paralogue",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV, AMEV238/N1R-p28-like family paralogue",
             "bit_cutoff" : 66.5,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5726,7 +5726,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV051_hypothetical_protein" : {
-            "anno" : "Uncharacterized short ORF, MsEPV MSV051, wholly antisense-nested in the 379-aa MSV050",
+            "anno" : "Uncharacterized short ORF, MsEPV, wholly antisense-nested in the 379-aa",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5756,7 +5756,7 @@
          },
          "ORF_MSV057_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->31, 0.8 x lowest surviving call (39.7) over 5 genomes. D75: window 124-139 -> 106-140 from 5 calls. | D111 (14 Dec): bit_cutoff 31 -> 49.9, above its highest score at a locus another feature owns (separable; 4 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV057, AMEV088 orthologue group member",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV, AMEV088 orthologue group member",
             "bit_cutoff" : 49.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5771,7 +5771,7 @@
          },
          "ORF_MSV058_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->140, 0.8 x lowest surviving call (176.0) over 1 genomes.",
-            "anno" : "Uncharacterized protein, MsEPV MSV058; best match is a sub-floor kelch fragment",
+            "anno" : "Uncharacterized protein, MsEPV; best match is a sub-floor kelch fragment",
             "bit_cutoff" : 140,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5801,7 +5801,7 @@
          },
          "ORF_MSV066_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->31, 0.8 x lowest surviving call (38.9) over 7 genomes. | D102 (14 Dec): bit 31->47, set just above this profile's own noise ceiling measured on the audit8 trace (136.0 calls/genome before; keeps 7/7 genomes).",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV066, antisense-nested in the mRNA capping enzyme gene",
+            "anno" : "Uncharacterized short ORF, MsEPV, antisense-nested in the mRNA capping enzyme gene",
             "bit_cutoff" : 47,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5815,7 +5815,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV070_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV070; only internal-domain matches, none above floor",
+            "anno" : "Uncharacterized protein, MsEPV; only internal-domain matches, none above floor",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5830,7 +5830,7 @@
          },
          "ORF_MSV073_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->120, 0.8 x lowest surviving call (150.2) over 1 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV073, antisense-nested in the spheroidin gene",
+            "anno" : "Uncharacterized short ORF, MsEPV, antisense-nested in the spheroidin gene",
             "bit_cutoff" : 120,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5845,7 +5845,7 @@
          },
          "ORF_MSV074_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 25 -> 32.2, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV074, antisense-nested in spheroidin; weakest bin in batch",
+            "anno" : "Uncharacterized short ORF, MsEPV, antisense-nested in spheroidin; weakest bin in batch",
             "bit_cutoff" : 32.2,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5859,7 +5859,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV075_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV075; sub-floor AMEV226-family resemblance only",
+            "anno" : "Uncharacterized protein, MsEPV; sub-floor AMEV226-family resemblance only",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5887,7 +5887,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV080_hypothetical_protein" : {
-            "anno" : "Uncharacterized short ORF, MsEPV MSV080, nested in-frame region of the 138-aa MSV079",
+            "anno" : "Uncharacterized short ORF, MsEPV, nested in-frame region of the 138-aa",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5901,7 +5901,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV083_hypothetical_protein" : {
-            "anno" : "Uncharacterized short ORF, MsEPV MSV083, same-strand nested inside the 139-aa MSV082",
+            "anno" : "Uncharacterized short ORF, MsEPV, same-strand nested inside the 139-aa",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5946,7 +5946,7 @@
          },
          "ORF_MSV101_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->106, 0.8 x lowest surviving call (133.7) over 1 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV101, 85% antisense to the RPO19 gene",
+            "anno" : "Uncharacterized short ORF, MsEPV, 85% antisense to the RPO19 gene",
             "bit_cutoff" : 106,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5961,7 +5961,7 @@
          },
          "ORF_MSV102_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->32, 0.8 x lowest surviving call (40.8) over 7 genomes.",
-            "anno" : "Uncharacterized entomopoxvirus protein, MsEPV MSV102, probable AMEV226 group member",
+            "anno" : "Uncharacterized entomopoxvirus protein, MsEPV, probable group member",
             "bit_cutoff" : 32,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5976,7 +5976,7 @@
          },
          "ORF_MSV103_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 53, above its highest score at a locus another feature owns (separable; 41 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Leucine-rich-repeat gene family protein, MsEPV MSV103 (deposited string says hypothetical)",
+            "anno" : "Leucine-rich-repeat gene family protein, MsEPV (deposited string says hypothetical)",
             "bit_cutoff" : 53,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6005,7 +6005,7 @@
          },
          "ORF_MSV105_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 60->418, 0.8 x lowest surviving call (523.1) over 1 genomes.",
-            "anno" : "Uncharacterized protein, MsEPV MSV105; weak AMV149 core-protein-like match only",
+            "anno" : "Uncharacterized protein, MsEPV; weak core-protein-like match only",
             "bit_cutoff" : 418,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6019,7 +6019,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV109_hypothetical_protein" : {
-            "anno" : "Uncharacterized short ORF, MsEPV MSV109, 83% antisense to the conserved MSV110",
+            "anno" : "Uncharacterized short ORF, MsEPV, 83% antisense to the conserved",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6033,7 +6033,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV110_hypothetical_protein" : {
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV110, AMEV160 orthologue group member",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV, AMEV160 orthologue group member",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6047,7 +6047,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV112_hypothetical_protein" : {
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV112, AMEV163 group with ~40-aa C-terminal extension",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV, group with ~40-aa C-terminal extension",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6062,7 +6062,7 @@
          },
          "ORF_MSV114_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 35.3, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein, MsEPV MSV114; best match is an AMEV ITR-pair protein, sub-floor",
+            "anno" : "Uncharacterized protein, MsEPV; best match is an AMEV ITR-pair protein, sub-floor",
             "bit_cutoff" : 35.3,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6077,7 +6077,7 @@
          },
          "ORF_MSV118_hypothetical_protein" : {
             "_note" : "D102 (14 Dec): bit 30->40, set just above this profile's own noise ceiling measured on the audit8 trace (2.3 calls/genome before; keeps 7/7 genomes).",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV118, antisense-nested in the RNA-pol-associated gene",
+            "anno" : "Uncharacterized short ORF, MsEPV, antisense-nested in the RNA-pol-associated gene",
             "bit_cutoff" : 40,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6092,7 +6092,7 @@
          },
          "ORF_MSV120_hypothetical_protein" : {
             "_note" : "D75: window 235-266 -> 239-381 from 4 calls. | D111 (14 Dec): bit_cutoff 60 -> 88.8, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV120, AMEV053 orthologue group member",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV, AMEV053 orthologue group member",
             "bit_cutoff" : 88.8,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6107,7 +6107,7 @@
          },
          "ORF_MSV122_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->42, 0.8 x lowest surviving call (52.8) over 2 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV122, antisense-nested in the myristoylprotein gene",
+            "anno" : "Uncharacterized short ORF, MsEPV, antisense-nested in the myristoylprotein gene",
             "bit_cutoff" : 42,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6121,7 +6121,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV125_hypothetical_prtoein" : {
-            "anno" : "Uncharacterized protein, entomopoxvirus MSV125 group",
+            "anno" : "Uncharacterized protein, entomopoxvirus group",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6136,7 +6136,7 @@
          },
          "ORF_MSV128_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (889.4) over 1 genomes.",
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV128, second AMEV238/N1R-p28-like paralogue",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV, second p28-like paralogue",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6164,7 +6164,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV133_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV133; matches are repeat tilings of MSV156-family proteins",
+            "anno" : "Uncharacterized protein, MsEPV; matches are repeat tilings of MSV156-family proteins",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6179,7 +6179,7 @@
          },
          "ORF_MSV134_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->251, 0.8 x lowest surviving call (314.3) over 1 genomes.",
-            "anno" : "Uncharacterized protein, MsEPV MSV134; sub-floor BA82_gp050 resemblance",
+            "anno" : "Uncharacterized protein, MsEPV; sub-floor BA82_gp050 resemblance",
             "bit_cutoff" : 251,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6194,7 +6194,7 @@
          },
          "ORF_MSV141_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->26, 0.8 x lowest surviving call (33.1) over 7 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV141, antisense-nested in the conserved MSV140",
+            "anno" : "Uncharacterized short ORF, MsEPV, antisense-nested in the conserved",
             "bit_cutoff" : 26,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6209,7 +6209,7 @@
          },
          "ORF_MSV146_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->31, 0.8 x lowest surviving call (39.7) over 7 genomes.",
-            "anno" : "Leucine-rich-repeat gene family protein, MsEPV MSV146 (deposited as hypothetical protein)",
+            "anno" : "Leucine-rich-repeat gene family protein, MsEPV (deposited as hypothetical protein)",
             "bit_cutoff" : 31,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6237,7 +6237,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV153_hypothetical_protein" : {
-            "anno" : "Uncharacterized short ORF, MsEPV MSV153, 87% antisense to the ser/thr kinase gene",
+            "anno" : "Uncharacterized short ORF, MsEPV, 87% antisense to the ser/thr kinase gene",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6252,7 +6252,7 @@
          },
          "ORF_MSV156_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 60->106, 0.8 x lowest surviving call (132.9) over 7 genomes. D75: window 1059-1194 -> 916-1353 from 10 calls. | D111 (14 Dec): bit_cutoff 106 -> 209.8, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Conserved large entomopoxvirus protein, MsEPV MSV156, AMEV156 orthologue group member",
+            "anno" : "Conserved large entomopoxvirus protein, MsEPV, AMEV156 orthologue group member",
             "bit_cutoff" : 209.8,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6267,7 +6267,7 @@
          },
          "ORF_MSV161_putative_Helothis_armigera_EP" : {
             "_note" : "D75: window 87-98 -> 78-130 from 4 calls. | D111 (14 Dec): bit_cutoff 30 -> 78.4, above its highest score at a locus another feature owns (separable; 4 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV161, AMEV198 orthologue group member",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV, AMEV198 orthologue group member",
             "bit_cutoff" : 78.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6281,7 +6281,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV163_hypothetical_protein" : {
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV163, AMEV169 orthologue group member",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV, AMEV169 orthologue group member",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6296,7 +6296,7 @@
          },
          "ORF_MSV174_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->118, 0.8 x lowest surviving call (147.9) over 1 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV174, 63% antisense to the MSV175 protease gene",
+            "anno" : "Uncharacterized short ORF, MsEPV, 63% antisense to the protease gene",
             "bit_cutoff" : 118,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6314,7 +6314,7 @@
                "9847359"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 78.4, above its highest score at a locus another feature owns (separable; 11 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Inactive matrixin-like metalloprotease homologue, MsEPV MSV175 (catalytic HExxH is HQIGH)",
+            "anno" : "Inactive matrixin-like metalloprotease homologue, MsEPV (catalytic HExxH is HQIGH)",
             "bit_cutoff" : 78.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6332,7 +6332,7 @@
                "9847359"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 73.4, above its highest score at a locus another feature owns (separable; 5 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Matrixin-family zinc metalloprotease, MsEPV MSV176 (HEFGHIIGL zinc-binding motif)",
+            "anno" : "Matrixin-family zinc metalloprotease, MsEPV (HEFGHIIGL zinc-binding motif)",
             "bit_cutoff" : 73.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6347,7 +6347,7 @@
          },
          "ORF_MSV177_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->342, 0.8 x lowest surviving call (427.9) over 1 genomes.",
-            "anno" : "Uncharacterized protein, MsEPV MSV177; only partial N1R/p28-like matches, sub-floor",
+            "anno" : "Uncharacterized protein, MsEPV; only partial N1R/p28-like matches, sub-floor",
             "bit_cutoff" : 342,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6362,7 +6362,7 @@
          },
          "ORF_MSV178_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 25 -> 34.1, above its highest score at a locus another feature owns (separable; 5 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV178, wholly antisense-nested in the MSV179 protease",
+            "anno" : "Uncharacterized short ORF, MsEPV, wholly antisense-nested in the protease",
             "bit_cutoff" : 34.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6380,7 +6380,7 @@
                "9847359"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (955.7) over 1 genomes.",
-            "anno" : "Matrixin-family zinc metalloprotease, MsEPV MSV179 (HEFGHIFGL motif, acidic-repeat N-terminus)",
+            "anno" : "Matrixin-family zinc metalloprotease, MsEPV (HEFGHIFGL motif, acidic-repeat N-terminus)",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6395,7 +6395,7 @@
          },
          "ORF_MSV181_hypothetical_protein" : {
             "_note" : "D78 (14 Dec): annotation text was 'Conserved entomopoxvirus protein, MsEPV (BA82_gp260 family)'. | D111 (14 Dec): bit_cutoff 60 -> 69.6, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Conserved entomopoxvirus protein, MsEPV MSV181 (BA82_gp260/MYSEV_101 family)",
+            "anno" : "Conserved entomopoxvirus protein, MsEPV (BA82_gp260/MYSEV_101 family)",
             "bit_cutoff" : 69.6,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6410,7 +6410,7 @@
          },
          "ORF_MSV185_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->109, 0.8 x lowest surviving call (137.1) over 1 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV185, wholly antisense-nested in a 415-aa ORF",
+            "anno" : "Uncharacterized short ORF, MsEPV, wholly antisense-nested in a 415-aa ORF",
             "bit_cutoff" : 109,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6428,7 +6428,7 @@
                "9847359"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 74.9, above its highest score at a locus another feature owns (separable; 9 shadow calls, 0 of 2 owned calls lost).",
-            "anno" : "Leucine-rich repeat gene family protein, Entomopoxvirinae, MSV186/ACEV-gp211 group",
+            "anno" : "Leucine-rich repeat gene family protein, Entomopoxvirinae, ACEV-gp211 group",
             "bit_cutoff" : 74.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6446,7 +6446,7 @@
                "9847359"
             ],
             "_note" : "D76b: bit_cutoff 30->37, 0.8 x lowest surviving call (47.0) over 7 genomes.",
-            "anno" : "MTG motif gene family protein, MsEPV MSV191 (EPV-wide family; carries no RING finger)",
+            "anno" : "MTG motif gene family protein, MsEPV (EPV-wide family; carries no RING finger)",
             "bit_cutoff" : 37,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6461,7 +6461,7 @@
          },
          "ORF_MSV192_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 33.7, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein, MsEPV MSV192; recurrent sub-floor F15L-family resemblance",
+            "anno" : "Uncharacterized protein, MsEPV; recurrent sub-floor F15L-family resemblance",
             "bit_cutoff" : 33.7,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6476,7 +6476,7 @@
          },
          "ORF_MSV193_hypothetical_protein" : {
             "_note" : "D75: window 96-109 -> 82-153 from 4 calls.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV193, 90% antisense to the ALI-family MSV194",
+            "anno" : "Uncharacterized short ORF, MsEPV, 90% antisense to the ALI-family",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6494,7 +6494,7 @@
                "9847359"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 68, above its highest score at a locus another feature owns (separable; 9 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "ALI motif gene family protein, MsEPV MSV195: 87-aa member equal to the Bro-N-like N-terminus",
+            "anno" : "ALI motif gene family protein, MsEPV : 87-aa member equal to the Bro-N-like N-terminus",
             "bit_cutoff" : 68,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6509,7 +6509,7 @@
          },
          "ORF_MSV200_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->110, 0.8 x lowest surviving call (138.3) over 1 genomes.",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV200, 63 aa; no homologue survives composition filtering",
+            "anno" : "Uncharacterized short ORF, MsEPV, 63 aa; no homologue survives composition filtering",
             "bit_cutoff" : 110,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6523,7 +6523,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV201_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV201, 177 aa; sub-floor matches only, to four conflicting repeat families",
+            "anno" : "Uncharacterized protein, MsEPV, 177 aa; sub-floor matches only, to four conflicting repeat families",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6538,7 +6538,7 @@
          },
          "ORF_MSV202_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (740.0) over 1 genomes.",
-            "anno" : "Uncharacterized protein, MsEPV MSV202, 328 aa; every match is composition-driven and vanishes when filtered",
+            "anno" : "Uncharacterized protein, MsEPV, 328 aa; every match is composition-driven and vanishes when filtered",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6553,7 +6553,7 @@
          },
          "ORF_MSV203_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 25 -> 29.5, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 2 owned calls lost).",
-            "anno" : "Uncharacterized short ORF, MsEPV MSV203, 61 aa; no hit above 27.3 bits, none at all when filtered",
+            "anno" : "Uncharacterized short ORF, MsEPV, 61 aa; no hit above 27.3 bits, none at all when filtered",
             "bit_cutoff" : 29.5,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6584,7 +6584,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV207_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV207; has an Alphaentomopoxvirus counterpart, ACEV gp041 (37% over 59 aa)",
+            "anno" : "Uncharacterized protein, MsEPV; has an Alphaentomopoxvirus counterpart, ACEV gp041 (37% over 59 aa)",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6598,7 +6598,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV210_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV210, 111 aa; 40.4-bit top hit collapses to 27.3 bits when filtered",
+            "anno" : "Uncharacterized protein, MsEPV, 111 aa; 40.4-bit top hit collapses to 27.3 bits when filtered",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6612,7 +6612,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV211_hypothetical_protein" : {
-            "anno" : "Uncharacterized small protein, MsEPV MSV211, 81 aa; sub-floor hits scattered over unrelated AMEV ORFs",
+            "anno" : "Uncharacterized small protein, MsEPV, 81 aa; sub-floor hits scattered over unrelated AMEV ORFs",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6627,7 +6627,7 @@
          },
          "ORF_MSV212_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 36, above its highest score at a locus another feature owns (separable; 12 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein, MsEPV MSV212, 133 aa; top match lies inside a 463-aa kinase, not on its termini",
+            "anno" : "Uncharacterized protein, MsEPV, 133 aa; top match lies inside a 463-aa kinase, not on its termini",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6660,7 +6660,7 @@
          },
          "ORF_MSV218_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 61.5, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized solenoid-repeat protein, MsEPV MSV218, 320 aa; partner strings name four different families",
+            "anno" : "Uncharacterized solenoid-repeat protein, MsEPV, 320 aa; partner strings name four different families",
             "bit_cutoff" : 61.5,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6674,7 +6674,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV219_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV219, 163 aa; at-floor match to AMEV AMV265, nothing survives filtering",
+            "anno" : "Uncharacterized protein, MsEPV, 163 aa; at-floor match to AMEV, nothing survives filtering",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6688,7 +6688,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV220_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV220, 120 aa; all matches are small interior slices of much larger proteins",
+            "anno" : "Uncharacterized protein, MsEPV, 120 aa; all matches are small interior slices of much larger proteins",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6703,7 +6703,7 @@
          },
          "ORF_MSV221_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1031.2) over 1 genomes. | D97 (14 Dec): repaired broken annotation text, was 'repeat-superfamily protein, ; 23-27% identity over full length'.",
-            "anno" : "AMV156/AMV238 repeat-superfamily protein MSV221, MsEPV, 490 aa; 23-27% identity over full length",
+            "anno" : "AMV156/AMV238 repeat-superfamily protein, MsEPV, 490 aa; 23-27% identity over full length",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6717,7 +6717,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV222_hypothetical_protein" : {
-            "anno" : "Tandem duplicate MSV222 of the adjacent MsEPV MSV222/MSV223 pair (25.8% identity over 120 aa)",
+            "anno" : "Tandem duplicate of the adjacent MsEPV pair (25.8% identity over 120 aa)",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6731,7 +6731,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV223_hypothetical_protein" : {
-            "anno" : "Tandem duplicate MSV223 of the adjacent MsEPV MSV222/MSV223 pair; orthopox A43R-like hits are sub-floor",
+            "anno" : "Tandem duplicate of the adjacent MsEPV pair; orthopox A43R-like hits are sub-floor",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6745,7 +6745,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV225_hypothetical_protein" : {
-            "anno" : "Macro domain protein (Poa1p-like ADP-ribose-1''-phosphate phosphatase family), MsEPV MSV225, 142 aa",
+            "anno" : "Macro domain protein (Poa1p-like ADP-ribose-1''-phosphate phosphatase family), MsEPV, 142 aa",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6759,7 +6759,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV226_hypothetical_protein" : {
-            "anno" : "BRO-N/anti-repressor N-terminal domain-only protein, MsEPV MSV226, 109 aa (C-terminal domain absent)",
+            "anno" : "BRO-N/anti-repressor N-terminal domain-only protein, MsEPV, 109 aa (C-terminal domain absent)",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6774,7 +6774,7 @@
          },
          "ORF_MSV227_leucine_rich_repeat_gene_fami" : {
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 76.1, above its highest score at a locus another feature owns (separable; 21 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Entomopoxvirus repeat-family protein MSV227, MsEPV; AHEV_238 counterpart, one LRR motif in 306 aa",
+            "anno" : "Entomopoxvirus repeat-family protein, MsEPV; counterpart, one LRR motif in 306 aa",
             "bit_cutoff" : 76.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6789,7 +6789,7 @@
          },
          "ORF_MSV228_leucine_rich_repeat_gene_fami" : {
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 78.4, above its highest score at a locus another feature owns (separable; 7 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Entomopoxvirus repeat-family protein MSV228, MsEPV, tandem to MSV227; closest paralogue is MSV261",
+            "anno" : "Entomopoxvirus repeat-family protein, MsEPV, tandem to; closest paralogue is",
             "bit_cutoff" : 78.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6804,7 +6804,7 @@
          },
          "ORF_MSV230_hypothetical_protein" : {
             "_note" : "D97 (14 Dec): repaired broken annotation text, was 'Large low-complexity repeat protein, ; A-type-inclusion matches are composition artefacts'. | D111 (14 Dec): bit_cutoff 60 -> 76.1, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Large low-complexity repeat protein MSV230, MsEPV, 670 aa; A-type-inclusion matches are composition artefacts",
+            "anno" : "Large low-complexity repeat protein, MsEPV, 670 aa; A-type-inclusion matches are composition artefacts",
             "bit_cutoff" : 76.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6821,7 +6821,7 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
-            "anno" : "Tandem 12-residue repeat protein pair MSV231/MSV232, Melanoplus sanguinipes entomopoxvirus",
+            "anno" : "Tandem 12-residue repeat protein pair, Melanoplus sanguinipes entomopoxvirus",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6836,7 +6836,7 @@
          },
          "ORF_MSV233_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->43, 0.8 x lowest surviving call (54.3) over 7 genomes. MSV045-module repeat family member of Melanoplus sanguinipes entomopoxvirus. Its 279 nt lie inside the MSV234 ORF in a different frame. No function has been proposed in the literature, so the annotation is the uncharacterized form under the 13 Dec 2026 rule; the locus tag is carried in gene_symbol and the nesting is recorded here rather than in the annotation string.",
-            "anno" : "MSV045-module repeat protein MSV233, MsEPV; its 279 nt lie inside the MSV234 ORF in a different frame",
+            "anno" : "Module repeat protein, MsEPV; its 279 nt lie inside the ORF in a different frame",
             "bit_cutoff" : 43,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6851,7 +6851,7 @@
          },
          "ORF_MSV234_hypthetical_protein" : {
             "_note" : "D76b: bit_cutoff 30->33, 0.8 x lowest surviving call (42.4) over 5 genomes. MSV045-module repeat family member of Melanoplus sanguinipes entomopoxvirus, 117 aa. Its frame at 201477-201830 contains the nested MSV233 ORF. No function has been proposed in the literature; locus tag in gene_symbol, nesting recorded here.",
-            "anno" : "MSV045-module repeat protein MSV234, MsEPV, 117 aa; the frame of 201477-201830 that contains MSV233",
+            "anno" : "Module repeat protein, MsEPV, 117 aa; the frame of 201477-201830 that contains",
             "bit_cutoff" : 33,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6866,7 +6866,7 @@
          },
          "ORF_MSV236_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 34.9, above its highest score at a locus another feature owns (separable; 7 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein, MsEPV MSV236, 133 aa; nothing above 36.6 bits among 14,480 pox proteins",
+            "anno" : "Uncharacterized protein, MsEPV, 133 aa; nothing above 36.6 bits among 14,480 pox proteins",
             "bit_cutoff" : 34.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6884,7 +6884,7 @@
                "9847359"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (633.6) over 1 genomes. | D97 (14 Dec): repaired broken annotation text, was 'Thymidylate synthase (EC 2.1.1.45), MsEPV ; 59% to the TS domain of Arabidopsis DHFR-TS'.",
-            "anno" : "Thymidylate synthase (EC 2.1.1.45), MsEPV MSV238; 59% to the TS domain of Arabidopsis DHFR-TS",
+            "anno" : "Thymidylate synthase (EC 2.1.1.45), MsEPV; 59% to the TS domain of Arabidopsis DHFR-TS",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6902,7 +6902,7 @@
                "15731262"
             ],
             "_note" : "D75: window 309-348 -> 228-347 from 4 calls. | D111 (14 Dec): bit_cutoff 60 -> 68, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Inhibitor of apoptosis (IAP), MsEPV MSV242: two BIR-like motifs plus a C3HC4 RING at residue 230",
+            "anno" : "Inhibitor of apoptosis (IAP), MsEPV : two BIR-like motifs plus a C3HC4 RING at residue 230",
             "bit_cutoff" : 68,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6917,7 +6917,7 @@
          },
          "ORF_MSV243_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 25->116, 0.8 x lowest surviving call (146.0) over 1 genomes.",
-            "anno" : "Uncharacterized 63-aa ORF MSV243, MsEPV, nested in a second frame inside the MSV242 IAP gene",
+            "anno" : "Uncharacterized 63-aa ORF, MsEPV, nested in a second frame inside the IAP gene",
             "bit_cutoff" : 116,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6932,7 +6932,7 @@
          },
          "ORF_MSV244_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 38.4, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein, MsEPV MSV244, 215 aa; sub-floor hits tiling the AMEV003/AMEV128 repeat families",
+            "anno" : "Uncharacterized protein, MsEPV, 215 aa; sub-floor hits tiling the repeat families",
             "bit_cutoff" : 38.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6946,7 +6946,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV246_hypothetical_protein" : {
-            "anno" : "Uncharacterized 68-aa ORF MSV246, MsEPV, wholly antisense-nested inside the MSV247 ORF",
+            "anno" : "Uncharacterized 68-aa ORF, MsEPV, wholly antisense-nested inside the ORF",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6960,7 +6960,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV247_hypothetical_protein" : {
-            "anno" : "Uncharacterized protein, MsEPV MSV247, 143 aa; contains the antisense MSV246 ORF, best match 36.2 bits",
+            "anno" : "Uncharacterized protein, MsEPV, 143 aa; contains the antisense ORF, best match 36.2 bits",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6978,7 +6978,7 @@
                "15681434"
             ],
             "_note" : "D76b: bit_cutoff 47->75, 0.8 x lowest surviving call (94.7) over 6 genomes. | D111 (14 Dec): bit_cutoff 75 -> 112.3, above its highest score at a locus another feature owns (separable; 5 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "IAP-family protein MSV248, MsEPV, 150 aa: one BIR-like motif and a C3HC4 RING at residue 106",
+            "anno" : "IAP-family protein, MsEPV, 150 aa: one BIR-like motif and a C3HC4 RING at residue 106",
             "bit_cutoff" : 112.3,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6993,7 +6993,7 @@
          },
          "ORF_MSV249_hypotehtical_protein" : {
             "_note" : "D76b: bit_cutoff 25->29, 0.8 x lowest surviving call (37.4) over 7 genomes.",
-            "anno" : "Uncharacterized 63-aa protein MSV249, MsEPV; no match above 33.5 bits, none after filtering",
+            "anno" : "Uncharacterized 63-aa protein, MsEPV; no match above 33.5 bits, none after filtering",
             "bit_cutoff" : 29,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7008,7 +7008,7 @@
          },
          "ORF_MSV250_hypothetical_protein" : {
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 64.2, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Repeat-module protein MSV250, MsEPV; shares an 84-aa module at 60% with the MSV179 matrixin, no HExxH",
+            "anno" : "Repeat-module protein, MsEPV; shares an 84-aa module at 60% with the matrixin, no HExxH",
             "bit_cutoff" : 64.2,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7022,7 +7022,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV251_hypothetical_protein_containi" : {
-            "anno" : "RING-finger repeat protein MSV251, MsEPV; C3HC4 RING confirmed at residue 274, ACEV gp236 counterpart",
+            "anno" : "RING-finger repeat protein, MsEPV; C3HC4 RING confirmed at residue 274, ACEV gp236 counterpart",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7036,7 +7036,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV256_hypothetical_protein" : {
-            "anno" : "C-terminal repeat-module protein MSV256, MsEPV; matches residues 98-221 of the 246-aa MSV005",
+            "anno" : "C-terminal repeat-module protein, MsEPV; matches residues 98-221 of the 246-aa",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7051,7 +7051,7 @@
          },
          "ORF_MSV258_hypothetical_protein" : {
             "_note" : "D76b: bit_cutoff 45->111, 0.8 x lowest surviving call (139.0) over 1 genomes.",
-            "anno" : "Uncharacterized 65-aa ORF MSV258, MsEPV; 30-bit tie to the MSV012/MSV017 small-repeat group",
+            "anno" : "Uncharacterized 65-aa ORF, MsEPV; 30-bit tie to the small-repeat group",
             "bit_cutoff" : 111,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7065,7 +7065,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV259_hypothetical_protein" : {
-            "anno" : "Uncharacterized 89-aa protein MSV259, MsEPV; 30.4-bit match to MSV017, no cross-genus counterpart",
+            "anno" : "Uncharacterized 89-aa protein, MsEPV; 30.4-bit match to, no cross-genus counterpart",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7196,7 +7196,7 @@
                "2335825"
             ],
             "_note" : "D76b: bit_cutoff 60->96, 0.8 x lowest surviving call (120.2) over 7 genomes. D75: window 168-199 -> 171-199 from 7 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO18'.",
-            "anno" : "DNA-dependent RNA polymerase subunit RPO18 (orthologue of Orthopoxvirus D7R)",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO18",
             "bit_cutoff" : 96,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -7214,7 +7214,7 @@
                "1856205"
             ],
             "_note" : "D76b: bit_cutoff 111->178, 0.8 x lowest surviving call (222.6) over 7 genomes. D75: window 318-369 -> 323-368 from 7 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO35'.",
-            "anno" : "DNA-dependent RNA polymerase subunit RPO35 (orthologue of Orthopoxvirus A29L)",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO35",
             "bit_cutoff" : 178,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -7279,7 +7279,7 @@
          },
          "cation_transport_ATPase" : {
             "_note" : "D76b: bit_cutoff 30->34, 0.8 x lowest surviving call (43.1) over 7 genomes.",
-            "anno" : "Uncharacterized 210-aa protein, ACEV gp101, AMV148 group; no P-loop, no DKTGT, not a P-type ATPase",
+            "anno" : "Uncharacterized 210-aa protein, ACEV gp101, group; no P-loop, no DKTGT, not a P-type ATPase",
             "bit_cutoff" : 34,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7324,7 +7324,7 @@
                "16103150"
             ],
             "_note" : "D76b: bit_cutoff 69->111, 0.8 x lowest surviving call (139.4) over 7 genomes.",
-            "anno" : "Entry-fusion complex membrane protein L5 (orthologue of Orthopoxvirus L5R)",
+            "anno" : "Entry-fusion complex membrane protein L5",
             "bit_cutoff" : 111,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7341,7 +7341,7 @@
                "16103150"
             ],
             "_note" : "D76b: bit_cutoff 60->472, 0.8 x lowest surviving call (590.5) over 1 genomes.",
-            "anno" : "Entry and fusion IMV protein (Cop-L5R), Mythimna form with a low-complexity C-terminal repeat extension",
+            "anno" : "Entry and fusion IMV protein, Mythimna form with a low-complexity C-terminal repeat extension",
             "bit_cutoff" : 472,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7423,7 +7423,7 @@
                "23678178"
             ],
             "_note" : "D76b: bit_cutoff 39->156, 0.8 x lowest surviving call (195.7) over 2 genomes.",
-            "anno" : "IAP4, RING-only apoptosis regulator, Adoxophyes honmai EPV AHEV_125, 155 aa; no BIR domain detected",
+            "anno" : "IAP4, RING-only apoptosis regulator, Adoxophyes honmai EPV, 155 aa; no BIR domain detected",
             "bit_cutoff" : 156,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7501,7 +7501,7 @@
                "23678178"
             ],
             "_note" : "D76b: bit_cutoff 219->351, 0.8 x lowest surviving call (439.1) over 5 genomes. D75: window 509-574 -> 497-571 from 5 calls. | D97 (14 Dec): repaired broken annotation text, was 'Conserved entomopoxvirus, ; neither LRR motifs nor a P-loop'.",
-            "anno" : "Conserved 540-aa entomopoxvirus orthogroup, MYSEV_063/AMV039; neither LRR motifs nor a P-loop",
+            "anno" : "Conserved 540-aa entomopoxvirus orthogroup,; neither LRR motifs nor a P-loop",
             "bit_cutoff" : 351,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7531,7 +7531,7 @@
                "23678178"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 90, above its highest score at a locus another feature owns (separable; 18 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Entomopoxvirus repeat-family protein MYSEV_090; closest relative is its own paralogue MYSEV_292 (29.8%)",
+            "anno" : "Entomopoxvirus repeat-family protein; closest relative is its own paralogue (29.8%)",
             "bit_cutoff" : 90,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7692,7 +7692,7 @@
                "10936094"
             ],
             "_note" : "D76b: bit_cutoff 154->247, 0.8 x lowest surviving call (309.7) over 7 genomes. D75: window 336-379 -> 334-377 from 7 calls.",
-            "anno" : "PPM-family Ser/Thr phosphatase PP1B, AMEV AMV119 orthogroup (350-358 aa, one copy per EPV genome)",
+            "anno" : "PPM-family Ser/Thr phosphatase PP1B, AMEV orthogroup (350-358 aa, one copy per EPV genome)",
             "bit_cutoff" : 247,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -7710,7 +7710,7 @@
                "10936094"
             ],
             "_note" : "D97 (14 Dec): repaired broken annotation text, was 'GADD34/MyD116 PP1-binding domain protein, AMEV ; 41% to human PPP1R15A residues 553-609'. | D111 (14 Dec): bit_cutoff 30 -> 41, above its highest score at a locus another feature owns (separable; 15 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "GADD34/MyD116 PP1-binding domain protein, AMEV AMV193; 41% to human PPP1R15A residues 553-609",
+            "anno" : "GADD34/MyD116 PP1-binding domain protein, AMEV; 41% to human PPP1R15A residues 553-609",
             "bit_cutoff" : 41,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7789,7 +7789,7 @@
          },
          "putative_core_protein" : {
             "_note" : "D76b: bit_cutoff 30->40, 0.8 x lowest surviving call (50.1) over 7 genomes.",
-            "anno" : "Putative core protein, Betaentomopoxvirus AMEV148/AMEV149 tandem pair",
+            "anno" : "Putative core protein, Betaentomopoxvirus tandem pair",
             "bit_cutoff" : 40,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7818,7 +7818,7 @@
          },
          "putative_matrix_metalloproteinase" : {
             "_note" : "D76b: bit_cutoff 30->35, 0.8 x lowest surviving call (44.3) over 7 genomes.",
-            "anno" : "Uncharacterized AMEV AMV037 protein, 247 aa; lacks the HExxH zinc site that AMV070 carries at residue 205",
+            "anno" : "Uncharacterized AMEV protein, 247 aa; lacks the HExxH zinc site that carries at residue 205",
             "bit_cutoff" : 35,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -7849,7 +7849,7 @@
                "26136578"
             ],
             "_note" : "D76b: bit_cutoff 31->49, 0.8 x lowest surviving call (62.0) over 7 genomes. D75: window 64-80 -> 66-81 from 7 calls.",
-            "anno" : "Putative thioredoxin-family CXXC redox protein, entomopoxvirus (AMV079 group)",
+            "anno" : "Putative thioredoxin-family CXXC redox protein, entomopoxvirus",
             "bit_cutoff" : 49,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -7922,7 +7922,7 @@
                "10936094"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 66.9, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 5 owned calls lost).",
-            "anno" : "Uncharacterized AMEV terminal-repeat protein AMVITR08 (one ITR gene, two copies)",
+            "anno" : "Uncharacterized AMEV terminal-repeat protein (one ITR gene, two copies)",
             "bit_cutoff" : 66.9,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8033,7 +8033,7 @@
                "9847359"
             ],
             "_note" : "D76b: bit_cutoff 30->33, 0.8 x lowest surviving call (42.4) over 7 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Tryptophan repeat gene family (TRGF) protein CHBEV_063, Choristoneura biennis entomopoxvirus",
+            "anno" : "Tryptophan repeat gene family (TRGF) protein, Choristoneura biennis entomopoxvirus",
             "bit_cutoff" : 33,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8161,7 +8161,7 @@
          },
          "unknown_similar_to_AMEV004" : {
             "_note" : "D76b: bit_cutoff 162->259, 0.8 x lowest surviving call (324.3) over 5 genomes. D75: window 251-287 -> 255-286 from 5 calls.",
-            "anno" : "Putative SAM-dependent methyltransferase (AMEV004 group), Betaentomopoxvirus",
+            "anno" : "Putative SAM-dependent methyltransferase, Betaentomopoxvirus",
             "bit_cutoff" : 259,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8175,7 +8175,7 @@
          },
          "unknown_similar_to_AMEV006" : {
             "_note" : "D76b: bit_cutoff 30->31, 0.8 x lowest surviving call (39.7) over 7 genomes.",
-            "anno" : "Uncharacterized entomopoxvirus protein, AMV006 group; heterogeneous bin",
+            "anno" : "Uncharacterized entomopoxvirus protein, group; heterogeneous bin",
             "bit_cutoff" : 31,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8205,7 +8205,7 @@
                "11402050"
             ],
             "_note" : "D76b: bit_cutoff 60->147, 0.8 x lowest surviving call (184.1) over 4 genomes. D75: window 248-293 -> 251-292 from 4 calls.",
-            "anno" : "Baculovirus P35-like apoptosis inhibitor family protein, Betaentomopoxvirus AMEV010 group",
+            "anno" : "Baculovirus P35-like apoptosis inhibitor family protein, Betaentomopoxvirus group",
             "bit_cutoff" : 147,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8246,7 +8246,7 @@
             "upstream_ext" : 1
          },
          "unknown_similar_to_AMEV013_2" : {
-            "anno" : "Uncharacterized protein MYSEV_279, AMEV013 orthologue group, C-terminal ORF of a frameshift-split gene",
+            "anno" : "Uncharacterized protein, AMEV013 orthologue group, C-terminal ORF of a frameshift-split gene",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8316,7 +8316,7 @@
          },
          "unknown_similar_to_AMEV022" : {
             "_note" : "D76b: bit_cutoff 30->35, 0.8 x lowest surviving call (43.9) over 7 genomes.",
-            "anno" : "Uncharacterized conserved entomopoxvirus protein, AMV022 orthogroup; not a type II topoisomerase",
+            "anno" : "Uncharacterized conserved entomopoxvirus protein, orthogroup; not a type II topoisomerase",
             "bit_cutoff" : 35,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8344,7 +8344,7 @@
          },
          "unknown_similar_to_AMEV023_2" : {
             "_note" : "D76b: bit_cutoff 30->37, 0.8 x lowest surviving call (47.0) over 4 genomes. D75: window 116-131 -> 118-143 from 4 calls. | D111 (14 Dec): bit_cutoff 37 -> 51.4, above its highest score at a locus another feature owns (separable; 3 shadow calls, 0 of 1 owned calls lost).",
-            "anno" : "Uncharacterized protein AHEV_239, Betaentomopoxvirus AMEV023 orthologue group",
+            "anno" : "Uncharacterized protein, Betaentomopoxvirus AMEV023 orthologue group",
             "bit_cutoff" : 51.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8416,7 +8416,7 @@
                "9499079"
             ],
             "_note" : "D76b: bit_cutoff 100->161, 0.8 x lowest surviving call (201.8) over 5 genomes. D75: window 145-173 -> 148-174 from 5 calls.",
-            "anno" : "Filament-associated late protein of entomopoxviruses FALPE (AMEV032 group)",
+            "anno" : "Filament-associated late protein of entomopoxviruses FALPE",
             "bit_cutoff" : 161,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8557,7 +8557,7 @@
             "PMID_claude_generated" : [
                "10936094"
             ],
-            "anno" : "Zinc metalloproteinase (HExGH motif), entomopoxvirus AMV070 paralogue group",
+            "anno" : "Zinc metalloproteinase (HExGH motif), entomopoxvirus paralogue group",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8627,7 +8627,7 @@
          },
          "unknown_similar_to_AMEV082" : {
             "_note" : "D76b: bit_cutoff 25->26, 0.8 x lowest surviving call (33.5) over 7 genomes.",
-            "anno" : "Uncharacterized 62-aa protein, Betaentomopoxvirus AMEV082 group (P-type ATPase label wrong)",
+            "anno" : "Uncharacterized 62-aa protein, Betaentomopoxvirus group (P-type ATPase label wrong)",
             "bit_cutoff" : 26,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8742,7 +8742,7 @@
                "17108027"
             ],
             "_note" : "D76b: bit_cutoff 105->168, 0.8 x lowest surviving call (210.7) over 7 genomes. D75: window 411-473 -> 417-471 from 7 calls.",
-            "anno" : "Putative virion morphogenesis core protein A6 orthologue, entomopoxvirus (AMV099 group)",
+            "anno" : "Putative virion morphogenesis core protein A6 orthologue, entomopoxvirus",
             "bit_cutoff" : 168,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -8881,7 +8881,7 @@
          },
          "unknown_similar_to_AMEV128" : {
             "_note" : "D76b: bit_cutoff 68->81, 0.8 x lowest surviving call (101.3) over 5 genomes. D75: window 253-286 -> 240-286 from 5 calls.",
-            "anno" : "Uncharacterized protein CHBEV_180, AMEV128 \"putative surface protein\" orthogroup",
+            "anno" : "Uncharacterized protein, \"putative surface protein\" orthogroup",
             "bit_cutoff" : 81,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8895,7 +8895,7 @@
          },
          "unknown_similar_to_AMEV132" : {
             "_note" : "D76b: bit_cutoff 30->33, 0.8 x lowest surviving call (42.4) over 7 genomes.",
-            "anno" : "N1R/p28-like RING-finger host range protein, Betaentomopoxvirus AMEV132 group",
+            "anno" : "N1R/p28-like RING-finger host range protein, Betaentomopoxvirus group",
             "bit_cutoff" : 33,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8912,7 +8912,7 @@
                "23678178"
             ],
             "_note" : "D76b: bit_cutoff 30->32, 0.8 x lowest surviving call (41.2) over 7 genomes.",
-            "anno" : "N1R/p28 family C-terminal-domain duplicate CHREV_052, 117 aa identical to the CHREV_219 C-terminus",
+            "anno" : "N1R/p28 family C-terminal-domain duplicate, 117 aa identical to the C-terminus",
             "bit_cutoff" : 32,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8939,7 +8939,7 @@
             "upstream_ext" : 1
          },
          "unknown_similar_to_AMEV144" : {
-            "anno" : "Uncharacterized protein, Betaentomopoxvirus AMEV143/AMEV144 tandem pair (not a DNA primase)",
+            "anno" : "Uncharacterized protein, Betaentomopoxvirus tandem pair (not a DNA primase)",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8956,7 +8956,7 @@
                "3517852"
             ],
             "_note" : "D76b: bit_cutoff 45->72, 0.8 x lowest surviving call (90.9) over 7 genomes. D75: window 167-204 -> 170-204 from 7 calls. | D78 (14 Dec): annotation text was 'DNA-dependent RNA polymerase subunit RPO22'.",
-            "anno" : "DNA-dependent RNA polymerase subunit RPO22 (orthologue of Orthopoxvirus J4R)",
+            "anno" : "DNA-dependent RNA polymerase subunit RPO22",
             "bit_cutoff" : 72,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -8985,7 +8985,7 @@
          },
          "unknown_similar_to_AMEV156" : {
             "_note" : "D76b: bit_cutoff 60->113, 0.8 x lowest surviving call (142.1) over 7 genomes. D75: window 1047-1372 -> 916-1361 from 7 calls. | D111 (14 Dec): bit_cutoff 113 -> 207.1, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 5 owned calls lost).",
-            "anno" : "Uncharacterized large protein, Betaentomopoxvirus AMEV156 group (prominin label unsupported)",
+            "anno" : "Uncharacterized large protein, Betaentomopoxvirus group (prominin label unsupported)",
             "bit_cutoff" : 207.1,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -8999,7 +8999,7 @@
          },
          "unknown_similar_to_AMEV157" : {
             "_note" : "D76b: bit_cutoff 84->135, 0.8 x lowest surviving call (169.5) over 7 genomes. D75: window 216-258 -> 219-258 from 7 calls.",
-            "anno" : "Uncharacterized conserved entomopoxvirus protein, AMV157 orthogroup (no aquaporin NPA box)",
+            "anno" : "Uncharacterized conserved entomopoxvirus protein, orthogroup (no aquaporin NPA box)",
             "bit_cutoff" : 135,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9069,7 +9069,7 @@
          },
          "unknown_similar_to_AMEV165" : {
             "_note" : "D76b: bit_cutoff 60->99, 0.8 x lowest surviving call (124.8) over 4 genomes. D75: window 271-306 -> 231-305 from 4 calls.",
-            "anno" : "Uncharacterized protein AHEV_169, AMEV165 orthogroup; only the C-terminal half is conserved",
+            "anno" : "Uncharacterized protein, orthogroup; only the C-terminal half is conserved",
             "bit_cutoff" : 99,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9111,7 +9111,7 @@
          },
          "unknown_similar_to_AMEV172" : {
             "_note" : "D76b: bit_cutoff 37->60, 0.8 x lowest surviving call (75.5) over 7 genomes. D75: window 101-120 -> 103-121 from 7 calls.",
-            "anno" : "Conserved entomopoxvirus CXXC protein, AMV172 orthogroup",
+            "anno" : "Conserved entomopoxvirus CXXC protein, orthogroup",
             "bit_cutoff" : 60,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -9143,7 +9143,7 @@
                "23678178"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 30 -> 36.8, above its highest score at a locus another feature owns (separable; 4 shadow calls, 0 of 24 owned calls lost).",
-            "anno" : "Uncharacterized 86-aa dispersed repeat family protein, Betaentomopoxvirus AMEV176 group",
+            "anno" : "Uncharacterized 86-aa dispersed repeat family protein, Betaentomopoxvirus group",
             "bit_cutoff" : 36.8,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9198,7 +9198,7 @@
          },
          "unknown_similar_to_AMEV195" : {
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 70.3, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 10 owned calls lost).",
-            "anno" : "Conserved entomopoxvirus protein, AMV124/AMV195 two-copy paralogue family",
+            "anno" : "Conserved entomopoxvirus protein, two-copy paralogue family",
             "bit_cutoff" : 70.3,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9240,7 +9240,7 @@
          },
          "unknown_similar_to_AMEV203" : {
             "_note" : "9 Dec 2026: bit_cutoff 25 -> 32 from the annotator trace (audit1): highest distant secondary hit 31.6, lowest best hit in a depositing taxon 162.9; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 71-80 -> 65-84 from 7 calls. | D111 (14 Dec): bit_cutoff 32 -> 38.7, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 6 owned calls lost).",
-            "anno" : "Uncharacterized conserved entomopoxvirus protein AMV203, Entomopoxvirinae-wide orthogroup",
+            "anno" : "Uncharacterized conserved entomopoxvirus protein, Entomopoxvirinae-wide orthogroup",
             "bit_cutoff" : 38.7,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9369,7 +9369,7 @@
          },
          "unknown_similar_to_AMEV223" : {
             "_note" : "D76b: bit_cutoff 30->33, 0.8 x lowest surviving call (42.4) over 7 genomes.",
-            "anno" : "Uncharacterized protein, Betaentomopoxvirus AMEV223 group (frizzled/Cfz2 label unsupported)",
+            "anno" : "Uncharacterized protein, Betaentomopoxvirus group (frizzled/Cfz2 label unsupported)",
             "bit_cutoff" : 33,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9383,7 +9383,7 @@
          },
          "unknown_similar_to_AMEV224" : {
             "_note" : "D76b: bit_cutoff 40->127, 0.8 x lowest surviving call (159.1) over 5 genomes. D75: window 188-213 -> 191-251 from 5 calls.",
-            "anno" : "Uncharacterized predicted membrane protein AHEV_201, AMEV224 orthogroup",
+            "anno" : "Uncharacterized predicted membrane protein, orthogroup",
             "bit_cutoff" : 127,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9425,7 +9425,7 @@
          },
          "unknown_similar_to_AMEV229" : {
             "_note" : "D76b: bit_cutoff 32->55, 0.8 x lowest surviving call (68.9) over 5 genomes. D75: window 70-79 -> 67-83 from 5 calls.",
-            "anno" : "Uncharacterized 75-aa protein AMV229; deposited \"similar to clp proteinase\" is unsupported",
+            "anno" : "Uncharacterized 75-aa protein; deposited \"similar to clp proteinase\" is unsupported",
             "bit_cutoff" : 55,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9453,7 +9453,7 @@
          },
          "unknown_similar_to_AMEV235" : {
             "_note" : "D76b: bit_cutoff 69->110, 0.8 x lowest surviving call (138.7) over 7 genomes. D75: window 212-239 -> 214-243 from 7 calls.",
-            "anno" : "Metallophosphoesterase (calcineurin-like) domain protein CHREV_239, AMEV235 orthogroup",
+            "anno" : "Metallophosphoesterase (calcineurin-like) domain protein, orthogroup",
             "bit_cutoff" : 110,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -9496,7 +9496,7 @@
          },
          "unknown_similar_to_AMEV238" : {
             "_note" : "D76b: bit_cutoff 60->71, 0.8 x lowest surviving call (89.0) over 7 genomes. | D102 (14 Dec): bit 71->80, set just above this profile's own noise ceiling measured on the audit8 trace (2.6 calls/genome before; keeps 7/7 genomes). | D111 (14 Dec): bit_cutoff 80 -> 137.7, above its highest score at a locus another feature owns (separable; 2 shadow calls, 0 of 5 owned calls lost).",
-            "anno" : "Uncharacterized conserved entomopoxvirus protein, AMEV238 group (eEF-3 label unsupported)",
+            "anno" : "Uncharacterized conserved entomopoxvirus protein, group (eEF-3 label unsupported)",
             "bit_cutoff" : 137.7,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9551,7 +9551,7 @@
          },
          "unknown_similar_to_AMEV245" : {
             "_note" : "D76b: bit_cutoff 44->46, 0.8 x lowest surviving call (58.2) over 6 genomes. D75: window 149-168 -> 152-196 from 6 calls.",
-            "anno" : "Uncharacterized 159-aa protein AMV245; deposited \"similar to caspase-8\" is unsupported",
+            "anno" : "Uncharacterized 159-aa protein; deposited \"similar to caspase-8\" is unsupported",
             "bit_cutoff" : 46,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9636,7 +9636,7 @@
                "9794765"
             ],
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (797.7) over 5 genomes. D75: window 334-425 -> 339-423 from 5 calls.",
-            "anno" : "Methuselah-like (Mth) G protein-coupled receptor, 7TM region, entomopoxvirus AMEV261 group",
+            "anno" : "Methuselah-like (Mth) G protein-coupled receptor, 7TM region, entomopoxvirus group",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9650,7 +9650,7 @@
          },
          "unknown_similar_to_AMEV264" : {
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 89.6, above its highest score at a locus another feature owns (separable; 4 shadow calls, 0 of 6 owned calls lost).",
-            "anno" : "Uncharacterized entomopoxvirus protein, AMV264/AMV265 pair; not a DNA gyrase B subunit",
+            "anno" : "Uncharacterized entomopoxvirus protein, pair; not a DNA gyrase B subunit",
             "bit_cutoff" : 89.6,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9681,7 +9681,7 @@
          },
          "unknown_similar_to_AMEVITR04" : {
             "_note" : "D76b: bit_cutoff 104->110, 0.8 x lowest surviving call (138.7) over 4 genomes. D75: window 127-144 -> 122-144 from 4 calls.",
-            "anno" : "Chitin-binding (peritrophin-A/CBM14) domain protein AHEV_233, AMEVITR04 orthogroup",
+            "anno" : "Chitin-binding (peritrophin-A/CBM14) domain protein, AMEVITR04 orthogroup",
             "bit_cutoff" : 110,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9762,7 +9762,7 @@
          },
          "unknown_similar_to_AcMNPV_orf145" : {
             "_note" : "D76b: bit_cutoff 30->252, 0.8 x lowest surviving call (316.2) over 1 genomes.",
-            "anno" : "Uncharacterized Mythimna separata entomopoxvirus paralogue pair MYSEV_148/MYSEV_173",
+            "anno" : "Uncharacterized Mythimna separata entomopoxvirus paralogue pair",
             "bit_cutoff" : 252,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9804,7 +9804,7 @@
          },
          "unknown_similar_to_AgseGV_orf4" : {
             "_note" : "D76b: bit_cutoff 60->500, 0.8 x lowest surviving call (1516.1) over 1 genomes.",
-            "anno" : "Uncharacterized 710-aa protein MYSEV_010, orthologue of Agrotis segetum granulovirus ORF4",
+            "anno" : "Uncharacterized 710-aa protein, orthologue of Agrotis segetum granulovirus ORF4",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9818,7 +9818,7 @@
          },
          "unknown_similar_to_ChocGV_orf11" : {
             "_note" : "D81 (14 Dec): merged from 2 over-split profiles [unknown_similar_to_ChocGV_orf11,unknown_similar_to_ChocGV_orf11_2]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 62->290, 0.8 x lowest surviving call (363.6) over 2 genomes.",
-            "anno" : "Uncharacterized protein AHEV_195, homologue of C. occidentalis granulovirus ORF11",
+            "anno" : "Uncharacterized protein, homologue of C. occidentalis granulovirus",
             "bit_cutoff" : 290,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9832,7 +9832,7 @@
          },
          "unknown_similar_to_ClanGV085" : {
             "_note" : "D76b: bit_cutoff 46->102, 0.8 x lowest surviving call (128.3) over 3 genomes. D75: window 203-230 -> 207-231 from 3 calls.",
-            "anno" : "C3HC4 RING-finger protein with N-terminal transmembrane region, AHEV_158",
+            "anno" : "C3HC4 RING-finger protein with N-terminal transmembrane region",
             "bit_cutoff" : 102,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9891,7 +9891,7 @@
          },
          "unknown_similar_to_XecnGV_orf72" : {
             "_note" : "D76b: bit_cutoff 60->442, 0.8 x lowest surviving call (553.5) over 4 genomes. D75: window 326-367 -> 329-366 from 4 calls.",
-            "anno" : "Putative aerolysin-type beta-pore-forming toxin (ETX/MTX2-like), MYSEV_163",
+            "anno" : "Putative aerolysin-type beta-pore-forming toxin (ETX/MTX2-like)",
             "bit_cutoff" : 442,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -9908,7 +9908,7 @@
                "8389453"
             ],
             "_note" : "D76b: bit_cutoff 96->154, 0.8 x lowest surviving call (192.6) over 7 genomes. D75: window 218-259 -> 221-268 from 7 calls.",
-            "anno" : "Uracil-DNA glycosylase D4, DNA polymerase processivity factor (orthologue of Orthopoxvirus D4R)",
+            "anno" : "Uracil-DNA glycosylase D4, DNA polymerase processivity factor",
             "bit_cutoff" : 154,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -9926,7 +9926,7 @@
                "11000242"
             ],
             "_note" : "D76b: bit_cutoff 54->87, 0.8 x lowest surviving call (109.0) over 7 genomes. D75: window 70-87 -> 72-89 from 7 calls.",
-            "anno" : "IMV membrane protein A9, early virion morphogenesis (orthologue of Orthopoxvirus A9L)",
+            "anno" : "IMV membrane protein A9, early virion morphogenesis",
             "bit_cutoff" : 87,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -9944,7 +9944,7 @@
                "20116821"
             ],
             "_note" : "D76b: bit_cutoff 182->291, 0.8 x lowest surviving call (364.4) over 7 genomes. D75: window 493-564 -> 499-561 from 7 calls.",
-            "anno" : "Virion membrane assembly protein E6 (orthologue of Orthopoxvirus E6R)",
+            "anno" : "Virion membrane assembly protein E6",
             "bit_cutoff" : 291,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,

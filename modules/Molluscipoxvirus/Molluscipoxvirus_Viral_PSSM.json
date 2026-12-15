@@ -543,7 +543,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 76->121, 0.8 x lowest surviving call (152.1) over 40 genomes. D75: window 109-124 -> 112-124 from 40 calls.",
-            "anno" : "Protein A31 homologue MC138R, uncharacterized conserved chordopoxvirus protein",
+            "anno" : "Protein A31 homologue, uncharacterized conserved chordopoxvirus protein",
             "bit_cutoff" : 121,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -637,7 +637,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 158->252, 0.8 x lowest surviving call (316.2) over 40 genomes. D75: window 289-326 -> 285-387 from 40 calls.",
-            "anno" : "Putative enveloped-virion protein MC149R, vaccinia A37 homologue",
+            "anno" : "Putative enveloped-virion protein, vaccinia A37 homologue",
             "bit_cutoff" : 252,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1205,7 +1205,7 @@
                "16424340"
             ],
             "_note" : "D76b: bit_cutoff 158->253, 0.8 x lowest surviving call (317.0) over 40 genomes. D75: window 624-735 -> 505-734 from 40 calls.",
-            "anno" : "Protein F11 homologue MC018L, RhoA-signalling-inhibitor family, N-terminally extended",
+            "anno" : "Protein F11 homologue, RhoA-signalling-inhibitor family, N-terminally extended",
             "bit_cutoff" : 253,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1277,7 +1277,7 @@
                "21752417"
             ],
             "_note" : "D76b: bit_cutoff 144->230, 0.8 x lowest surviving call (288.5) over 40 genomes. D75: window 216-255 -> 219-251 from 40 calls.",
-            "anno" : "Protein F16, catalytically inactive serine recombinase superfamily member, nucleolar (orthologue of Orthopoxvirus F16L)",
+            "anno" : "Protein F16, catalytically inactive serine recombinase superfamily member, nucleolar",
             "bit_cutoff" : 230,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1923,7 +1923,7 @@
                "3201753"
             ],
             "_note" : "D76b: bit_cutoff 179->287, 0.8 x lowest surviving call (359.8) over 40 genomes. D75: window 238-269 -> 239-268 from 40 calls.",
-            "anno" : "Nucleic acid binding protein VP8/L4R",
+            "anno" : "Nucleic acid binding protein VP8",
             "bit_cutoff" : 287,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1993,7 +1993,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 60->110, 0.8 x lowest surviving call (137.5) over 27 genomes. D75: window 435-621 -> 402-693 from 37 calls.",
-            "anno" : "Putative non-globular protein MC001R, inverted-terminal-repeat copy of MC164L",
+            "anno" : "Putative non-globular protein, inverted-terminal-repeat copy of",
             "bit_cutoff" : 110,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2030,7 +2030,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 85->136, 0.8 x lowest surviving call (170.6) over 40 genomes. D75: window 417-472 -> 422-476 from 40 calls.",
-            "anno" : "Putative membrane receptor MC003L, CEA-like Ig-domain protein of the MC003L/MC157R pair",
+            "anno" : "Putative membrane receptor, CEA-like Ig-domain protein of the pair",
             "bit_cutoff" : 136,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2049,7 +2049,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 152->244, 0.8 x lowest surviving call (305.8) over 39 genomes. D75: window 138-155 -> 140-156 from 39 calls.",
-            "anno" : "Putative membrane protein MC004L with predicted signal peptide and transmembrane helix",
+            "anno" : "Putative membrane protein with predicted signal peptide and transmembrane helix",
             "bit_cutoff" : 244,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2082,7 +2082,7 @@
                "28490597"
             ],
             "_note" : "D76b: bit_cutoff 64->102, 0.8 x lowest surviving call (128.6) over 39 genomes. D75: window 73-90 -> 75-91 from 39 calls.",
-            "anno" : "NF-kB inhibitor MC005, blocks NEMO-regulated IKK activation",
+            "anno" : "NF-kB inhibitor, blocks NEMO-regulated IKK activation",
             "bit_cutoff" : 102,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2098,7 +2098,7 @@
          },
          "MC006L" : {
             "_note" : "D76b: bit_cutoff 136->217, 0.8 x lowest surviving call (272.3) over 39 genomes. D75: window 1090-1429 -> 1052-1258 from 39 calls.",
-            "anno" : "Uncharacterized molluscipoxvirus protein MC006L, Q/A-repeat non-globular protein",
+            "anno" : "Uncharacterized molluscipoxvirus protein, Q/A-repeat non-globular protein",
             "bit_cutoff" : 217,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2130,7 +2130,7 @@
                "18701596"
             ],
             "_note" : "D76b: bit_cutoff 56->89, 0.8 x lowest surviving call (112.1) over 40 genomes. D75: window 203-231 -> 207-254 from 40 calls.",
-            "anno" : "Retinoblastoma-protein-binding mitochondrial protein MC007L, LxCxE-motif pRb sequestrator",
+            "anno" : "Retinoblastoma-protein-binding mitochondrial protein, LxCxE-motif pRb sequestrator",
             "bit_cutoff" : 89,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2149,7 +2149,7 @@
                "36916940"
             ],
             "_note" : "D76b: bit_cutoff 78->125, 0.8 x lowest surviving call (156.8) over 40 genomes. D75: window 165-186 -> 165-195 from 40 calls.",
-            "anno" : "NF-kB inhibitor MC008, binds NEMO and blocks its early ubiquitin-mediated activation",
+            "anno" : "NF-kB inhibitor, binds NEMO and blocks its early ubiquitin-mediated activation",
             "bit_cutoff" : 125,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2228,7 +2228,7 @@
          },
          "MC010R_frameshift_ORF" : {
             "_note" : "D76b: bit_cutoff 36->353, 0.8 x lowest surviving call (442.2) over 13 genomes. D75: window 181-204 -> 184-204 from 13 calls.",
-            "anno" : "Uncharacterized MCV subtype 2 ORF spanning the frameshifted MC010R locus; carries MC010R residues 37-63 in frame 1",
+            "anno" : "Uncharacterized MCV subtype 2 ORF spanning the frameshifted locus; carries residues 37-63 in frame 1",
             "bit_cutoff" : 353,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2245,7 +2245,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 232->371, 0.8 x lowest surviving call (464.9) over 39 genomes. D75: window 263-315 -> 263-314 from 39 calls.",
-            "anno" : "Putative secreted protein MC011L with predicted N-terminal signal peptide",
+            "anno" : "Putative secreted protein with predicted N-terminal signal peptide",
             "bit_cutoff" : 371,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2279,7 +2279,7 @@
                "10936084"
             ],
             "_note" : "D76b: bit_cutoff 146->235, 0.8 x lowest surviving call (293.9) over 40 genomes. D75: window 212-239 -> 205-239 from 40 calls.",
-            "anno" : "Nuclear receptor antagonist MC013L, DnaJ-like inhibitor of glucocorticoid and vitamin D receptors",
+            "anno" : "Nuclear receptor antagonist, DnaJ-like inhibitor of glucocorticoid and vitamin D receptors",
             "bit_cutoff" : 235,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2295,7 +2295,7 @@
          },
          "MC014R" : {
             "_note" : "D76b: bit_cutoff 37->99, 0.8 x lowest surviving call (124.8) over 38 genomes.",
-            "anno" : "Uncharacterized molluscipoxvirus protein MC014R, predicted non-globular protein",
+            "anno" : "Uncharacterized molluscipoxvirus protein, predicted non-globular protein",
             "bit_cutoff" : 99,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2338,7 +2338,7 @@
             "upstream_ext" : 1
          },
          "MC017_1" : {
-            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein MC017.1; not the MC017L protein kinase",
+            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein; not the protein kinase",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2368,7 +2368,7 @@
          },
          "MC022L" : {
             "_note" : "D76b: bit_cutoff 128->204, 0.8 x lowest surviving call (256.1) over 40 genomes. D75: window 232-270 -> 212-269 from 40 calls.",
-            "anno" : "Uncharacterized conserved chordopoxvirus protein MC022L, kangaroopox KM540_gp032 family",
+            "anno" : "Uncharacterized conserved chordopoxvirus protein, kangaroopox KM540_gp032 family",
             "bit_cutoff" : 204,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2447,7 +2447,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 68->109, 0.8 x lowest surviving call (137.1) over 40 genomes. D75: window 78-94 -> 79-89 from 40 calls.",
-            "anno" : "Putative modified-RING-finger protein MC026L, novel poxvirus RING family",
+            "anno" : "Putative modified-RING-finger protein, novel poxvirus RING family",
             "bit_cutoff" : 109,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2463,7 +2463,7 @@
          },
          "MC027L" : {
             "_note" : "D76b: bit_cutoff 331->500, 0.8 x lowest surviving call (663.3) over 40 genomes. D75: window 501-566 -> 508-565 from 40 calls.",
-            "anno" : "Uncharacterized molluscipoxvirus protein MC027L, large non-globular region",
+            "anno" : "Uncharacterized molluscipoxvirus protein, large non-globular region",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2478,7 +2478,7 @@
          },
          "MC028L" : {
             "_note" : "D76b: bit_cutoff 92->148, 0.8 x lowest surviving call (185.7) over 40 genomes. D75: window 251-294 -> 251-314 from 40 calls.",
-            "anno" : "Uncharacterized molluscipoxvirus protein MC028L, predicted non-globular domain",
+            "anno" : "Uncharacterized molluscipoxvirus protein, predicted non-globular domain",
             "bit_cutoff" : 148,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2496,7 +2496,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 128->205, 0.8 x lowest surviving call (257.3) over 40 genomes. D75: window 544-665 -> 551-613 from 40 calls.",
-            "anno" : "Putative secreted Ig-domain protein MC033L, MHC-class-I-related",
+            "anno" : "Putative secreted Ig-domain protein, MHC-class-I-related",
             "bit_cutoff" : 205,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2515,7 +2515,7 @@
                "9201214"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1532.7 over 40 audited genomes, audit1), cap 500. D75: window 1968-2301 -> 2027-2309 from 38 calls.",
-            "anno" : "Large B22/B26R-family integral membrane protein MC035R, CPXV219 orthologue",
+            "anno" : "Large B22/B26R-family integral membrane protein, CPXV219 orthologue",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2534,7 +2534,7 @@
                "38640730"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1437.2 over 39 audited genomes, audit1), cap 500. D75: window 766-1210 -> 922-1139 from 39 calls.",
-            "anno" : "BEN-domain DNA-binding protein MC036R, four-BEN BEND3-like nuclear factor",
+            "anno" : "BEN-domain DNA-binding protein, four-BEN BEND3-like nuclear factor",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2550,7 +2550,7 @@
          },
          "MC040_1L" : {
             "_note" : "D76b: bit_cutoff 30->32, 0.8 x lowest surviving call (40.4) over 40 genomes.",
-            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein MC040.1L; not the MC040R sulfhydryl oxidase",
+            "anno" : "Uncharacterized lineage-specific molluscipoxvirus protein; not the sulfhydryl oxidase",
             "bit_cutoff" : 32,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2578,7 +2578,7 @@
          },
          "MC043L" : {
             "_note" : "D76b: bit_cutoff 481->500, 0.8 x lowest surviving call (962.6) over 40 genomes. D75: window 725-818 -> 733-812 from 40 calls.",
-            "anno" : "Uncharacterized conserved chordopoxvirus protein MC043L, SQPV_0350 / KM540_gp054 family",
+            "anno" : "Uncharacterized conserved chordopoxvirus protein, KM540_gp054 family",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2596,7 +2596,7 @@
                "22114343"
             ],
             "_note" : "D76b: bit_cutoff 25->39, 0.8 x lowest surviving call (48.9) over 40 genomes. D75: window 38-43 -> 30-45 from 40 calls.",
-            "anno" : "Virion membrane entry/fusion complex component, vaccinia O3 orthologue (MC043.1L)",
+            "anno" : "Virion membrane entry/fusion complex component, vaccinia O3 orthologue",
             "bit_cutoff" : 39,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2615,7 +2615,7 @@
                "10329540"
             ],
             "_note" : "D76b: bit_cutoff 127->204, 0.8 x lowest surviving call (255.8) over 39 genomes. D75: window 112-127 -> 114-128 from 39 calls.",
-            "anno" : "Secreted Ig-domain glycoprotein MC51L of the MC51L-53L-54L family",
+            "anno" : "Secreted Ig-domain glycoprotein of the MC51L-53L-54L family",
             "bit_cutoff" : 204,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2649,7 +2649,7 @@
                "10500212"
             ],
             "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (46.2) over 40 genomes. | D102 (14 Dec): bit 36->84, set just above this profile's own noise ceiling measured on the audit8 trace (2.9 calls/genome before; keeps 39/40 genomes).",
-            "anno" : "Secreted IL-18-binding glycoprotein MC53L (MC51L-53L-54L family), Ig domain",
+            "anno" : "Secreted IL-18-binding glycoprotein (MC51L-53L-54L family), Ig domain",
             "bit_cutoff" : 84,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2716,7 +2716,7 @@
                "9201214"
             ],
             "_note" : "D75: window 63-102 -> 65-93 from 39 calls.",
-            "anno" : "Putative DNA-binding protein MC063L, HMGI-C-like non-histone chromatin protein",
+            "anno" : "Putative DNA-binding protein, HMGI-C-like non-histone chromatin protein",
             "bit_cutoff" : 30,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2765,7 +2765,7 @@
                "21917978"
             ],
             "_note" : "D76b: bit_cutoff 72->116, 0.8 x lowest surviving call (145.2) over 40 genomes. D75: window 87-98 -> 86-99 from 40 calls.",
-            "anno" : "Crescent-membrane protein MC070R, vaccinia L2 homologue",
+            "anno" : "Crescent-membrane protein, vaccinia L2 homologue",
             "bit_cutoff" : 116,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2863,7 +2863,7 @@
                "10233918"
             ],
             "_note" : "D76b: bit_cutoff 120->192, 0.8 x lowest surviving call (241.1) over 40 genomes. D75: window 344-487 -> 320-494 from 40 calls.",
-            "anno" : "Virion core protein MC107L, vaccinia A4L (p39 immunodominant core protein) homolog",
+            "anno" : "Virion core protein, vaccinia (p39 immunodominant core protein) homolog",
             "bit_cutoff" : 192,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2882,7 +2882,7 @@
                "9201214"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 25 -> 36 from the annotator trace (audit1): highest distant secondary hit 35.0, lowest best hit in a depositing taxon 108.6; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 62-109 -> 59-80 from 41 calls.",
-            "anno" : "Putative virion membrane protein MC116R with predicted signal peptide",
+            "anno" : "Putative virion membrane protein with predicted signal peptide",
             "bit_cutoff" : 36,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2901,7 +2901,7 @@
                "15280497"
             ],
             "_note" : "D76b: bit_cutoff 38->61, 0.8 x lowest surviving call (77.0) over 40 genomes. D75: window 63-72 -> 65-75 from 40 calls.",
-            "anno" : "Virion membrane protein MC117L, vaccinia A13 homologue",
+            "anno" : "Virion membrane protein, vaccinia A13 homologue",
             "bit_cutoff" : 61,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2920,7 +2920,7 @@
                "26041281"
             ],
             "_note" : "D76b: bit_cutoff 206->330, 0.8 x lowest surviving call (413.7) over 39 genomes. D75: window 215-242 -> 217-242 from 39 calls.",
-            "anno" : "NF-kB inhibitor MC132, targets the p65/RelA subunit for Cullin-5-dependent degradation",
+            "anno" : "NF-kB inhibitor, targets the p65/RelA subunit for Cullin-5-dependent degradation",
             "bit_cutoff" : 330,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2939,7 +2939,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 27->44, 0.8 x lowest surviving call (55.5) over 40 genomes. D75: window 52-59 -> 54-60 from 40 calls.",
-            "anno" : "Putative secreted protein MC137L, short signal-peptide-bearing ORF",
+            "anno" : "Putative secreted protein, short signal-peptide-bearing ORF",
             "bit_cutoff" : 44,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2985,7 +2985,7 @@
          },
          "MC144R" : {
             "_note" : "D76b: bit_cutoff 152->500, 0.8 x lowest surviving call (1041.6) over 39 genomes. D75: window 603-680 -> 544-676 from 39 calls.",
-            "anno" : "Uncharacterized molluscipoxvirus protein MC144R, C-terminal concanavalin A-like domain",
+            "anno" : "Uncharacterized molluscipoxvirus protein, C-terminal concanavalin A-like domain",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3018,7 +3018,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 60->68, 0.8 x lowest surviving call (85.1) over 40 genomes. D75: window 381-450 -> 295-448 from 40 calls.",
-            "anno" : "Putative enveloped-virion membrane protein MC146R, vaccinia A36 homologue",
+            "anno" : "Putative enveloped-virion membrane protein, vaccinia A36 homologue",
             "bit_cutoff" : 68,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3173,7 +3173,7 @@
                "28885709"
             ],
             "_note" : "D76b: bit_cutoff 281->500, 0.8 x lowest surviving call (653.3) over 25 genomes. D75: window 290-360 -> 320-359 from 25 calls.",
-            "anno" : "Predicted prenylated membrane-associated protein MC155R, non-globular",
+            "anno" : "Predicted prenylated membrane-associated protein, non-globular",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3209,7 +3209,7 @@
                "9201214"
             ],
             "_note" : "D76b: bit_cutoff 60->97, 0.8 x lowest surviving call (121.3) over 40 genomes. D75: window 420-479 -> 399-477 from 40 calls.",
-            "anno" : "Putative membrane receptor MC157R, Ig-domain partner of MC003L",
+            "anno" : "Putative membrane receptor, Ig-domain partner of",
             "bit_cutoff" : 97,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3281,7 +3281,7 @@
                "11129634"
             ],
             "_note" : "D76b: bit_cutoff 413->500, 0.8 x lowest surviving call (826.6) over 39 genomes. D75: window 433-533 -> 438-530 from 39 calls.",
-            "anno" : "SLAM-family putative membrane receptor MC161R, third member of the MCV slam gene family",
+            "anno" : "SLAM-family putative membrane receptor, third member of the MCV slam gene family",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3319,7 +3319,7 @@
                "28235685"
             ],
             "_note" : "D76b: bit_cutoff 77->124, 0.8 x lowest surviving call (156.0) over 40 genomes. D75: window 582-658 -> 435-654 from 40 calls.",
-            "anno" : "Anti-apoptotic mitochondrial protein MC163, superoxide-dismutase-like membrane protein",
+            "anno" : "Anti-apoptotic mitochondrial protein, superoxide-dismutase-like membrane protein",
             "bit_cutoff" : 124,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,

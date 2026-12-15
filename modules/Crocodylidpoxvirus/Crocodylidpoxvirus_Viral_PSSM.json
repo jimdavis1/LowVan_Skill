@@ -24,7 +24,7 @@
                "1853556"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1803.1 over 9 audited genomes, audit1), cap 500. D75: window 848-957 -> 858-955 from 9 calls.",
-            "anno" : "Major core protein precursor P4a (orthologue of Orthopoxvirus A10L)",
+            "anno" : "Major core protein precursor P4a",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -43,7 +43,7 @@
                "15890898"
             ],
             "_note" : "D76b: bit_cutoff 253->405, 0.8 x lowest surviving call (507.3) over 9 genomes. D75: window 276-313 -> 282-332 from 9 calls.",
-            "anno" : "Protein A11, nonstructural viral membrane formation factor (orthologue of Orthopoxvirus A11R)",
+            "anno" : "Protein A11, nonstructural viral membrane formation factor",
             "bit_cutoff" : 405,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -81,7 +81,7 @@
                "10729144"
             ],
             "_note" : "D76b: bit_cutoff 99->159, 0.8 x lowest surviving call (199.1) over 9 genomes. D75: window 90-101 -> 92-102 from 9 calls.",
-            "anno" : "IMV membrane phosphoprotein A14, essential morphogenesis protein (orthologue of Orthopoxvirus A14L)",
+            "anno" : "IMV membrane phosphoprotein A14, essential morphogenesis protein",
             "bit_cutoff" : 159,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -119,7 +119,7 @@
                "16352530"
             ],
             "_note" : "D76b: bit_cutoff 410->500, 0.8 x lowest surviving call (820.8) over 9 genomes. D75: window 364-411 -> 369-409 from 9 calls.",
-            "anno" : "Myristylated virion membrane protein A16, entry-fusion complex component (orthologue of Orthopoxvirus A16L)",
+            "anno" : "Myristylated virion membrane protein A16, entry-fusion complex component",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -195,7 +195,7 @@
                "11711620"
             ],
             "_note" : "D76b: bit_cutoff 278->446, 0.8 x lowest surviving call (557.8) over 9 genomes. D75: window 417-470 -> 422-551 from 9 calls.",
-            "anno" : "DNA polymerase processivity factor A20 (orthologue of Orthopoxvirus A20R)",
+            "anno" : "DNA polymerase processivity factor A20",
             "bit_cutoff" : 446,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -214,7 +214,7 @@
                "16014909"
             ],
             "_note" : "D76b: bit_cutoff 112->180, 0.8 x lowest surviving call (225.3) over 9 genomes. D75: window 97-110 -> 99-111 from 9 calls.",
-            "anno" : "IMV membrane protein A21, entry-fusion complex component (orthologue of Orthopoxvirus A21L)",
+            "anno" : "IMV membrane protein A21, entry-fusion complex component",
             "bit_cutoff" : 180,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -233,7 +233,7 @@
                "10890916"
             ],
             "_note" : "D76b: bit_cutoff 158->253, 0.8 x lowest surviving call (316.6) over 9 genomes. D75: window 146-169 -> 149-170 from 9 calls.",
-            "anno" : "Holliday junction resolvase A22, RuvC-like DNA resolvase (orthologue of Orthopoxvirus A22R)",
+            "anno" : "Holliday junction resolvase A22, RuvC-like DNA resolvase",
             "bit_cutoff" : 253,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -252,7 +252,7 @@
                "10077573"
             ],
             "_note" : "D76b: bit_cutoff 386->500, 0.8 x lowest surviving call (772.3) over 9 genomes. D75: window 356-405 -> 361-404 from 9 calls.",
-            "anno" : "Intermediate transcription factor VITF-3 large (45 kDa) subunit (orthologue of Orthopoxvirus A23R)",
+            "anno" : "Intermediate transcription factor VITF-3 large (45 kDa) subunit",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -290,7 +290,7 @@
                "14963132"
             ],
             "_note" : "D76b: bit_cutoff 147->235, 0.8 x lowest surviving call (294.3) over 9 genomes. D75: window 130-147 -> 133-147 from 9 calls.",
-            "anno" : "Envelope protein A28, entry-fusion complex component (orthologue of Orthopoxvirus A28L)",
+            "anno" : "Envelope protein A28, entry-fusion complex component",
             "bit_cutoff" : 235,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -328,7 +328,7 @@
                "8523544"
             ],
             "_note" : "D76b: bit_cutoff 237->379, 0.8 x lowest surviving call (474.2) over 9 genomes. D75: window 211-238 -> 214-238 from 9 calls.",
-            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late (orthologue of Orthopoxvirus A2L)",
+            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late",
             "bit_cutoff" : 379,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -362,7 +362,7 @@
                "9621036"
             ],
             "_note" : "D76b: bit_cutoff 261->418, 0.8 x lowest surviving call (523.1) over 9 genomes. D75: window 234-263 -> 237-263 from 9 calls.",
-            "anno" : "DNA packaging ATPase A32 (orthologue of Orthopoxvirus A32L)",
+            "anno" : "DNA packaging ATPase A32",
             "bit_cutoff" : 418,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -381,7 +381,7 @@
                "2999438"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1295.0 over 9 audited genomes, audit1), cap 500. D75: window 631-713 -> 639-710 from 9 calls.",
-            "anno" : "Major virion core protein precursor P4b (orthologue of Orthopoxvirus A3L)",
+            "anno" : "Major virion core protein precursor P4b",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -437,7 +437,7 @@
                "2190222"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1457.2 over 9 audited genomes, audit1), cap 500. D75: window 657-740 -> 665-735 from 9 calls.",
-            "anno" : "Early transcription factor VETF large (82 kDa) subunit (orthologue of Orthopoxvirus A7L)",
+            "anno" : "Early transcription factor VETF large (82 kDa) subunit",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -456,7 +456,7 @@
                "10077573"
             ],
             "_note" : "D76b: bit_cutoff 301->481, 0.8 x lowest surviving call (602.1) over 9 genomes. D75: window 274-309 -> 278-308 from 9 calls.",
-            "anno" : "Intermediate transcription factor VITF-3 small (32 kDa) subunit (orthologue of Orthopoxvirus A8R)",
+            "anno" : "Intermediate transcription factor VITF-3 small (32 kDa) subunit",
             "bit_cutoff" : 481,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -475,7 +475,7 @@
                "11000242"
             ],
             "_note" : "D76b: bit_cutoff 80->128, 0.8 x lowest surviving call (160.2) over 9 genomes. D75: window 69-78 -> 71-79 from 9 calls.",
-            "anno" : "IMV membrane protein A9 homologue (CRV130), required for an early step in virion morphogenesis",
+            "anno" : "IMV membrane protein A9 homologue, required for an early step in virion morphogenesis",
             "bit_cutoff" : 128,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -494,7 +494,7 @@
                "16641289"
             ],
             "_note" : "D76b: bit_cutoff 373->500, 0.8 x lowest surviving call (746.5) over 9 genomes. D75: window 434-509 -> 439-507 from 9 calls.",
-            "anno" : "GyrB-like ATPase-domain protein (CRV085), crocodilepox topoisomerase-IIA-like paralogue 2",
+            "anno" : "GyrB-like ATPase-domain protein, crocodilepox topoisomerase-IIA-like paralogue 2",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -548,7 +548,7 @@
                "16641289"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1848.6 over 9 audited genomes, audit1), cap 500. D75: window 954-1078 -> 967-1069 from 9 calls.",
-            "anno" : "GyrB-like ATPase-domain protein (CRV090), crocodilepox topoisomerase-IIA-like paralogue 7",
+            "anno" : "GyrB-like ATPase-domain protein, crocodilepox topoisomerase-IIA-like paralogue 7",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -584,7 +584,7 @@
                "16641289"
             ],
             "_note" : "D76b: bit_cutoff 372->500, 0.8 x lowest surviving call (745.0) over 9 genomes. D75: window 368-416 -> 373-414 from 9 calls.",
-            "anno" : "GyrB-like ATPase-domain protein (CRV086), crocodilepox topoisomerase-IIA-like paralogue 3",
+            "anno" : "GyrB-like ATPase-domain protein, crocodilepox topoisomerase-IIA-like paralogue 3",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -635,7 +635,7 @@
          },
          "B22R_like_protein" : {
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (3485.7 over 9 audited genomes, audit1), cap 500. | D102 (14 Dec): bit 500->1419, set just above this profile's own noise ceiling measured on the audit8 trace (3.0 calls/genome before; keeps 9/9 genomes).",
-            "anno" : "B22R-like protein family (CRV040/CRV041/CRV043 group), crocodilepox multigene family (CRV041 orthologue group)",
+            "anno" : "B22R-like protein family, crocodilepox multigene family (CRV041 orthologue group)",
             "bit_cutoff" : 1419,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -650,7 +650,7 @@
          },
          "B22R_like_protein__g1" : {
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (3120.1 over 9 audited genomes, audit1), cap 500. | D102 (14 Dec): bit 500->1435, set just above this profile's own noise ceiling measured on the audit8 trace (3.0 calls/genome before; keeps 9/9 genomes).",
-            "anno" : "B22R-like protein family (CRV040/CRV041/CRV043 group), crocodilepox multigene family (CRV043 orthologue group)",
+            "anno" : "B22R-like protein family, crocodilepox multigene family (CRV043 orthologue group)",
             "bit_cutoff" : 1435,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -665,7 +665,7 @@
          },
          "B22R_like_protein__g2" : {
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (2960.6 over 9 audited genomes, audit1), cap 500. | D102 (14 Dec): bit 500->1402, set just above this profile's own noise ceiling measured on the audit8 trace (3.0 calls/genome before; keeps 9/9 genomes).",
-            "anno" : "B22R-like protein family (CRV040/CRV041/CRV043 group), crocodilepox multigene family (CRV040 orthologue group)",
+            "anno" : "B22R-like protein family, crocodilepox multigene family (CRV040 orthologue group)",
             "bit_cutoff" : 1402,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1516,7 +1516,7 @@
                "2552660"
             ],
             "_note" : "D76b: bit_cutoff 300->480, 0.8 x lowest surviving call (600.9) over 9 genomes. D75: window 271-306 -> 275-305 from 9 calls.",
-            "anno" : "mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit (orthologue of Orthopoxvirus D12L)",
+            "anno" : "mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit",
             "bit_cutoff" : 480,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1535,7 +1535,7 @@
                "17055024"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1120.9 over 9 audited genomes, audit1), cap 500. D75: window 511-576 -> 517-573 from 9 calls.",
-            "anno" : "Scaffold protein D13 (rifampicin-resistance protein) (orthologue of Orthopoxvirus D13L)",
+            "anno" : "Scaffold protein D13 (rifampicin-resistance protein)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1554,7 +1554,7 @@
                "2164023"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1695.6 over 9 audited genomes, audit1), cap 500. D75: window 797-898 -> 806-892 from 9 calls.",
-            "anno" : "mRNA capping enzyme large (catalytic) subunit D1 (orthologue of Orthopoxvirus D1R)",
+            "anno" : "mRNA capping enzyme large (catalytic) subunit D1",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1573,7 +1573,7 @@
                "2024484"
             ],
             "_note" : "D76b: bit_cutoff 102->163, 0.8 x lowest surviving call (204.9) over 9 genomes. D75: window 110-125 -> 113-125 from 9 calls.",
-            "anno" : "Virion core protein D2, 17 kDa core structural protein (orthologue of Orthopoxvirus D2L)",
+            "anno" : "Virion core protein D2, 17 kDa core structural protein",
             "bit_cutoff" : 163,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1592,7 +1592,7 @@
                "8389453"
             ],
             "_note" : "D76b: bit_cutoff 236->378, 0.8 x lowest surviving call (472.6) over 9 genomes. D75: window 211-238 -> 214-238 from 9 calls.",
-            "anno" : "Uracil-DNA glycosylase D4 (OPG116, EC 3.2.2.27), also the DNA polymerase processivity (orthologue of Orthopoxvirus D4R)",
+            "anno" : "Uracil-DNA glycosylase D4 (EC 3.2.2.27), also the DNA polymerase processivity",
             "bit_cutoff" : 378,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1630,7 +1630,7 @@
                "2190222"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1300.8 over 9 audited genomes, audit1), cap 500. D75: window 595-670 -> 602-666 from 9 calls.",
-            "anno" : "Early transcription factor VETF small (70 kDa) subunit (orthologue of Orthopoxvirus D6R)",
+            "anno" : "Early transcription factor VETF small (70 kDa) subunit",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1702,7 +1702,7 @@
                "16641289"
             ],
             "_note" : "D76b: bit_cutoff 247->396, 0.8 x lowest surviving call (495.4) over 9 genomes. D75: window 302-381 -> 306-380 from 9 calls.",
-            "anno" : "NAD+-dependent DNA ligase (CRV052), bacterial-type ligase unusual among chordopoxviruses",
+            "anno" : "NAD+-dependent DNA ligase, bacterial-type ligase unusual among chordopoxviruses",
             "bit_cutoff" : 396,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1720,7 +1720,7 @@
                "11035794"
             ],
             "_note" : "D76b: bit_cutoff 110->177, 0.8 x lowest surviving call (221.9) over 9 genomes. D75: window 91-102 -> 93-103 from 9 calls.",
-            "anno" : "FAD-linked sulfhydryl oxidase E10 (OPG072, EC 1.8.3.2), ERV1/ALR family (orthologue of Orthopoxvirus E10R)",
+            "anno" : "FAD-linked sulfhydryl oxidase E10 (EC 1.8.3.2), ERV1/ALR family",
             "bit_cutoff" : 177,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1739,7 +1739,7 @@
                "1670500"
             ],
             "_note" : "D76b: bit_cutoff 492->500, 0.8 x lowest surviving call (985.3) over 9 genomes. D75: window 444-501 -> 450-498 from 9 calls.",
-            "anno" : "Poly(A) polymerase catalytic subunit VP55 (E1) (orthologue of Orthopoxvirus E1L)",
+            "anno" : "Poly(A) polymerase catalytic subunit VP55 (E1)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1758,7 +1758,7 @@
                "19207726"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1235.7 over 9 audited genomes, audit1), cap 500. D75: window 664-823 -> 654-817 from 9 calls.",
-            "anno" : "IEV morphogenesis protein E2 (F12/E2 complex) (orthologue of Orthopoxvirus E2L)",
+            "anno" : "IEV morphogenesis protein E2 (F12/E2 complex)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1790,7 +1790,7 @@
          },
          "E2L_OIL_like_protein" : {
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1528.8 over 9 audited genomes, audit1), cap 500. D75: window 719-811 -> 706-806 from 9 calls.",
-            "anno" : "E2L/OIL-like protein (CRV063), first crocodilepox paralogue of the E2/OIL-like tandem pair",
+            "anno" : "E2L/OIL-like protein, first crocodilepox paralogue of the E2/OIL-like tandem pair",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1931,7 +1931,7 @@
                "11090164"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1293.9 over 9 audited genomes, audit1), cap 500. D75: window 642-729 -> 649-724 from 9 calls.",
-            "anno" : "EEV maturation protein F12 (orthologue of Orthopoxvirus F12L)",
+            "anno" : "EEV maturation protein F12",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1950,7 +1950,7 @@
                "1920620"
             ],
             "_note" : "D76b: bit_cutoff 392->500, 0.8 x lowest surviving call (784.3) over 9 genomes. D75: window 348-393 -> 353-391 from 9 calls.",
-            "anno" : "Palmitoylated EEV membrane protein F13 (VP37 / p37K) (orthologue of Orthopoxvirus F13L)",
+            "anno" : "Palmitoylated EEV membrane protein F13 (VP37 / p37K)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2020,7 +2020,7 @@
                "16641289"
             ],
             "_note" : "D76b: bit_cutoff 196->314, 0.8 x lowest surviving call (393.7) over 9 genomes. D75: window 177-200 -> 180-200 from 9 calls.",
-            "anno" : "F-box domain protein (CRV009), crocodilepox paralogue 1",
+            "anno" : "F-box domain protein, crocodilepox paralogue 1",
             "bit_cutoff" : 314,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2038,7 +2038,7 @@
                "16641289"
             ],
             "_note" : "D76b: bit_cutoff 232->372, 0.8 x lowest surviving call (465.7) over 9 genomes. D75: window 229-280 -> 232-264 from 9 calls.",
-            "anno" : "F-box domain protein (CRV011), crocodilepox paralogue 2",
+            "anno" : "F-box domain protein, crocodilepox paralogue 2",
             "bit_cutoff" : 372,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2149,7 +2149,7 @@
                "15194761"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1246.1 over 9 audited genomes, audit1), cap 500. D75: window 584-661 -> 591-666 from 9 calls.",
-            "anno" : "Metalloendopeptidase G1 (orthologue of Orthopoxvirus G1L)",
+            "anno" : "Metalloendopeptidase G1",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2168,7 +2168,7 @@
                "8523560"
             ],
             "_note" : "D76b: bit_cutoff 244->390, 0.8 x lowest surviving call (488.0) over 9 genomes. D75: window 219-248 -> 222-247 from 9 calls.",
-            "anno" : "Late transcription elongation factor G2 (orthologue of Orthopoxvirus G2R)",
+            "anno" : "Late transcription elongation factor G2",
             "bit_cutoff" : 390,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2187,7 +2187,7 @@
                "19805122"
             ],
             "_note" : "D76b: bit_cutoff 448->500, 0.8 x lowest surviving call (897.1) over 9 genomes. D75: window 425-480 -> 431-479 from 9 calls.",
-            "anno" : "FEN1-like nuclease G5, required for recombination and double-strand break repair (orthologue of Orthopoxvirus G5R)",
+            "anno" : "FEN1-like nuclease G5, required for recombination and double-strand break repair",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2243,7 +2243,7 @@
                "12610117"
             ],
             "_note" : "D76b: bit_cutoff 335->500, 0.8 x lowest surviving call (671.0) over 9 genomes. D75: window 326-367 -> 327-366 from 9 calls.",
-            "anno" : "Virion assembly protein G7 (orthologue of Orthopoxvirus G7L)",
+            "anno" : "Virion assembly protein G7",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2262,7 +2262,7 @@
                "1404599"
             ],
             "_note" : "D76b: bit_cutoff 269->431, 0.8 x lowest surviving call (539.6) over 9 genomes. D75: window 242-273 -> 246-272 from 9 calls.",
-            "anno" : "Late transcription factor VLTF-1, intermediate-stage gene required for late (orthologue of Orthopoxvirus G8R)",
+            "anno" : "Late transcription factor VLTF-1, intermediate-stage gene required for late",
             "bit_cutoff" : 431,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2281,7 +2281,7 @@
                "16973586"
             ],
             "_note" : "D76b: bit_cutoff 323->500, 0.8 x lowest surviving call (647.9) over 9 genomes. D75: window 309-348 -> 312-347 from 9 calls.",
-            "anno" : "Myristylated entry-fusion complex protein G9 (OPG094), crocodilepox orthologue",
+            "anno" : "Myristylated entry-fusion complex protein G9, crocodilepox orthologue",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2300,7 +2300,7 @@
                "1848923"
             ],
             "_note" : "D76b: bit_cutoff 167->267, 0.8 x lowest surviving call (334.7) over 9 genomes. D75: window 156-177 -> 159-177 from 9 calls.",
-            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (H1L, OPG106, EC 3.1.3.48) (orthologue of Orthopoxvirus H1L)",
+            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (EC 3.1.3.48)",
             "bit_cutoff" : 267,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2319,7 +2319,7 @@
                "15795260"
             ],
             "_note" : "D76b: bit_cutoff 232->371, 0.8 x lowest surviving call (464.2) over 9 genomes. D75: window 219-246 -> 222-246 from 9 calls.",
-            "anno" : "Entry-fusion complex essential component H2 (orthologue of Orthopoxvirus H2R)",
+            "anno" : "Entry-fusion complex essential component H2",
             "bit_cutoff" : 371,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2338,7 +2338,7 @@
                "10708453"
             ],
             "_note" : "D76b: bit_cutoff 279->446, 0.8 x lowest surviving call (558.1) over 9 genomes. D75: window 261-294 -> 265-293 from 9 calls.",
-            "anno" : "IMV envelope protein H3/p35 homologue (CRV103), crocodilepox virion surface protein",
+            "anno" : "IMV envelope protein H3/p35 homologue, crocodilepox virion surface protein",
             "bit_cutoff" : 446,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2357,7 +2357,7 @@
                "1565650"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1645.2 over 9 audited genomes, audit1), cap 500. D75: window 752-848 -> 760-842 from 9 calls.",
-            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94 (H4) (orthologue of Orthopoxvirus H4L)",
+            "anno" : "RNA polymerase-associated transcription-specificity factor RAP94 (H4)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2376,7 +2376,7 @@
                "2823264"
             ],
             "_note" : "D76b: bit_cutoff 331->500, 0.8 x lowest surviving call (663.7) over 9 genomes. D75: window 304-343 -> 308-342 from 9 calls.",
-            "anno" : "DNA topoisomerase type IB (H6) (orthologue of Orthopoxvirus H6R)",
+            "anno" : "DNA topoisomerase type IB (H6)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2395,7 +2395,7 @@
                "9371587"
             ],
             "_note" : "D76b: bit_cutoff 316->500, 0.8 x lowest surviving call (632.1) over 9 genomes. D75: window 290-327 -> 294-326 from 9 calls.",
-            "anno" : "Telomere-binding protein I1, DNA-binding virion core protein (orthologue of Orthopoxvirus I1L)",
+            "anno" : "Telomere-binding protein I1, DNA-binding virion core protein",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2432,7 +2432,7 @@
                "18701595"
             ],
             "_note" : "D76b: bit_cutoff 80->129, 0.8 x lowest surviving call (161.8) over 9 genomes. D75: window 74-83 -> 76-84 from 9 calls.",
-            "anno" : "IMV membrane protein I5, small hydrophobic virion membrane protein (orthologue of Orthopoxvirus I5L)",
+            "anno" : "IMV membrane protein I5, small hydrophobic virion membrane protein",
             "bit_cutoff" : 129,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2451,7 +2451,7 @@
                "14512543"
             ],
             "_note" : "D76b: bit_cutoff 401->500, 0.8 x lowest surviving call (802.4) over 9 genomes. D75: window 363-410 -> 368-409 from 9 calls.",
-            "anno" : "Telomere-binding protein I6, genome encapsidation factor (orthologue of Orthopoxvirus I6L)",
+            "anno" : "Telomere-binding protein I6, genome encapsidation factor",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2470,7 +2470,7 @@
                "12163618"
             ],
             "_note" : "D76b: bit_cutoff 450->500, 0.8 x lowest surviving call (901.7) over 9 genomes. D75: window 404-455 -> 409-454 from 9 calls.",
-            "anno" : "Core cysteine proteinase I7, AG/X maturational protease (orthologue of Orthopoxvirus I7L)",
+            "anno" : "Core cysteine proteinase I7, AG/X maturational protease",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2489,7 +2489,7 @@
                "1332061"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1350.5 over 9 audited genomes, audit1), cap 500. D75: window 633-714 -> 641-709 from 9 calls.",
-            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8) (orthologue of Orthopoxvirus I8R)",
+            "anno" : "RNA helicase NPH-II (nucleoside triphosphate phosphohydrolase II, I8)",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2505,7 +2505,7 @@
          },
          "IMV_A_type_inclusion_like_protein_P4c" : {
             "_note" : "D76b: bit_cutoff 300->481, 0.8 x lowest surviving call (601.7) over 5 genomes. D75: window 298-472 -> 343-470 from 5 calls.",
-            "anno" : "IMV A-type-inclusion-like protein P4c (CRV148), crocodilepox inclusion-body protein",
+            "anno" : "IMV A-type-inclusion-like protein P4c, crocodilepox inclusion-body protein",
             "bit_cutoff" : 481,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2519,7 +2519,7 @@
          },
          "IMV_membrane_protein" : {
             "_note" : "D76b: bit_cutoff 65->105, 0.8 x lowest surviving call (131.7) over 9 genomes. D75: window 61-71 -> 62-72 from 9 calls.",
-            "anno" : "IMV membrane protein (CRV135), small crocodilepox virion membrane protein",
+            "anno" : "IMV membrane protein, small crocodilepox virion membrane protein",
             "bit_cutoff" : 105,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2537,7 +2537,7 @@
                "12208937"
             ],
             "_note" : "D76b: bit_cutoff 153->246, 0.8 x lowest surviving call (307.8) over 9 genomes. D75: window 146-165 -> 149-165 from 9 calls.",
-            "anno" : "Virion assembly protein J1, IMV membrane protein (orthologue of Orthopoxvirus J1R)",
+            "anno" : "Virion assembly protein J1, IMV membrane protein",
             "bit_cutoff" : 246,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2556,7 +2556,7 @@
                "1313572"
             ],
             "_note" : "D76b: bit_cutoff 313->500, 0.8 x lowest surviving call (627.9) over 9 genomes. D75: window 276-311 -> 280-310 from 9 calls.",
-            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase (orthologue of Orthopoxvirus J3R)",
+            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2628,7 +2628,7 @@
          },
          "J_domain_protein" : {
             "_note" : "D76b: bit_cutoff 214->343, 0.8 x lowest surviving call (429.5) over 9 genomes. D75: window 215-253 -> 212-252 from 9 calls.",
-            "anno" : "J-domain (DnaJ/Hsp40-like) protein (CRV030), crocodilepox co-chaperone homologue",
+            "anno" : "J-domain (DnaJ/Hsp40-like) protein, crocodilepox co-chaperone homologue",
             "bit_cutoff" : 343,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2643,7 +2643,7 @@
          },
          "KDEL_motif_protein" : {
             "_note" : "D76b: bit_cutoff 158->254, 0.8 x lowest surviving call (317.8) over 9 genomes. D75: window 219-257 -> 223-257 from 9 calls.",
-            "anno" : "KDEL-motif protein (CRV165), putative ER-retained crocodilepox protein",
+            "anno" : "KDEL-motif protein, putative ER-retained crocodilepox protein",
             "bit_cutoff" : 254,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2661,7 +2661,7 @@
                "8083978"
             ],
             "_note" : "D76b: bit_cutoff 248->398, 0.8 x lowest surviving call (497.7) over 9 genomes. D75: window 235-266 -> 239-265 from 9 calls.",
-            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated (orthologue of Orthopoxvirus L1R)",
+            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated",
             "bit_cutoff" : 398,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2754,7 +2754,7 @@
                "22171261"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (1370.1 over 9 audited genomes, audit1), cap 500. D75: window 685-772 -> 691-767 from 9 calls.",
-            "anno" : "Membrane protein O1, sustains ERK1/2 activation (orthologue of Orthopoxvirus O1L)",
+            "anno" : "Membrane protein O1, sustains ERK1/2 activation",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3622,7 +3622,7 @@
          },
          "SORF2_domain_protein" : {
             "_note" : "D76b: bit_cutoff 402->500, 0.8 x lowest surviving call (804.3) over 9 genomes. D75: window 411-468 -> 417-466 from 9 calls.",
-            "anno" : "SORF2-domain protein (CRV021), crocodilepox left-terminal-region gene of unknown function",
+            "anno" : "SORF2-domain protein, crocodilepox left-terminal-region gene of unknown function",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3729,7 +3729,7 @@
          },
          "virion_core_protein_2" : {
             "_note" : "D76b: bit_cutoff 99->158, 0.8 x lowest surviving call (198.7) over 9 genomes. D75: window 89-100 -> 91-101 from 9 calls.",
-            "anno" : "Virion core protein (CRV138), 95-residue crocodilepox core structural protein",
+            "anno" : "Virion core protein, 95-residue crocodilepox core structural protein",
             "bit_cutoff" : 158,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3786,7 +3786,7 @@
          },
          "virion_protein_2" : {
             "_note" : "D76b: bit_cutoff 202->324, 0.8 x lowest surviving call (405.6) over 9 genomes. | D78 (14 Dec): annotation text was 'Crocodilepox virus ORF146 virion protein'.",
-            "anno" : "Crocodilepox virus ORF146 virion protein, paralogue 2",
+            "anno" : "Crocodilepox virus virion protein, paralogue 2",
             "bit_cutoff" : 324,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,

@@ -108,7 +108,7 @@
                "1853556"
             ],
             "_note" : "D76b: bit_cutoff 426->500, 0.8 x lowest surviving call (852.0) over 320 genomes. D75: window 826-951 -> 828-944 from 723 calls.",
-            "anno" : "Major core protein precursor P4a (A10L)",
+            "anno" : "Major core protein precursor P4a",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -127,7 +127,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 241->386, 0.8 x lowest surviving call (483.4) over 321 genomes. D75: window 487-550 -> 361-549 from 730 calls.",
-            "anno" : "Core protein 4a, mature (A10L 96-614)",
+            "anno" : "Core protein 4a, mature (96-614)",
             "bit_cutoff" : 386,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -145,7 +145,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 98->158, 0.8 x lowest surviving call (198.0) over 324 genomes. D75: window 169-205 -> 170-204 from 746 calls.",
-            "anno" : "Core protein VP22K (A10L 698-891, 23 kDa C-terminal cleavage product)",
+            "anno" : "Core protein VP22K (698-891, 23 kDa C-terminal cleavage product)",
             "bit_cutoff" : 158,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -162,7 +162,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 191->305, 0.8 x lowest surviving call (382.5) over 324 genomes. D75: window 305-346 -> 289-350 from 741 calls.",
-            "anno" : "Core protein VP28K (A10L 373-697, Phe-specific cleavage product)",
+            "anno" : "Core protein VP28K (373-697, Phe-specific cleavage product)",
             "bit_cutoff" : 305,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -179,7 +179,7 @@
                "15890898"
             ],
             "_note" : "D76b: bit_cutoff 144->230, 0.8 x lowest surviving call (288.1) over 324 genomes. D75: window 286-342 -> 293-341 from 738 calls.",
-            "anno" : "Protein A11 (OPG137), nonstructural viral membrane formation factor",
+            "anno" : "Protein A11, nonstructural viral membrane formation factor",
             "bit_cutoff" : 230,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -218,7 +218,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 39->62, 0.8 x lowest surviving call (78.2) over 324 genomes. D75: window 89-106 -> 70-105 from 734 calls.",
-            "anno" : "Core protein VP10K (A12L 57-154), AG/X-cleaved product of the 25 kDa core protein",
+            "anno" : "Core protein VP10K (57-154), AG/X-cleaved product of the 25 kDa core protein",
             "bit_cutoff" : 62,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -235,7 +235,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 25->38, 0.8 x lowest surviving call (47.8) over 323 genomes. D75: window 33-41 -> 26-41 from 747 calls.",
-            "anno" : "Core protein VP4K (A12L 155-192), C-terminal AG/X-cleaved product of the 25 kDa core protein",
+            "anno" : "Core protein VP4K (155-192), C-terminal AG/X-cleaved product of the 25 kDa core protein",
             "bit_cutoff" : 38,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -252,7 +252,7 @@
                "15280497"
             ],
             "_note" : "D76b: bit_cutoff 41->75, 0.8 x lowest surviving call (94.0) over 323 genomes. D75: window 49-76 -> 57-77 from 730 calls.",
-            "anno" : "IMV membrane phosphoprotein A13 (OPG139), required for mature virion assembly",
+            "anno" : "IMV membrane phosphoprotein A13, required for mature virion assembly",
             "bit_cutoff" : 75,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -271,7 +271,7 @@
                "10729144"
             ],
             "_note" : "D76b: bit_cutoff 38->61, 0.8 x lowest surviving call (76.6) over 323 genomes. D75: window 70-107 -> 72-96 from 739 calls.",
-            "anno" : "IMV membrane phosphoprotein A14 (OPG140), essential morphogenesis protein",
+            "anno" : "IMV membrane phosphoprotein A14, essential morphogenesis protein",
             "bit_cutoff" : 61,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -290,7 +290,7 @@
                "8030247"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 30 -> 36, half the lowest best-per-genome call (73.9 over 326 audited genomes, audit1), cap 500. | 13 Dec 2026 D76: bit_cutoff 36 -> 59, 0.8 x the lowest best-per-genome call (73.9 over 326 genomes); no genome loses its best call. D75: window 67-103 -> 69-92 from 739 calls.",
-            "anno" : "IMV membrane protein A14, minor form (OPG140 residues 4-90)",
+            "anno" : "IMV membrane protein A14, minor form (residues 4-90)",
             "bit_cutoff" : 59,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -307,7 +307,7 @@
                "10756020"
             ],
             "_note" : "D76b: bit_cutoff 43->69, 0.8 x lowest surviving call (87.4) over 327 genomes. D75: window 39-60 -> 36-58 from 754 calls.",
-            "anno" : "Virion membrane protein A14.5 (A14.5L, OPG141), hydrophobic 53-residue IMV protein, virulence factor",
+            "anno" : "Virion membrane protein A14.5, hydrophobic 53-residue IMV protein, virulence factor",
             "bit_cutoff" : 69,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -326,7 +326,7 @@
                "15567438"
             ],
             "_note" : "D76b: bit_cutoff 30->45, 0.8 x lowest surviving call (56.6) over 324 genomes. D75: window 75-103 -> 76-104 from 748 calls.",
-            "anno" : "Core protein A15 (OPG142), member of the seven-protein immature-virion assembly complex",
+            "anno" : "Core protein A15, member of the seven-protein immature-virion assembly complex",
             "bit_cutoff" : 45,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -345,7 +345,7 @@
                "16352530"
             ],
             "_note" : "D76b: bit_cutoff 194->311, 0.8 x lowest surviving call (389.4) over 321 genomes. D75: window 302-402 -> 260-401 from 676 calls.",
-            "anno" : "Myristylated virion membrane protein A16 (OPG143), entry-fusion complex component",
+            "anno" : "Myristylated virion membrane protein A16, entry-fusion complex component",
             "bit_cutoff" : 311,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -364,7 +364,7 @@
                "7609028"
             ],
             "_note" : "D76b: bit_cutoff 81->130, 0.8 x lowest surviving call (163.7) over 324 genomes. D75: window 156-219 -> 171-219 from 738 calls.",
-            "anno" : "Virion membrane protein A17 (OPG144) precursor, 21 kDa IMV membrane phosphoprotein",
+            "anno" : "Virion membrane protein A17 precursor, 21 kDa IMV membrane phosphoprotein",
             "bit_cutoff" : 130,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -383,7 +383,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 73->117, 0.8 x lowest surviving call (146.4) over 324 genomes. D75: window 158-179 -> 133-180 from 739 calls.",
-            "anno" : "IMV membrane protein A17, 19 kDa form (OPG144 residues 17-185)",
+            "anno" : "IMV membrane protein A17, 19 kDa form (residues 17-185)",
             "bit_cutoff" : 117,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -400,7 +400,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 71->114, 0.8 x lowest surviving call (143.7) over 324 genomes. D75: window 141-202 -> 133-199 from 739 calls.",
-            "anno" : "IMV membrane protein A17, 21 kDa mature form (OPG144 residues 17-203)",
+            "anno" : "IMV membrane protein A17, 21 kDa mature form (residues 17-203)",
             "bit_cutoff" : 114,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -436,7 +436,7 @@
                "23885084"
             ],
             "_note" : "D76b: bit_cutoff 31->50, 0.8 x lowest surviving call (63.5) over 324 genomes. D75: window 63-89 -> 56-90 from 745 calls.",
-            "anno" : "Zinc-finger-like late protein A19 (OPG146), required for virion morphogenesis",
+            "anno" : "Zinc-finger-like late protein A19, required for virion morphogenesis",
             "bit_cutoff" : 50,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -455,7 +455,7 @@
                "8371339"
             ],
             "_note" : "D76b: bit_cutoff 90->145, 0.8 x lowest surviving call (181.8) over 321 genomes. D75: window 113-160 -> 102-160 from 729 calls.",
-            "anno" : "Late transcription factor VLTF-2 (A1L, OPG126), 17 kDa trans-activator",
+            "anno" : "Late transcription factor VLTF-2, 17 kDa trans-activator",
             "bit_cutoff" : 145,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -493,7 +493,7 @@
                "16014909"
             ],
             "_note" : "D76b: bit_cutoff 71->114, 0.8 x lowest surviving call (142.9) over 324 genomes. D75: window 86-125 -> 93-166 from 689 calls.",
-            "anno" : "IMV membrane protein A21 (OPG147), entry-fusion complex component",
+            "anno" : "IMV membrane protein A21, entry-fusion complex component",
             "bit_cutoff" : 114,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -512,7 +512,7 @@
                "10890916"
             ],
             "_note" : "D76b: bit_cutoff 111->274, 0.8 x lowest surviving call (343.6) over 320 genomes. D75: window 132-199 -> 134-216 from 691 calls.",
-            "anno" : "Holliday junction resolvase A22 (OPG149), RuvC-like DNA resolvase",
+            "anno" : "Holliday junction resolvase A22, RuvC-like DNA resolvase",
             "bit_cutoff" : 274,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -569,7 +569,7 @@
                "12388681"
             ],
             "_note" : "D76b: bit_cutoff 96->154, 0.8 x lowest surviving call (192.6) over 299 genomes. D75: window 215-569 -> 347-577 from 634 calls.",
-            "anno" : "A-type inclusion protein P4c (A26L)",
+            "anno" : "A-type inclusion protein P4c",
             "bit_cutoff" : 154,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -623,7 +623,7 @@
                "3806791"
             ],
             "_note" : "D76b: bit_cutoff 30->45, 0.8 x lowest surviving call (56.6) over 320 genomes. D75: window 94-126 -> 90-144 from 739 calls.",
-            "anno" : "IMV surface fusion protein A27 (OPG154), 14 kDa trimeric fusion protein precursor",
+            "anno" : "IMV surface fusion protein A27, 14 kDa trimeric fusion protein precursor",
             "bit_cutoff" : 45,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -642,7 +642,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 30->40, 0.8 x lowest surviving call (50.4) over 320 genomes. D75: window 75-104 -> 84-121 from 742 calls.",
-            "anno" : "IMV surface protein A27, mature form (OPG154 residues 21-110)",
+            "anno" : "IMV surface protein A27, mature form (residues 21-110)",
             "bit_cutoff" : 40,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -659,7 +659,7 @@
                "14963132"
             ],
             "_note" : "D76b: bit_cutoff 79->127, 0.8 x lowest surviving call (159.8) over 321 genomes. D75: window 133-154 -> 97-157 from 746 calls.",
-            "anno" : "Envelope protein A28 (OPG155), entry-fusion complex component",
+            "anno" : "Envelope protein A28, entry-fusion complex component",
             "bit_cutoff" : 127,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -697,7 +697,7 @@
                "8523544"
             ],
             "_note" : "D76b: bit_cutoff 163->261, 0.8 x lowest surviving call (326.2) over 323 genomes. D75: window 209-238 -> 180-238 from 723 calls.",
-            "anno" : "Late transcription factor VLTF-3 (A2L, OPG127), intermediate gene product required for late transcription",
+            "anno" : "Late transcription factor VLTF-3, intermediate gene product required for late transcription",
             "bit_cutoff" : 261,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -716,7 +716,7 @@
                "11983854"
             ],
             "_note" : "D76b: bit_cutoff 46->80, 0.8 x lowest surviving call (100.9) over 324 genomes. D75: window 61-81 -> 57-82 from 746 calls.",
-            "anno" : "Thiol oxidoreductase A2.5 (OPG128), third component of the cytoplasmic disulfide bond formation pathway",
+            "anno" : "Thiol oxidoreductase A2.5, third component of the cytoplasmic disulfide bond formation pathway",
             "bit_cutoff" : 80,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -735,7 +735,7 @@
                "11390577"
             ],
             "_note" : "D76b: bit_cutoff 27->43, 0.8 x lowest surviving call (54.3) over 324 genomes. D75: window 67-82 -> 67-83 from 747 calls.",
-            "anno" : "IMV membrane protein A30 (OPG157), required for association of viral membranes with viroplasm",
+            "anno" : "IMV membrane protein A30, required for association of viral membranes with viroplasm",
             "bit_cutoff" : 43,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -770,7 +770,7 @@
                "2219722"
             ],
             "_note" : "D76b: bit_cutoff 61->98, 0.8 x lowest surviving call (123.2) over 327 genomes. D75: window 91-168 -> 99-192 from 707 calls.",
-            "anno" : "Protein A31 (OPG159 / CPXV166)",
+            "anno" : "Protein A31",
             "bit_cutoff" : 98,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -882,7 +882,7 @@
                "2219722"
             ],
             "_note" : "D76b: bit_cutoff 123->304, 0.8 x lowest surviving call (380.2) over 296 genomes. D75: window 209-284 -> 203-239 from 717 calls.",
-            "anno" : "Protein A37 (OPG165)",
+            "anno" : "Protein A37",
             "bit_cutoff" : 304,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -900,7 +900,7 @@
                "8525613"
             ],
             "_note" : "D76b: bit_cutoff 187->334, 0.8 x lowest surviving call (418.3) over 316 genomes. D75: window 259-293 -> 203-294 from 698 calls.",
-            "anno" : "CD47-like integral membrane glycoprotein A38 (OPG166), 33 kDa",
+            "anno" : "CD47-like integral membrane glycoprotein A38, 33 kDa",
             "bit_cutoff" : 334,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -919,7 +919,7 @@
                "9586637"
             ],
             "_note" : "D76b: bit_cutoff 92->463, 0.8 x lowest surviving call (578.9) over 107 genomes. D75: window 239-437 -> 310-440 from 108 calls.",
-            "anno" : "Semaphorin-like protein A39 (A39R, OPG168), secreted viral semaphorin and PlexinC1/VESPR ligand",
+            "anno" : "Semaphorin-like protein A39, secreted viral semaphorin and PlexinC1/VESPR ligand",
             "bit_cutoff" : 463,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -937,7 +937,7 @@
                "9586637"
             ],
             "_note" : "D76b: bit_cutoff 52->111, 0.8 x lowest surviving call (139.4) over 176 genomes.",
-            "anno" : "Semaphorin-like protein A39 (A39R), internal gene fragment spanning A39 residues 146-237",
+            "anno" : "Semaphorin-like protein A39, internal gene fragment spanning A39 residues 146-237",
             "bit_cutoff" : 111,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -955,7 +955,7 @@
                "9586637"
             ],
             "_note" : "D76b: bit_cutoff 48->112, 0.8 x lowest surviving call (140.6) over 156 genomes.",
-            "anno" : "Semaphorin-like protein A39 (A39R), N-terminal gene fragment (taterapox TATV_DAH68_164)",
+            "anno" : "Semaphorin-like protein A39, N-terminal gene fragment (taterapox TATV_DAH68_164)",
             "bit_cutoff" : 112,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -970,7 +970,7 @@
          },
          "A39_5L" : {
             "_note" : "D75: window 72-82 -> 73-142 from 43 calls. | D82: D75 window 73-142 reverted to curated 72-82 (fitted around over-calling)",
-            "anno" : "Protein A39.5 (variola A39.5L), small uncharacterised ORF between the semaphorin and lectin genes",
+            "anno" : "Protein A39.5, small uncharacterised ORF between the semaphorin and lectin genes",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -988,7 +988,7 @@
                "2999438"
             ],
             "_note" : "D76b: bit_cutoff 383->500, 0.8 x lowest surviving call (827.8) over 321 genomes. D75: window 548-685 -> 554-685 from 727 calls.",
-            "anno" : "Major virion core protein precursor P4b (OPG129)",
+            "anno" : "Major virion core protein precursor P4b",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1007,7 +1007,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 356->500, 0.8 x lowest surviving call (780.4) over 321 genomes. D75: window 491-621 -> 496-616 from 728 calls.",
-            "anno" : "Mature major virion core protein 4b (OPG129), AG/X-cleaved product of P4b",
+            "anno" : "Mature major virion core protein 4b, AG/X-cleaved product of P4b",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -1024,7 +1024,7 @@
                "10466813"
             ],
             "_note" : "D76b: bit_cutoff 59->229, 0.8 x lowest surviving call (286.6) over 133 genomes. D75: window 149-328 -> 151-184 from 134 calls.",
-            "anno" : "C-type lectin-like type-II membrane glycoprotein A40 (A40R, OPG169), cell-surface virulence factor",
+            "anno" : "C-type lectin-like type-II membrane glycoprotein A40, cell-surface virulence factor",
             "bit_cutoff" : 229,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1042,7 +1042,7 @@
                "10466813"
             ],
             "_note" : "D76b: bit_cutoff 33->53, 0.8 x lowest surviving call (67.4) over 175 genomes.",
-            "anno" : "C-type lectin-like protein A40, variola-type 61-residue fragment (VARV A45R)",
+            "anno" : "C-type lectin-like protein A40, variola-type 61-residue fragment",
             "bit_cutoff" : 53,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1060,7 +1060,7 @@
                "11514718"
             ],
             "_note" : "D76b: bit_cutoff 30->32, 0.8 x lowest surviving call (41.2) over 322 genomes. | D102 (14 Dec): bit 32->61, set just above this profile's own noise ceiling measured on the audit8 trace (2.0 calls/genome before; keeps 742/754 genomes).",
-            "anno" : "Secreted chemokine-binding-protein-fold glycoprotein A41 (OPG170), virulence factor",
+            "anno" : "Secreted chemokine-binding-protein-fold glycoprotein A41, virulence factor",
             "bit_cutoff" : 61,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1079,7 +1079,7 @@
                "1870190"
             ],
             "_note" : "D76b: bit_cutoff 70->136, 0.8 x lowest surviving call (170.6) over 322 genomes. D75: window 112-142 -> 92-142 from 745 calls.",
-            "anno" : "Profilin homologue A42 (OPG171), viral mimic of the eukaryotic actin-binding protein",
+            "anno" : "Profilin homologue A42, viral mimic of the eukaryotic actin-binding protein",
             "bit_cutoff" : 136,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1098,7 +1098,7 @@
                "19900687"
             ],
             "_note" : "D76b: bit_cutoff 95->153, 0.8 x lowest surviving call (191.8) over 320 genomes. D75: window 168-223 -> 140-223 from 720 calls.",
-            "anno" : "Orthopoxvirus-specific late type-I membrane glycoprotein A43 (OPG172)",
+            "anno" : "Orthopoxvirus-specific late type-I membrane glycoprotein A43",
             "bit_cutoff" : 153,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1117,7 +1117,7 @@
                "1582424"
             ],
             "_note" : "D76b: bit_cutoff 219->387, 0.8 x lowest surviving call (484.2) over 304 genomes. D75: window 197-371 -> 287-369 from 718 calls.",
-            "anno" : "3-beta-hydroxysteroid dehydrogenase/Delta5-->4-isomerase A44 (OPG174), steroidogenic virulence factor",
+            "anno" : "3-beta-hydroxysteroid dehydrogenase/Delta5-->4-isomerase A44, steroidogenic virulence factor",
             "bit_cutoff" : 387,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1171,7 +1171,7 @@
                "11435582"
             ],
             "_note" : "D76b: bit_cutoff 72->115, 0.8 x lowest surviving call (144.4) over 321 genomes. D75: window 91-136 -> 93-134 from 745 calls.",
-            "anno" : "Copper/zinc superoxide dismutase-like protein A45 (OPG175), virion component",
+            "anno" : "Copper/zinc superoxide dismutase-like protein A45, virion component",
             "bit_cutoff" : 115,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1208,7 +1208,7 @@
                "20668091"
             ],
             "_note" : "D76b: bit_cutoff 55->261, 0.8 x lowest surviving call (326.2) over 180 genomes. D75: window 223-273 -> 227-294 from 180 calls.",
-            "anno" : "Protein A47 (A47L), immunoprevalent cytoplasmic protein and major CD8+ T-cell antigen",
+            "anno" : "Protein A47, immunoprevalent cytoplasmic protein and major CD8+ T-cell antigen",
             "bit_cutoff" : 261,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1226,7 +1226,7 @@
                "2552411"
             ],
             "_note" : "D76b: bit_cutoff 82->259, 0.8 x lowest surviving call (324.3) over 317 genomes. D75: window 162-296 -> 141-217 from 715 calls.",
-            "anno" : "Thymidylate kinase (OPG178, EC 2.7.4.9)",
+            "anno" : "Thymidylate kinase (EC 2.7.4.9)",
             "bit_cutoff" : 259,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1262,7 +1262,7 @@
                "10233918"
             ],
             "_note" : "D76b: bit_cutoff 67->261, 0.8 x lowest surviving call (326.6) over 320 genomes. D75: window 245-315 -> 212-320 from 739 calls.",
-            "anno" : "39 kDa immunodominant virion core protein A4/p39 (OPG130)",
+            "anno" : "39 kDa immunodominant virion core protein A4/p39",
             "bit_cutoff" : 261,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1300,7 +1300,7 @@
                "38457341"
             ],
             "_note" : "D75: window 198-361 -> 231-406 from 722 calls.",
-            "anno" : "Protein A51 (OPG181), microtubule-stabilising virulence factor",
+            "anno" : "Protein A51, microtubule-stabilising virulence factor",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1336,7 +1336,7 @@
                "9520445"
             ],
             "_note" : "D76b: bit_cutoff 30->78, 0.8 x lowest surviving call (97.8) over 299 genomes.",
-            "anno" : "Secreted TNF-binding protein CrmC (A53R), third orthopoxvirus TNF receptor homologue (KM543_gp176 orthologue group)",
+            "anno" : "Secreted TNF-binding protein CrmC, third orthopoxvirus TNF receptor homologue (KM543_gp176 orthologue group)",
             "bit_cutoff" : 78,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1373,7 +1373,7 @@
                "9520445"
             ],
             "_note" : "D76b: bit_cutoff 36->66, 0.8 x lowest surviving call (83.6) over 278 genomes.",
-            "anno" : "Orthopoxvirus secreted TNF receptor-like protein, distinct from CrmC/A53R (KM543_gp204 orthologue group)",
+            "anno" : "Orthopoxvirus secreted TNF receptor-like protein, distinct from CrmC (KM543_gp204 orthologue group)",
             "bit_cutoff" : 66,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1444,7 +1444,7 @@
                "30819806"
             ],
             "_note" : "D76b: bit_cutoff 30->38, 0.8 x lowest surviving call (48.5) over 321 genomes.",
-            "anno" : "Kelch/BTB protein A55, variola-type 172-residue fragment (VARV J8R) of the split A55R gene",
+            "anno" : "Kelch/BTB protein A55, variola-type 172-residue fragment of the split gene",
             "bit_cutoff" : 38,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1476,7 +1476,7 @@
                "30819806"
             ],
             "_note" : "D76b: bit_cutoff 43->81, 0.8 x lowest surviving call (102.1) over 178 genomes.",
-            "anno" : "Kelch/BTB protein A55, variola-type 71-residue fragment (VARV J7R) of the split A55R gene",
+            "anno" : "Kelch/BTB protein A55, variola-type 71-residue fragment of the split gene",
             "bit_cutoff" : 81,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1583,7 +1583,7 @@
                "10077573"
             ],
             "_note" : "D76b: bit_cutoff 175->281, 0.8 x lowest surviving call (351.7) over 322 genomes. D75: window 250-312 -> 200-311 from 732 calls.",
-            "anno" : "Intermediate transcription factor VITF-3 small (32 kDa) subunit (OPG134)",
+            "anno" : "Intermediate transcription factor VITF-3 small (32 kDa) subunit",
             "bit_cutoff" : 281,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -1602,7 +1602,7 @@
                "11000242"
             ],
             "_note" : "D76b: bit_cutoff 61->97, 0.8 x lowest surviving call (122.5) over 320 genomes. D75: window 71-128 -> 73-147 from 737 calls.",
-            "anno" : "IMV membrane protein A9 (OPG135), required for an early step in virion morphogenesis",
+            "anno" : "IMV membrane protein A9, required for an early step in virion morphogenesis",
             "bit_cutoff" : 97,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1634,7 +1634,7 @@
             "PMID_claude_generated" : [
                "19533319"
             ],
-            "anno" : "A-type inclusion protein ATI, central coiled-coil gene fragment (camelpox CMLV143)",
+            "anno" : "A-type inclusion protein ATI, central coiled-coil gene fragment",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1695,7 +1695,7 @@
                "2219722"
             ],
             "_note" : "D75: window 62-112 -> 67-139 from 665 calls.",
-            "anno" : "Protein B11 (OPG197)",
+            "anno" : "Protein B11",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1728,7 +1728,7 @@
                "2607336"
             ],
             "_note" : "D76b: bit_cutoff 62->235, 0.8 x lowest surviving call (294.3) over 13 genomes. D75: window 97-142 -> 99-142 from 12 calls.",
-            "anno" : "Pseudokinase B12 (OPG198), variola-type 134-residue truncated fragment (VARV B12R)",
+            "anno" : "Pseudokinase B12, variola-type 134-residue truncated fragment",
             "bit_cutoff" : 235,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1743,7 +1743,7 @@
          },
          "B12R_4" : {
             "_note" : "D109 (14 Dec): copy_num withheld, emitted length incoherent (90% of 720 calls within 0.7-1.3x median 107 aa).",
-            "anno" : "Pseudokinase B12 (B12R, OPG198), short internal gene fragment",
+            "anno" : "Pseudokinase B12, short internal gene fragment",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1797,7 +1797,7 @@
             "PMID_claude_generated" : [
                "18266467"
             ],
-            "anno" : "Bcl-2-like protein B14 (OPG200), inhibitor of IKK-beta and NF-kappaB activation (NBT03_gp168 orthologue group)",
+            "anno" : "Bcl-2-like protein B14, inhibitor of IKK-beta and NF-kappaB activation (NBT03_gp168 orthologue group)",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1815,7 +1815,7 @@
                "18266467"
             ],
             "_note" : "D76b: bit_cutoff 30->85, 0.8 x lowest surviving call (107.5) over 319 genomes.",
-            "anno" : "Bcl-2-fold family protein, orthopoxvirus paralogue distinct from B14/B15R (NBT03_gp174 orthologue group)",
+            "anno" : "Bcl-2-fold family protein, orthopoxvirus paralogue distinct from B14 (NBT03_gp174 orthologue group)",
             "bit_cutoff" : 85,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1830,7 +1830,7 @@
          },
          "B16L" : {
             "_note" : "D75: window 64-95 -> 63-104 from 192 calls.",
-            "anno" : "Protein B16 (variola B16L), small uncharacterised right-end orthopoxvirus ORF",
+            "anno" : "Protein B16, small uncharacterised right-end orthopoxvirus ORF",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1883,7 +1883,7 @@
                "36014996"
             ],
             "_note" : "D111 (14 Dec): bit_cutoff 60 -> 103.8, above its highest score at a locus another feature owns (separable; 336 shadow calls, 0 of 759 owned calls lost).",
-            "anno" : "Ankyrin repeat/F-box protein, CPXV011/CPXV213 paralogue group",
+            "anno" : "Ankyrin repeat/F-box protein, paralogue group",
             "bit_cutoff" : 103.8,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1897,7 +1897,7 @@
             "upstream_ext" : 1
          },
          "B18R_3" : {
-            "anno" : "CPXV016 protein, paralogue 3 (CPXV016 orthologue group)",
+            "anno" : "Protein, paralogue 3 (CPXV016 orthologue group)",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1914,7 +1914,7 @@
             "PMID_claude_generated" : [
                "25690795"
             ],
-            "anno" : "CPXV019 protein, cowpox ankyrin paralogue of CPXV016 (CPXV019 orthologue group)",
+            "anno" : "Protein, cowpox ankyrin paralogue of (CPXV019 orthologue group)",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1932,7 +1932,7 @@
                "25690795"
             ],
             "_note" : "D76b: bit_cutoff 30->42, 0.8 x lowest surviving call (52.8) over 315 genomes. D75: window 68-103 -> 94-186 from 1043 calls. | D82: D75 window 94-186 reverted to curated 68-103 (fitted around over-calling)",
-            "anno" : "Ankyrin repeat protein B18 (B18R, Copenhagen), gene fragment spanning B18 residues 448-552",
+            "anno" : "Ankyrin repeat protein B18, gene fragment spanning B18 residues 448-552",
             "bit_cutoff" : 42,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1949,7 +1949,7 @@
             "PMID_claude_generated" : [
                "25690795"
             ],
-            "anno" : "Ankyrin repeat protein B18 (B18R, Copenhagen), N-terminal gene fragment, B18 residues 1-141",
+            "anno" : "Ankyrin repeat protein B18, N-terminal gene fragment, B18 residues 1-141",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1966,7 +1966,7 @@
             "PMID_claude_generated" : [
                "25690795"
             ],
-            "anno" : "Ankyrin repeat protein B18 (B18R, Copenhagen), gene fragment spanning B18 residues 230-292",
+            "anno" : "Ankyrin repeat protein B18, gene fragment spanning B18 residues 230-292",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2032,7 +2032,7 @@
             "upstream_ext" : 1
          },
          "B22R_like_protein" : {
-            "anno" : "B22 family protein, camelpox N-terminal gene fragment (CMLV185)",
+            "anno" : "B22 family protein, camelpox N-terminal gene fragment",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2049,7 +2049,7 @@
                "30446925"
             ],
             "_note" : "D76b: bit_cutoff 60->63, 0.8 x lowest surviving call (79.3) over 240 genomes. D75: window 239-270 -> 481-825 from 647 calls. | D82: D75 window 481-825 reverted to curated 239-270 (fitted around over-calling)",
-            "anno" : "B22 family protein, camelpox central gene fragment (CMLV186)",
+            "anno" : "B22 family protein, camelpox central gene fragment",
             "bit_cutoff" : 63,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2066,7 +2066,7 @@
                "30446925"
             ],
             "_note" : "D76b: bit_cutoff 30->76, 0.8 x lowest surviving call (95.9) over 237 genomes. D75: window 209-236 -> 340-604 from 659 calls. | D82: D75 window 340-604 reverted to curated 209-236 (fitted around over-calling)",
-            "anno" : "B22 family protein, camelpox C-terminal gene fragment (CMLV187)",
+            "anno" : "B22 family protein, camelpox C-terminal gene fragment",
             "bit_cutoff" : 76,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2083,7 +2083,7 @@
                "25690795"
             ],
             "_note" : "D76b: bit_cutoff 30->39, 0.8 x lowest surviving call (49.7) over 316 genomes.",
-            "anno" : "Truncated ankyrin repeat protein B25/C19 (OPG003), 112-residue Western Reserve fragment",
+            "anno" : "Truncated ankyrin repeat protein B25/C19, 112-residue Western Reserve fragment",
             "bit_cutoff" : 39,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2119,7 +2119,7 @@
                "8091665"
             ],
             "_note" : "D76b: bit_cutoff 30->34, 0.8 x lowest surviving call (43.1) over 302 genomes.",
-            "anno" : "Truncated CrmB secreted TNF-receptor-like protein (B28R/C22L), 122-residue Copenhagen fragment",
+            "anno" : "Truncated CrmB secreted TNF-receptor-like protein, 122-residue Copenhagen fragment",
             "bit_cutoff" : 34,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2137,7 +2137,7 @@
                "23189200"
             ],
             "_note" : "D76b: bit_cutoff 25->28, 0.8 x lowest surviving call (35.0) over 309 genomes.",
-            "anno" : "35 kDa chemokine-binding protein C23/B29 (B29R), N-terminal gene fragment",
+            "anno" : "35 kDa chemokine-binding protein C23/B29, N-terminal gene fragment",
             "bit_cutoff" : 28,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2152,7 +2152,7 @@
          },
          "B2L" : {
             "_note" : "D76b: bit_cutoff 39->66, 0.8 x lowest surviving call (83.2) over 233 genomes. D75: window 62-69 -> 59-86 from 659 calls.",
-            "anno" : "Protein B2 (variola B2L), small uncharacterised ORF (= Copenhagen 'B ORF B')",
+            "anno" : "Protein B2, small uncharacterised ORF (= Copenhagen 'B ORF B')",
             "bit_cutoff" : 66,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2170,7 +2170,7 @@
                "40066622"
             ],
             "_note" : "D76b: bit_cutoff 298->500, 0.8 x lowest surviving call (713.4) over 216 genomes. D75: window 248-535 -> 377-537 from 583 calls.",
-            "anno" : "Poxin-Schlafen fusion protein (OPG188), 2'3'-cGAMP nuclease and STAT2 antagonist",
+            "anno" : "Poxin-Schlafen fusion protein, 2'3'-cGAMP nuclease and STAT2 antagonist",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2188,7 +2188,7 @@
                "30728498"
             ],
             "_note" : "D76b: bit_cutoff 104->281, 0.8 x lowest surviving call (352.4) over 288 genomes.",
-            "anno" : "Poxin (B2R, OPG188), 2'3'-cGAMP-specific nuclease, vaccinia poxin-only form lacking the schlafen domain",
+            "anno" : "Poxin, 2'3'-cGAMP-specific nuclease, vaccinia poxin-only form lacking the schlafen domain",
             "bit_cutoff" : 281,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2203,7 +2203,7 @@
          },
          "B3L" : {
             "_note" : "D76b: bit_cutoff 25->31, 0.8 x lowest surviving call (39.7) over 318 genomes. D75: window 61-69 -> 52-94 from 743 calls.",
-            "anno" : "Protein B3 (variola B3L), small uncharacterised right-end orthopoxvirus ORF",
+            "anno" : "Protein B3, small uncharacterised right-end orthopoxvirus ORF",
             "bit_cutoff" : 31,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2270,7 +2270,7 @@
                "2219722"
             ],
             "_note" : "D76b: bit_cutoff 55->222, 0.8 x lowest surviving call (278.1) over 297 genomes. D75: window 157-191 -> 147-194 from 723 calls.",
-            "anno" : "Protein B6 (OPG191)",
+            "anno" : "Protein B6",
             "bit_cutoff" : 222,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2288,7 +2288,7 @@
                "10648184"
             ],
             "_note" : "D76b: bit_cutoff 74->118, 0.8 x lowest surviving call (148.7) over 308 genomes. D75: window 148-196 -> 166-199 from 714 calls.",
-            "anno" : "Protein B7 (OPG192), 18 kDa ER-resident virulence factor",
+            "anno" : "Protein B7, 18 kDa ER-resident virulence factor",
             "bit_cutoff" : 118,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2306,7 +2306,7 @@
                "7609027"
             ],
             "_note" : "D76b: bit_cutoff 170->325, 0.8 x lowest surviving call (406.8) over 320 genomes. D75: window 201-288 -> 196-287 from 738 calls.",
-            "anno" : "Soluble interferon-gamma receptor B8 (OPG193)",
+            "anno" : "Soluble interferon-gamma receptor B8",
             "bit_cutoff" : 325,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2325,7 +2325,7 @@
                "11907337"
             ],
             "_note" : "D76b: bit_cutoff 138->221, 0.8 x lowest surviving call (276.6) over 212 genomes. D75: window 170-262 -> 210-239 from 618 calls.",
-            "anno" : "Protein B9 (OPG195), intracellular late protein",
+            "anno" : "Protein B9, intracellular late protein",
             "bit_cutoff" : 221,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2343,7 +2343,7 @@
                "11907337"
             ],
             "_note" : "D76b: bit_cutoff 26->56, 0.8 x lowest surviving call (71.2) over 290 genomes.",
-            "anno" : "Protein B9 (B9R), 6 kDa vaccinia-type intracellular protein, 77-residue truncated copy",
+            "anno" : "Protein B9, 6 kDa vaccinia-type intracellular protein, 77-residue truncated copy",
             "bit_cutoff" : 56,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2373,7 +2373,7 @@
          },
          "Brix_domain_protein" : {
             "_note" : "D76b: bit_cutoff 74->119, 0.8 x lowest surviving call (149.8) over 196 genomes. D75: window 97-190 -> 119-199 from 527 calls.",
-            "anno" : "Protein CPXV018, orthopoxvirus terminal-region protein (Brix-domain annotation)",
+            "anno" : "Protein, orthopoxvirus terminal-region protein (Brix-domain annotation)",
             "bit_cutoff" : 119,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2402,7 +2402,7 @@
          },
          "C10L_2" : {
             "_note" : "D75: window 105-118 -> 210-335 from 886 calls. | D82: D75 window 210-335 reverted to curated 105-118 (fitted around over-calling)",
-            "anno" : "Protein C10 (C10L), internal gene fragment spanning C10 residues 76-181 (camelpox CMLV012)",
+            "anno" : "Protein C10, internal gene fragment spanning C10 residues 76-181",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2453,7 +2453,7 @@
                "2410141"
             ],
             "_note" : "D76b: bit_cutoff 61->112, 0.8 x lowest surviving call (140.6) over 304 genomes. D75: window 79-134 -> 79-130 from 719 calls.",
-            "anno" : "Vaccinia growth factor, signal-peptide-cleaved form (C11R/OPG019 residues 20-140)",
+            "anno" : "Vaccinia growth factor, signal-peptide-cleaved form (residues 20-140)",
             "bit_cutoff" : 112,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -2487,7 +2487,7 @@
                "2783466"
             ],
             "_note" : "D76b: bit_cutoff 60->62, 0.8 x lowest surviving call (78.6) over 319 genomes. | D111 (14 Dec): bit_cutoff 62 -> 338.4, above its highest score at a locus another feature owns (separable; 880 shadow calls, 0 of 698 owned calls lost).",
-            "anno" : "Serine proteinase inhibitor SPI-1 (C12L)",
+            "anno" : "Serine proteinase inhibitor SPI-1",
             "bit_cutoff" : 338.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2504,7 +2504,7 @@
             "PMID_claude_generated" : [
                "2783466"
             ],
-            "anno" : "Serine proteinase inhibitor SPI-2 / CrmA (B13R), caspase-1 and -8 inhibitor",
+            "anno" : "Serine proteinase inhibitor SPI-2 / CrmA, caspase-1 and -8 inhibitor",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2518,7 +2518,7 @@
             "upstream_ext" : 1
          },
          "C13L" : {
-            "anno" : "Protein OPG209 (WR C13L / VACWR206)",
+            "anno" : "Protein C13",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2584,7 +2584,7 @@
                "9123853"
             ],
             "_note" : "D76b: bit_cutoff 30->35, 0.8 x lowest surviving call (43.9) over 326 genomes. | D111 (14 Dec): bit_cutoff 35 -> 50.7, above its highest score at a locus another feature owns (separable; 723 shadow calls, 0 of 824 owned calls lost).",
-            "anno" : "35 kDa chemokine-binding protein (vCKBP / CBP-II, C23L/B29R)",
+            "anno" : "35 kDa chemokine-binding protein",
             "bit_cutoff" : 50.7,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2619,7 +2619,7 @@
                "12917467"
             ],
             "_note" : "D76b: bit_cutoff 49->88, 0.8 x lowest surviving call (110.2) over 176 genomes. D75: window 61-83 -> 322-412 from 176 calls. | D82: D75 window 322-412 reverted to curated 61-83 (fitted around over-calling)",
-            "anno" : "Kelch-like protein C2 (C2L), internal gene fragment spanning C2 residues 165-250",
+            "anno" : "Kelch-like protein C2, internal gene fragment spanning C2 residues 165-250",
             "bit_cutoff" : 88,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2706,7 +2706,7 @@
             "upstream_ext" : 1
          },
          "C5L" : {
-            "anno" : "BACK-domain protein C5 (OPG030), kelch-like family member lacking kelch repeats",
+            "anno" : "BACK-domain protein C5, kelch-like family member lacking kelch repeats",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2757,7 +2757,7 @@
                "2171207"
             ],
             "_note" : "D76b: bit_cutoff 30->58, 0.8 x lowest surviving call (73.6) over 319 genomes. D75: window 133-177 -> 100-197 from 819 calls. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Host range protein C7 (OPG027), SAMD9 antagonist",
+            "anno" : "Host range protein C7, SAMD9 antagonist",
             "bit_cutoff" : 58,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -2790,7 +2790,7 @@
             "upstream_ext" : 1
          },
          "C8L" : {
-            "anno" : "Protein C8 (C8L), uncharacterised orthopoxvirus early-region ORF",
+            "anno" : "Protein C8, uncharacterised orthopoxvirus early-region ORF",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2859,7 +2859,7 @@
                "19211746"
             ],
             "_note" : "D76b: bit_cutoff 71->142, 0.8 x lowest surviving call (178.3) over 290 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Host range protein CP77 (OPG023), ankyrin repeat/F-box-like protein",
+            "anno" : "Host range protein CP77, ankyrin repeat/F-box-like protein",
             "bit_cutoff" : 142,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2894,7 +2894,7 @@
             "PMID_claude_generated" : [
                "25690795"
             ],
-            "anno" : "Ankyrin repeat protein, CPXV019/EVM010 orthologue group, camelpox N-terminal gene fragment (CMLV008)",
+            "anno" : "Ankyrin repeat protein, CPXV019/EVM010 orthologue group, camelpox N-terminal gene fragment",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2909,7 +2909,7 @@
          },
          "CMLV034" : {
             "_note" : "D76b: bit_cutoff 28->45, 0.8 x lowest surviving call (57.4) over 307 genomes. D75: window 69-78 -> 115-181 from 729 calls. | D82: D75 window 115-181 reverted to curated 69-78 (fitted around over-calling)",
-            "anno" : "Monoglyceride lipase homolog, K5L/K6L locus, N-terminal gene fragment (camelpox CMLV034)",
+            "anno" : "Monoglyceride lipase homolog, locus, N-terminal gene fragment",
             "bit_cutoff" : 45,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2945,7 +2945,7 @@
                "9586637"
             ],
             "_note" : "D76b: bit_cutoff 34->68, 0.8 x lowest surviving call (85.9) over 182 genomes.",
-            "anno" : "Semaphorin-like protein A39 (A39R), C-terminal gene fragment (camelpox CMLV159)",
+            "anno" : "Semaphorin-like protein A39, C-terminal gene fragment",
             "bit_cutoff" : 68,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2960,7 +2960,7 @@
          },
          "CMLV173" : {
             "_note" : "D75: window 84-95 -> 57-115 from 74 calls.",
-            "anno" : "Uncharacterized camelpox protein CMLV173",
+            "anno" : "Uncharacterized camelpox protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3054,7 +3054,7 @@
             "PMID_claude_generated" : [
                "25503639"
             ],
-            "anno" : "TAP inhibitor CPXV012",
+            "anno" : "TAP inhibitor",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3069,7 +3069,7 @@
          },
          "CPXV047" : {
             "_note" : "D76b: bit_cutoff 25->40, 0.8 x lowest surviving call (50.1) over 261 genomes. D75: window 50-62 -> 41-71 from 446 calls.",
-            "anno" : "Protein CPXV047, small uncharacterised cowpox ORF of 56 residues",
+            "anno" : "Protein, small uncharacterised cowpox ORF of 56 residues",
             "bit_cutoff" : 40,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3087,7 +3087,7 @@
                "2219722"
             ],
             "_note" : "D76b: bit_cutoff 34->76, 0.8 x lowest surviving call (95.9) over 320 genomes. D75: window 73-82 -> 56-113 from 686 calls.",
-            "anno" : "Uncharacterized 8.3 kDa protein (cowpox CPXV051A = vaccinia Copenhagen F ORF B)",
+            "anno" : "Uncharacterized 8.3 kDa protein (cowpox = vaccinia Copenhagen F ORF B)",
             "bit_cutoff" : 76,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3102,7 +3102,7 @@
          },
          "CPXV058" : {
             "_note" : "D76b: bit_cutoff 46->74, 0.8 x lowest surviving call (92.8) over 289 genomes. D75: window 73-90 -> 75-107 from 718 calls.",
-            "anno" : "Protein CPXV058, uncharacterised orthopoxvirus ORF (= Copenhagen 'F ORF D')",
+            "anno" : "Protein, uncharacterised orthopoxvirus ORF (= Copenhagen 'F ORF D')",
             "bit_cutoff" : 74,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3117,7 +3117,7 @@
          },
          "CPXV063" : {
             "_note" : "D76b: bit_cutoff 25->36, 0.8 x lowest surviving call (45.4) over 296 genomes. D75: window 48-55 -> 49-76 from 722 calls.",
-            "anno" : "Protein CPXV063, small uncharacterised cowpox ORF of 52 residues",
+            "anno" : "Protein, small uncharacterised cowpox ORF of 52 residues",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3132,7 +3132,7 @@
          },
          "CPXV078A_protein" : {
             "_note" : "9 Dec 2026: bit_cutoff 25 -> 26, half the lowest best-per-genome call (53.9 over 326 audited genomes, audit1), cap 500. D76b: bit_cutoff 26->71, 0.8 x lowest surviving call (89.0) over 303 genomes. D75: window 54-65 -> 45-81 from 708 calls.",
-            "anno" : "Protein CPXV078A, small uncharacterised cowpox ORF of 62 residues",
+            "anno" : "Protein, small uncharacterised cowpox ORF of 62 residues",
             "bit_cutoff" : 71,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3150,7 +3150,7 @@
                "2219722"
             ],
             "_note" : "D76b: bit_cutoff 25->68, 0.8 x lowest surviving call (85.5) over 318 genomes. D75: window 64-76 -> 57-75 from 741 calls.",
-            "anno" : "Uncharacterized 8.4 kDa protein (vaccinia Copenhagen G ORF B; cowpox CPXV096)",
+            "anno" : "Uncharacterized 8.4 kDa protein (vaccinia Copenhagen G ORF B; cowpox)",
             "bit_cutoff" : 68,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3165,7 +3165,7 @@
          },
          "CPXV116" : {
             "_note" : "9 Dec 2026: bit_cutoff 25 -> 30 from the annotator trace (audit1): highest distant secondary hit 29.6, lowest best hit in a depositing taxon 85.9; 0 audited genome(s) lose a best hit below the new cutoff. D76b: bit_cutoff 30->70, 0.8 x lowest surviving call (87.8) over 322 genomes. D75: window 56-69 -> 53-82 from 746 calls.",
-            "anno" : "Protein CPXV116, small uncharacterised cowpox ORF of 60 residues",
+            "anno" : "Protein, small uncharacterised cowpox ORF of 60 residues",
             "bit_cutoff" : 70,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3180,7 +3180,7 @@
          },
          "CPXV119A_protein" : {
             "_note" : "D76b: bit_cutoff 53->85, 0.8 x lowest surviving call (106.3) over 189 genomes. D75: window 75-84 -> 76-96 from 189 calls.",
-            "anno" : "Protein CPXV119A, small uncharacterised orthopoxvirus ORF (= Copenhagen 'D ORF B')",
+            "anno" : "Protein, small uncharacterised orthopoxvirus ORF (= Copenhagen 'D ORF B')",
             "bit_cutoff" : 85,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3195,7 +3195,7 @@
          },
          "CPXV130" : {
             "_note" : "9 Dec 2026: bit_cutoff 25 -> 35 from the annotator trace (audit1): highest distant secondary hit 34.3, lowest best hit in a depositing taxon 112.8; 0 audited genome(s) lose a best hit below the new cutoff. D76b: bit_cutoff 35->88, 0.8 x lowest surviving call (110.5) over 318 genomes. D75: window 67-76 -> 58-78 from 741 calls.",
-            "anno" : "Protein CPXV130, small uncharacterised orthopoxvirus ORF of 72 residues",
+            "anno" : "Protein, small uncharacterised orthopoxvirus ORF of 72 residues",
             "bit_cutoff" : 88,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3225,7 +3225,7 @@
          },
          "CPXV160" : {
             "_note" : "9 Dec 2026: bit_cutoff 25 -> 34 from the annotator trace (audit1): highest distant secondary hit 33.5, lowest best hit in a depositing taxon 111.3; 1 audited genome(s) lose a best hit below the new cutoff. D76b: bit_cutoff 34->73, 0.8 x lowest surviving call (91.7) over 316 genomes. D75: window 63-75 -> 63-91 from 741 calls.",
-            "anno" : "Protein CPXV160, small uncharacterised cowpox ORF of 68 residues",
+            "anno" : "Protein, small uncharacterised cowpox ORF of 68 residues",
             "bit_cutoff" : 73,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3240,7 +3240,7 @@
          },
          "CPXV170" : {
             "_note" : "D76b: bit_cutoff 26->50, 0.8 x lowest surviving call (63.2) over 314 genomes. D75: window 51-80 -> 53-78 from 738 calls.",
-            "anno" : "Protein CPXV170, small uncharacterised cowpox-virus ORF",
+            "anno" : "Protein, small uncharacterised cowpox-virus ORF",
             "bit_cutoff" : 50,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3255,7 +3255,7 @@
          },
          "CPXV192" : {
             "_note" : "9 Dec 2026: bit_cutoff 25 -> 31 from the annotator trace (audit1): highest distant secondary hit 30.4, lowest best hit in a depositing taxon 63.2; 0 audited genome(s) lose a best hit below the new cutoff. D76b: bit_cutoff 31->44, 0.8 x lowest surviving call (55.1) over 109 genomes. D75: window 47-85 -> 42-72 from 108 calls.",
-            "anno" : "Protein CPXV192, small uncharacterised cowpox ORF",
+            "anno" : "Protein, small uncharacterised cowpox ORF",
             "bit_cutoff" : 44,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3285,7 +3285,7 @@
          },
          "CPXV216" : {
             "_note" : "D76b: bit_cutoff 25->31, 0.8 x lowest surviving call (38.9) over 135 genomes. D75: window 33-54 -> 26-56 from 145 calls. D76b: bit_cutoff 31->36, 0.8 x lowest surviving call (45.1) over 136 genomes.",
-            "anno" : "Small uncharacterised orthopoxvirus right-end ORF (VACWR204.5 / CPXV216)",
+            "anno" : "Small uncharacterised orthopoxvirus right-end ORF",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3303,7 +3303,7 @@
                "17283339"
             ],
             "_note" : "D76b: bit_cutoff 126->202, 0.8 x lowest surviving call (253.1) over 319 genomes. D75: window 216-265 -> 204-265 from 720 calls.",
-            "anno" : "mRNA-decapping enzyme D10 (OPG122), Nudix/MutT hydrolase",
+            "anno" : "mRNA-decapping enzyme D10, Nudix/MutT hydrolase",
             "bit_cutoff" : 202,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3339,7 +3339,7 @@
                "2552660"
             ],
             "_note" : "D76b: bit_cutoff 198->317, 0.8 x lowest surviving call (397.1) over 323 genomes. D75: window 268-304 -> 213-303 from 740 calls.",
-            "anno" : "mRNA-capping enzyme small/regulatory subunit D12 (OPG124), VTF small subunit",
+            "anno" : "mRNA-capping enzyme small/regulatory subunit D12, VTF small subunit",
             "bit_cutoff" : 317,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3395,7 +3395,7 @@
                "2024484"
             ],
             "_note" : "D76b: bit_cutoff 63->101, 0.8 x lowest surviving call (126.3) over 322 genomes. D75: window 137-165 -> 99-180 from 737 calls.",
-            "anno" : "Virion core protein D2 (OPG114), 17 kDa core structural protein",
+            "anno" : "Virion core protein D2, 17 kDa core structural protein",
             "bit_cutoff" : 101,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3414,7 +3414,7 @@
                "2024484"
             ],
             "_note" : "D76b: bit_cutoff 78->126, 0.8 x lowest surviving call (157.9) over 321 genomes. D75: window 194-266 -> 155-265 from 736 calls.",
-            "anno" : "Virion core protein D3 (OPG115), 27 kDa core structural protein",
+            "anno" : "Virion core protein D3, 27 kDa core structural protein",
             "bit_cutoff" : 126,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3433,7 +3433,7 @@
                "8389453"
             ],
             "_note" : "D76b: bit_cutoff 134->235, 0.8 x lowest surviving call (293.9) over 319 genomes. D75: window 203-231 -> 180-230 from 688 calls.",
-            "anno" : "Uracil-DNA glycosylase D4 (OPG116, EC 3.2.2.27), also the DNA polymerase processivity factor subunit",
+            "anno" : "Uracil-DNA glycosylase D4 (EC 3.2.2.27), also the DNA polymerase processivity factor subunit",
             "bit_cutoff" : 235,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3528,7 +3528,7 @@
                "17881455"
             ],
             "_note" : "D76b: bit_cutoff 110->177, 0.8 x lowest surviving call (221.9) over 324 genomes. D75: window 166-244 -> 162-236 from 728 calls.",
-            "anno" : "mRNA-decapping enzyme D9 (OPG121), Nudix hydrolase",
+            "anno" : "mRNA-decapping enzyme D9, Nudix hydrolase",
             "bit_cutoff" : 177,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3547,7 +3547,7 @@
                "11035794"
             ],
             "_note" : "D76b: bit_cutoff 62->109, 0.8 x lowest surviving call (136.3) over 321 genomes. D75: window 88-101 -> 84-102 from 745 calls.",
-            "anno" : "FAD-linked sulfhydryl oxidase E10 (OPG072, EC 1.8.3.2), ERV1/ALR family",
+            "anno" : "FAD-linked sulfhydryl oxidase E10 (EC 1.8.3.2), ERV1/ALR family",
             "bit_cutoff" : 109,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3566,7 +3566,7 @@
                "8614998"
             ],
             "_note" : "D76b: bit_cutoff 67->108, 0.8 x lowest surviving call (136.0) over 324 genomes. D75: window 93-136 -> 118-137 from 748 calls.",
-            "anno" : "Virion core protein E11 (E11L, OPG073), 15 kDa core component of the mature virion",
+            "anno" : "Virion core protein E11, 15 kDa core component of the mature virion",
             "bit_cutoff" : 108,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3623,7 +3623,7 @@
                "1350676"
             ],
             "_note" : "D76b: bit_cutoff 43->69, 0.8 x lowest surviving call (86.7) over 318 genomes. D75: window 118-203 -> 134-205 from 729 calls.",
-            "anno" : "Double-stranded RNA binding protein E3 (E3L, OPG065), PKR and 2-5A synthetase antagonist",
+            "anno" : "Double-stranded RNA binding protein E3, PKR and 2-5A synthetase antagonist",
             "bit_cutoff" : 69,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3642,7 +3642,7 @@
             ],
             "_note" : "D76b: bit_cutoff 38->61, 0.8 x lowest surviving call (76.6) over 319 genomes. D75: window 126-164 -> 106-177 from 732 calls. | D114 (14 Dec): alt_start 1 -- documented alternative-initiation product (Yuwen et al. 1993, PMID_claude_generated 8337842); exempt from the same-stop collision rule.",
             "alt_start" : 1,
-            "anno" : "Double-stranded RNA binding protein E3 (OPG065), 19 kDa form from the second initiation codon",
+            "anno" : "Double-stranded RNA binding protein E3, 19 kDa form from the second initiation codon",
             "bit_cutoff" : 61,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3679,7 +3679,7 @@
                "37217469"
             ],
             "_note" : "D76b: bit_cutoff 94->364, 0.8 x lowest surviving call (456.1) over 170 genomes. D75: window 291-362 -> 225-339 from 169 calls.",
-            "anno" : "cGAS antagonist E5 (E5R, OPG067), BEN-domain protein that degrades cGAS",
+            "anno" : "cGAS antagonist E5, BEN-domain protein that degrades cGAS",
             "bit_cutoff" : 364,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3716,7 +3716,7 @@
                "9188589"
             ],
             "_note" : "D76b: bit_cutoff 79->172, 0.8 x lowest surviving call (215.3) over 310 genomes. D75: window 119-177 -> 116-177 from 719 calls.",
-            "anno" : "Myristylated soluble protein E7 (OPG069), 17 kDa late protein",
+            "anno" : "Myristylated soluble protein E7, 17 kDa late protein",
             "bit_cutoff" : 172,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3734,7 +3734,7 @@
                "12208956"
             ],
             "_note" : "D76b: bit_cutoff 181->301, 0.8 x lowest surviving call (377.1) over 321 genomes. D75: window 224-301 -> 251-288 from 729 calls.",
-            "anno" : "Membrane protein E8 (OPG070), early membrane protein packaged into the virion core",
+            "anno" : "Membrane protein E8, early membrane protein packaged into the virion core",
             "bit_cutoff" : 301,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3769,7 +3769,7 @@
          },
          "EVM006" : {
             "_note" : "D76b: bit_cutoff 39->70, 0.8 x lowest surviving call (87.8) over 35 genomes. D75: window 70-79 -> 54-93 from 36 calls.",
-            "anno" : "Uncharacterized ectromelia terminal-region protein EVM006",
+            "anno" : "Uncharacterized ectromelia terminal-region protein",
             "bit_cutoff" : 70,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3783,7 +3783,7 @@
             "upstream_ext" : 1
          },
          "EVM007" : {
-            "anno" : "Uncharacterized terminal-region protein EVM007 (ectromelia; cowpox CPXV012 orthologue group)",
+            "anno" : "Uncharacterized terminal-region protein (ectromelia; cowpox CPXV012 orthologue group)",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3801,7 +3801,7 @@
                "8052637"
             ],
             "_note" : "D76b: bit_cutoff 316->500, 0.8 x lowest surviving call (633.6) over 321 genomes. D75: window 380-467 -> 416-465 from 734 calls.",
-            "anno" : "Serine/threonine-protein kinase 2 (VPK2, OPG054), essential morphogenesis kinase",
+            "anno" : "Serine/threonine-protein kinase 2 (VPK2), essential morphogenesis kinase",
             "bit_cutoff" : 500,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3820,7 +3820,7 @@
                "16424340"
             ],
             "_note" : "D76b: bit_cutoff 76->122, 0.8 x lowest surviving call (153.3) over 318 genomes. D75: window 323-375 -> 302-424 from 727 calls.",
-            "anno" : "Protein F11 (OPG055), RhoA signalling inhibitor that promotes virus-induced cell motility",
+            "anno" : "Protein F11, RhoA signalling inhibitor that promotes virus-induced cell motility",
             "bit_cutoff" : 122,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3876,7 +3876,7 @@
                "2219722"
             ],
             "_note" : "D76b: bit_cutoff 40->64, 0.8 x lowest surviving call (80.9) over 323 genomes. D75: window 53-92 -> 57-93 from 750 calls.",
-            "anno" : "Protein F14 (OPG058)",
+            "anno" : "Protein F14",
             "bit_cutoff" : 64,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3892,7 +3892,7 @@
          },
          "F14_5L" : {
             "_note" : "D76b: bit_cutoff 29->47, 0.8 x lowest surviving call (59.3) over 326 genomes. D75: window 39-51 -> 40-60 from 752 calls.",
-            "anno" : "Protein F14.5 (F14.5L, OPG059), small uncharacterised orthopoxvirus membrane ORF",
+            "anno" : "Protein F14.5, small uncharacterised orthopoxvirus membrane ORF",
             "bit_cutoff" : 47,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3910,7 +3910,7 @@
                "2219722"
             ],
             "_note" : "D76b: bit_cutoff 74->118, 0.8 x lowest surviving call (148.7) over 324 genomes. D75: window 127-170 -> 107-171 from 743 calls.",
-            "anno" : "Protein F15 (OPG060)",
+            "anno" : "Protein F15",
             "bit_cutoff" : 118,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3929,7 +3929,7 @@
                "21752417"
             ],
             "_note" : "D76b: bit_cutoff 86->137, 0.8 x lowest surviving call (172.2) over 321 genomes. D75: window 208-256 -> 175-256 from 739 calls.",
-            "anno" : "Protein F16 (OPG061), catalytically inactive serine recombinase superfamily member, nucleolar",
+            "anno" : "Protein F16, catalytically inactive serine recombinase superfamily member, nucleolar",
             "bit_cutoff" : 137,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3967,7 +3967,7 @@
                "20022954"
             ],
             "_note" : "D76b: bit_cutoff 132->212, 0.8 x lowest surviving call (265.8) over 320 genomes. D75: window 170-407 -> 162-317 from 733 calls.",
-            "anno" : "Apoptosis regulator F1 (OPG045), Bcl-2-like caspase-9 inhibitor",
+            "anno" : "Apoptosis regulator F1, Bcl-2-like caspase-9 inhibitor",
             "bit_cutoff" : 212,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3985,7 +3985,7 @@
                "8393252"
             ],
             "_note" : "D76b: bit_cutoff 87->139, 0.8 x lowest surviving call (174.5) over 321 genomes. D75: window 129-161 -> 127-162 from 744 calls.",
-            "anno" : "Deoxyuridine 5'-triphosphate nucleotidohydrolase (dUTPase, OPG046)",
+            "anno" : "Deoxyuridine 5'-triphosphate nucleotidohydrolase",
             "bit_cutoff" : 139,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4040,7 +4040,7 @@
                "24889234"
             ],
             "_note" : "D76b: bit_cutoff 57->185, 0.8 x lowest surviving call (232.3) over 314 genomes. D75: window 181-204 -> 220-357 from 736 calls. | D82: D75 window 220-357 reverted to curated 181-204 (fitted around over-calling)",
-            "anno" : "36 kDa major membrane protein F5 (F5L, OPG049), N-terminal gene fragment",
+            "anno" : "36 kDa major membrane protein F5, N-terminal gene fragment",
             "bit_cutoff" : 185,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4076,7 +4076,7 @@
                "2219722"
             ],
             "_note" : "D76b: bit_cutoff 34->55, 0.8 x lowest surviving call (69.3) over 325 genomes. D75: window 56-99 -> 62-103 from 654 calls.",
-            "anno" : "Protein F7 (OPG051)",
+            "anno" : "Protein F7",
             "bit_cutoff" : 55,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4094,7 +4094,7 @@
                "9349485"
             ],
             "_note" : "D76b: bit_cutoff 27->67, 0.8 x lowest surviving call (84.3) over 322 genomes. D75: window 46-68 -> 44-92 from 648 calls.",
-            "anno" : "Protein F8 (OPG052)",
+            "anno" : "Protein F8",
             "bit_cutoff" : 67,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4112,7 +4112,7 @@
                "11983854"
             ],
             "_note" : "D76b: bit_cutoff 120->193, 0.8 x lowest surviving call (241.5) over 324 genomes. D75: window 159-224 -> 155-241 from 700 calls.",
-            "anno" : "IMV membrane protein F9, structurally related to L1R",
+            "anno" : "IMV membrane protein F9, structurally related to",
             "bit_cutoff" : 193,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4150,7 +4150,7 @@
                "8523560"
             ],
             "_note" : "D76b: bit_cutoff 98->157, 0.8 x lowest surviving call (197.2) over 324 genomes. D75: window 197-238 -> 200-238 from 738 calls.",
-            "anno" : "Late transcription elongation factor G2 (OPG087)",
+            "anno" : "Late transcription elongation factor G2",
             "bit_cutoff" : 157,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4169,7 +4169,7 @@
                "16912291"
             ],
             "_note" : "D76b: bit_cutoff 40->64, 0.8 x lowest surviving call (80.1) over 324 genomes. D75: window 100-117 -> 106-123 from 739 calls.",
-            "anno" : "Entry-fusion complex component G3 (OPG086)",
+            "anno" : "Entry-fusion complex component G3",
             "bit_cutoff" : 64,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4244,7 +4244,7 @@
                "18281072"
             ],
             "_note" : "D76b: bit_cutoff 76->122, 0.8 x lowest surviving call (153.7) over 321 genomes. D75: window 127-187 -> 126-187 from 711 calls.",
-            "anno" : "NlpC/P60 superfamily protein G6 (OPG091), virulence factor",
+            "anno" : "NlpC/P60 superfamily protein G6, virulence factor",
             "bit_cutoff" : 122,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4280,7 +4280,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 51->82, 0.8 x lowest surviving call (103.6) over 324 genomes. D75: window 124-140 -> 93-140 from 606 calls.",
-            "anno" : "Core protein G7, 16 kDa C-terminal form (VP16K, G7L 239-371)",
+            "anno" : "Core protein G7, 16 kDa C-terminal form (VP16K, 239-371)",
             "bit_cutoff" : 82,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -4297,7 +4297,7 @@
                "1404599"
             ],
             "_note" : "D76b: bit_cutoff 173->353, 0.8 x lowest surviving call (442.2) over 321 genomes. D75: window 212-291 -> 216-275 from 738 calls.",
-            "anno" : "Late transcription factor VLTF-1 (G8R, OPG093), intermediate-stage gene required for late transcription",
+            "anno" : "Late transcription factor VLTF-1, intermediate-stage gene required for late transcription",
             "bit_cutoff" : 353,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4335,7 +4335,7 @@
                "1848923"
             ],
             "_note" : "D76b: bit_cutoff 110->176, 0.8 x lowest surviving call (220.3) over 324 genomes. D75: window 139-182 -> 145-201 from 736 calls.",
-            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (H1L, OPG106, EC 3.1.3.48)",
+            "anno" : "Dual-specificity Tyr/Ser protein phosphatase VH1 (EC 3.1.3.48)",
             "bit_cutoff" : 176,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4354,7 +4354,7 @@
                "15795260"
             ],
             "_note" : "D76b: bit_cutoff 116->216, 0.8 x lowest surviving call (270.4) over 321 genomes. D75: window 168-216 -> 149-201 from 730 calls.",
-            "anno" : "Entry-fusion complex essential component H2 (OPG107)",
+            "anno" : "Entry-fusion complex essential component H2",
             "bit_cutoff" : 216,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4373,7 +4373,7 @@
                "10708453"
             ],
             "_note" : "D76b: bit_cutoff 98->157, 0.8 x lowest surviving call (197.2) over 321 genomes. D75: window 290-346 -> 277-349 from 704 calls.",
-            "anno" : "IMV heparin-binding surface protein H3 (OPG108), p35 envelope protein",
+            "anno" : "IMV heparin-binding surface protein H3, p35 envelope protein",
             "bit_cutoff" : 157,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4464,7 +4464,7 @@
                "19553304"
             ],
             "_note" : "D76b: bit_cutoff 44->71, 0.8 x lowest surviving call (89.4) over 324 genomes. D75: window 116-154 -> 113-155 from 748 calls.",
-            "anno" : "Late protein H7 (OPG112), crescent membrane precursor formation factor",
+            "anno" : "Late protein H7, crescent membrane precursor formation factor",
             "bit_cutoff" : 71,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4483,7 +4483,7 @@
                "9371587"
             ],
             "_note" : "D76b: bit_cutoff 175->280, 0.8 x lowest surviving call (350.1) over 324 genomes. D75: window 242-334 -> 244-329 from 719 calls.",
-            "anno" : "Telomere-binding protein I1 (OPG077), DNA-binding virion core protein",
+            "anno" : "Telomere-binding protein I1, DNA-binding virion core protein",
             "bit_cutoff" : 280,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4502,7 +4502,7 @@
                "18701587"
             ],
             "_note" : "D76b: bit_cutoff 27->44, 0.8 x lowest surviving call (55.5) over 323 genomes. D75: window 52-80 -> 53-81 from 738 calls.",
-            "anno" : "IMV membrane protein I2 (OPG078), essential for virion entry",
+            "anno" : "IMV membrane protein I2, essential for virion entry",
             "bit_cutoff" : 44,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4558,7 +4558,7 @@
                "18701595"
             ],
             "_note" : "D76b: bit_cutoff 33->58, 0.8 x lowest surviving call (73.6) over 324 genomes. D75: window 66-83 -> 57-84 from 735 calls.",
-            "anno" : "IMV membrane protein I5 (OPG081), small hydrophobic virion membrane protein",
+            "anno" : "IMV membrane protein I5, small hydrophobic virion membrane protein",
             "bit_cutoff" : 58,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4577,7 +4577,7 @@
                "14512543"
             ],
             "_note" : "D76b: bit_cutoff 198->317, 0.8 x lowest surviving call (396.7) over 321 genomes. D75: window 298-416 -> 339-414 from 718 calls.",
-            "anno" : "Telomere-binding protein I6 (OPG082), genome encapsidation factor",
+            "anno" : "Telomere-binding protein I6, genome encapsidation factor",
             "bit_cutoff" : 317,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4596,7 +4596,7 @@
                "12163618"
             ],
             "_note" : "D76b: bit_cutoff 288->476, 0.8 x lowest surviving call (595.9) over 320 genomes. D75: window 334-455 -> 353-453 from 721 calls.",
-            "anno" : "Core cysteine proteinase I7 (OPG083), AG/X maturational protease",
+            "anno" : "Core cysteine proteinase I7, AG/X maturational protease",
             "bit_cutoff" : 476,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4634,7 +4634,7 @@
                "10769064"
             ],
             "_note" : "D76b: bit_cutoff 70->113, 0.8 x lowest surviving call (141.4) over 305 genomes. D75: window 104-146 -> 101-146 from 711 calls.",
-            "anno" : "Secreted interleukin-18-binding protein (OPG022)",
+            "anno" : "Secreted interleukin-18-binding protein",
             "bit_cutoff" : 113,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4651,7 +4651,7 @@
                "12208937"
             ],
             "_note" : "D76b: bit_cutoff 86->138, 0.8 x lowest surviving call (173.7) over 323 genomes. D75: window 113-168 -> 138-168 from 743 calls.",
-            "anno" : "Virion assembly protein J1 (OPG100), IMV membrane protein",
+            "anno" : "Virion assembly protein J1, IMV membrane protein",
             "bit_cutoff" : 138,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4670,7 +4670,7 @@
                "6842679"
             ],
             "_note" : "D76b: bit_cutoff 106->250, 0.8 x lowest surviving call (313.5) over 300 genomes. D75: window 141-187 -> 150-187 from 706 calls.",
-            "anno" : "Thymidine kinase (OPG101, EC 2.7.1.21)",
+            "anno" : "Thymidine kinase (EC 2.7.1.21)",
             "bit_cutoff" : 250,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4688,7 +4688,7 @@
                "1313572"
             ],
             "_note" : "D76b: bit_cutoff 199->391, 0.8 x lowest surviving call (490.0) over 319 genomes. D75: window 269-352 -> 232-351 from 730 calls. D76b: bit_cutoff 391->392, 0.8 x lowest surviving call (490.7) over 730 genomes.",
-            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase stimulatory subunit VP39 (OPG102)",
+            "anno" : "Cap-specific mRNA (nucleoside-2'-O-)-methyltransferase / poly(A) polymerase stimulatory subunit VP39",
             "bit_cutoff" : 392,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4832,7 +4832,7 @@
          },
          "K6L" : {
             "_note" : "D76b: bit_cutoff 99->319, 0.8 x lowest surviving call (399.1) over 226 genomes. D75: window 196-294 -> 199-294 from 642 calls.",
-            "anno" : "Monoglyceride lipase homolog (OPG043), alpha/beta hydrolase",
+            "anno" : "Monoglyceride lipase homolog, alpha/beta hydrolase",
             "bit_cutoff" : 319,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4847,7 +4847,7 @@
          },
          "K6L_2" : {
             "_note" : "D76b: bit_cutoff 36->91, 0.8 x lowest surviving call (114.0) over 302 genomes.",
-            "anno" : "Monoglyceride lipase homolog (OPG043), fragment 1",
+            "anno" : "Monoglyceride lipase homolog, fragment 1",
             "bit_cutoff" : 91,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -4912,7 +4912,7 @@
                "8083978"
             ],
             "_note" : "D76b: bit_cutoff 137->256, 0.8 x lowest surviving call (320.9) over 324 genomes. D75: window 192-265 -> 171-264 from 744 calls.",
-            "anno" : "Myristylated IMV membrane protein L1 (L1R), entry-fusion complex associated",
+            "anno" : "Myristylated IMV membrane protein L1, entry-fusion complex associated",
             "bit_cutoff" : 256,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4931,7 +4931,7 @@
                "21917978"
             ],
             "_note" : "D76b: bit_cutoff 30->47, 0.8 x lowest surviving call (58.9) over 324 genomes. D75: window 78-109 -> 64-110 from 732 calls.",
-            "anno" : "Crescent membrane and immature virion formation protein L2 (OPG096)",
+            "anno" : "Crescent membrane and immature virion formation protein L2",
             "bit_cutoff" : 47,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4950,7 +4950,7 @@
                "16282472"
             ],
             "_note" : "D76b: bit_cutoff 158->253, 0.8 x lowest surviving call (317.4) over 320 genomes. D75: window 265-376 -> 259-382 from 702 calls.",
-            "anno" : "Internal virion protein L3/FP4 (OPG097), required for early gene transcription",
+            "anno" : "Internal virion protein L3/FP4, required for early gene transcription",
             "bit_cutoff" : 253,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4969,7 +4969,7 @@
                "8009841"
             ],
             "_note" : "D76b: bit_cutoff 127->204, 0.8 x lowest surviving call (255.4) over 322 genomes. D75: window 235-266 -> 228-271 from 738 calls.",
-            "anno" : "Nucleic acid binding virion core protein VP8 (L4R, OPG098), 25 kDa core protein precursor",
+            "anno" : "Nucleic acid binding virion core protein VP8, 25 kDa core protein precursor",
             "bit_cutoff" : 204,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4988,7 +4988,7 @@
                "8030247"
             ],
             "_note" : "D76b: bit_cutoff 120->192, 0.8 x lowest surviving call (240.3) over 323 genomes. D75: window 204-232 -> 176-230 from 739 calls.",
-            "anno" : "Core DNA-binding protein VP8, mature form (L4R 33-251)",
+            "anno" : "Core DNA-binding protein VP8, mature form (33-251)",
             "bit_cutoff" : 192,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
@@ -5005,7 +5005,7 @@
                "16103150"
             ],
             "_note" : "D76b: bit_cutoff 51->82, 0.8 x lowest surviving call (103.6) over 324 genomes. D75: window 109-135 -> 111-136 from 745 calls.",
-            "anno" : "Entry-fusion complex membrane protein L5 (OPG099)",
+            "anno" : "Entry-fusion complex membrane protein L5",
             "bit_cutoff" : 82,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5042,7 +5042,7 @@
                "16912315"
             ],
             "_note" : "D76b: bit_cutoff 140->231, 0.8 x lowest surviving call (289.3) over 314 genomes. D75: window 177-239 -> 147-233 from 730 calls.",
-            "anno" : "Early protein M2 (OPG038), inhibitor of NF-kappaB activation via ERK2",
+            "anno" : "Early protein M2, inhibitor of NF-kappaB activation via ERK2",
             "bit_cutoff" : 231,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5060,7 +5060,7 @@
                "16912315"
             ],
             "_note" : "D76b: bit_cutoff 30->47, 0.8 x lowest surviving call (59.3) over 304 genomes. D75: window 208-235 -> 147-259 from 723 calls.",
-            "anno" : "NF-kappaB activation inhibitor M2 (OPG038), raccoonpox/skunkpox-type orthologue",
+            "anno" : "NF-kappaB activation inhibitor M2, raccoonpox/skunkpox-type orthologue",
             "bit_cutoff" : 47,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5093,7 +5093,7 @@
                "19812151"
             ],
             "_note" : "D76b: bit_cutoff 25->29, 0.8 x lowest surviving call (36.6) over 324 genomes. D75: window 27-37 -> 26-38 from 746 calls.",
-            "anno" : "Entry-fusion complex component O3 (O3L, OPG076), 35-residue hydrophobic MV membrane protein",
+            "anno" : "Entry-fusion complex component O3, 35-residue hydrophobic MV membrane protein",
             "bit_cutoff" : 29,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5129,7 +5129,7 @@
                "23761407"
             ],
             "_note" : "D75: window 140-188 -> 160-215 from 729 calls. | D111 (14 Dec): bit_cutoff 30 -> 83.8, above its highest score at a locus another feature owns (separable; 14 shadow calls, 0 of 744 owned calls lost).",
-            "anno" : "Bcl-2-fold protein N2 (OPG036), nuclear IRF3 inhibitor",
+            "anno" : "Bcl-2-fold protein N2, nuclear IRF3 inhibitor",
             "bit_cutoff" : 83.8,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5214,7 +5214,7 @@
                "1496000"
             ],
             "_note" : "D76b: bit_cutoff 67->107, 0.8 x lowest surviving call (134.0) over 323 genomes. D75: window 84-126 -> 83-126 from 733 calls.",
-            "anno" : "Glutaredoxin-1 (OPG075), virion-associated thioltransferase",
+            "anno" : "Glutaredoxin-1, virion-associated thioltransferase",
             "bit_cutoff" : 107,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -5354,7 +5354,7 @@
             "upstream_ext" : 1
          },
          "TATV_DAH68_212" : {
-            "anno" : "Small uncharacterised orthopoxvirus right-end ORF (VACWR201 / TATV_DAH68_212)",
+            "anno" : "Small uncharacterised orthopoxvirus right-end ORF (TATV_DAH68_212)",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5384,7 +5384,7 @@
                "16581912"
             ],
             "_note" : "D76b: bit_cutoff 36->85, 0.8 x lowest surviving call (107.1) over 248 genomes.",
-            "anno" : "Secreted SECRET-domain chemokine-binding protein (CPXV014/EVM008), TNFR-less orthopoxvirus chemokine inhibitor",
+            "anno" : "Secreted SECRET-domain chemokine-binding protein, TNFR-less orthopoxvirus chemokine inhibitor",
             "bit_cutoff" : 85,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5401,7 +5401,7 @@
                "16581912"
             ],
             "_note" : "D76b: bit_cutoff 25->40, 0.8 x lowest surviving call (50.8) over 319 genomes.",
-            "anno" : "Secreted TNF-alpha receptor CrmB (B28R), C-terminal gene fragment (VACV-WR VACWR002/VACWR217)",
+            "anno" : "Secreted TNF-alpha receptor CrmB, C-terminal gene fragment",
             "bit_cutoff" : 40,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5460,7 +5460,7 @@
          },
          "VACWR007" : {
             "_note" : "D76b: bit_cutoff 30->85, 0.8 x lowest surviving call (106.7) over 275 genomes. D75: window 96-135 -> 270-407 from 894 calls. | D82: D75 window 270-407 reverted to curated 96-135 (fitted around over-calling)",
-            "anno" : "Uncharacterised protein C20/B26 (C20L/B26R), orthopoxvirus terminal-repeat ORF",
+            "anno" : "Uncharacterised protein C20/B26, orthopoxvirus terminal-repeat ORF",
             "bit_cutoff" : 85,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5492,7 +5492,7 @@
                "40066622"
             ],
             "_note" : "D76b: bit_cutoff 50->80, 0.8 x lowest surviving call (100.1) over 291 genomes. D75: window 116-177 -> 189-287 from 712 calls. | D82: D75 window 189-287 reverted to curated 116-177 (fitted around over-calling)",
-            "anno" : "Schlafen-like protein B3 (B3R), Copenhagen schlafen half of the split poxin-schlafen locus",
+            "anno" : "Schlafen-like protein B3, Copenhagen schlafen half of the split poxin-schlafen locus",
             "bit_cutoff" : 80,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5506,7 +5506,7 @@
             "upstream_ext" : 1
          },
          "VACWR192" : {
-            "anno" : "Kelch repeat protein B10 (B10R), vaccinia-type 166-residue fragment of the orthopoxvirus B10 kelch gene",
+            "anno" : "Kelch repeat protein B10, vaccinia-type 166-residue fragment of the orthopoxvirus B10 kelch gene",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5618,7 +5618,7 @@
          },
          "ankyrin_like_protein_2" : {
             "_note" : "D76b: bit_cutoff 25->32, 0.8 x lowest surviving call (40.8) over 290 genomes. D75: window 60-67 -> 177-341 from 862 calls. | D82: D75 window 177-341 reverted to curated 60-67 (fitted around over-calling)",
-            "anno" : "Protein C21/B27 (B27R), N-terminal gene fragment (VACV-WR VACWR006/VACWR213)",
+            "anno" : "Protein C21/B27, N-terminal gene fragment",
             "bit_cutoff" : 32,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5647,7 +5647,7 @@
             "PMID_claude_generated" : [
                "25690795"
             ],
-            "anno" : "Ankyrin repeat protein OPG023 (CP77/VHR1 group), 71-residue vaccinia fragment (VACWR017)",
+            "anno" : "Ankyrin repeat protein (CP77/VHR1 group), 71-residue vaccinia fragment",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5711,7 +5711,7 @@
                "19533319"
             ],
             "_note" : "D76b: bit_cutoff 25->33, 0.8 x lowest surviving call (41.6) over 297 genomes.",
-            "anno" : "A-type inclusion protein ATI3, 7 kDa C-terminal ORF of the Copenhagen A25L-A26L locus",
+            "anno" : "A-type inclusion protein ATI3, 7 kDa C-terminal ORF of the Copenhagen locus",
             "bit_cutoff" : 33,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5728,7 +5728,7 @@
                "12033760"
             ],
             "_note" : "D76b: bit_cutoff 79->226, 0.8 x lowest surviving call (282.7) over 157 genomes. D75: window 91-208 -> 133-236 from 157 calls.",
-            "anno" : "Guanylate kinase homologue A57 (A57R), orthopoxvirus nucleotide-kinase-family protein",
+            "anno" : "Guanylate kinase homologue A57, orthopoxvirus nucleotide-kinase-family protein",
             "bit_cutoff" : 226,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5907,7 +5907,7 @@
          },
          "putative_A54L" : {
             "_note" : "D76b: bit_cutoff 30->69, 0.8 x lowest surviving call (87.4) over 60 genomes. D75: window 84-95 -> 63-126 from 60 calls.",
-            "anno" : "Protein A54 (A54L), uncharacterised 90-residue Copenhagen orthopoxvirus ORF",
+            "anno" : "Protein A54, uncharacterised 90-residue Copenhagen orthopoxvirus ORF",
             "bit_cutoff" : 69,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5966,7 +5966,7 @@
          },
          "putative_CPXV174_protein" : {
             "_note" : "D76b: bit_cutoff 31->50, 0.8 x lowest surviving call (62.8) over 325 genomes. D75: window 47-77 -> 47-89 from 743 calls.",
-            "anno" : "Protein CPXV174, small uncharacterised orthopoxvirus ORF",
+            "anno" : "Protein, small uncharacterised orthopoxvirus ORF",
             "bit_cutoff" : 50,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6008,7 +6008,7 @@
          },
          "putative_monoglyceride_lipase_2" : {
             "_note" : "D76b: bit_cutoff 50->113, 0.8 x lowest surviving call (141.7) over 300 genomes. D75: window 125-142 -> 137-264 from 719 calls. | D82: D75 window 137-264 reverted to curated 125-142 (fitted around over-calling)",
-            "anno" : "Monoglyceride lipase homolog (OPG043), fragment 2",
+            "anno" : "Monoglyceride lipase homolog, fragment 2",
             "bit_cutoff" : 113,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6022,7 +6022,7 @@
          },
          "retroviral_pseudoprotease_like_protein" : {
             "_note" : "D76b: bit_cutoff 41->65, 0.8 x lowest surviving call (82.4) over 310 genomes. D75: window 60-67 -> 43-70 from 648 calls.",
-            "anno" : "Retroviral pseudoprotease-like protein (OPG024), uncharacterised small orthopoxvirus ORF",
+            "anno" : "Retroviral pseudoprotease-like protein, uncharacterised small orthopoxvirus ORF",
             "bit_cutoff" : 65,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6056,7 +6056,7 @@
                "9586637"
             ],
             "_note" : "D76b: bit_cutoff 48->120, 0.8 x lowest surviving call (151.0) over 167 genomes. D75: window 127-150 -> 122-164 from 167 calls.",
-            "anno" : "Semaphorin-like protein A39, Western-Reserve-type C-terminal fragment (VACWR164)",
+            "anno" : "Semaphorin-like protein A39, Western-Reserve-type C-terminal fragment",
             "bit_cutoff" : 120,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6073,7 +6073,7 @@
                "24832205"
             ],
             "_note" : "9 Dec 2026: bit_cutoff 60 -> 684 from the annotator trace (audit1): highest distant secondary hit 683.7, lowest best hit in a depositing taxon 2206.0; 0 audited genome(s) lose a best hit below the new cutoff. D75: window 1285-2053 -> 1295-2037 from 589 calls.",
-            "anno" : "B22 family T-cell inactivating protein (B22R / CPXV219 / MPXV197)",
+            "anno" : "B22 family T-cell inactivating protein",
             "bit_cutoff" : 684,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6107,7 +6107,7 @@
                "8259647"
             ],
             "_note" : "D76b: bit_cutoff 68->262, 0.8 x lowest surviving call (328.2) over 257 genomes. D75: window 170-261 -> 175-268 from 643 calls.",
-            "anno" : "Host range factor p28 (OPG021), RING-finger E3 ubiquitin ligase",
+            "anno" : "Host range factor p28, RING-finger E3 ubiquitin ligase",
             "bit_cutoff" : 262,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
