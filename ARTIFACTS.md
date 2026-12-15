@@ -182,17 +182,51 @@ this repo without ever being published as pages of their own.
 
 ## Per taxon
 
-### Aglavirus
+### Adenoviridae
+
+#### Aviadenovirus
 
 | page | live | source | updated |
 |---|---|---|---|
-| Aglavirus Coverage Audit | [open](https://claude.ai/artifact/HDXbKZvjxFTnx8URjPsBRM) | [source](reports/aglavirus-coverage-audit.html) | 2026-12-02 |
-| Aglavirus PSSM Registry | [open](https://claude.ai/artifact/ER7bNaYXgkb5naSmyNVuJs) | [source](reports/aglavirus-pssm-registry.html) | 2026-12-02 |
-| Aglavirus String Collapse | [open](https://claude.ai/artifact/LkmRra1NbRvXAa3dHdE8cF) | [source](reports/aglavirus-string-collapse.html) | 2026-12-02 |
-| Aglavirus Vocabulary Saturation | [open](https://claude.ai/artifact/AHjhfFbRJdohtBjcmuKY35) | [source](reports/aglavirus-vocabulary-saturation.html) | 2026-12-02 |
-| Aglavirus Genome Map | [open](https://claude.ai/artifact/CiCUpGt3jF5JZMMSfWwB4g) | [source](reports/aglavirus-genome-map.html) | 2026-12-02 |
+| Aviadenovirus Coverage Audit | [open](https://claude.ai/artifact/9h1S1c4RPid8rcPjHucwtk) | [source](reports/aviadenovirus-coverage-audit.html) | 2026-11-16 |
 
-### Allexivirus
+Built but never published, source is here: [PSSM registry](reports/aviadenovirus-pssm-registry.html), [string collapse](reports/aviadenovirus-string-collapse.html), [vocabulary saturation](reports/aviadenovirus-vocabulary-saturation.html), [genome map](reports/aviadenovirus-genome-map.html).
+
+#### Barthadenovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Barthadenovirus Coverage Audit | [open](https://claude.ai/artifact/9shXBryhfpqZGUzPBsDjJR) | [source](reports/barthadenovirus-coverage-audit.html) | 2026-11-16 |
+
+Built but never published, source is here: [PSSM registry](reports/barthadenovirus-pssm-registry.html), [string collapse](reports/barthadenovirus-string-collapse.html), [vocabulary saturation](reports/barthadenovirus-vocabulary-saturation.html), [genome map](reports/barthadenovirus-genome-map.html).
+
+#### Mastadenovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Mastadenovirus Coverage Audit | [open](https://claude.ai/artifact/EHrMKkokxNXYtdSVtAChZJ) | [source](reports/mastadenovirus-coverage-audit.html) | 2026-11-16 |
+
+Built but never published, source is here: [PSSM registry](reports/mastadenovirus-pssm-registry.html), [string collapse](reports/mastadenovirus-string-collapse.html), [vocabulary saturation](reports/mastadenovirus-vocabulary-saturation.html), [genome map](reports/mastadenovirus-genome-map.html).
+
+#### Mastadenovirus_MultiFiber
+
+| page | live | source | updated |
+|---|---|---|---|
+| Mastadenovirus MultiFiber Coverage Audit | [open](https://claude.ai/artifact/A1Ls5wqAxTfgTfH8zqtZa7) | [source](reports/mastadenovirus-multifiber-coverage-audit.html) | 2026-11-16 |
+
+Built but never published, source is here: [PSSM registry](reports/mastadenovirus-multifiber-pssm-registry.html), [string collapse](reports/mastadenovirus-multifiber-string-collapse.html), [vocabulary saturation](reports/mastadenovirus-multifiber-vocabulary-saturation.html), [genome map](reports/mastadenovirus-multifiber-genome-map.html).
+
+#### Siadenovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Siadenovirus Coverage Audit | [open](https://claude.ai/artifact/UTYPduDXNR14X5MbdYzww4) | [source](reports/siadenovirus-coverage-audit.html) | 2026-11-16 |
+
+Built but never published, source is here: [PSSM registry](reports/siadenovirus-pssm-registry.html), [string collapse](reports/siadenovirus-string-collapse.html), [vocabulary saturation](reports/siadenovirus-vocabulary-saturation.html), [genome map](reports/siadenovirus-genome-map.html).
+
+### Alphaflexiviridae
+
+#### Allexivirus
 
 | page | live | source | updated |
 |---|---|---|---|
@@ -203,7 +237,7 @@ this repo without ever being published as pages of their own.
 
 Not made: genome map.
 
-### Alphaflexiviridae
+#### Alphaflexiviridae
 
 | page | live | source | updated |
 |---|---|---|---|
@@ -214,1419 +248,9 @@ Not made: genome map.
 
 Not made: genome map.
 
-### Alphanodavirus
+### Amnoonviridae
 
-| page | live | source | updated |
-|---|---|---|---|
-| Alphanodavirus Coverage Audit | [open](https://claude.ai/artifact/YPAxLhtGVXR1tHevRTGf6Z) | [source](reports/alphanodavirus-coverage-audit.html) | 2026-11-22 |
-| Alphanodavirus — the insect nodaviruses PSSM Registry | [open](https://claude.ai/artifact/RadMW8PEM1n1xhZNGgCY6R) | [source](reports/alphanodavirus-pssm-registry.html) | 2026-11-22 |
-| Alphanodavirus — the insect nodaviruses String Collapse | [open](https://claude.ai/artifact/RRRLhkxDkY8memkCXySMXT) | [source](reports/alphanodavirus-string-collapse.html) | 2026-11-22 |
-| Alphanodavirus — the insect nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/CUEET93DRQ9C28b4VFxgZp) | [source](reports/alphanodavirus-vocabulary-saturation.html) | 2026-11-22 |
-
-Built but never published, source is here: [genome map](reports/alphanodavirus-genome-map.html).
-
-### Alphapapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Alphapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/YSTzZAtP8EvHYa6NEsnzMH) | [source](reports/alphapapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Alphapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/X3fAnbWvPPSLcLMXPsNxAn) | [source](reports/alphapapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Alphapapillomavirus String Collapse | [open](https://claude.ai/artifact/QEBHcHDvwF2s79mj72CNaW) | [source](reports/alphapapillomavirus-string-collapse.html) | 2026-11-26 |
-| Alphapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/PezbpvPjwBABYxN82aF2k4) | [source](reports/alphapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### Alphapolyomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Alphapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/K6uXFdydyZw9gWPJFiTxLW) | [source](reports/alphapolyomavirus-coverage-audit.html) | 2026-12-01 |
-| Alphapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/47JC1yKci7fGgE1iJ9wHwV) | [source](reports/alphapolyomavirus-pssm-registry.html) | 2026-12-01 |
-| Alphapolyomavirus String Collapse | [open](https://claude.ai/artifact/MJy1hrpSB7CnnWmFDrRS7v) | [source](reports/alphapolyomavirus-string-collapse.html) | 2026-12-01 |
-| Alphapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/SZjtb97pSvbHMJZHa9h4aL) | [source](reports/alphapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
-| Alphapolyomavirus Genome Map | [open](https://claude.ai/artifact/SArjXHRhCNeVRV1eVpi29i) | [source](reports/alphapolyomavirus-genome-map.html) | 2026-12-01 |
-
-### Alpharetrovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Alpharetrovirus Coverage Audit | [open](https://claude.ai/artifact/AnobFFvUDqjQfPHECo2bPp) | [source](reports/alpharetrovirus-coverage-audit.html) | 2026-11-02 |
-| Alpharetrovirus PSSM Registry | [open](https://claude.ai/artifact/79W5AL2FdcGK8mJaEzXVeZ) | [source](reports/alpharetrovirus-pssm-registry.html) | 2026-10-28 |
-| Alpharetrovirus String Collapse | [open](https://claude.ai/artifact/CfpgXESRmcejTpMaqkga2H) | [source](reports/alpharetrovirus-string-collapse.html) | 2026-10-28 |
-| Alpharetrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/2se3RSaF9Cbv1brCHo3uxp) | [source](reports/alpharetrovirus-vocabulary-saturation.html) | 2026-10-28 |
-
-Built but never published, source is here: [genome map](reports/alpharetrovirus-genome-map.html).
-
-### Alphatorquevirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](reports/alphatorquevirus-coverage-audit.html), [PSSM registry](reports/alphatorquevirus-pssm-registry.html), [string collapse](reports/alphatorquevirus-string-collapse.html), [vocabulary saturation](reports/alphatorquevirus-vocabulary-saturation.html), [genome map](reports/alphatorquevirus-genome-map.html).
-
-### Amdoparvovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Amdoparvovirus Coverage Audit | [open](https://claude.ai/artifact/DwDcB9syhWAQRbzMP5BB9o) | [source](reports/amdoparvovirus-coverage-audit.html) | 2026-11-17 |
-| Amdoparvovirus String Collapse | [open](https://claude.ai/artifact/PxHeyoB1J2JS6gzPKkpeX7) | [source](reports/amdoparvovirus-string-collapse.html) | 2026-11-02 |
-
-Built but never published, source is here: [PSSM registry](reports/amdoparvovirus-pssm-registry.html), [vocabulary saturation](reports/amdoparvovirus-vocabulary-saturation.html), [genome map](reports/amdoparvovirus-genome-map.html).
-
-### Ampelovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Ampelovirus Coverage Audit | [open](https://claude.ai/artifact/WmyppgnifhqgPwp1Fd11KL) | [source](reports/ampelovirus-coverage-audit.html) | 2026-11-02 |
-| Ampelovirus PSSM Registry | [open](https://claude.ai/artifact/PrU3CcqcRtYUGq4Jb8ej8H) | [source](reports/ampelovirus-pssm-registry.html) | 2026-09-29 |
-| Ampelovirus String Collapse | [open](https://claude.ai/artifact/V77bT21KMdY3A773D7cujf) | [source](reports/ampelovirus-string-collapse.html) | 2026-09-29 |
-| Ampelovirus Vocabulary Saturation | [open](https://claude.ai/artifact/MZUpPrD6pMqZv896inLPdm) | [source](reports/ampelovirus-vocabulary-saturation.html) | 2026-09-29 |
-
-Not made: genome map.
-
-### Aphthovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Aphthovirus Coverage Audit | [open](https://claude.ai/artifact/1ZtduTvq8yXtbpb1CxTyex) | [source](reports/aphthovirus-coverage-audit.html) | 2026-11-02 |
-| Aphthovirus PSSM Registry | [open](https://claude.ai/artifact/9tbrUrJKKq41HT6MS88stL) | [source](reports/aphthovirus-pssm-registry.html) | 2026-10-05 |
-| Aphthovirus String Collapse | [open](https://claude.ai/artifact/KdaADibFPANEzfuUFHPFKn) | [source](reports/aphthovirus-string-collapse.html) | 2026-10-05 |
-| Aphthovirus Vocabulary Saturation | [open](https://claude.ai/artifact/VG7VGspxEMqfRJvTUNJwzo) | [source](reports/aphthovirus-vocabulary-saturation.html) | 2026-10-05 |
-
-Not made: genome map.
-
-### Arteriviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Arteriviridae Coverage Audit | [open](https://claude.ai/artifact/93XQEJx2Jx2C8rcQN7JcGy) | [source](reports/arteriviridae-coverage-audit.html) | 2026-11-21 |
-| Arteriviridae PSSM Registry | [open](https://claude.ai/artifact/AXrctUeYQb3BeGq7mmv43N) | [source](reports/arteriviridae-pssm-registry.html) | 2026-11-21 |
-| Arteriviridae String Collapse | [open](https://claude.ai/artifact/9L9ihMnmNdeis1FfyGhb3A) | [source](reports/arteriviridae-string-collapse.html) | 2026-11-21 |
-| Arteriviridae Vocabulary Saturation | [open](https://claude.ai/artifact/DWKLpXVvF5uWNo9vWiKtZe) | [source](reports/arteriviridae-vocabulary-saturation.html) | 2026-11-21 |
-
-Built but never published, source is here: [genome map](reports/arteriviridae-genome-map.html).
-
-### Avastrovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Avastrovirus Coverage Audit | [open](https://claude.ai/artifact/5RSkHzZqkSbdaRKMzHrNZM) | [source](reports/avastrovirus-coverage-audit.html) | 2026-11-02 |
-| Avastrovirus PSSM Registry | [open](https://claude.ai/artifact/6Jpsu5giVraWnVab27PjS8) | [source](reports/avastrovirus-pssm-registry.html) | 2026-10-29 |
-| Avastrovirus String Collapse | [open](https://claude.ai/artifact/VrWfP1iFNxZT5JCJBgHH5w) | [source](reports/avastrovirus-string-collapse.html) | 2026-10-29 |
-| Avastrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RcW23Q2inLy9B7bfVVFBK7) | [source](reports/avastrovirus-vocabulary-saturation.html) | 2026-10-29 |
-
-Not made: genome map.
-
-### Aviadenovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Aviadenovirus Coverage Audit | [open](https://claude.ai/artifact/9h1S1c4RPid8rcPjHucwtk) | [source](reports/aviadenovirus-coverage-audit.html) | 2026-11-16 |
-
-Built but never published, source is here: [PSSM registry](reports/aviadenovirus-pssm-registry.html), [string collapse](reports/aviadenovirus-string-collapse.html), [vocabulary saturation](reports/aviadenovirus-vocabulary-saturation.html), [genome map](reports/aviadenovirus-genome-map.html).
-
-### Avian Orthoreovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Avian Orthoreovirus Coverage Audit | [open](https://claude.ai/artifact/2bSDj7BTvk8cuWeLGVdaEi) | [source](reports/avianorthoreovirus-coverage-audit.html) | 2026-11-02 |
-| Avian Orthoreovirus PSSM Registry | [open](https://claude.ai/artifact/GaQucYQdx9YJ1cPotbhr1V) | [source](reports/avianorthoreovirus-pssm-registry.html) | 2026-10-17 |
-| Avian Orthoreovirus String Collapse | [open](https://claude.ai/artifact/2CfEd31Y8bvE6jVxVWBnQ1) | [source](reports/avianorthoreovirus-string-collapse.html) | 2026-10-17 |
-| Avian Orthoreovirus Vocabulary Saturation | [open](https://claude.ai/artifact/AsPEXfHmr2noPAraHssXbS) | [source](reports/avianorthoreovirus-vocabulary-saturation.html) | 2026-10-17 |
-
-Not made: genome map.
-
-### Avihepadnavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Avihepadnavirus Coverage Audit | [open](https://claude.ai/artifact/H1G8vj4VHeFHBjaD2hSz5C) | [source](reports/avihepadnavirus-coverage-audit.html) | 2026-11-23 |
-| Avihepadnavirus PSSM Registry | [open](https://claude.ai/artifact/4XfY95bQj3NwSdrEkGWidE) | [source](reports/avihepadnavirus-registry.html) | 2026-11-23 |
-| Avihepadnavirus String Collapse | [open](https://claude.ai/artifact/DedsJecMLtThCNSifQHyr3) | [source](reports/avihepadnavirus-collapse.html) | 2026-11-23 |
-| Avihepadnavirus Vocabulary Saturation | [open](https://claude.ai/artifact/AEgQkNu8g9q9e5hE496f37) | [source](reports/avihepadnavirus-saturation.html) | 2026-11-23 |
-
-Built but never published, source is here: [genome map](reports/avihepadnavirus-genome-map.html).
-
-### Avihepatovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Avihepatovirus Coverage Audit | [open](https://claude.ai/artifact/AUmXPWzEr4vCreQShkZsrz) | [source](reports/avihepatovirus-coverage-audit.html) | 2026-11-02 |
-| Avihepatovirus PSSM Registry | [open](https://claude.ai/artifact/JFVvSbRmU1Fv6nq7Wqi7gC) | [source](reports/avihepatovirus-pssm-registry.html) | 2026-10-04 |
-| Avihepatovirus String Collapse | [open](https://claude.ai/artifact/6RHPEZykKvhFBP9wrrH1qU) | [source](reports/avihepatovirus-string-collapse.html) | 2026-10-04 |
-| Avihepatovirus Vocabulary Saturation | [open](https://claude.ai/artifact/P3wF6BgumacJUGYqZ4v7X8) | [source](reports/avihepatovirus-vocabulary-saturation.html) | 2026-10-04 |
-
-Not made: genome map.
-
-### Avipoxvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Avipoxvirus Coverage Audit | [open](https://claude.ai/artifact/BDRMAVMP98CKwKwnotdR9m) | [source](reports/avipoxvirus-coverage-audit.html) | 2026-12-15 |
-| Avipoxvirus PSSM Registry | [open](https://claude.ai/artifact/7rXVBPRZdqv2AMNAiHtdJi) | [source](reports/avipoxvirus-pssm-registry.html) | 2026-12-15 |
-| Avipoxvirus String Collapse | [open](https://claude.ai/artifact/SZphzSgYuCKBMoRnmsmNsq) | [source](reports/avipoxvirus-string-collapse.html) | 2026-12-15 |
-| Avipoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/Qos71MHgeSYmtsnF9Yvaro) | [source](reports/avipoxvirus-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/avipoxvirus-genome-map.html).
-
-### Barthadenovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Barthadenovirus Coverage Audit | [open](https://claude.ai/artifact/9shXBryhfpqZGUzPBsDjJR) | [source](reports/barthadenovirus-coverage-audit.html) | 2026-11-16 |
-
-Built but never published, source is here: [PSSM registry](reports/barthadenovirus-pssm-registry.html), [string collapse](reports/barthadenovirus-string-collapse.html), [vocabulary saturation](reports/barthadenovirus-vocabulary-saturation.html), [genome map](reports/barthadenovirus-genome-map.html).
-
-### Bavovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Bavovirus Coverage Audit | [open](https://claude.ai/artifact/88JpWMU5nBSfQXczr3X2ZX) | [source](reports/bavovirus-coverage-audit.html) | 2026-11-02 |
-| Bavovirus PSSM Registry | [open](https://claude.ai/artifact/RqkxTXZnGNWALpiyXz7t9d) | [source](reports/bavovirus-pssm-registry.html) | 2026-10-15 |
-| Bavovirus String Collapse | [open](https://claude.ai/artifact/VRpn8EkqAkz2sMjzYFEDS9) | [source](reports/bavovirus-string-collapse.html) | 2026-10-15 |
-| Bavovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RqWLqqQPpCtJC7ZHpPxPxZ) | [source](reports/bavovirus-vocabulary-saturation.html) | 2026-10-15 |
-
-Not made: genome map.
-
-### Betanodavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Betanodavirus Coverage Audit | [open](https://claude.ai/artifact/7X5Vphm7iMdNTbnqnxyJKb) | [source](reports/betanodavirus-coverage-audit.html) | 2026-11-22 |
-| Betanodavirus — the fish nervous necrosis viruses PSSM Registry | [open](https://claude.ai/artifact/QgLtUWKCLfex2v9rMvmwey) | [source](reports/betanodavirus-pssm-registry.html) | 2026-11-22 |
-| Betanodavirus — the fish nervous necrosis viruses String Collapse | [open](https://claude.ai/artifact/NqwBHL2Ne4NTjHhi2TUWXR) | [source](reports/betanodavirus-string-collapse.html) | 2026-11-22 |
-| Betanodavirus — the fish nervous necrosis viruses Vocabulary Saturation | [open](https://claude.ai/artifact/WkqJy9BUfEiPXjLbp9RDSq) | [source](reports/betanodavirus-vocabulary-saturation.html) | 2026-11-22 |
-
-Built but never published, source is here: [genome map](reports/betanodavirus-genome-map.html).
-
-### Betapapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Betapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/EnNWJNbcjGBPuMaDtqpRyv) | [source](reports/betapapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Betapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/K7RqnU94mFe9n6gkvW4HeH) | [source](reports/betapapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Betapapillomavirus String Collapse | [open](https://claude.ai/artifact/J6z2kaud9djfE7LD6BerDJ) | [source](reports/betapapillomavirus-string-collapse.html) | 2026-11-26 |
-| Betapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/Kdxn4zBARasmKL1rNfLdw2) | [source](reports/betapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### Betapolyomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Betapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/ExbKEDpkjUjVL1VLr6Z9KN) | [source](reports/betapolyomavirus-coverage-audit.html) | 2026-12-01 |
-| Betapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/JYTY3jLq3YkjwGRYGNLHrV) | [source](reports/betapolyomavirus-pssm-registry.html) | 2026-12-01 |
-| Betapolyomavirus String Collapse | [open](https://claude.ai/artifact/SJLuxL58iBcvWrQeiXpS41) | [source](reports/betapolyomavirus-string-collapse.html) | 2026-12-01 |
-| Betapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/6eGCMbSwhM5RvRFCvqkqZz) | [source](reports/betapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
-| Betapolyomavirus Genome Map | [open](https://claude.ai/artifact/X3wzsr4nxv5rBGLXEQuJE2) | [source](reports/betapolyomavirus-genome-map.html) | 2026-12-01 |
-
-### Betaretrovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Betaretrovirus Coverage Audit | [open](https://claude.ai/artifact/WG4UHp5QzR5NqYy5RFvStr) | [source](reports/betaretrovirus-coverage-audit.html) | 2026-11-02 |
-| Betaretrovirus PSSM Registry | [open](https://claude.ai/artifact/NWA1P4R6gtTixbvjjPva4h) | [source](reports/betaretrovirus-pssm-registry.html) | 2026-10-28 |
-| Betaretrovirus String Collapse | [open](https://claude.ai/artifact/QmBMhMeySeeWx1xSEGB7b2) | [source](reports/betaretrovirus-string-collapse.html) | 2026-10-28 |
-| Betaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/XPJL3x1kDK7NtrULEvg7wi) | [source](reports/betaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
-
-Built but never published, source is here: [genome map](reports/betaretrovirus-genome-map.html).
-
-### Betatorquevirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](reports/betatorquevirus-coverage-audit.html), [PSSM registry](reports/betatorquevirus-pssm-registry.html), [string collapse](reports/betatorquevirus-string-collapse.html), [vocabulary saturation](reports/betatorquevirus-vocabulary-saturation.html), [genome map](reports/betatorquevirus-genome-map.html).
-
-### Birnaviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Birnaviridae Coverage Audit | [open](https://claude.ai/artifact/GbGRjHVFoXRoHK3d97DRq2) | [source](reports/birnaviridae-coverage-audit.html) | 2026-11-21 |
-| Birnaviridae PSSM Registry | [open](https://claude.ai/artifact/FCfWq6RENeLKAcbUfCqfk1) | [source](reports/birnaviridae-feature-registry.html) | 2026-11-21 |
-| Birnaviridae String Collapse | [open](https://claude.ai/artifact/8W9HxHEESReTX6UEgs9xxR) | [source](reports/birnaviridae-string-collapse.html) | 2026-11-21 |
-| Birnaviridae Vocabulary Saturation | [open](https://claude.ai/artifact/MLswZUSWg1DGQbxeHojGc1) | [source](reports/birnaviridae-vocabulary-saturation.html) | 2026-11-21 |
-
-Not made: genome map.
-
-### Bocaparvovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Bocaparvovirus Coverage Audit | [open](https://claude.ai/artifact/JqUwPr1jeg2Qexh1iGZXEh) | [source](reports/bocaparvovirus-coverage-audit.html) | 2026-11-17 |
-| Bocaparvovirus PSSM Registry | [open](https://claude.ai/artifact/Gu41kvU6WiQRrQQGfQS2iq) | [source](reports/bocaparvovirus-pssm-registry.html) | 2026-10-31 |
-| Bocaparvovirus String Collapse | [open](https://claude.ai/artifact/VZJSrH8RoyZhd6DRXLvCSR) | [source](reports/bocaparvovirus-string-collapse.html) | 2026-10-29 |
-| Bocaparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RRhZe9QT2uziPZDKQSqcZP) | [source](reports/bocaparvovirus-vocabulary-saturation.html) | 2026-10-31 |
-
-Built but never published, source is here: [genome map](reports/bocaparvovirus-genome-map.html).
-
-### Bornaviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Bornaviridae Coverage Audit | [open](https://claude.ai/artifact/Sk1doUT1soe48KJb3PDfme) | [source](reports/bornaviridae-coverage-audit.html) | 2026-11-18 |
-| Bornaviridae PSSM Registry | [open](https://claude.ai/artifact/HJf93TfAmd1HYKnYWypcgz) | [source](reports/bornaviridae-pssm-registry.html) | 2026-11-18 |
-| Bornaviridae String Collapse | [open](https://claude.ai/artifact/Gvjg5z3wFpG2b2jFKhruta) | [source](reports/bornaviridae-string-collapse.html) | 2026-11-18 |
-| Bornaviridae Vocabulary Saturation | [open](https://claude.ai/artifact/5AoHm7Ze1A253hZH6L7thc) | [source](reports/bornaviridae-vocabulary-rarefaction.html) | 2026-11-18 |
-| Bornaviridae Genome Map | [open](https://claude.ai/artifact/PGcDVpmXmmqcJGcZDFN2SC) | [source](reports/bornaviridae-genome-map.html) | 2026-11-18 |
-
-### Bossavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Bossavirus Coverage Audit | [open](https://claude.ai/artifact/P8y9hzkonnsQX3rheTHjZr) | [source](reports/bossavirus-coverage-audit.html) | 2026-12-10 |
-| Bossavirus PSSM Registry | [open](https://claude.ai/artifact/SmJuYckqj26fdr2nt5951X) | [source](reports/bossavirus-pssm-registry.html) | 2026-12-10 |
-| Bossavirus String Collapse | [open](https://claude.ai/artifact/P4vsD5wLWSxFRjPoLx5Gme) | [source](reports/bossavirus-string-collapse.html) | 2026-12-10 |
-| Bossavirus Vocabulary Saturation | [open](https://claude.ai/artifact/KsN45Pmc3PAWdZsrwwdt1i) | [source](reports/bossavirus-vocabulary-saturation.html) | 2026-12-10 |
-| Bossavirus Genome Map | [open](https://claude.ai/artifact/Rvtayf27y7h3YD28PV52f6) | [source](reports/bossavirus-genome-map.html) | 2026-12-10 |
-
-### Bromoviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Bromoviridae Coverage Audit | [open](https://claude.ai/artifact/MLcThSnPEmReaR28vFsLN5) | [source](reports/bromoviridae-coverage-audit.html) | 2026-11-02 |
-| Bromoviridae PSSM Registry | [open](https://claude.ai/artifact/VtS14XFKWG1BtzBiX1f193) | [source](reports/bromoviridae-pssm-registry.html) | 2026-09-29 |
-| Bromoviridae String Collapse | [open](https://claude.ai/artifact/1wZ4m4Ri6VarEWj6vGB8UT) | [source](reports/bromoviridae-string-collapse.html) | 2026-09-29 |
-| Bromoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/LLVpuYZWg7GbRrFbcBMpiK) | [source](reports/bromoviridae-vocabulary-saturation.html) | 2026-09-29 |
-
-Not made: genome map.
-
-### Capillovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Capillovirus Coverage Audit | [open](https://claude.ai/artifact/72Tkge2qkTd5sc5eumHUtP) | [source](reports/capillovirus-coverage-audit.html) | 2026-11-02 |
-| Capillovirus PSSM Registry | [open](https://claude.ai/artifact/2MhyYGJDyaiuKpH8dT8DMP) | [source](reports/capillovirus-pssm-registry.html) | 2026-09-29 |
-| Capillovirus String Collapse | [open](https://claude.ai/artifact/UxFYYiPSxUmVHpnfZvttL6) | [source](reports/capillovirus-string-collapse.html) | 2026-09-29 |
-| Capillovirus Vocabulary Saturation | [open](https://claude.ai/artifact/KRCGhYahtrFrXhC66FMCDG) | [source](reports/capillovirus-vocabulary-saturation.html) | 2026-09-29 |
-
-Not made: genome map.
-
-### CapriGroup
-
-| page | live | source | updated |
-|---|---|---|---|
-| CapriGroup Coverage Audit | [open](https://claude.ai/artifact/Kn8QK2zW9s53S7YBBxPMdq) | [source](reports/caprigroup-coverage-audit.html) | 2026-12-15 |
-| CapriGroup PSSM Registry | [open](https://claude.ai/artifact/6sAgxK2rCptWb2F8cDmVaS) | [source](reports/caprigroup-pssm-registry.html) | 2026-12-15 |
-| CapriGroup String Collapse | [open](https://claude.ai/artifact/GDFSBSxLFbMocandTmAUPg) | [source](reports/caprigroup-string-collapse.html) | 2026-12-15 |
-| CapriGroup Vocabulary Saturation | [open](https://claude.ai/artifact/8RrSSmbtxykWLZWnUip4UH) | [source](reports/caprigroup-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/caprigroup-genome-map.html).
-
-### Cardiovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Cardiovirus Coverage Audit | [open](https://claude.ai/artifact/CWpYjvdg3sbjLaRp68LFti) | [source](reports/cardiovirus-coverage-audit.html) | 2026-11-02 |
-| Cardiovirus PSSM Registry | [open](https://claude.ai/artifact/WuCYigqaWqd7yeoyQ4PMN5) | [source](reports/cardiovirus-pssm-registry.html) | 2026-10-04 |
-| Cardiovirus String Collapse | [open](https://claude.ai/artifact/44d26MFMAYpvzfoKyDjqS7) | [source](reports/cardiovirus-string-collapse.html) | 2026-10-04 |
-| Cardiovirus Vocabulary Saturation | [open](https://claude.ai/artifact/SiYcBoWrvoLUSpYcuBk47P) | [source](reports/cardiovirus-vocabulary-saturation.html) | 2026-10-04 |
-
-Not made: genome map.
-
-### Carlavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Carlavirus Coverage Audit | [open](https://claude.ai/artifact/NmFkgdqungA9QQqwo4vnxk) | [source](reports/carlavirus-coverage-audit.html) | 2026-11-02 |
-| Carlavirus PSSM Registry | [open](https://claude.ai/artifact/8X8vzYkkKzKaGhL5Z35kgd) | [source](reports/carlavirus-pssm-registry.html) | 2026-09-29 |
-| Carlavirus String Collapse | [open](https://claude.ai/artifact/DMcy8JVZfFPimPkWsXTMQ1) | [source](reports/carlavirus-string-collapse.html) | 2026-09-29 |
-| Carlavirus Vocabulary Saturation | [open](https://claude.ai/artifact/CanGWVzZ16524CDkMgP3P3) | [source](reports/carlavirus-vocabulary-saturation.html) | 2026-09-29 |
-
-Not made: genome map.
-
-### Centapoxvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Centapoxvirus Coverage Audit | [open](https://claude.ai/artifact/47FyRHWZxaWkh3bKXS8Dti) | [source](reports/centapoxvirus-coverage-audit.html) | 2026-12-15 |
-| Centapoxvirus PSSM Registry | [open](https://claude.ai/artifact/TLZneBDWH8ostEk2nmKpfg) | [source](reports/centapoxvirus-pssm-registry.html) | 2026-12-15 |
-| Centapoxvirus String Collapse | [open](https://claude.ai/artifact/VvKpHRU7xGYfbQowLHERhY) | [source](reports/centapoxvirus-string-collapse.html) | 2026-12-15 |
-| Centapoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/PU27a5P6BqW6Y79rNdNgox) | [source](reports/centapoxvirus-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/centapoxvirus-genome-map.html).
-
-### Chipapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Chipapillomavirus Coverage Audit | [open](https://claude.ai/artifact/JXuLQ9yHgnMw2xz9WnPu6a) | [source](reports/chipapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Chipapillomavirus PSSM Registry | [open](https://claude.ai/artifact/E9poUxiDWn7aWoAHcbxRhy) | [source](reports/chipapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Chipapillomavirus String Collapse | [open](https://claude.ai/artifact/CNnhBFv8gMRM7iG9nKNnRQ) | [source](reports/chipapillomavirus-string-collapse.html) | 2026-11-26 |
-| Chipapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/FUwqY13TNRqeTkqqvVbE5g) | [source](reports/chipapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### Circovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Circovirus Coverage Audit | [open](https://claude.ai/artifact/DArYdkRhvq5JoSUMhdSd4t) | [source](reports/circovirus-coverage-audit.html) | 2026-12-01 |
-| Circovirus PSSM Registry | [open](https://claude.ai/artifact/67pEKLuoifqcbdyNyL6mp7) | [source](reports/circovirus-pssm-registry.html) | 2026-12-01 |
-| Circovirus String Collapse | [open](https://claude.ai/artifact/3F3Gk2mNYZLYqQy6mFQ3QR) | [source](reports/circovirus-string-collapse.html) | 2026-12-01 |
-| Circovirus Vocabulary Saturation | [open](https://claude.ai/artifact/6f9edkkZJGCSbNAtRK5YZX) | [source](reports/circovirus-vocabulary-saturation.html) | 2026-12-01 |
-| Circovirus Genome Map | [open](https://claude.ai/artifact/VaHMykD6D24xk5gmEoHAjQ) | [source](reports/circovirus-genome-map.html) | 2026-12-01 |
-
-### Closterovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Closterovirus Coverage Audit | [open](https://claude.ai/artifact/Ab6k6zYW9YHdrXhhk893kc) | [source](reports/closterovirus-coverage-audit.html) | 2026-11-02 |
-| Closterovirus PSSM Registry | [open](https://claude.ai/artifact/6ZfGY1KaXuL3cYbY8fuMUN) | [source](reports/closterovirus-pssm-registry.html) | 2026-09-29 |
-| Closterovirus String Collapse | [open](https://claude.ai/artifact/R7s4HEWxG7uE5rUVP45bFE) | [source](reports/closterovirus-string-collapse.html) | 2026-09-29 |
-| Closterovirus Vocabulary Saturation | [open](https://claude.ai/artifact/8yJX7hSR2qhznPkQYXq4pj) | [source](reports/closterovirus-vocabulary-saturation.html) | 2026-09-29 |
-
-Not made: genome map.
-
-### Coltivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Coltivirus Coverage Audit | [open](https://claude.ai/artifact/NkZzioHk36fSX3H8dq1L6j) | [source](reports/coltivirus-coverage-audit.html) | 2026-11-02 |
-| Coltivirus PSSM Registry | [open](https://claude.ai/artifact/1CpdzQZ1oXpXoCzP2Nmf8p) | [source](reports/coltivirus-pssm-registry.html) | 2026-10-17 |
-| Coltivirus String Collapse | [open](https://claude.ai/artifact/Hin8atCqQSiVD4jULeJpYm) | [source](reports/coltivirus-string-collapse.html) | 2026-10-17 |
-| Coltivirus Vocabulary Saturation | [open](https://claude.ai/artifact/F1uth59wRRvzMvXdY4LAp2) | [source](reports/coltivirus-vocabulary-saturation.html) | 2026-10-17 |
-
-Not made: genome map.
-
-### Crinivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Crinivirus Coverage Audit | [open](https://claude.ai/artifact/8sUQEueUJmA6CkFU4nziGF) | [source](reports/crinivirus-coverage-audit.html) | 2026-11-02 |
-| Crinivirus PSSM Registry | [open](https://claude.ai/artifact/NvZDJv9BTWvY2B4dz1F1dQ) | [source](reports/crinivirus-pssm-registry.html) | 2026-09-29 |
-| Crinivirus String Collapse | [open](https://claude.ai/artifact/9vSCiWfRo6gZzrfYcvWzYQ) | [source](reports/crinivirus-string-collapse.html) | 2026-09-29 |
-| Crinivirus Vocabulary Saturation | [open](https://claude.ai/artifact/FNs7pvEmyyGY3KjHdooNV1) | [source](reports/crinivirus-vocabulary-saturation.html) | 2026-09-29 |
-
-Not made: genome map.
-
-### Crocodylidpoxvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Crocodylidpoxvirus Coverage Audit | [open](https://claude.ai/artifact/R246QtKcrbgrsBsT1EgDPa) | [source](reports/crocodylidpoxvirus-coverage-audit.html) | 2026-12-15 |
-| Crocodylidpoxvirus PSSM Registry | [open](https://claude.ai/artifact/UPciYAnuRimAL1mrJAdEU8) | [source](reports/crocodylidpoxvirus-pssm-registry.html) | 2026-12-15 |
-| Crocodylidpoxvirus String Collapse | [open](https://claude.ai/artifact/UuFAqwjySpmfumGPGuyMtC) | [source](reports/crocodylidpoxvirus-string-collapse.html) | 2026-12-15 |
-| Crocodylidpoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/YKN57JJPXYwZWtUEfDowo7) | [source](reports/crocodylidpoxvirus-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/crocodylidpoxvirus-genome-map.html).
-
-### Cyclovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Cyclovirus Coverage Audit | [open](https://claude.ai/artifact/WMG6D5DmyhFxwNe9kWXbxV) | [source](reports/cyclovirus-coverage-audit.html) | 2026-12-01 |
-| Cyclovirus PSSM Registry | [open](https://claude.ai/artifact/J8G91Ny4VC74HDVtf39S7i) | [source](reports/cyclovirus-pssm-registry.html) | 2026-12-01 |
-| Cyclovirus String Collapse | [open](https://claude.ai/artifact/GpqetyKGgaDZwrXhkKCjwu) | [source](reports/cyclovirus-string-collapse.html) | 2026-12-01 |
-| Cyclovirus Vocabulary Saturation | [open](https://claude.ai/artifact/83CX8ymhveWaBXuw4rv2Fd) | [source](reports/cyclovirus-vocabulary-saturation.html) | 2026-12-01 |
-| Cyclovirus Genome Map | [open](https://claude.ai/artifact/K8duaQ4X5M4VH7LPrwrUZV) | [source](reports/cyclovirus-genome-map.html) | 2026-12-01 |
-
-### Cytomegalovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Cytomegalovirus Coverage Audit | [open](https://claude.ai/artifact/KRoyVFXygMuom8PxigyLBT) | [source](reports/cytomegalovirus-coverage-audit.html) | 2026-12-10 |
-| Cytomegalovirus PSSM Registry | [open](https://claude.ai/artifact/WuHchDfL7K9jw1RHyjGKUW) | [source](reports/cytomegalovirus-pssm-registry.html) | 2026-12-10 |
-| Cytomegalovirus String Collapse | [open](https://claude.ai/artifact/W39u8fuZQJofewvVxzpx1L) | [source](reports/cytomegalovirus-string-collapse.html) | 2026-12-10 |
-| Cytomegalovirus Vocabulary Saturation | [open](https://claude.ai/artifact/U8iziLrCzC55ALY45nLopa) | [source](reports/cytomegalovirus-vocabulary-saturation.html) | 2026-12-10 |
-| Cytomegalovirus Genome Map | [open](https://claude.ai/artifact/NxSqtutXUjKjYU8RpAaAWG) | [source](reports/cytomegalovirus-genome-map.html) | 2026-12-10 |
-
-### Deltapapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Deltapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/9FS6gDAqbYa9ZJ3pWfqdTC) | [source](reports/deltapapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Deltapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/JcBYKmDtnMMfX7c25oRYAa) | [source](reports/deltapapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Deltapapillomavirus String Collapse | [open](https://claude.ai/artifact/QGWtAfjoDwPXE2S55vdunD) | [source](reports/deltapapillomavirus-string-collapse.html) | 2026-11-26 |
-| Deltapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/RkKPFa1QM4z5xsxzCBpbHp) | [source](reports/deltapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### Deltapolyomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Deltapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/6i73YKWrxppX2U3K3NLqBG) | [source](reports/deltapolyomavirus-coverage-audit.html) | 2026-12-01 |
-| Deltapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/JrDdrkht1JGZaeuATJnaD6) | [source](reports/deltapolyomavirus-pssm-registry.html) | 2026-12-01 |
-| Deltapolyomavirus String Collapse | [open](https://claude.ai/artifact/MWqM22auBzDkPhzCd54ozE) | [source](reports/deltapolyomavirus-string-collapse.html) | 2026-12-01 |
-| Deltapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/PaNQZmMqabwg67sSmZ4mTd) | [source](reports/deltapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
-| Deltapolyomavirus Genome Map | [open](https://claude.ai/artifact/NZkTzadLfGMTzDQD2cuSRc) | [source](reports/deltapolyomavirus-genome-map.html) | 2026-12-01 |
-
-### Deltaretrovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Deltaretrovirus Coverage Audit | [open](https://claude.ai/artifact/2tWi5E9gm5KWRKspYdJgDA) | [source](reports/deltaretrovirus-coverage-audit.html) | 2026-11-02 |
-| Deltaretrovirus PSSM Registry | [open](https://claude.ai/artifact/HjGXwXK9GgvjyZx11y5jtt) | [source](reports/deltaretrovirus-pssm-registry.html) | 2026-10-28 |
-| Deltaretrovirus String Collapse | [open](https://claude.ai/artifact/Mvm31NpChCPQJmGEM6RNNy) | [source](reports/deltaretrovirus-string-collapse.html) | 2026-10-28 |
-| Deltaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/1cZ4bd5xSjkYD11d2R2eJA) | [source](reports/deltaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
-
-Built but never published, source is here: [genome map](reports/deltaretrovirus-genome-map.html).
-
-### Deltavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Deltavirus Coverage Audit | [open](https://claude.ai/artifact/JFSuzM48dHLyjEfsRtiN9S) | [source](reports/deltavirus-coverage-audit.html) | 2026-11-26 |
-| Deltavirus PSSM Registry | [open](https://claude.ai/artifact/EFo8RCXTkAgpAg1fr2ZsQE) | [source](reports/deltavirus-pssm-registry.html) | 2026-11-26 |
-| Deltavirus String Collapse | [open](https://claude.ai/artifact/A8Rwo4SrxNHQKHdbRnD1fk) | [source](reports/deltavirus-collapse.html) | 2026-11-26 |
-| Deltavirus Vocabulary Saturation | [open](https://claude.ai/artifact/P8uFw2rgy8F5v3LVFz8Vdj) | [source](reports/deltavirus-vocabulary-saturation.html) | 2026-11-26 |
-| Deltavirus Genome Map | [open](https://claude.ai/artifact/3BxAaADGQ6oVcyBrzuq1y8) | [source](reports/deltavirus-genome-map.html) | 2026-11-26 |
-
-### DensovirinaeAmbi
-
-| page | live | source | updated |
-|---|---|---|---|
-| DensovirinaeAmbi Coverage Audit | [open](https://claude.ai/artifact/KwEMFuhTs1Q1CDnbfgHr8G) | [source](reports/densovirinaeambi-coverage-audit.html) | 2026-11-17 |
-| DensovirinaeAmbi String Collapse | [open](https://claude.ai/artifact/L3dvqYNFMgpgMCYdGNBHLw) | [source](reports/densovirinaeambi-string-collapse.html) | 2026-10-29 |
-
-Built but never published, source is here: [PSSM registry](reports/densovirinaeambi-pssm-registry.html), [vocabulary saturation](reports/densovirinaeambi-vocabulary-saturation.html), [genome map](reports/densovirinaeambi-genome-map.html).
-
-### DensovirinaeMono
-
-| page | live | source | updated |
-|---|---|---|---|
-| DensovirinaeMono Coverage Audit | [open](https://claude.ai/artifact/Nx6tVfTiXDRPF2LrHdKKgV) | [source](reports/densovirinaemono-coverage-audit.html) | 2026-11-17 |
-| DensovirinaeMono PSSM Registry | [open](https://claude.ai/artifact/VGQzYmcXAUzaRhK1FR3oid) | [source](reports/densovirinaemono-pssm-registry.html) | 2026-10-31 |
-| DensovirinaeMono String Collapse | [open](https://claude.ai/artifact/W8KtrAP7RKtxyPFnc7b8f6) | [source](reports/densovirinaemono-string-collapse.html) | 2026-10-29 |
-| DensovirinaeMono Vocabulary Saturation | [open](https://claude.ai/artifact/Kz2VW7uAUBXqhrzbUWVG5c) | [source](reports/densovirinaemono-vocabulary-saturation.html) | 2026-10-31 |
-
-Built but never published, source is here: [genome map](reports/densovirinaemono-genome-map.html).
-
-### Dependoparvovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Dependoparvovirus Coverage Audit | [open](https://claude.ai/artifact/DQHm1ikoc4QR8R74LLryKB) | [source](reports/dependoparvovirus-coverage-audit.html) | 2026-11-17 |
-| Dependoparvovirus PSSM Registry | [open](https://claude.ai/artifact/FgbPhV6JWJF3vEuGmAzhJV) | [source](reports/dependoparvovirus-pssm-registry.html) | 2026-10-31 |
-| Dependoparvovirus String Collapse | [open](https://claude.ai/artifact/2yjAcCjsvQdjp7BYYsw7by) | [source](reports/dependoparvovirus-string-collapse.html) | 2026-10-29 |
-| Dependoparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/H8oTo9CBskJLahQgv7EUC9) | [source](reports/dependoparvovirus-vocabulary-saturation.html) | 2026-11-02 |
-
-Built but never published, source is here: [genome map](reports/dependoparvovirus-genome-map.html).
-
-### Dyoiotapapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Dyoiotapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/4qVHzGWc18reheha6TAbmA) | [source](reports/dyoiotapapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Dyoiotapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/DcFdWiDpbpMB6R7NtjsfJZ) | [source](reports/dyoiotapapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Dyoiotapapillomavirus String Collapse | [open](https://claude.ai/artifact/Jk3G6d7LRqkzwkcTPrJ3Yn) | [source](reports/dyoiotapapillomavirus-string-collapse.html) | 2026-11-26 |
-| Dyoiotapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/Sk28TPZM24tMA24Ea5VWgg) | [source](reports/dyoiotapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### EIAV
-
-| page | live | source | updated |
-|---|---|---|---|
-| EIAV Coverage Audit | [open](https://claude.ai/artifact/7yuZ1wHaM3ksJTmMcePeUU) | [source](reports/eiav-coverage-audit.html) | 2026-11-02 |
-| EIAV PSSM Registry | [open](https://claude.ai/artifact/XLLxyNv5KE6HYkH5cZxby6) | [source](reports/eiav-pssm-registry.html) | 2026-10-27 |
-| EIAV String Collapse | [open](https://claude.ai/artifact/DQXCqiqr1tfpqnk8XL4GNP) | [source](reports/eiav-string-collapse.html) | 2026-10-27 |
-| EIAV Vocabulary Saturation | [open](https://claude.ai/artifact/Y7TcE3b757coYzcJbXyVbc) | [source](reports/eiav-vocabulary-saturation.html) | 2026-10-27 |
-
-Built but never published, source is here: [genome map](reports/eiav-genome-map.html).
-
-### Enterovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Enterovirus Coverage Audit | [open](https://claude.ai/artifact/ABCfyDMkAY9UscvKzVQBkk) | [source](reports/enterovirus-coverage-audit.html) | 2026-11-02 |
-| Enterovirus PSSM Registry | [open](https://claude.ai/artifact/U5iDzUcPAhDqpGXnv1qEiQ) | [source](reports/enterovirus-pssm-registry.html) | 2026-10-05 |
-| Enterovirus String Collapse | [open](https://claude.ai/artifact/6iXjyobG19rthE7t53XumV) | [source](reports/enterovirus-string-collapse.html) | 2026-10-05 |
-| Enterovirus Vocabulary Saturation | [open](https://claude.ai/artifact/MwEpMLxryNdhDAyzvpvyC2) | [source](reports/enterovirus-vocabulary-saturation.html) | 2026-10-05 |
-
-Not made: genome map.
-
-### Entomopoxvirinae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Entomopoxvirinae Coverage Audit | [open](https://claude.ai/artifact/36hbVufwbuy62V7oUcAMMd) | [source](reports/entomopoxvirinae-coverage-audit.html) | 2026-12-15 |
-| Entomopoxvirinae PSSM Registry | [open](https://claude.ai/artifact/VXXoB5eJSzxzezMHHSnybd) | [source](reports/entomopoxvirinae-pssm-registry.html) | 2026-12-15 |
-| Entomopoxvirinae String Collapse | [open](https://claude.ai/artifact/6CiLtTqCCiMQvF58uNUdAL) | [source](reports/entomopoxvirinae-string-collapse.html) | 2026-12-15 |
-| Entomopoxvirinae Vocabulary Saturation | [open](https://claude.ai/artifact/XaUQKemRW2yXWZGeFxonH8) | [source](reports/entomopoxvirinae-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/entomopoxvirinae-genome-map.html).
-
-### Epsilonentomopoxvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Epsilonentomopoxvirus Coverage Audit | [open](https://claude.ai/artifact/JAK2FC9bjumfjzTJpZRrDB) | [source](reports/epsilonentomopoxvirus-coverage-audit.html) | 2026-12-15 |
-| Epsilonentomopoxvirus PSSM Registry | [open](https://claude.ai/artifact/4AkottMvopLN9hHqvXZdYj) | [source](reports/epsilonentomopoxvirus-pssm-registry.html) | 2026-12-15 |
-| Epsilonentomopoxvirus String Collapse | [open](https://claude.ai/artifact/GXLMe4XDzSEEmmjaCUBH7Q) | [source](reports/epsilonentomopoxvirus-string-collapse.html) | 2026-12-15 |
-| Epsilonentomopoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/5wVgs7yEFTs6BEwacc6KXj) | [source](reports/epsilonentomopoxvirus-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/epsilonentomopoxvirus-genome-map.html).
-
-### Epsilonpolyomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Epsilonpolyomavirus Coverage Audit | [open](https://claude.ai/artifact/J58PzPHoW2GtHm49MDkaks) | [source](reports/epsilonpolyomavirus-coverage-audit.html) | 2026-12-01 |
-| Epsilonpolyomavirus PSSM Registry | [open](https://claude.ai/artifact/RJMcGpQ714LHTMHUQvPQQL) | [source](reports/epsilonpolyomavirus-pssm-registry.html) | 2026-12-01 |
-| Epsilonpolyomavirus String Collapse | [open](https://claude.ai/artifact/EszuDSW3j5foe3UmD1Vs4P) | [source](reports/epsilonpolyomavirus-string-collapse.html) | 2026-12-01 |
-| Epsilonpolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/Q2TAib8VoLewESjow6dGvx) | [source](reports/epsilonpolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
-| Epsilonpolyomavirus Genome Map | [open](https://claude.ai/artifact/V8RVGLUWucpeFA3acuT9pB) | [source](reports/epsilonpolyomavirus-genome-map.html) | 2026-12-01 |
-
-### Erythroparvovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Erythroparvovirus Coverage Audit | [open](https://claude.ai/artifact/RZgn2R3Jjfwuk25Utfkbng) | [source](reports/erythroparvovirus-coverage-audit.html) | 2026-11-17 |
-| Erythroparvovirus PSSM Registry | [open](https://claude.ai/artifact/WDMKiEgje5D3zPZFQnKVkL) | [source](reports/erythroparvovirus-pssm-registry.html) | 2026-10-31 |
-| Erythroparvovirus String Collapse | [open](https://claude.ai/artifact/3MvexZCs6HE9mQQpADMAyd) | [source](reports/erythroparvovirus-string-collapse.html) | 2026-10-29 |
-| Erythroparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/CmWhNFFMrSNrwfu7QLvRUQ) | [source](reports/erythroparvovirus-vocabulary-saturation.html) | 2026-10-31 |
-
-Built but never published, source is here: [genome map](reports/erythroparvovirus-genome-map.html).
-
-### FIV
-
-| page | live | source | updated |
-|---|---|---|---|
-| FIV Coverage Audit | [open](https://claude.ai/artifact/TJB72xxwVzDbucGM97yN6A) | [source](reports/fiv-coverage-audit.html) | 2026-11-02 |
-| FIV PSSM Registry | [open](https://claude.ai/artifact/AWyo7NzappF7JBEySanNcS) | [source](reports/fiv-pssm-registry.html) | 2026-10-27 |
-| FIV String Collapse | [open](https://claude.ai/artifact/3WRzchSem6DgBohmYFQMmL) | [source](reports/fiv-string-collapse.html) | 2026-10-27 |
-| FIV Vocabulary Saturation | [open](https://claude.ai/artifact/QsKfmM4MTshtERZAeNqZHJ) | [source](reports/fiv-vocabulary-saturation.html) | 2026-10-27 |
-
-Built but never published, source is here: [genome map](reports/fiv-genome-map.html).
-
-### Gammapapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Gammapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/LYE3bn9dxoQyWXzZHg6ju6) | [source](reports/gammapapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Gammapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/WtSHwspwu13yx7XumkFjWD) | [source](reports/gammapapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Gammapapillomavirus String Collapse | [open](https://claude.ai/artifact/Bvuy9bkdm44E8QYZ8MMsLj) | [source](reports/gammapapillomavirus-string-collapse.html) | 2026-11-26 |
-| Gammapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/3NF7N6Tz2N3s1AHoVPB6xA) | [source](reports/gammapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### Gammapolyomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Gammapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/N8XEgw8e19bv6v1xqRKLF8) | [source](reports/gammapolyomavirus-coverage-audit.html) | 2026-12-01 |
-| Gammapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/18pLPCuhEXufKkitEz1MCd) | [source](reports/gammapolyomavirus-pssm-registry.html) | 2026-12-01 |
-| Gammapolyomavirus String Collapse | [open](https://claude.ai/artifact/Pcw7GGP1Cpy7wkHzJaGnag) | [source](reports/gammapolyomavirus-string-collapse.html) | 2026-12-01 |
-| Gammapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/DyU2YHhsbgvtur8NpjL3BZ) | [source](reports/gammapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
-| Gammapolyomavirus Genome Map | [open](https://claude.ai/artifact/Unk81XDo2U2oxWhCZrFvWL) | [source](reports/gammapolyomavirus-genome-map.html) | 2026-12-01 |
-
-### Gammaretrovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Gammaretrovirus Coverage Audit | [open](https://claude.ai/artifact/ELrfaFZbTYfUnVupig7Uxq) | [source](reports/gammaretrovirus-coverage-audit.html) | 2026-11-02 |
-| Gammaretrovirus PSSM Registry | [open](https://claude.ai/artifact/3WcJXhsNk1fqU74ftQ6Stu) | [source](reports/gammaretrovirus-pssm-registry.html) | 2026-10-28 |
-| Gammaretrovirus String Collapse | [open](https://claude.ai/artifact/Q8bws2vKjuyKBb4ZAuCCAF) | [source](reports/gammaretrovirus-string-collapse.html) | 2026-10-28 |
-| Gammaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/SnWBfiMoMut4R5Ykff8GEg) | [source](reports/gammaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
-
-Built but never published, source is here: [genome map](reports/gammaretrovirus-genome-map.html).
-
-### Gammatorquevirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](reports/gammatorquevirus-coverage-audit.html), [PSSM registry](reports/gammatorquevirus-pssm-registry.html), [string collapse](reports/gammatorquevirus-string-collapse.html), [vocabulary saturation](reports/gammatorquevirus-vocabulary-saturation.html), [genome map](reports/gammatorquevirus-genome-map.html).
-
-### Gyrovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](reports/gyrovirus-coverage-audit.html), [PSSM registry](reports/gyrovirus-pssm-registry.html), [string collapse](reports/gyrovirus-string-collapse.html), [vocabulary saturation](reports/gyrovirus-vocabulary-saturation.html), [genome map](reports/gyrovirus-genome-map.html).
-
-### Hamaparvovirinae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Hamaparvovirinae Coverage Audit | [open](https://claude.ai/artifact/1UrnLiaRuZqyeyVTvAGmaj) | [source](reports/hamaparvovirinae-coverage-audit.html) | 2026-11-17 |
-| Hamaparvovirinae PSSM Registry | [open](https://claude.ai/artifact/CtjGdJYec31tJVRsbtAtEW) | [source](reports/hamaparvovirinae-pssm-registry.html) | 2026-10-31 |
-| Hamaparvovirinae String Collapse | [open](https://claude.ai/artifact/5EfjTxcX3VK5VJtJZRHebN) | [source](reports/hamaparvovirinae-string-collapse.html) | 2026-10-29 |
-| Hamaparvovirinae Vocabulary Saturation | [open](https://claude.ai/artifact/XqSG3kZMFmgbRmsKuGhvGd) | [source](reports/hamaparvovirinae-vocabulary-saturation.html) | 2026-10-31 |
-
-Built but never published, source is here: [genome map](reports/hamaparvovirinae-genome-map.html).
-
-### Hepaciviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Hepaciviridae Coverage Audit | [open](https://claude.ai/artifact/8vMTNVAXKjhCEqmbsUBcry) | [source](reports/hepaciviridae-coverage-audit.html) | 2026-11-02 |
-| Hepaciviridae PSSM Registry | [open](https://claude.ai/artifact/G2CDRQ1g7bPZQwJCAeVCNR) | [source](reports/hepaciviridae-pssm-registry.html) | 2026-09-23 |
-| Hepaciviridae String Collapse | [open](https://claude.ai/artifact/SuSzzD4Lgid5Nqh4wsAUsw) | [source](reports/hepaciviridae-string-collapse.html) | 2026-09-23 |
-| Hepaciviridae Vocabulary Saturation | [open](https://claude.ai/artifact/PFSG6T5FP4Pdv82KTtpRb3) | [source](reports/hepaciviridae-vocabulary-saturation.html) | 2026-09-23 |
-
-Not made: genome map.
-
-### Hepatovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Hepatovirus Coverage Audit | [open](https://claude.ai/artifact/4EgbaxJcXnos8VjP5o5qwq) | [source](reports/hepatovirus-coverage-audit.html) | 2026-11-02 |
-| Hepatovirus PSSM Registry | [open](https://claude.ai/artifact/HPeVWDKLb1684L7Lksqrug) | [source](reports/hepatovirus-pssm-registry.html) | 2026-10-05 |
-| Hepatovirus String Collapse | [open](https://claude.ai/artifact/93JNSJkTL6tnxWAqqh1Ehj) | [source](reports/hepatovirus-string-collapse.html) | 2026-10-05 |
-| Hepatovirus Vocabulary Saturation | [open](https://claude.ai/artifact/BExLQ7zj3sT4KhFebPsmqK) | [source](reports/hepatovirus-vocabulary-saturation.html) | 2026-10-05 |
-
-Not made: genome map.
-
-### Hepeviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Hepeviridae Coverage Audit | [open](https://claude.ai/artifact/9rab6t9Wg2jyUjpd31FCmz) | [source](reports/hepeviridae-coverage-audit.html) | 2026-11-02 |
-| Hepeviridae PSSM Registry | [open](https://claude.ai/artifact/Rv8Qtd6yogBhSxwxN83zUB) | [source](reports/hepeviridae-pssm-registry.html) | 2026-09-17 |
-| Hepeviridae Vocabulary Saturation | [open](https://claude.ai/artifact/Lhe1p5zfzv6drE9XPXWB9n) | [source](reports/hepeviridae-vocabulary-saturation.html) | 2026-09-17 |
-
-Built but never published, source is here: [string collapse](reports/hepeviridae-string-collapse.html).
-Not made: genome map.
-
-### HIV-1
-
-| page | live | source | updated |
-|---|---|---|---|
-| HIV-1 Coverage Audit | [open](https://claude.ai/artifact/7bsqucJtLNCMQdZX4Kk8pL) | [source](reports/hiv1-coverage-audit.html) | 2026-11-02 |
-| HIV-1 PSSM Registry | [open](https://claude.ai/artifact/1m9N8qBAKsy5kA2E8FXqtS) | [source](reports/hiv1-pssm-registry.html) | 2026-10-28 |
-| HIV-1 String Collapse | [open](https://claude.ai/artifact/4MYTtF1b6CK2zVFcffChS2) | [source](reports/hiv1-string-collapse.html) | 2026-10-28 |
-| HIV-1 Vocabulary Saturation | [open](https://claude.ai/artifact/1Cix57VHwBNRs6qCbf6Apm) | [source](reports/hiv1-vocabulary-saturation.html) | 2026-10-28 |
-
-Built but never published, source is here: [genome map](reports/hiv1-genome-map.html).
-
-### HIV2
-
-| page | live | source | updated |
-|---|---|---|---|
-| HIV2 Coverage Audit | [open](https://claude.ai/artifact/9tzr7kovzhCR8WzHgBuiQN) | [source](reports/hiv2-coverage-audit.html) | 2026-11-02 |
-| HIV2 PSSM Registry | [open](https://claude.ai/artifact/GGGXozTRJwQRXd933xjV82) | [source](reports/hiv2-pssm-registry.html) | 2026-10-27 |
-| HIV2 String Collapse | [open](https://claude.ai/artifact/KbGvBwhAtTVTCawuggMUx9) | [source](reports/hiv2-string-collapse.html) | 2026-10-27 |
-| HIV2 Vocabulary Saturation | [open](https://claude.ai/artifact/P7XMfPgbeAKkVBSRsrLNQL) | [source](reports/hiv2-vocabulary-saturation.html) | 2026-10-27 |
-
-Built but never published, source is here: [genome map](reports/hiv2-genome-map.html).
-
-### Iltovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Iltovirus Coverage Audit | [open](https://claude.ai/artifact/Y8gAgvCXyzcCpsjVVDX2To) | [source](reports/iltovirus-coverage-audit.html) | 2026-12-10 |
-| Iltovirus PSSM Registry | [open](https://claude.ai/artifact/H1m4drZthGGNAT5wmx7Rrb) | [source](reports/iltovirus-pssm-registry.html) | 2026-12-10 |
-| Iltovirus String Collapse | [open](https://claude.ai/artifact/DwcC7SMpiANbK6DsPriQUP) | [source](reports/iltovirus-string-collapse.html) | 2026-12-10 |
-| Iltovirus Vocabulary Saturation | [open](https://claude.ai/artifact/QDEhWNoNHoLDJ1wQhdUwVQ) | [source](reports/iltovirus-vocabulary-saturation.html) | 2026-12-10 |
-| Iltovirus Genome Map | [open](https://claude.ai/artifact/Jrrtb48FmgW6shdFH3XNPR) | [source](reports/iltovirus-genome-map.html) | 2026-12-10 |
-
-### IotaKappatorquevirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](reports/iotakappatorquevirus-coverage-audit.html), [PSSM registry](reports/iotakappatorquevirus-pssm-registry.html), [string collapse](reports/iotakappatorquevirus-string-collapse.html), [vocabulary saturation](reports/iotakappatorquevirus-vocabulary-saturation.html), [genome map](reports/iotakappatorquevirus-genome-map.html).
-
-### Kobuvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Kobuvirus Coverage Audit | [open](https://claude.ai/artifact/644ijYfi9wT8E9YRUkxu31) | [source](reports/kobuvirus-coverage-audit.html) | 2026-11-02 |
-| Kobuvirus PSSM Registry | [open](https://claude.ai/artifact/HXpLhyF1AdFbSbKPFcLgEp) | [source](reports/kobuvirus-pssm-registry.html) | 2026-10-05 |
-| Kobuvirus String Collapse | [open](https://claude.ai/artifact/G5BNV47HTuCKGDHstSCYkD) | [source](reports/kobuvirus-string-collapse.html) | 2026-10-05 |
-| Kobuvirus Vocabulary Saturation | [open](https://claude.ai/artifact/JT8vdj6PBbm31asVQdHxGZ) | [source](reports/kobuvirus-vocabulary-saturation.html) | 2026-10-05 |
-
-Not made: genome map.
-
-### Kolmioviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Kolmioviridae Coverage Audit | [open](https://claude.ai/artifact/Uyt6TyWqbj4XCNpUKFoZhG) | [source](reports/kolmioviridae-coverage-audit.html) | 2026-11-27 |
-| Kolmioviridae PSSM Registry | [open](https://claude.ai/artifact/XFVFn9RirHoTfVWioPwDCJ) | [source](reports/kolmioviridae-pssm-registry.html) | 2026-11-27 |
-| Kolmioviridae String Collapse | [open](https://claude.ai/artifact/NFFjoQzgCLhzPnZDiHMsDM) | [source](reports/kolmioviridae-collapse.html) | 2026-11-27 |
-| Kolmioviridae Vocabulary Saturation | [open](https://claude.ai/artifact/LC28PjG6HhNbGgHTSST3uk) | [source](reports/kolmioviridae-vocabulary-saturation.html) | 2026-11-27 |
-| Kolmioviridae Genome Map | [open](https://claude.ai/artifact/VfbAE1xE3uBKM2FdtK4AFr) | [source](reports/kolmioviridae-genome-map.html) | 2026-11-27 |
-
-### Lagovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Lagovirus Coverage Audit | [open](https://claude.ai/artifact/XvhotU5g7M4DcukfBTGGuT) | [source](reports/lagovirus-coverage-audit.html) | 2026-11-02 |
-| Lagovirus PSSM Registry | [open](https://claude.ai/artifact/CqYYq1ekytoZf5oVCb5zVK) | [source](reports/lagovirus-pssm-registry.html) | 2026-10-14 |
-| Lagovirus String Collapse | [open](https://claude.ai/artifact/MaXyiZhw6iYWGgut5PhNJF) | [source](reports/lagovirus-string-collapse.html) | 2026-10-14 |
-| Lagovirus Vocabulary Saturation | [open](https://claude.ai/artifact/HxygdrBS6JjHyAzphnj7eD) | [source](reports/lagovirus-vocabulary-saturation.html) | 2026-10-14 |
-
-Not made: genome map.
-
-### Lambdapapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Lambdapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/4HZcnYzjzviEmJA4r9B9X6) | [source](reports/lambdapapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Lambdapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/KRjbMPujTdk4eLKVzCrEje) | [source](reports/lambdapapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Lambdapapillomavirus String Collapse | [open](https://claude.ai/artifact/WS86xhcSZhxVMy6wMfwjXp) | [source](reports/lambdapapillomavirus-string-collapse.html) | 2026-11-26 |
-| Lambdapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/JvdPScF6x34V7Ngsgy9bq6) | [source](reports/lambdapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### Lambdatorquevirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](reports/lambdatorquevirus-coverage-audit.html), [PSSM registry](reports/lambdatorquevirus-pssm-registry.html), [string collapse](reports/lambdatorquevirus-string-collapse.html), [vocabulary saturation](reports/lambdatorquevirus-vocabulary-saturation.html), [genome map](reports/lambdatorquevirus-genome-map.html).
-
-### Le Blanc nodavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Le Blanc nodavirus Coverage Audit | [open](https://claude.ai/artifact/15pxXKc8HCokJvbpu34Gov) | [source](reports/le-blanc-nodavirus-coverage-audit.html) | 2026-11-22 |
-| Le Blanc nodavirus — the Caenorhabditis nodaviruses PSSM Registry | [open](https://claude.ai/artifact/3YuE57hMktp5hC5JtjWGUB) | [source](reports/le-blanc-nodavirus-pssm-registry.html) | 2026-11-22 |
-| Le Blanc nodavirus — the Caenorhabditis nodaviruses String Collapse | [open](https://claude.ai/artifact/S5HSfuke1vRjptjSJboMEv) | [source](reports/le-blanc-nodavirus-string-collapse.html) | 2026-11-22 |
-| Le Blanc nodavirus — the Caenorhabditis nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/R6dwynrfa9tiHbBHqDzB7L) | [source](reports/le-blanc-nodavirus-vocabulary-saturation.html) | 2026-11-22 |
-
-Built but never published, source is here: [genome map](reports/le-blanc-nodavirus-genome-map.html).
-
-### Lymphocryptovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Lymphocryptovirus Coverage Audit | [open](https://claude.ai/artifact/SQ2wq8ZG7u8q2UmipU84qt) | [source](reports/lymphocryptovirus-coverage-audit.html) | 2026-12-10 |
-| Lymphocryptovirus PSSM Registry | [open](https://claude.ai/artifact/MXs91DgQuxSpJmxwM7hEaq) | [source](reports/lymphocryptovirus-pssm-registry.html) | 2026-12-10 |
-| Lymphocryptovirus String Collapse | [open](https://claude.ai/artifact/DDBk9E9CuBmAQwfHjR5rxS) | [source](reports/lymphocryptovirus-string-collapse.html) | 2026-12-10 |
-| Lymphocryptovirus Vocabulary Saturation | [open](https://claude.ai/artifact/Wuczi6WtYa9RiYK5Pidbn7) | [source](reports/lymphocryptovirus-vocabulary-saturation.html) | 2026-12-10 |
-| Lymphocryptovirus Genome Map | [open](https://claude.ai/artifact/3MvHWYS8BNe8w3eM7ADQ6H) | [source](reports/lymphocryptovirus-genome-map.html) | 2026-12-10 |
-
-### Macavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Macavirus Coverage Audit | [open](https://claude.ai/artifact/KgxKz7r8mUw4ES7dpvakgc) | [source](reports/macavirus-coverage-audit.html) | 2026-12-10 |
-| Macavirus PSSM Registry | [open](https://claude.ai/artifact/5oygaJucb6xCgYQvXSyjRs) | [source](reports/macavirus-pssm-registry.html) | 2026-12-10 |
-| Macavirus String Collapse | [open](https://claude.ai/artifact/MyYsUq5kon11YHPLvVuu49) | [source](reports/macavirus-string-collapse.html) | 2026-12-10 |
-| Macavirus Vocabulary Saturation | [open](https://claude.ai/artifact/2HHEzs7Tb1JQyGTyqZp73w) | [source](reports/macavirus-vocabulary-saturation.html) | 2026-12-10 |
-| Macavirus Genome Map | [open](https://claude.ai/artifact/MorjZzRXKeEN5Agqv3EPFX) | [source](reports/macavirus-genome-map.html) | 2026-12-10 |
-
-### Macrobrachium rosenbergii nodavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Macrobrachium rosenbergii nodavirus Coverage Audit | [open](https://claude.ai/artifact/WiEeCV9r6WR6apmLysiYeN) | [source](reports/macrobrachium-rosenbergii-nodavirus-coverage-audit.html) | 2026-11-22 |
-| Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses PSSM Registry | [open](https://claude.ai/artifact/JJtxL2nYcSuy2zN5J9Usmo) | [source](reports/macrobrachium-rosenbergii-nodavirus-pssm-registry.html) | 2026-11-22 |
-| Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses String Collapse | [open](https://claude.ai/artifact/KiMLNvA2iHYMkzEzaecv93) | [source](reports/macrobrachium-rosenbergii-nodavirus-string-collapse.html) | 2026-11-22 |
-| Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/SYJmXqc79owHWhvBMrFpva) | [source](reports/macrobrachium-rosenbergii-nodavirus-vocabulary-saturation.html) | 2026-11-22 |
-
-Built but never published, source is here: [genome map](reports/macrobrachium-rosenbergii-nodavirus-genome-map.html).
-
-### Mamastrovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Mamastrovirus Coverage Audit | [open](https://claude.ai/artifact/HivykiHqcCeiWMAUczQShN) | [source](reports/mamastrovirus-coverage-audit.html) | 2026-11-02 |
-| Mamastrovirus PSSM Registry | [open](https://claude.ai/artifact/9TiskqqapCz6kKTp3X54dP) | [source](reports/mamastrovirus-pssm-registry.html) | 2026-10-29 |
-| Mamastrovirus String Collapse | [open](https://claude.ai/artifact/QpYi5xQgkJ9DfhLz7Jbjbi) | [source](reports/mamastrovirus-string-collapse.html) | 2026-10-29 |
-| Mamastrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/KK2DD6dqtiU3u7kWUfoWHZ) | [source](reports/mamastrovirus-vocabulary-saturation.html) | 2026-10-29 |
-
-Not made: genome map.
-
-### MammalianOrthoreovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Mammalian Orthoreovirus Coverage Audit | [open](https://claude.ai/artifact/KTXdUNuMK65nqhqmuCT9ze) | [source](reports/mammalianorthoreovirus-coverage-audit.html) | 2026-11-02 |
-| MammalianOrthoreovirus PSSM Registry | [open](https://claude.ai/artifact/WuUmdRTmfgBPJtNPMgfkrz) | [source](reports/mammalianorthoreovirus-pssm-registry.html) | 2026-10-15 |
-| MammalianOrthoreovirus String Collapse | [open](https://claude.ai/artifact/TxH6j4xiFoJ9CXWxb2Fzcz) | [source](reports/mammalianorthoreovirus-string-collapse.html) | 2026-10-15 |
-| MammalianOrthoreovirus Vocabulary Saturation | [open](https://claude.ai/artifact/SNWumPj4ohg9avxsTTUGek) | [source](reports/mammalianorthoreovirus-vocabulary-saturation.html) | 2026-10-15 |
-
-Not made: genome map.
-
-### Manticavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Manticavirus Coverage Audit | [open](https://claude.ai/artifact/5xSUfSz2ZAJ5pAsJSczXuP) | [source](reports/manticavirus-coverage-audit.html) | 2026-12-10 |
-| Manticavirus PSSM Registry | [open](https://claude.ai/artifact/DMHk1RLQPiaNFHL2DWhdyw) | [source](reports/manticavirus-pssm-registry.html) | 2026-12-10 |
-| Manticavirus String Collapse | [open](https://claude.ai/artifact/TwEW3U1x8AYThcFeGfo86y) | [source](reports/manticavirus-string-collapse.html) | 2026-12-10 |
-| Manticavirus Vocabulary Saturation | [open](https://claude.ai/artifact/PpeUoEscTTwe9myp92CLaw) | [source](reports/manticavirus-vocabulary-saturation.html) | 2026-12-10 |
-| Manticavirus Genome Map | [open](https://claude.ai/artifact/F7Tcztd8t1ei49Tbm1FYr1) | [source](reports/manticavirus-genome-map.html) | 2026-12-10 |
-
-### Marafivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Marafivirus Coverage Audit | [open](https://claude.ai/artifact/WPLVahsQ7EMSvzP2MxnZ4k) | [source](reports/marafivirus-coverage-audit.html) | 2026-11-02 |
-| Marafivirus PSSM Registry | [open](https://claude.ai/artifact/BJLdgUbZv3VZyFmBZwPur2) | [source](reports/marafivirus-pssm-registry.html) | 2026-09-29 |
-| Marafivirus String Collapse | [open](https://claude.ai/artifact/8hsgb6VBLoWthJQ5fDekmN) | [source](reports/marafivirus-string-collapse.html) | 2026-09-29 |
-| Marafivirus Vocabulary Saturation | [open](https://claude.ai/artifact/UrU49iSx3Qf1vw7QSUTUSD) | [source](reports/marafivirus-vocabulary-saturation.html) | 2026-09-29 |
-
-Not made: genome map.
-
-### Mardivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Mardivirus Coverage Audit | [open](https://claude.ai/artifact/TEiZ39VviWFGhdyKSZ6ZZi) | [source](reports/mardivirus-coverage-audit.html) | 2026-12-10 |
-| Mardivirus PSSM Registry | [open](https://claude.ai/artifact/8cnP1d6JLt5zKw9bv5ApMi) | [source](reports/mardivirus-pssm-registry.html) | 2026-12-10 |
-| Mardivirus String Collapse | [open](https://claude.ai/artifact/YE4xtNVYFr5oYLvEy6Btnj) | [source](reports/mardivirus-string-collapse.html) | 2026-12-10 |
-| Mardivirus Vocabulary Saturation | [open](https://claude.ai/artifact/AXQBkmA48KJ7KxwzwDj7p9) | [source](reports/mardivirus-vocabulary-saturation.html) | 2026-12-10 |
-| Mardivirus Genome Map | [open](https://claude.ai/artifact/JsDqob3jmsMy2auDLsWhou) | [source](reports/mardivirus-genome-map.html) | 2026-12-10 |
-
-### Mastadenovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Mastadenovirus Coverage Audit | [open](https://claude.ai/artifact/EHrMKkokxNXYtdSVtAChZJ) | [source](reports/mastadenovirus-coverage-audit.html) | 2026-11-16 |
-
-Built but never published, source is here: [PSSM registry](reports/mastadenovirus-pssm-registry.html), [string collapse](reports/mastadenovirus-string-collapse.html), [vocabulary saturation](reports/mastadenovirus-vocabulary-saturation.html), [genome map](reports/mastadenovirus-genome-map.html).
-
-### Mastadenovirus_MultiFiber
-
-| page | live | source | updated |
-|---|---|---|---|
-| Mastadenovirus MultiFiber Coverage Audit | [open](https://claude.ai/artifact/A1Ls5wqAxTfgTfH8zqtZa7) | [source](reports/mastadenovirus-multifiber-coverage-audit.html) | 2026-11-16 |
-
-Built but never published, source is here: [PSSM registry](reports/mastadenovirus-multifiber-pssm-registry.html), [string collapse](reports/mastadenovirus-multifiber-string-collapse.html), [vocabulary saturation](reports/mastadenovirus-multifiber-vocabulary-saturation.html), [genome map](reports/mastadenovirus-multifiber-genome-map.html).
-
-### Matonaviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Matonaviridae Coverage Audit | [open](https://claude.ai/artifact/AxuNuwq21AAiGws5JvQoWo) | [source](reports/matonaviridae-coverage-audit.html) | 2026-11-02 |
-| Matonaviridae PSSM Registry | [open](https://claude.ai/artifact/Pg9oPLPEMsSJwVX1cNaZkj) | [source](reports/matonaviridae-pssm-registry.html) | 2026-09-16 |
-| Rubella Vocabulary Saturation | [open](https://claude.ai/artifact/Py71icixnS8G7aHoRekJ4B) | [source](reports/matonaviridae-vocabulary-saturation.html) | 2026-09-17 |
-
-Built but never published, source is here: [string collapse](reports/matonaviridae-string-collapse.html).
-Not made: genome map.
-
-### Melianvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Melianvirus Coverage Audit | [open](https://claude.ai/artifact/CSC6G3awCvCKnjag6JnMVL) | [source](reports/melianvirus-coverage-audit.html) | 2026-12-02 |
-| Melianvirus PSSM Registry | [open](https://claude.ai/artifact/8av8aHD28mZot8Bpe6UDxc) | [source](reports/melianvirus-pssm-registry.html) | 2026-12-02 |
-| Melianvirus String Collapse | [open](https://claude.ai/artifact/DGYY6bVV9rwCyCGNa5ToEB) | [source](reports/melianvirus-string-collapse.html) | 2026-12-02 |
-| Melianvirus Vocabulary Saturation | [open](https://claude.ai/artifact/8PEgAspxvpfgAMqzSA2wB9) | [source](reports/melianvirus-vocabulary-saturation.html) | 2026-12-02 |
-| Melianvirus Genome Map | [open](https://claude.ai/artifact/7oodnB7o4HhqDpnwTVf34X) | [source](reports/melianvirus-genome-map.html) | 2026-12-02 |
-
-### Molluscipoxvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Molluscipoxvirus Coverage Audit | [open](https://claude.ai/artifact/VKVjFTsMz5McAscaGs711k) | [source](reports/molluscipoxvirus-coverage-audit.html) | 2026-12-15 |
-| Molluscipoxvirus PSSM Registry | [open](https://claude.ai/artifact/6EtN7jN41GAmaT84BfEMqT) | [source](reports/molluscipoxvirus-pssm-registry.html) | 2026-12-15 |
-| Molluscipoxvirus String Collapse | [open](https://claude.ai/artifact/7GoLa6PTNuQ4b7umrKTfBR) | [source](reports/molluscipoxvirus-string-collapse.html) | 2026-12-15 |
-| Molluscipoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/7ZeWkHhvtR2XCa7XwCVBNi) | [source](reports/molluscipoxvirus-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/molluscipoxvirus-genome-map.html).
-
-### Muromegalovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Muromegalovirus Coverage Audit | [open](https://claude.ai/artifact/FZzgiV3ZTA1xPJdUt2WZX8) | [source](reports/muromegalovirus-coverage-audit.html) | 2026-12-10 |
-| Muromegalovirus PSSM Registry | [open](https://claude.ai/artifact/Xhe8ku3RhdB6vJmMibo2zK) | [source](reports/muromegalovirus-pssm-registry.html) | 2026-12-10 |
-| Muromegalovirus String Collapse | [open](https://claude.ai/artifact/GN3kDwqNt5hAAkKVsAr2Ax) | [source](reports/muromegalovirus-string-collapse.html) | 2026-12-10 |
-| Muromegalovirus Vocabulary Saturation | [open](https://claude.ai/artifact/1RJyCn9SdH4iN2qAmi219c) | [source](reports/muromegalovirus-vocabulary-saturation.html) | 2026-12-10 |
-| Muromegalovirus Genome Map | [open](https://claude.ai/artifact/K5DDtzjka7rzQkKa8XTzhi) | [source](reports/muromegalovirus-genome-map.html) | 2026-12-10 |
-
-### Nebovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Nebovirus Coverage Audit | [open](https://claude.ai/artifact/DFYiHRbbnEhBn5ASPREF4Z) | [source](reports/nebovirus-coverage-audit.html) | 2026-11-02 |
-| Nebovirus PSSM Registry | [open](https://claude.ai/artifact/1bdXnM1rCLsXkbtxWZggJ5) | [source](reports/nebovirus-pssm-registry.html) | 2026-10-15 |
-| Nebovirus String Collapse | [open](https://claude.ai/artifact/UM2uLTVXGZJimoJhruyBsz) | [source](reports/nebovirus-string-collapse.html) | 2026-10-15 |
-| Nebovirus Vocabulary Saturation | [open](https://claude.ai/artifact/FFj8ghLrhRcUrA6StNwJXA) | [source](reports/nebovirus-vocabulary-saturation.html) | 2026-10-15 |
-
-Not made: genome map.
-
-### Nimanivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Nimanivirus Coverage Audit | [open](https://claude.ai/artifact/1tXfu2bE7AKJYnDWjrRY72) | [source](reports/nimanivirus-coverage-audit.html) | 2026-11-22 |
-| Nimanivirus PSSM Registry | [open](https://claude.ai/artifact/My8KGt3TRWj3bcaysQXDtz) | [source](reports/nimanivirus-pssm-registry.html) | 2026-11-22 |
-| Nimanivirus String Collapse | [open](https://claude.ai/artifact/YU11Sb1gMRB2HVYKZEdq3q) | [source](reports/nimanivirus-string-collapse.html) | 2026-11-22 |
-| Nimanivirus Vocabulary Saturation | [open](https://claude.ai/artifact/X92kGPhWcnMyuTBPTRjS7A) | [source](reports/nimanivirus-vocabulary-saturation.html) | 2026-11-22 |
-
-Built but never published, source is here: [genome map](reports/nimanivirus-genome-map.html).
-
-### Norovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Norovirus Coverage Audit | [open](https://claude.ai/artifact/DE433uyrZxsw1yNkeyCE3H) | [source](reports/norovirus-coverage-audit.html) | 2026-11-02 |
-| Norovirus PSSM Registry | [open](https://claude.ai/artifact/8JJCLLLQTgcKBBZLu1ebYT) | [source](reports/norovirus-pssm-registry.html) | 2026-10-14 |
-| Norovirus String Collapse | [open](https://claude.ai/artifact/644emf4jt3fEr5S4zeSbjX) | [source](reports/norovirus-string-collapse.html) | 2026-10-14 |
-| Norovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RedVLm5rXTmTJ3aRyrnbJy) | [source](reports/norovirus-vocabulary-saturation.html) | 2026-10-14 |
-
-Not made: genome map.
-
-### Okavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Okavirus Coverage Audit | [open](https://claude.ai/artifact/CUfo9HcbNriTFmtfymywyy) | [source](reports/okavirus-coverage-audit.html) | 2026-11-22 |
-| Okavirus PSSM Registry | [open](https://claude.ai/artifact/CfPZkmHrBQmpqDg8UgNKtr) | [source](reports/okavirus-pssm-registry.html) | 2026-11-22 |
-| Okavirus String Collapse | [open](https://claude.ai/artifact/RKNvVrHuJyqtL63buXY65s) | [source](reports/okavirus-string-collapse.html) | 2026-11-22 |
-| Okavirus Vocabulary Saturation | [open](https://claude.ai/artifact/HwqTaFW2dhYuVJcvGQXq1U) | [source](reports/okavirus-vocabulary-saturation.html) | 2026-11-22 |
-
-Built but never published, source is here: [genome map](reports/okavirus-genome-map.html).
-
-### Orbivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Orbivirus Coverage Audit | [open](https://claude.ai/artifact/VDx2X7pCFMv8azLSUjsnqW) | [source](reports/orbivirus-coverage-audit.html) | 2026-11-02 |
-| Orbivirus PSSM Registry | [open](https://claude.ai/artifact/LFgehfnnk7LAVmPsi3YFFL) | [source](reports/orbivirus-pssm-registry.html) | 2026-10-17 |
-| Orbivirus String Collapse | [open](https://claude.ai/artifact/9nzf4UVDgZbLaGG6JHAbmy) | [source](reports/orbivirus-string-collapse.html) | 2026-10-17 |
-| Orbivirus Vocabulary Saturation | [open](https://claude.ai/artifact/2YqPhZurQTMYVv9oFWUfMP) | [source](reports/orbivirus-vocabulary-saturation.html) | 2026-10-17 |
-
-Not made: genome map.
-
-### Orthoflavivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Orthoflavivirus Coverage Audit | [open](https://claude.ai/artifact/RokLyf9pujJnw37CAri2DR) | [source](reports/orthoflavivirus-coverage-audit.html) | 2026-11-02 |
-| Orthoflavivirus PSSM Registry | [open](https://claude.ai/artifact/AkjDvmo28d4bVZCndjymXP) | [source](reports/orthoflavivirus-pssm-registry.html) | 2026-09-22 |
-| Orthoflavivirus String Collapse | [open](https://claude.ai/artifact/MFXjT53roYWz1ymQkrh1ur) | [source](reports/orthoflavivirus-string-collapse.html) | 2026-09-22 |
-| Orthoflavivirus Vocabulary Saturation | [open](https://claude.ai/artifact/9c5gUBxFf4jHNfYizWHw7m) | [source](reports/orthoflavivirus-vocabulary-saturation.html) | 2026-09-22 |
-
-Not made: genome map.
-
-### Orthohepadnavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Orthohepadnavirus Coverage Audit | [open](https://claude.ai/artifact/4BoA4AoWy3T4diXEtfHZSR) | [source](reports/orthohepadnavirus-coverage-audit.html) | 2026-11-23 |
-| Orthohepadnavirus PSSM Registry | [open](https://claude.ai/artifact/WBZ6gMhZmjdLi4rjTEH6yQ) | [source](reports/orthohepadnavirus-registry.html) | 2026-11-23 |
-| Orthohepadnavirus String Collapse | [open](https://claude.ai/artifact/P2wNPGuDaFzPmoLPxWEz7E) | [source](reports/orthohepadnavirus-collapse.html) | 2026-11-23 |
-| Orthohepadnavirus Vocabulary Saturation | [open](https://claude.ai/artifact/MDap5Qy7hQomabuketWN2S) | [source](reports/orthohepadnavirus-saturation.html) | 2026-11-23 |
-
-Built but never published, source is here: [genome map](reports/orthohepadnavirus-genome-map.html).
-
-### Orthopoxvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Orthopoxvirus Coverage Audit | [open](https://claude.ai/artifact/Y5GwNLLbTgg2tr61kXwtnq) | [source](reports/orthopoxvirus-coverage-audit.html) | 2026-12-15 |
-| Orthopoxvirus PSSM Registry | [open](https://claude.ai/artifact/4EzQVr4LTdUgjX7XGMURG7) | [source](reports/orthopoxvirus-pssm-registry.html) | 2026-12-15 |
-| Orthopoxvirus String Collapse | [open](https://claude.ai/artifact/UBoVBAFf1D8deKArh1vSZ8) | [source](reports/orthopoxvirus-string-collapse.html) | 2026-12-15 |
-| Orthopoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/KucrKei7X7CUZBebz8XNfn) | [source](reports/orthopoxvirus-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/orthopoxvirus-genome-map.html).
-
-### Parapoxvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Parapoxvirus Coverage Audit | [open](https://claude.ai/artifact/V7XcwnYfn5g1RLvnsmNpGP) | [source](reports/parapoxvirus-coverage-audit.html) | 2026-12-15 |
-| Parapoxvirus PSSM Registry | [open](https://claude.ai/artifact/4sg7rxhipEhsUiVUTFkAri) | [source](reports/parapoxvirus-pssm-registry.html) | 2026-12-15 |
-| Parapoxvirus String Collapse | [open](https://claude.ai/artifact/XUBd6THDmJA7vBbLrzh4Hq) | [source](reports/parapoxvirus-string-collapse.html) | 2026-12-15 |
-| Parapoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/HBVkNQYarbAJ2zYcyFJLY6) | [source](reports/parapoxvirus-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/parapoxvirus-genome-map.html).
-
-### Parechovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Parechovirus Coverage Audit | [open](https://claude.ai/artifact/V6xRs6ePghUPkaTX1SyuBL) | [source](reports/parechovirus-coverage-audit.html) | 2026-11-02 |
-| Parechovirus PSSM Registry | [open](https://claude.ai/artifact/GYiXCX6ammFZUqqK7MbNWs) | [source](reports/parechovirus-pssm-registry.html) | 2026-10-05 |
-| Parechovirus String Collapse | [open](https://claude.ai/artifact/EUx6FLSssTPNRWJ7FcDyL6) | [source](reports/parechovirus-string-collapse.html) | 2026-10-05 |
-| Parechovirus Vocabulary Saturation | [open](https://claude.ai/artifact/6xMJKTWE3i5FXH8yFXBUBf) | [source](reports/parechovirus-vocabulary-saturation.html) | 2026-10-05 |
-
-Not made: genome map.
-
-### Pegivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Pegivirus Coverage Audit | [open](https://claude.ai/artifact/Gy9STnMecUF9MaByUNmugx) | [source](reports/pegivirus-coverage-audit.html) | 2026-11-02 |
-| Pegivirus PSSM Registry | [open](https://claude.ai/artifact/GhMTLt7Rd19Ek3mJL7JFWr) | [source](reports/pegivirus-pssm-registry.html) | 2026-09-24 |
-| Pegivirus String Collapse | [open](https://claude.ai/artifact/K2iJfd8E9rtDErhCeDHWix) | [source](reports/pegivirus-string-collapse.html) | 2026-09-24 |
-| Pegivirus Vocabulary Saturation | [open](https://claude.ai/artifact/1KUB1A9tKmxJaEHKZbWzYM) | [source](reports/pegivirus-vocabulary-saturation.html) | 2026-09-24 |
-
-Not made: genome map.
-
-### Percavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Percavirus Coverage Audit | [open](https://claude.ai/artifact/EUPRmkjf8voX9qgsHtayg3) | [source](reports/percavirus-coverage-audit.html) | 2026-12-10 |
-| Percavirus PSSM Registry | [open](https://claude.ai/artifact/HzcAa6xkpuyYYYp1MYAeLk) | [source](reports/percavirus-pssm-registry.html) | 2026-12-10 |
-| Percavirus String Collapse | [open](https://claude.ai/artifact/8arjmBzXhJjd9rTCpeT6UR) | [source](reports/percavirus-string-collapse.html) | 2026-12-10 |
-| Percavirus Vocabulary Saturation | [open](https://claude.ai/artifact/FYcJe44zvdaibicmdW34nn) | [source](reports/percavirus-vocabulary-saturation.html) | 2026-12-10 |
-| Percavirus Genome Map | [open](https://claude.ai/artifact/EzRefwuJp2EbzThyidiL3Q) | [source](reports/percavirus-genome-map.html) | 2026-12-10 |
-
-### Pestiviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Pestiviridae Coverage Audit | [open](https://claude.ai/artifact/LEF7bVuNmTvA8vs94ptF26) | [source](reports/pestiviridae-coverage-audit.html) | 2026-11-02 |
-| Pestiviridae PSSM Registry | [open](https://claude.ai/artifact/9UrwQLi5mBSkVmB4UrtLJm) | [source](reports/pestiviridae-pssm-registry.html) | 2026-09-24 |
-| Pestiviridae String Collapse | [open](https://claude.ai/artifact/2wDv9SfmPrtHWSch4gek5c) | [source](reports/pestiviridae-string-collapse.html) | 2026-09-24 |
-| Pestiviridae Vocabulary Saturation | [open](https://claude.ai/artifact/KcbRvV3YqDZWutCDNEWkxh) | [source](reports/pestiviridae-vocabulary-saturation.html) | 2026-09-24 |
-
-Not made: genome map.
-
-### PICO_LDR_VP0
-
-| page | live | source | updated |
-|---|---|---|---|
-| PICO_LDR_VP0 Coverage Audit | [open](https://claude.ai/artifact/RYMzkjW5JdUu8pHae7eBUz) | [source](reports/pico_ldr_vp0-coverage-audit.html) | 2026-11-02 |
-| PICO_LDR_VP0 PSSM Registry | [open](https://claude.ai/artifact/D3DZs4rxzkWXYR8PgSi7Lf) | [source](reports/pico_ldr_vp0-pssm-registry.html) | 2026-10-06 |
-| PICO_LDR_VP0 String Collapse | [open](https://claude.ai/artifact/DsaQvYVYzTqnmZvFZ93BUc) | [source](reports/pico_ldr_vp0-string-collapse.html) | 2026-10-06 |
-| PICO_LDR_VP0 Vocabulary Saturation | [open](https://claude.ai/artifact/X1n5W5t98hjUZTriS1tFdk) | [source](reports/pico_ldr_vp0-vocabulary-saturation.html) | 2026-10-06 |
-
-Not made: genome map.
-
-### PICO_LDR_VP4
-
-| page | live | source | updated |
-|---|---|---|---|
-| PICO_LDR_VP4 Coverage Audit | [open](https://claude.ai/artifact/B2Hy5H5UF7VbawdnjMMQCU) | [source](reports/pico_ldr_vp4-coverage-audit.html) | 2026-11-02 |
-| PICO_LDR_VP4 PSSM Registry | [open](https://claude.ai/artifact/Pfmpmk7RFRSj9pYXsL4qPZ) | [source](reports/pico_ldr_vp4-pssm-registry.html) | 2026-10-06 |
-| PICO_LDR_VP4 String Collapse | [open](https://claude.ai/artifact/LVc4VEW9iCpooM6ou4iyu7) | [source](reports/pico_ldr_vp4-string-collapse.html) | 2026-10-06 |
-| PICO_LDR_VP4 Vocabulary Saturation | [open](https://claude.ai/artifact/DsoiNuENyGrBgh1tb7TUuy) | [source](reports/pico_ldr_vp4-vocabulary-saturation.html) | 2026-10-06 |
-
-Not made: genome map.
-
-### PICO_NOLDR_VP0
-
-| page | live | source | updated |
-|---|---|---|---|
-| PICO_NOLDR_VP0 Coverage Audit | [open](https://claude.ai/artifact/3sFkz4f99xuw9FGSzgxE8Z) | [source](reports/pico_noldr_vp0-coverage-audit.html) | 2026-11-02 |
-| PICO_NOLDR_VP0 PSSM Registry | [open](https://claude.ai/artifact/Lr9uABqCQZxhBqiw83BJSS) | [source](reports/pico_noldr_vp0-pssm-registry.html) | 2026-10-06 |
-| PICO_NOLDR_VP0 String Collapse | [open](https://claude.ai/artifact/FPxCxJr26eRtF8PJY8wH4p) | [source](reports/pico_noldr_vp0-string-collapse.html) | 2026-10-06 |
-| PICO_NOLDR_VP0 Vocabulary Saturation | [open](https://claude.ai/artifact/MQxP6qyN2pCqry717Y5ehK) | [source](reports/pico_noldr_vp0-vocabulary-saturation.html) | 2026-10-06 |
-
-Not made: genome map.
-
-### PICO_NOLDR_VP4
-
-| page | live | source | updated |
-|---|---|---|---|
-| PICO_NOLDR_VP4 Coverage Audit | [open](https://claude.ai/artifact/3Ky6NnngVVgqbc2vTJxL1g) | [source](reports/pico_noldr_vp4-coverage-audit.html) | 2026-11-02 |
-| PICO_NOLDR_VP4 PSSM Registry | [open](https://claude.ai/artifact/CgHakkLnCawRjWZdawJwWB) | [source](reports/pico_noldr_vp4-pssm-registry.html) | 2026-10-06 |
-| PICO_NOLDR_VP4 String Collapse | [open](https://claude.ai/artifact/D4ncL6xGyYttgDBcpqDJzF) | [source](reports/pico_noldr_vp4-string-collapse.html) | 2026-10-06 |
-| PICO_NOLDR_VP4 Vocabulary Saturation | [open](https://claude.ai/artifact/4PMpusDUm7dpDGq1Pp2pxL) | [source](reports/pico_noldr_vp4-vocabulary-saturation.html) | 2026-10-06 |
-
-Not made: genome map.
-
-### Picobirnaviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Picobirnaviridae Coverage Audit | [open](https://claude.ai/artifact/FCnZ2syzgodd8eXE1cpW3g) | [source](reports/picobirnaviridae-coverage-audit.html) | 2026-11-17 |
-| Picobirnaviridae -- picobirnaviruses PSSM Registry | [open](https://claude.ai/artifact/KSMyiocg9iYnm6s6LS3LpY) | [source](reports/picobirnaviridae-pssm-registry.html) | 2026-11-17 |
-| Picobirnaviridae -- picobirnaviruses String Collapse | [open](https://claude.ai/artifact/TjLjMkHCf1Lodub3LWzYKq) | [source](reports/picobirnaviridae-string-collapse.html) | 2026-11-17 |
-| Picobirnaviridae -- picobirnaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/MA8nCTqMGGp2Loy4W4LNHM) | [source](reports/picobirnaviridae-vocabulary-saturation.html) | 2026-11-17 |
-| Picobirnaviridae Genome Map | [open](https://claude.ai/artifact/2sMCcX1C1gnjUmdFyLzute) | [source](reports/picobirnaviridae-genome-map.html) | 2026-11-18 |
-
-### Pipapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Pipapillomavirus Coverage Audit | [open](https://claude.ai/artifact/F4RqLiXwTPCLSz7zoBiipS) | [source](reports/pipapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Pipapillomavirus PSSM Registry | [open](https://claude.ai/artifact/GFVBtaVfB5aTxDUUHmLfxd) | [source](reports/pipapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Pipapillomavirus String Collapse | [open](https://claude.ai/artifact/T2u57zqLWzZNcYj3WaEjxe) | [source](reports/pipapillomavirus-string-collapse.html) | 2026-11-26 |
-| Pipapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/FNpiMdiFZeWnutbTfqBL5u) | [source](reports/pipapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### Piscanivirinae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Piscanivirinae Genome Map | [open](https://claude.ai/artifact/EnFm97JEm5cJTjX9cLyPiJ) | [source](reports/tobaniviridae-genome-map-Piscanivirinae.html) | 2026-11-18 |
-
-Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
-
-### Piscine Orthoreovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Piscine Orthoreovirus Coverage Audit | [open](https://claude.ai/artifact/6YRXypfQ5DiURLw8vr2Tp9) | [source](reports/piscineorthoreovirus-coverage-audit.html) | 2026-11-02 |
-| Piscine Orthoreovirus PSSM Registry | [open](https://claude.ai/artifact/5fvts36gAWRpgtdQzjiCGX) | [source](reports/piscineorthoreovirus-pssm-registry.html) | 2026-10-17 |
-| Piscine Orthoreovirus String Collapse | [open](https://claude.ai/artifact/JEnqCvUGt9SN5f6kuCtT15) | [source](reports/piscineorthoreovirus-string-collapse.html) | 2026-10-17 |
-| Piscine Orthoreovirus Vocabulary Saturation | [open](https://claude.ai/artifact/7tqSe2K6VWU6jeLPRuwkKt) | [source](reports/piscineorthoreovirus-vocabulary-saturation.html) | 2026-10-17 |
-
-Not made: genome map.
-
-### Proboscivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Proboscivirus Coverage Audit | [open](https://claude.ai/artifact/UHZXEBYpk3CGHpkxJBb1RR) | [source](reports/proboscivirus-coverage-audit.html) | 2026-12-10 |
-| Proboscivirus PSSM Registry | [open](https://claude.ai/artifact/Tt2o9RsHWGkV7QFCLhKCCk) | [source](reports/proboscivirus-pssm-registry.html) | 2026-12-10 |
-| Proboscivirus String Collapse | [open](https://claude.ai/artifact/86MUQJkM6jPqJLsvYfWqa3) | [source](reports/proboscivirus-string-collapse.html) | 2026-12-10 |
-| Proboscivirus Vocabulary Saturation | [open](https://claude.ai/artifact/Vmdd2SYpoF4Wo1Yok95Qjj) | [source](reports/proboscivirus-vocabulary-saturation.html) | 2026-12-10 |
-| Proboscivirus Genome Map | [open](https://claude.ai/artifact/Jxhshchmq39DbzogeXLHCZ) | [source](reports/proboscivirus-genome-map.html) | 2026-12-10 |
-
-### Protoparvovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Protoparvovirus Coverage Audit | [open](https://claude.ai/artifact/Wxh3ffuYKmHzqnFNxzMsfE) | [source](reports/protoparvovirus-coverage-audit.html) | 2026-11-17 |
-| Protoparvovirus String Collapse | [open](https://claude.ai/artifact/KBU1KeEYqBDGco27VKRx1T) | [source](reports/protoparvovirus-string-collapse.html) | 2026-10-29 |
-
-Built but never published, source is here: [PSSM registry](reports/protoparvovirus-pssm-registry.html), [vocabulary saturation](reports/protoparvovirus-vocabulary-saturation.html), [genome map](reports/protoparvovirus-genome-map.html).
-
-### Pteropine Orthoreovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Pteropine Orthoreovirus Coverage Audit | [open](https://claude.ai/artifact/V4NNnwaPbfJsdDRhDfyKHw) | [source](reports/pteropineorthoreovirus-coverage-audit.html) | 2026-11-02 |
-| Pteropine Orthoreovirus PSSM Registry | [open](https://claude.ai/artifact/KT8pmXT9wJTehrpq2vPWoz) | [source](reports/pteropineorthoreovirus-pssm-registry.html) | 2026-10-17 |
-| Pteropine Orthoreovirus String Collapse | [open](https://claude.ai/artifact/5MK26D2zL5em7CigKff9Fx) | [source](reports/pteropineorthoreovirus-string-collapse.html) | 2026-10-17 |
-| Pteropine Orthoreovirus Vocabulary Saturation | [open](https://claude.ai/artifact/GLg3LzpvhMzbiecgUMpWoQ) | [source](reports/pteropineorthoreovirus-vocabulary-saturation.html) | 2026-10-17 |
-
-Not made: genome map.
-
-### Quinvirinae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Quinvirinae Coverage Audit | [open](https://claude.ai/artifact/HxQ2k5YorrH6NJ6kuAKW9p) | [source](reports/quinvirinae-coverage-audit.html) | 2026-11-02 |
-| Quinvirinae PSSM Registry | [open](https://claude.ai/artifact/R2vquKmsHW3TWas4nusqCA) | [source](reports/quinvirinae-pssm-registry.html) | 2026-09-29 |
-| Quinvirinae String Collapse | [open](https://claude.ai/artifact/3GYxPLmVMGeYv2WAb6zcr5) | [source](reports/quinvirinae-string-collapse.html) | 2026-09-29 |
-| Quinvirinae Vocabulary Saturation | [open](https://claude.ai/artifact/1FanUaaNSbUPHjMJxhoEwg) | [source](reports/quinvirinae-vocabulary-saturation.html) | 2026-09-29 |
-
-Not made: genome map.
-
-### Quwivirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Quwivirus Coverage Audit | [open](https://claude.ai/artifact/9j1wQa6PUTdd7FnwQ1jNMw) | [source](reports/quwivirus-coverage-audit.html) | 2026-12-10 |
-| Quwivirus PSSM Registry | [open](https://claude.ai/artifact/XtiK5ggM8QidBVh9WmiGQ6) | [source](reports/quwivirus-pssm-registry.html) | 2026-12-10 |
-| Quwivirus String Collapse | [open](https://claude.ai/artifact/6icAuWUAQpxX8tvjmEGmww) | [source](reports/quwivirus-string-collapse.html) | 2026-12-10 |
-| Quwivirus Vocabulary Saturation | [open](https://claude.ai/artifact/WVhty2e259QyFq6QZHZdz8) | [source](reports/quwivirus-vocabulary-saturation.html) | 2026-12-10 |
-| Quwivirus Genome Map | [open](https://claude.ai/artifact/Bj8z5T5BiGDBYebQmw5HUq) | [source](reports/quwivirus-genome-map.html) | 2026-12-10 |
-
-### Redondoviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Redondoviridae Coverage Audit | [open](https://claude.ai/artifact/TDmibVap8Ayw5maJyhhmMh) | [source](reports/redondoviridae-coverage-audit.html) | 2026-12-02 |
-| Redondoviridae PSSM Registry | [open](https://claude.ai/artifact/TobpXPzSKpy4KFygncLiiV) | [source](reports/redondoviridae-pssm-registry.html) | 2026-12-02 |
-| Redondoviridae String Collapse | [open](https://claude.ai/artifact/P7LT8g3wU2DrbvqVEkaQPh) | [source](reports/redondoviridae-string-collapse.html) | 2026-12-02 |
-| Redondoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/LFhwX9imS1xzxRD5YzsQZU) | [source](reports/redondoviridae-vocabulary-saturation.html) | 2026-12-02 |
-| Redondoviridae Genome Map | [open](https://claude.ai/artifact/Gch8DSR6izbuv9AjyTZtDa) | [source](reports/redondoviridae-genome-map.html) | 2026-12-02 |
-
-### Remotovirinae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Remotovirinae Genome Map | [open](https://claude.ai/artifact/BxGL4sNd3mnU6vAPDv5nmS) | [source](reports/tobaniviridae-genome-map-Remotovirinae.html) | 2026-11-18 |
-
-Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
-
-### Rhabdoviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Rhabdoviridae Coverage Audit | [open](https://claude.ai/artifact/8VrGZtr14bqGFkqhJTPaY8) | [source](reports/rhabdoviridae-coverage-audit.html) | 2026-11-02 |
-| Rhabdoviridae PSSM Registry | [open](https://claude.ai/artifact/8NDdLrfq9Bbx4NV5rYLqzH) | [source](reports/rhabdoviridae-pssm-registry.html) | 2026-10-25 |
-
-Not made: string collapse, vocabulary saturation, genome map.
-
-### Rhadinovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Rhadinovirus Coverage Audit | [open](https://claude.ai/artifact/5kuVNduBxxDmE4drLiwePN) | [source](reports/rhadinovirus-coverage-audit.html) | 2026-12-10 |
-| Rhadinovirus PSSM Registry | [open](https://claude.ai/artifact/8C1r8BwZzLhApRRQcytbrB) | [source](reports/rhadinovirus-pssm-registry.html) | 2026-12-10 |
-| Rhadinovirus String Collapse | [open](https://claude.ai/artifact/FGSRpM3PC9noaTCN7esUyV) | [source](reports/rhadinovirus-string-collapse.html) | 2026-12-10 |
-| Rhadinovirus Vocabulary Saturation | [open](https://claude.ai/artifact/42ETBQxy8NzC9Z2kwLw8dq) | [source](reports/rhadinovirus-vocabulary-saturation.html) | 2026-12-10 |
-| Rhadinovirus Genome Map | [open](https://claude.ai/artifact/J3QQqTb6NahPqzkptWttXM) | [source](reports/rhadinovirus-genome-map.html) | 2026-12-10 |
-
-### Roseolovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Roseolovirus Coverage Audit | [open](https://claude.ai/artifact/JebwCQaUXhqYTpcD1bKKZN) | [source](reports/roseolovirus-coverage-audit.html) | 2026-12-10 |
-| Roseolovirus PSSM Registry | [open](https://claude.ai/artifact/NmEUhoVNNtEaMj1osTCc3o) | [source](reports/roseolovirus-pssm-registry.html) | 2026-12-10 |
-| Roseolovirus String Collapse | [open](https://claude.ai/artifact/9UA4qrheUXbJxhmpe9pQ7o) | [source](reports/roseolovirus-string-collapse.html) | 2026-12-10 |
-| Roseolovirus Vocabulary Saturation | [open](https://claude.ai/artifact/MxVi1iwSy9LJTBJd5X6bqA) | [source](reports/roseolovirus-vocabulary-saturation.html) | 2026-12-10 |
-| Roseolovirus Genome Map | [open](https://claude.ai/artifact/6QensAtxUH5PCNFhzMhbuE) | [source](reports/roseolovirus-genome-map.html) | 2026-12-10 |
-
-### Rotavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Rotavirus Coverage Audit | [open](https://claude.ai/artifact/WT969iLo1sBDk7HTbAYc7D) | [source](reports/rotavirus-coverage-audit.html) | 2026-11-02 |
-| Rotavirus PSSM Registry | [open](https://claude.ai/artifact/EtkrQXYZs7E7vhcMmXLjmk) | [source](reports/rotavirus-pssm-registry.html) | 2026-10-17 |
-| Rotavirus String Collapse | [open](https://claude.ai/artifact/FdTKR7uwQR5XcGrCfxEzR6) | [source](reports/rotavirus-string-collapse.html) | 2026-10-17 |
-| Rotavirus Vocabulary Saturation | [open](https://claude.ai/artifact/9cUHtecmAb91ck6yPe2Z86) | [source](reports/rotavirus-vocabulary-saturation.html) | 2026-10-17 |
-
-Not made: genome map.
-
-### Salmonpoxvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Salmonpoxvirus Coverage Audit | [open](https://claude.ai/artifact/PYohf7yWMpfdzU1kyDLDgS) | [source](reports/salmonpoxvirus-coverage-audit.html) | 2026-12-15 |
-| Salmonpoxvirus PSSM Registry | [open](https://claude.ai/artifact/5JztV1gXNUA8g2Yo21T1nq) | [source](reports/salmonpoxvirus-pssm-registry.html) | 2026-12-15 |
-| Salmonpoxvirus String Collapse | [open](https://claude.ai/artifact/KfV9WxrFa1P5LKvnhPQ4nj) | [source](reports/salmonpoxvirus-string-collapse.html) | 2026-12-15 |
-| Salmonpoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/LTrvj5EE8RN5moMgs1cL1a) | [source](reports/salmonpoxvirus-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/salmonpoxvirus-genome-map.html).
-
-### Sapelovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Sapelovirus Coverage Audit | [open](https://claude.ai/artifact/88yMxbSKFycQvTt6m6NvZ2) | [source](reports/sapelovirus-coverage-audit.html) | 2026-11-02 |
-| Sapelovirus PSSM Registry | [open](https://claude.ai/artifact/R3NPTkzAW38A1af9UtGrT1) | [source](reports/sapelovirus-pssm-registry.html) | 2026-10-05 |
-| Sapelovirus String Collapse | [open](https://claude.ai/artifact/57VNf18a2R6sdpqC3k3JAR) | [source](reports/sapelovirus-string-collapse.html) | 2026-10-05 |
-| Sapelovirus Vocabulary Saturation | [open](https://claude.ai/artifact/5pNjSX9oLvh83MCHYMoC6z) | [source](reports/sapelovirus-vocabulary-saturation.html) | 2026-10-05 |
-
-Not made: genome map.
-
-### Sapovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Sapovirus Coverage Audit | [open](https://claude.ai/artifact/NFom3ZyTgwJgtjrZ2xFTAX) | [source](reports/sapovirus-coverage-audit.html) | 2026-11-02 |
-| Sapovirus PSSM Registry | [open](https://claude.ai/artifact/3GHxASgkwBjDdLYVsJwDiT) | [source](reports/sapovirus-pssm-registry.html) | 2026-10-14 |
-| Sapovirus String Collapse | [open](https://claude.ai/artifact/UNtWhKpxTqpVARrDf8NuMB) | [source](reports/sapovirus-string-collapse.html) | 2026-10-14 |
-| Sapovirus Vocabulary Saturation | [open](https://claude.ai/artifact/9tuiHSAv4PLNeCiQM4B2h2) | [source](reports/sapovirus-vocabulary-saturation.html) | 2026-10-14 |
-
-Not made: genome map.
-
-### Scutavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Scutavirus Coverage Audit | [open](https://claude.ai/artifact/Lcs55ZDyG1d12vsPK76GLa) | [source](reports/scutavirus-coverage-audit.html) | 2026-12-10 |
-| Scutavirus PSSM Registry | [open](https://claude.ai/artifact/Ai5TT1mEXTBAHsB6suA2JL) | [source](reports/scutavirus-pssm-registry.html) | 2026-12-10 |
-| Scutavirus String Collapse | [open](https://claude.ai/artifact/DNChB7A9KT875jGYKSHopT) | [source](reports/scutavirus-string-collapse.html) | 2026-12-10 |
-| Scutavirus Vocabulary Saturation | [open](https://claude.ai/artifact/9mxQNxEcE74d4ExLEuuJjW) | [source](reports/scutavirus-vocabulary-saturation.html) | 2026-12-10 |
-| Scutavirus Genome Map | [open](https://claude.ai/artifact/8mXssQPgzi5NBcKvPuYv3R) | [source](reports/scutavirus-genome-map.html) | 2026-12-10 |
-
-### Seadornavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Seadornavirus Coverage Audit | [open](https://claude.ai/artifact/NFQf5bFCAtFttHYWVSSgpH) | [source](reports/seadornavirus-coverage-audit.html) | 2026-11-02 |
-| Seadornavirus PSSM Registry | [open](https://claude.ai/artifact/1VrHtEnoda2Cptd5DJJ8FX) | [source](reports/seadornavirus-pssm-registry.html) | 2026-10-17 |
-| Seadornavirus String Collapse | [open](https://claude.ai/artifact/Kogtes6gSE36mDPFscFveK) | [source](reports/seadornavirus-string-collapse.html) | 2026-10-17 |
-| Seadornavirus Vocabulary Saturation | [open](https://claude.ai/artifact/HGKdASkXhZA7FzjtVdnKc1) | [source](reports/seadornavirus-vocabulary-saturation.html) | 2026-10-17 |
-
-Not made: genome map.
-
-### Senecavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Senecavirus Coverage Audit | [open](https://claude.ai/artifact/Xr21mDLyZzcSebbLyeU1T7) | [source](reports/senecavirus-coverage-audit.html) | 2026-11-02 |
-| Senecavirus PSSM Registry | [open](https://claude.ai/artifact/XJMxY4EvPdae8nU5LNiJfq) | [source](reports/senecavirus-pssm-registry.html) | 2026-10-05 |
-| Senecavirus String Collapse | [open](https://claude.ai/artifact/Tbtxi52p4gQ7wdFwbsTPLq) | [source](reports/senecavirus-string-collapse.html) | 2026-10-05 |
-| Senecavirus Vocabulary Saturation | [open](https://claude.ai/artifact/5mSFF5p1EuhXYZo5UgtXYZ) | [source](reports/senecavirus-vocabulary-saturation.html) | 2026-10-05 |
-
-Not made: genome map.
-
-### Serpentovirinae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Serpentovirinae Genome Map | [open](https://claude.ai/artifact/Tia2iCcyFrJ4Xzhp7VE2Mi) | [source](reports/tobaniviridae-genome-map-Serpentovirinae.html) | 2026-11-18 |
-
-Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
-
-### Siadenovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Siadenovirus Coverage Audit | [open](https://claude.ai/artifact/UTYPduDXNR14X5MbdYzww4) | [source](reports/siadenovirus-coverage-audit.html) | 2026-11-16 |
-
-Built but never published, source is here: [PSSM registry](reports/siadenovirus-pssm-registry.html), [string collapse](reports/siadenovirus-string-collapse.html), [vocabulary saturation](reports/siadenovirus-vocabulary-saturation.html), [genome map](reports/siadenovirus-genome-map.html).
-
-### Simarterivirinae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Simarterivirinae Coverage Audit | [open](https://claude.ai/artifact/HVGqUko1vMpuwEL7pzf5by) | [source](reports/simarterivirinae-coverage-audit.html) | 2026-11-21 |
-| Simarterivirinae PSSM Registry | [open](https://claude.ai/artifact/G9g5jddfjUnZG98qL5oZgm) | [source](reports/simarterivirinae-pssm-registry.html) | 2026-11-21 |
-| Simarterivirinae -- the simian arteriviruses String Collapse | [open](https://claude.ai/artifact/VjzDv9qYihqYz11JF7kHDM) | [source](reports/simarterivirinae-string-collapse.html) | 2026-11-21 |
-| Simarterivirinae -- the simian arteriviruses Vocabulary Saturation | [open](https://claude.ai/artifact/3s5Vk73ZD8ZPQJyv25Jf8U) | [source](reports/simarterivirinae-vocabulary-saturation.html) | 2026-11-21 |
-
-Built but never published, source is here: [genome map](reports/simarterivirinae-genome-map.html).
-
-### Simplexvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Simplexvirus Coverage Audit | [open](https://claude.ai/artifact/MPQBu8hcEkn6yMRSikaDek) | [source](reports/simplexvirus-coverage-audit.html) | 2026-12-10 |
-| Simplexvirus PSSM Registry | [open](https://claude.ai/artifact/Xr773gLcyTUEkFVRYr9LLN) | [source](reports/simplexvirus-pssm-registry.html) | 2026-12-10 |
-| Simplexvirus String Collapse | [open](https://claude.ai/artifact/SVsQpp5w3njMrjzuLQsfzj) | [source](reports/simplexvirus-string-collapse.html) | 2026-12-10 |
-| Simplexvirus Vocabulary Saturation | [open](https://claude.ai/artifact/KWwBeVc74FuNcAqd3TsiWf) | [source](reports/simplexvirus-vocabulary-saturation.html) | 2026-12-10 |
-| Simplexvirus Genome Map | [open](https://claude.ai/artifact/2QLuWd4XU81zhB3ceKhyZR) | [source](reports/simplexvirus-genome-map.html) | 2026-12-10 |
-
-### SmallMammalpox
-
-| page | live | source | updated |
-|---|---|---|---|
-| SmallMammalpox Coverage Audit | [open](https://claude.ai/artifact/YT3hjbWVH6koWQBPgxq2jo) | [source](reports/smallmammalpox-coverage-audit.html) | 2026-12-15 |
-| SmallMammalpox PSSM Registry | [open](https://claude.ai/artifact/HYvYrCj82fkmNYZzukdFvj) | [source](reports/smallmammalpox-pssm-registry.html) | 2026-12-15 |
-| SmallMammalpox String Collapse | [open](https://claude.ai/artifact/PZsgrQbVgJDrggdfYSxgbY) | [source](reports/smallmammalpox-string-collapse.html) | 2026-12-15 |
-| SmallMammalpox Vocabulary Saturation | [open](https://claude.ai/artifact/9WAwXDk8ePUyCMReWA1G81) | [source](reports/smallmammalpox-vocabulary-saturation.html) | 2026-12-15 |
-
-Built but never published, source is here: [genome map](reports/smallmammalpox-genome-map.html).
-
-### Spumaretrovirinae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Spumaretrovirinae Coverage Audit | [open](https://claude.ai/artifact/SsPLLYtdqDgPaDo6ZrstiU) | [source](reports/spumaretrovirinae-coverage-audit.html) | 2026-11-02 |
-| Spumaretrovirinae PSSM Registry | [open](https://claude.ai/artifact/GGyut8ufvAFnzHX1reqtji) | [source](reports/spumaretrovirinae-pssm-registry.html) | 2026-10-28 |
-| Spumaretrovirinae String Collapse | [open](https://claude.ai/artifact/PY1Bk6CcSTSjPRPeamnCRE) | [source](reports/spumaretrovirinae-string-collapse.html) | 2026-10-28 |
-| Spumaretrovirinae Vocabulary Saturation | [open](https://claude.ai/artifact/85pk6ypS9YZ9Gy3iQXidRM) | [source](reports/spumaretrovirinae-vocabulary-saturation.html) | 2026-10-28 |
-
-Built but never published, source is here: [genome map](reports/spumaretrovirinae-genome-map.html).
-
-### SRLV
-
-| page | live | source | updated |
-|---|---|---|---|
-| SRLV Coverage Audit | [open](https://claude.ai/artifact/GJuFbu4oLdcUQeHyysoG71) | [source](reports/srlv-coverage-audit.html) | 2026-11-02 |
-| SRLV PSSM Registry | [open](https://claude.ai/artifact/2WAMM78cuxKVqKvybvLrho) | [source](reports/srlv-pssm-registry.html) | 2026-10-27 |
-| SRLV String Collapse | [open](https://claude.ai/artifact/Pr3iQ2LZY6i9cAaiWAGRkr) | [source](reports/srlv-string-collapse.html) | 2026-10-27 |
-| SRLV Vocabulary Saturation | [open](https://claude.ai/artifact/Y4AoZKWNjBFUMeYy5B65Dz) | [source](reports/srlv-vocabulary-saturation.html) | 2026-10-27 |
-
-Built but never published, source is here: [genome map](reports/srlv-genome-map.html).
-
-### Taupapillomavirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Taupapillomavirus Coverage Audit | [open](https://claude.ai/artifact/LTrUoEDJRqKkXDjniCMACh) | [source](reports/taupapillomavirus-coverage-audit.html) | 2026-11-26 |
-| Taupapillomavirus PSSM Registry | [open](https://claude.ai/artifact/KMSCnrxF3E8zgoDm3jj7n6) | [source](reports/taupapillomavirus-pssm-registry.html) | 2026-11-26 |
-| Taupapillomavirus String Collapse | [open](https://claude.ai/artifact/KnDk44HLPd33y8oeWTSiaX) | [source](reports/taupapillomavirus-string-collapse.html) | 2026-11-26 |
-| Taupapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/RKPhU8YP63GoAgu1ft9xC2) | [source](reports/taupapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
-
-Not made: genome map.
-
-### Teschovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Teschovirus Coverage Audit | [open](https://claude.ai/artifact/F8oSMsDPAmjyKa6UdBAWzs) | [source](reports/teschovirus-coverage-audit.html) | 2026-11-02 |
-| Teschovirus PSSM Registry | [open](https://claude.ai/artifact/47kPusTAJBhgyiPTUpU6Xb) | [source](reports/teschovirus-pssm-registry.html) | 2026-10-04 |
-| Teschovirus String Collapse | [open](https://claude.ai/artifact/JSViGsXAn6XASMFFEnbaHE) | [source](reports/teschovirus-string-collapse.html) | 2026-10-04 |
-| Teschovirus Vocabulary Saturation | [open](https://claude.ai/artifact/UggapRU4xjDyfPTh9GZTmz) | [source](reports/teschovirus-vocabulary-saturation.html) | 2026-10-04 |
-
-Not made: genome map.
-
-### TetraCopiparvovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| TetraCopiparvovirus Coverage Audit | [open](https://claude.ai/artifact/AwAe6qNhui1fPRsezQY3Wd) | [source](reports/tetracopiparvovirus-coverage-audit.html) | 2026-11-17 |
-| TetraCopiparvovirus PSSM Registry | [open](https://claude.ai/artifact/8cma1NsgkTSgH6zD3oJkMv) | [source](reports/tetracopiparvovirus-pssm-registry.html) | 2026-10-31 |
-| TetraCopiparvovirus String Collapse | [open](https://claude.ai/artifact/FDA8eW1GAFMUnaQRTB6eoq) | [source](reports/tetracopiparvovirus-string-collapse.html) | 2026-10-29 |
-| TetraCopiparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/B2b8bZqe2en9vgBipMsTDY) | [source](reports/tetracopiparvovirus-vocabulary-saturation.html) | 2026-10-31 |
-
-Built but never published, source is here: [genome map](reports/tetracopiparvovirus-genome-map.html).
-
-### Tilapinevirus
+#### Tilapinevirus
 
 | page | live | source | updated |
 |---|---|---|---|
@@ -1637,47 +261,134 @@ Built but never published, source is here: [genome map](reports/tetracopiparvovi
 
 Built but never published, source is here: [genome map](reports/tilapinevirus-genome-map.html).
 
-### Tobamovirus
+### Anelloviridae
+
+#### Alphatorquevirus
 
 | page | live | source | updated |
 |---|---|---|---|
-| Tobamovirus Coverage Audit | [open](https://claude.ai/artifact/Lqb3QrZN9vuQT2tHNnxjjf) | [source](reports/tobamovirus-coverage-audit.html) | 2026-11-02 |
-| Tobamovirus PSSM Registry | [open](https://claude.ai/artifact/Jaxj3wb1cGkEng25cDoXDz) | [source](reports/tobamovirus-pssm-registry.html) | 2026-09-18 |
-| Tobamovirus String Collapse | [open](https://claude.ai/artifact/4r5eFifqQBs3msQyeTDRkd) | [source](reports/tobamovirus-string-collapse.html) | 2026-09-18 |
-| Tobamovirus Vocabulary Saturation | [open](https://claude.ai/artifact/GDgyPgzSQr3PoNyBXKF75F) | [source](reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
+
+Built but never published, source is here: [coverage audit](reports/alphatorquevirus-coverage-audit.html), [PSSM registry](reports/alphatorquevirus-pssm-registry.html), [string collapse](reports/alphatorquevirus-string-collapse.html), [vocabulary saturation](reports/alphatorquevirus-vocabulary-saturation.html), [genome map](reports/alphatorquevirus-genome-map.html).
+
+#### Betatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/betatorquevirus-coverage-audit.html), [PSSM registry](reports/betatorquevirus-pssm-registry.html), [string collapse](reports/betatorquevirus-string-collapse.html), [vocabulary saturation](reports/betatorquevirus-vocabulary-saturation.html), [genome map](reports/betatorquevirus-genome-map.html).
+
+#### Gammatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/gammatorquevirus-coverage-audit.html), [PSSM registry](reports/gammatorquevirus-pssm-registry.html), [string collapse](reports/gammatorquevirus-string-collapse.html), [vocabulary saturation](reports/gammatorquevirus-vocabulary-saturation.html), [genome map](reports/gammatorquevirus-genome-map.html).
+
+#### Gyrovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/gyrovirus-coverage-audit.html), [PSSM registry](reports/gyrovirus-pssm-registry.html), [string collapse](reports/gyrovirus-string-collapse.html), [vocabulary saturation](reports/gyrovirus-vocabulary-saturation.html), [genome map](reports/gyrovirus-genome-map.html).
+
+#### IotaKappatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/iotakappatorquevirus-coverage-audit.html), [PSSM registry](reports/iotakappatorquevirus-pssm-registry.html), [string collapse](reports/iotakappatorquevirus-string-collapse.html), [vocabulary saturation](reports/iotakappatorquevirus-vocabulary-saturation.html), [genome map](reports/iotakappatorquevirus-genome-map.html).
+
+#### Lambdatorquevirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/lambdatorquevirus-coverage-audit.html), [PSSM registry](reports/lambdatorquevirus-pssm-registry.html), [string collapse](reports/lambdatorquevirus-string-collapse.html), [vocabulary saturation](reports/lambdatorquevirus-vocabulary-saturation.html), [genome map](reports/lambdatorquevirus-genome-map.html).
+
+### Arteriviridae
+
+#### Arteriviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Arteriviridae Coverage Audit | [open](https://claude.ai/artifact/93XQEJx2Jx2C8rcQN7JcGy) | [source](reports/arteriviridae-coverage-audit.html) | 2026-11-21 |
+| Arteriviridae PSSM Registry | [open](https://claude.ai/artifact/AXrctUeYQb3BeGq7mmv43N) | [source](reports/arteriviridae-pssm-registry.html) | 2026-11-21 |
+| Arteriviridae String Collapse | [open](https://claude.ai/artifact/9L9ihMnmNdeis1FfyGhb3A) | [source](reports/arteriviridae-string-collapse.html) | 2026-11-21 |
+| Arteriviridae Vocabulary Saturation | [open](https://claude.ai/artifact/DWKLpXVvF5uWNo9vWiKtZe) | [source](reports/arteriviridae-vocabulary-saturation.html) | 2026-11-21 |
+
+Built but never published, source is here: [genome map](reports/arteriviridae-genome-map.html).
+
+#### Simarterivirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Simarterivirinae Coverage Audit | [open](https://claude.ai/artifact/HVGqUko1vMpuwEL7pzf5by) | [source](reports/simarterivirinae-coverage-audit.html) | 2026-11-21 |
+| Simarterivirinae PSSM Registry | [open](https://claude.ai/artifact/G9g5jddfjUnZG98qL5oZgm) | [source](reports/simarterivirinae-pssm-registry.html) | 2026-11-21 |
+| Simarterivirinae -- the simian arteriviruses String Collapse | [open](https://claude.ai/artifact/VjzDv9qYihqYz11JF7kHDM) | [source](reports/simarterivirinae-string-collapse.html) | 2026-11-21 |
+| Simarterivirinae -- the simian arteriviruses Vocabulary Saturation | [open](https://claude.ai/artifact/3s5Vk73ZD8ZPQJyv25Jf8U) | [source](reports/simarterivirinae-vocabulary-saturation.html) | 2026-11-21 |
+
+Built but never published, source is here: [genome map](reports/simarterivirinae-genome-map.html).
+
+### Astroviridae
+
+#### Avastrovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Avastrovirus Coverage Audit | [open](https://claude.ai/artifact/5RSkHzZqkSbdaRKMzHrNZM) | [source](reports/avastrovirus-coverage-audit.html) | 2026-11-02 |
+| Avastrovirus PSSM Registry | [open](https://claude.ai/artifact/6Jpsu5giVraWnVab27PjS8) | [source](reports/avastrovirus-pssm-registry.html) | 2026-10-29 |
+| Avastrovirus String Collapse | [open](https://claude.ai/artifact/VrWfP1iFNxZT5JCJBgHH5w) | [source](reports/avastrovirus-string-collapse.html) | 2026-10-29 |
+| Avastrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RcW23Q2inLy9B7bfVVFBK7) | [source](reports/avastrovirus-vocabulary-saturation.html) | 2026-10-29 |
 
 Not made: genome map.
 
-### Tobaniviridae
+#### Mamastrovirus
 
 | page | live | source | updated |
 |---|---|---|---|
-| Tobaniviridae Coverage Audit | [open](https://claude.ai/artifact/TBBDh2MVkXhoupg6PTsqvo) | [source](reports/tobaniviridae-coverage-audit.html) | 2026-11-18 |
-| Tobaniviridae PSSM Registry | [open](https://claude.ai/artifact/4XJ6KBJKBeoyUzg9FGBfbv) | [source](reports/tobaniviridae-pssm-registry.html) | 2026-11-18 |
-| Tobaniviridae String Collapse | [open](https://claude.ai/artifact/5c59k9HJW3ddeWxwpqf8Nw) | [source](reports/tobaniviridae-string-collapse.html) | 2026-11-18 |
-| Tobaniviridae Vocabulary Saturation | [open](https://claude.ai/artifact/7VP8cuFrcbcQmsRjAWs44J) | [source](reports/tobaniviridae-vocabulary-saturation.html) | 2026-11-18 |
+| Mamastrovirus Coverage Audit | [open](https://claude.ai/artifact/HivykiHqcCeiWMAUczQShN) | [source](reports/mamastrovirus-coverage-audit.html) | 2026-11-02 |
+| Mamastrovirus PSSM Registry | [open](https://claude.ai/artifact/9TiskqqapCz6kKTp3X54dP) | [source](reports/mamastrovirus-pssm-registry.html) | 2026-10-29 |
+| Mamastrovirus String Collapse | [open](https://claude.ai/artifact/QpYi5xQgkJ9DfhLz7Jbjbi) | [source](reports/mamastrovirus-string-collapse.html) | 2026-10-29 |
+| Mamastrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/KK2DD6dqtiU3u7kWUfoWHZ) | [source](reports/mamastrovirus-vocabulary-saturation.html) | 2026-10-29 |
 
 Not made: genome map.
 
-### Togaviridae
+### Betaflexiviridae
+
+#### Capillovirus
 
 | page | live | source | updated |
 |---|---|---|---|
-| Togaviridae Coverage Audit | [open](https://claude.ai/artifact/LpKQ7FfkD4x8zKEwyUJ2ng) | [source](reports/togaviridae-coverage-audit.html) | 2026-11-02 |
-| Togaviridae PSSM Registry | [open](https://claude.ai/artifact/9o7dqzntv9iHNotvaJJ5H6) | [source](reports/togaviridae-pssm-registry.html) | 2026-10-25 |
+| Capillovirus Coverage Audit | [open](https://claude.ai/artifact/72Tkge2qkTd5sc5eumHUtP) | [source](reports/capillovirus-coverage-audit.html) | 2026-11-02 |
+| Capillovirus PSSM Registry | [open](https://claude.ai/artifact/2MhyYGJDyaiuKpH8dT8DMP) | [source](reports/capillovirus-pssm-registry.html) | 2026-09-29 |
+| Capillovirus String Collapse | [open](https://claude.ai/artifact/UxFYYiPSxUmVHpnfZvttL6) | [source](reports/capillovirus-string-collapse.html) | 2026-09-29 |
+| Capillovirus Vocabulary Saturation | [open](https://claude.ai/artifact/KRCGhYahtrFrXhC66FMCDG) | [source](reports/capillovirus-vocabulary-saturation.html) | 2026-09-29 |
 
-Built but never published, source is here: [string collapse](reports/togaviridae-string-collapse.html).
-Not made: vocabulary saturation, genome map.
+Not made: genome map.
 
-### Torovirinae
+#### Carlavirus
 
 | page | live | source | updated |
 |---|---|---|---|
-| Torovirinae Genome Map | [open](https://claude.ai/artifact/9a1D8paA4udcgh1rxypBb9) | [source](reports/tobaniviridae-genome-map-Torovirinae.html) | 2026-11-18 |
+| Carlavirus Coverage Audit | [open](https://claude.ai/artifact/NmFkgdqungA9QQqwo4vnxk) | [source](reports/carlavirus-coverage-audit.html) | 2026-11-02 |
+| Carlavirus PSSM Registry | [open](https://claude.ai/artifact/8X8vzYkkKzKaGhL5Z35kgd) | [source](reports/carlavirus-pssm-registry.html) | 2026-09-29 |
+| Carlavirus String Collapse | [open](https://claude.ai/artifact/DMcy8JVZfFPimPkWsXTMQ1) | [source](reports/carlavirus-string-collapse.html) | 2026-09-29 |
+| Carlavirus Vocabulary Saturation | [open](https://claude.ai/artifact/CanGWVzZ16524CDkMgP3P3) | [source](reports/carlavirus-vocabulary-saturation.html) | 2026-09-29 |
 
-Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
+Not made: genome map.
 
-### Trivirinae
+#### Quinvirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Quinvirinae Coverage Audit | [open](https://claude.ai/artifact/HxQ2k5YorrH6NJ6kuAKW9p) | [source](reports/quinvirinae-coverage-audit.html) | 2026-11-02 |
+| Quinvirinae PSSM Registry | [open](https://claude.ai/artifact/R2vquKmsHW3TWas4nusqCA) | [source](reports/quinvirinae-pssm-registry.html) | 2026-09-29 |
+| Quinvirinae String Collapse | [open](https://claude.ai/artifact/3GYxPLmVMGeYv2WAb6zcr5) | [source](reports/quinvirinae-string-collapse.html) | 2026-09-29 |
+| Quinvirinae Vocabulary Saturation | [open](https://claude.ai/artifact/1FanUaaNSbUPHjMJxhoEwg) | [source](reports/quinvirinae-vocabulary-saturation.html) | 2026-09-29 |
+
+Not made: genome map.
+
+#### Trivirinae
 
 | page | live | source | updated |
 |---|---|---|---|
@@ -1688,39 +399,102 @@ Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
 
 Not made: genome map.
 
-### Tymovirus
+### Birnaviridae
+
+#### Birnaviridae
 
 | page | live | source | updated |
 |---|---|---|---|
-| Tymovirus Coverage Audit | [open](https://claude.ai/artifact/BcR2cenCdnFyLZGus2S5up) | [source](reports/tymovirus-coverage-audit.html) | 2026-11-02 |
-| Tymovirus PSSM Registry | [open](https://claude.ai/artifact/Rthyn6HHDwXe4VGhrgvXvt) | [source](reports/tymovirus-pssm-registry.html) | 2026-09-29 |
-| Tymovirus String Collapse | [open](https://claude.ai/artifact/FWqWHTDrJDVku9KhJLAtm1) | [source](reports/tymovirus-string-collapse.html) | 2026-09-29 |
-| Tymovirus Vocabulary Saturation | [open](https://claude.ai/artifact/DBakDPHuHADrHWkDRadqUK) | [source](reports/tymovirus-vocabulary-saturation.html) | 2026-09-29 |
+| Birnaviridae Coverage Audit | [open](https://claude.ai/artifact/GbGRjHVFoXRoHK3d97DRq2) | [source](reports/birnaviridae-coverage-audit.html) | 2026-11-21 |
+| Birnaviridae PSSM Registry | [open](https://claude.ai/artifact/FCfWq6RENeLKAcbUfCqfk1) | [source](reports/birnaviridae-feature-registry.html) | 2026-11-21 |
+| Birnaviridae String Collapse | [open](https://claude.ai/artifact/8W9HxHEESReTX6UEgs9xxR) | [source](reports/birnaviridae-string-collapse.html) | 2026-11-21 |
+| Birnaviridae Vocabulary Saturation | [open](https://claude.ai/artifact/MLswZUSWg1DGQbxeHojGc1) | [source](reports/birnaviridae-vocabulary-saturation.html) | 2026-11-21 |
 
 Not made: genome map.
 
-### Varicellovirus
+### Bornaviridae
+
+#### Bornaviridae
 
 | page | live | source | updated |
 |---|---|---|---|
-| Varicellovirus Coverage Audit | [open](https://claude.ai/artifact/3tGJx5SY4WDupZAx8nR9nV) | [source](reports/varicellovirus-coverage-audit.html) | 2026-12-10 |
-| Varicellovirus PSSM Registry | [open](https://claude.ai/artifact/29cTcZVqoPjemJqB41dKFM) | [source](reports/varicellovirus-pssm-registry.html) | 2026-12-10 |
-| Varicellovirus String Collapse | [open](https://claude.ai/artifact/TSM2P56aurBBRLWQtuqBH9) | [source](reports/varicellovirus-string-collapse.html) | 2026-12-10 |
-| Varicellovirus Vocabulary Saturation | [open](https://claude.ai/artifact/71qfGt391eed41ZCX2Ap1a) | [source](reports/varicellovirus-vocabulary-saturation.html) | 2026-12-10 |
-| Varicellovirus Genome Map | [open](https://claude.ai/artifact/82LEhci3r1zctTsYE1wJCH) | [source](reports/varicellovirus-genome-map.html) | 2026-12-10 |
+| Bornaviridae Coverage Audit | [open](https://claude.ai/artifact/Sk1doUT1soe48KJb3PDfme) | [source](reports/bornaviridae-coverage-audit.html) | 2026-11-18 |
+| Bornaviridae PSSM Registry | [open](https://claude.ai/artifact/HJf93TfAmd1HYKnYWypcgz) | [source](reports/bornaviridae-pssm-registry.html) | 2026-11-18 |
+| Bornaviridae String Collapse | [open](https://claude.ai/artifact/Gvjg5z3wFpG2b2jFKhruta) | [source](reports/bornaviridae-string-collapse.html) | 2026-11-18 |
+| Bornaviridae Vocabulary Saturation | [open](https://claude.ai/artifact/5AoHm7Ze1A253hZH6L7thc) | [source](reports/bornaviridae-vocabulary-rarefaction.html) | 2026-11-18 |
+| Bornaviridae Genome Map | [open](https://claude.ai/artifact/PGcDVpmXmmqcJGcZDFN2SC) | [source](reports/bornaviridae-genome-map.html) | 2026-11-18 |
 
-### Velarivirus
+### Bromoviridae
+
+#### Bromoviridae
 
 | page | live | source | updated |
 |---|---|---|---|
-| Velarivirus Coverage Audit | [open](https://claude.ai/artifact/DXSmF1X2SUerSi537MGndv) | [source](reports/velarivirus-coverage-audit.html) | 2026-11-02 |
-| Velarivirus PSSM Registry | [open](https://claude.ai/artifact/L4rADg3VE6QWsMG2XuTizY) | [source](reports/velarivirus-pssm-registry.html) | 2026-09-29 |
-| Velarivirus String Collapse | [open](https://claude.ai/artifact/964Y7kzdrnjiBkAg74b8oz) | [source](reports/velarivirus-string-collapse.html) | 2026-09-29 |
-| Velarivirus Vocabulary Saturation | [open](https://claude.ai/artifact/4SxhURLD9u5EiKDKZvvWKa) | [source](reports/velarivirus-vocabulary-saturation.html) | 2026-09-29 |
+| Bromoviridae Coverage Audit | [open](https://claude.ai/artifact/MLcThSnPEmReaR28vFsLN5) | [source](reports/bromoviridae-coverage-audit.html) | 2026-11-02 |
+| Bromoviridae PSSM Registry | [open](https://claude.ai/artifact/VtS14XFKWG1BtzBiX1f193) | [source](reports/bromoviridae-pssm-registry.html) | 2026-09-29 |
+| Bromoviridae String Collapse | [open](https://claude.ai/artifact/1wZ4m4Ri6VarEWj6vGB8UT) | [source](reports/bromoviridae-string-collapse.html) | 2026-09-29 |
+| Bromoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/LLVpuYZWg7GbRrFbcBMpiK) | [source](reports/bromoviridae-vocabulary-saturation.html) | 2026-09-29 |
 
 Not made: genome map.
 
-### Vesivirus
+### Caliciviridae
+
+#### Bavovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Bavovirus Coverage Audit | [open](https://claude.ai/artifact/88JpWMU5nBSfQXczr3X2ZX) | [source](reports/bavovirus-coverage-audit.html) | 2026-11-02 |
+| Bavovirus PSSM Registry | [open](https://claude.ai/artifact/RqkxTXZnGNWALpiyXz7t9d) | [source](reports/bavovirus-pssm-registry.html) | 2026-10-15 |
+| Bavovirus String Collapse | [open](https://claude.ai/artifact/VRpn8EkqAkz2sMjzYFEDS9) | [source](reports/bavovirus-string-collapse.html) | 2026-10-15 |
+| Bavovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RqWLqqQPpCtJC7ZHpPxPxZ) | [source](reports/bavovirus-vocabulary-saturation.html) | 2026-10-15 |
+
+Not made: genome map.
+
+#### Lagovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Lagovirus Coverage Audit | [open](https://claude.ai/artifact/XvhotU5g7M4DcukfBTGGuT) | [source](reports/lagovirus-coverage-audit.html) | 2026-11-02 |
+| Lagovirus PSSM Registry | [open](https://claude.ai/artifact/CqYYq1ekytoZf5oVCb5zVK) | [source](reports/lagovirus-pssm-registry.html) | 2026-10-14 |
+| Lagovirus String Collapse | [open](https://claude.ai/artifact/MaXyiZhw6iYWGgut5PhNJF) | [source](reports/lagovirus-string-collapse.html) | 2026-10-14 |
+| Lagovirus Vocabulary Saturation | [open](https://claude.ai/artifact/HxygdrBS6JjHyAzphnj7eD) | [source](reports/lagovirus-vocabulary-saturation.html) | 2026-10-14 |
+
+Not made: genome map.
+
+#### Nebovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Nebovirus Coverage Audit | [open](https://claude.ai/artifact/DFYiHRbbnEhBn5ASPREF4Z) | [source](reports/nebovirus-coverage-audit.html) | 2026-11-02 |
+| Nebovirus PSSM Registry | [open](https://claude.ai/artifact/1bdXnM1rCLsXkbtxWZggJ5) | [source](reports/nebovirus-pssm-registry.html) | 2026-10-15 |
+| Nebovirus String Collapse | [open](https://claude.ai/artifact/UM2uLTVXGZJimoJhruyBsz) | [source](reports/nebovirus-string-collapse.html) | 2026-10-15 |
+| Nebovirus Vocabulary Saturation | [open](https://claude.ai/artifact/FFj8ghLrhRcUrA6StNwJXA) | [source](reports/nebovirus-vocabulary-saturation.html) | 2026-10-15 |
+
+Not made: genome map.
+
+#### Norovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Norovirus Coverage Audit | [open](https://claude.ai/artifact/DE433uyrZxsw1yNkeyCE3H) | [source](reports/norovirus-coverage-audit.html) | 2026-11-02 |
+| Norovirus PSSM Registry | [open](https://claude.ai/artifact/8JJCLLLQTgcKBBZLu1ebYT) | [source](reports/norovirus-pssm-registry.html) | 2026-10-14 |
+| Norovirus String Collapse | [open](https://claude.ai/artifact/644emf4jt3fEr5S4zeSbjX) | [source](reports/norovirus-string-collapse.html) | 2026-10-14 |
+| Norovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RedVLm5rXTmTJ3aRyrnbJy) | [source](reports/norovirus-vocabulary-saturation.html) | 2026-10-14 |
+
+Not made: genome map.
+
+#### Sapovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Sapovirus Coverage Audit | [open](https://claude.ai/artifact/NFom3ZyTgwJgtjrZ2xFTAX) | [source](reports/sapovirus-coverage-audit.html) | 2026-11-02 |
+| Sapovirus PSSM Registry | [open](https://claude.ai/artifact/3GHxASgkwBjDdLYVsJwDiT) | [source](reports/sapovirus-pssm-registry.html) | 2026-10-14 |
+| Sapovirus String Collapse | [open](https://claude.ai/artifact/UNtWhKpxTqpVARrDf8NuMB) | [source](reports/sapovirus-string-collapse.html) | 2026-10-14 |
+| Sapovirus Vocabulary Saturation | [open](https://claude.ai/artifact/9tuiHSAv4PLNeCiQM4B2h2) | [source](reports/sapovirus-vocabulary-saturation.html) | 2026-10-14 |
+
+Not made: genome map.
+
+#### Vesivirus
 
 | page | live | source | updated |
 |---|---|---|---|
@@ -1731,7 +505,515 @@ Not made: genome map.
 
 Not made: genome map.
 
-### Xipapillomavirus
+### Circoviridae
+
+#### Circovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Circovirus Coverage Audit | [open](https://claude.ai/artifact/DArYdkRhvq5JoSUMhdSd4t) | [source](reports/circovirus-coverage-audit.html) | 2026-12-01 |
+| Circovirus PSSM Registry | [open](https://claude.ai/artifact/67pEKLuoifqcbdyNyL6mp7) | [source](reports/circovirus-pssm-registry.html) | 2026-12-01 |
+| Circovirus String Collapse | [open](https://claude.ai/artifact/3F3Gk2mNYZLYqQy6mFQ3QR) | [source](reports/circovirus-string-collapse.html) | 2026-12-01 |
+| Circovirus Vocabulary Saturation | [open](https://claude.ai/artifact/6f9edkkZJGCSbNAtRK5YZX) | [source](reports/circovirus-vocabulary-saturation.html) | 2026-12-01 |
+| Circovirus Genome Map | [open](https://claude.ai/artifact/VaHMykD6D24xk5gmEoHAjQ) | [source](reports/circovirus-genome-map.html) | 2026-12-01 |
+
+#### Cyclovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Cyclovirus Coverage Audit | [open](https://claude.ai/artifact/WMG6D5DmyhFxwNe9kWXbxV) | [source](reports/cyclovirus-coverage-audit.html) | 2026-12-01 |
+| Cyclovirus PSSM Registry | [open](https://claude.ai/artifact/J8G91Ny4VC74HDVtf39S7i) | [source](reports/cyclovirus-pssm-registry.html) | 2026-12-01 |
+| Cyclovirus String Collapse | [open](https://claude.ai/artifact/GpqetyKGgaDZwrXhkKCjwu) | [source](reports/cyclovirus-string-collapse.html) | 2026-12-01 |
+| Cyclovirus Vocabulary Saturation | [open](https://claude.ai/artifact/83CX8ymhveWaBXuw4rv2Fd) | [source](reports/cyclovirus-vocabulary-saturation.html) | 2026-12-01 |
+| Cyclovirus Genome Map | [open](https://claude.ai/artifact/K8duaQ4X5M4VH7LPrwrUZV) | [source](reports/cyclovirus-genome-map.html) | 2026-12-01 |
+
+### Closteroviridae
+
+#### Ampelovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Ampelovirus Coverage Audit | [open](https://claude.ai/artifact/WmyppgnifhqgPwp1Fd11KL) | [source](reports/ampelovirus-coverage-audit.html) | 2026-11-02 |
+| Ampelovirus PSSM Registry | [open](https://claude.ai/artifact/PrU3CcqcRtYUGq4Jb8ej8H) | [source](reports/ampelovirus-pssm-registry.html) | 2026-09-29 |
+| Ampelovirus String Collapse | [open](https://claude.ai/artifact/V77bT21KMdY3A773D7cujf) | [source](reports/ampelovirus-string-collapse.html) | 2026-09-29 |
+| Ampelovirus Vocabulary Saturation | [open](https://claude.ai/artifact/MZUpPrD6pMqZv896inLPdm) | [source](reports/ampelovirus-vocabulary-saturation.html) | 2026-09-29 |
+
+Not made: genome map.
+
+#### Closterovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Closterovirus Coverage Audit | [open](https://claude.ai/artifact/Ab6k6zYW9YHdrXhhk893kc) | [source](reports/closterovirus-coverage-audit.html) | 2026-11-02 |
+| Closterovirus PSSM Registry | [open](https://claude.ai/artifact/6ZfGY1KaXuL3cYbY8fuMUN) | [source](reports/closterovirus-pssm-registry.html) | 2026-09-29 |
+| Closterovirus String Collapse | [open](https://claude.ai/artifact/R7s4HEWxG7uE5rUVP45bFE) | [source](reports/closterovirus-string-collapse.html) | 2026-09-29 |
+| Closterovirus Vocabulary Saturation | [open](https://claude.ai/artifact/8yJX7hSR2qhznPkQYXq4pj) | [source](reports/closterovirus-vocabulary-saturation.html) | 2026-09-29 |
+
+Not made: genome map.
+
+#### Crinivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Crinivirus Coverage Audit | [open](https://claude.ai/artifact/8sUQEueUJmA6CkFU4nziGF) | [source](reports/crinivirus-coverage-audit.html) | 2026-11-02 |
+| Crinivirus PSSM Registry | [open](https://claude.ai/artifact/NvZDJv9BTWvY2B4dz1F1dQ) | [source](reports/crinivirus-pssm-registry.html) | 2026-09-29 |
+| Crinivirus String Collapse | [open](https://claude.ai/artifact/9vSCiWfRo6gZzrfYcvWzYQ) | [source](reports/crinivirus-string-collapse.html) | 2026-09-29 |
+| Crinivirus Vocabulary Saturation | [open](https://claude.ai/artifact/FNs7pvEmyyGY3KjHdooNV1) | [source](reports/crinivirus-vocabulary-saturation.html) | 2026-09-29 |
+
+Not made: genome map.
+
+#### Velarivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Velarivirus Coverage Audit | [open](https://claude.ai/artifact/DXSmF1X2SUerSi537MGndv) | [source](reports/velarivirus-coverage-audit.html) | 2026-11-02 |
+| Velarivirus PSSM Registry | [open](https://claude.ai/artifact/L4rADg3VE6QWsMG2XuTizY) | [source](reports/velarivirus-pssm-registry.html) | 2026-09-29 |
+| Velarivirus String Collapse | [open](https://claude.ai/artifact/964Y7kzdrnjiBkAg74b8oz) | [source](reports/velarivirus-string-collapse.html) | 2026-09-29 |
+| Velarivirus Vocabulary Saturation | [open](https://claude.ai/artifact/4SxhURLD9u5EiKDKZvvWKa) | [source](reports/velarivirus-vocabulary-saturation.html) | 2026-09-29 |
+
+Not made: genome map.
+
+### Flaviviridae
+
+#### Orthoflavivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Orthoflavivirus Coverage Audit | [open](https://claude.ai/artifact/RokLyf9pujJnw37CAri2DR) | [source](reports/orthoflavivirus-coverage-audit.html) | 2026-11-02 |
+| Orthoflavivirus PSSM Registry | [open](https://claude.ai/artifact/AkjDvmo28d4bVZCndjymXP) | [source](reports/orthoflavivirus-pssm-registry.html) | 2026-09-22 |
+| Orthoflavivirus String Collapse | [open](https://claude.ai/artifact/MFXjT53roYWz1ymQkrh1ur) | [source](reports/orthoflavivirus-string-collapse.html) | 2026-09-22 |
+| Orthoflavivirus Vocabulary Saturation | [open](https://claude.ai/artifact/9c5gUBxFf4jHNfYizWHw7m) | [source](reports/orthoflavivirus-vocabulary-saturation.html) | 2026-09-22 |
+
+Not made: genome map.
+
+### Hepaciviridae
+
+#### Hepaciviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Hepaciviridae Coverage Audit | [open](https://claude.ai/artifact/8vMTNVAXKjhCEqmbsUBcry) | [source](reports/hepaciviridae-coverage-audit.html) | 2026-11-02 |
+| Hepaciviridae PSSM Registry | [open](https://claude.ai/artifact/G2CDRQ1g7bPZQwJCAeVCNR) | [source](reports/hepaciviridae-pssm-registry.html) | 2026-09-23 |
+| Hepaciviridae String Collapse | [open](https://claude.ai/artifact/SuSzzD4Lgid5Nqh4wsAUsw) | [source](reports/hepaciviridae-string-collapse.html) | 2026-09-23 |
+| Hepaciviridae Vocabulary Saturation | [open](https://claude.ai/artifact/PFSG6T5FP4Pdv82KTtpRb3) | [source](reports/hepaciviridae-vocabulary-saturation.html) | 2026-09-23 |
+
+Not made: genome map.
+
+#### Pegivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Pegivirus Coverage Audit | [open](https://claude.ai/artifact/Gy9STnMecUF9MaByUNmugx) | [source](reports/pegivirus-coverage-audit.html) | 2026-11-02 |
+| Pegivirus PSSM Registry | [open](https://claude.ai/artifact/GhMTLt7Rd19Ek3mJL7JFWr) | [source](reports/pegivirus-pssm-registry.html) | 2026-09-24 |
+| Pegivirus String Collapse | [open](https://claude.ai/artifact/K2iJfd8E9rtDErhCeDHWix) | [source](reports/pegivirus-string-collapse.html) | 2026-09-24 |
+| Pegivirus Vocabulary Saturation | [open](https://claude.ai/artifact/1KUB1A9tKmxJaEHKZbWzYM) | [source](reports/pegivirus-vocabulary-saturation.html) | 2026-09-24 |
+
+Not made: genome map.
+
+### Hepadnaviridae
+
+#### Avihepadnavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Avihepadnavirus Coverage Audit | [open](https://claude.ai/artifact/H1G8vj4VHeFHBjaD2hSz5C) | [source](reports/avihepadnavirus-coverage-audit.html) | 2026-11-23 |
+| Avihepadnavirus PSSM Registry | [open](https://claude.ai/artifact/4XfY95bQj3NwSdrEkGWidE) | [source](reports/avihepadnavirus-registry.html) | 2026-11-23 |
+| Avihepadnavirus String Collapse | [open](https://claude.ai/artifact/DedsJecMLtThCNSifQHyr3) | [source](reports/avihepadnavirus-collapse.html) | 2026-11-23 |
+| Avihepadnavirus Vocabulary Saturation | [open](https://claude.ai/artifact/AEgQkNu8g9q9e5hE496f37) | [source](reports/avihepadnavirus-saturation.html) | 2026-11-23 |
+
+Built but never published, source is here: [genome map](reports/avihepadnavirus-genome-map.html).
+
+#### Orthohepadnavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Orthohepadnavirus Coverage Audit | [open](https://claude.ai/artifact/4BoA4AoWy3T4diXEtfHZSR) | [source](reports/orthohepadnavirus-coverage-audit.html) | 2026-11-23 |
+| Orthohepadnavirus PSSM Registry | [open](https://claude.ai/artifact/WBZ6gMhZmjdLi4rjTEH6yQ) | [source](reports/orthohepadnavirus-registry.html) | 2026-11-23 |
+| Orthohepadnavirus String Collapse | [open](https://claude.ai/artifact/P2wNPGuDaFzPmoLPxWEz7E) | [source](reports/orthohepadnavirus-collapse.html) | 2026-11-23 |
+| Orthohepadnavirus Vocabulary Saturation | [open](https://claude.ai/artifact/MDap5Qy7hQomabuketWN2S) | [source](reports/orthohepadnavirus-saturation.html) | 2026-11-23 |
+
+Built but never published, source is here: [genome map](reports/orthohepadnavirus-genome-map.html).
+
+### Hepeviridae
+
+#### Hepeviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Hepeviridae Coverage Audit | [open](https://claude.ai/artifact/9rab6t9Wg2jyUjpd31FCmz) | [source](reports/hepeviridae-coverage-audit.html) | 2026-11-02 |
+| Hepeviridae PSSM Registry | [open](https://claude.ai/artifact/Rv8Qtd6yogBhSxwxN83zUB) | [source](reports/hepeviridae-pssm-registry.html) | 2026-09-17 |
+| Hepeviridae Vocabulary Saturation | [open](https://claude.ai/artifact/Lhe1p5zfzv6drE9XPXWB9n) | [source](reports/hepeviridae-vocabulary-saturation.html) | 2026-09-17 |
+
+Built but never published, source is here: [string collapse](reports/hepeviridae-string-collapse.html).
+Not made: genome map.
+
+### Kirkoviridae
+
+#### Aglavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Aglavirus Coverage Audit | [open](https://claude.ai/artifact/HDXbKZvjxFTnx8URjPsBRM) | [source](reports/aglavirus-coverage-audit.html) | 2026-12-02 |
+| Aglavirus PSSM Registry | [open](https://claude.ai/artifact/ER7bNaYXgkb5naSmyNVuJs) | [source](reports/aglavirus-pssm-registry.html) | 2026-12-02 |
+| Aglavirus String Collapse | [open](https://claude.ai/artifact/LkmRra1NbRvXAa3dHdE8cF) | [source](reports/aglavirus-string-collapse.html) | 2026-12-02 |
+| Aglavirus Vocabulary Saturation | [open](https://claude.ai/artifact/AHjhfFbRJdohtBjcmuKY35) | [source](reports/aglavirus-vocabulary-saturation.html) | 2026-12-02 |
+| Aglavirus Genome Map | [open](https://claude.ai/artifact/CiCUpGt3jF5JZMMSfWwB4g) | [source](reports/aglavirus-genome-map.html) | 2026-12-02 |
+
+#### Melianvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Melianvirus Coverage Audit | [open](https://claude.ai/artifact/CSC6G3awCvCKnjag6JnMVL) | [source](reports/melianvirus-coverage-audit.html) | 2026-12-02 |
+| Melianvirus PSSM Registry | [open](https://claude.ai/artifact/8av8aHD28mZot8Bpe6UDxc) | [source](reports/melianvirus-pssm-registry.html) | 2026-12-02 |
+| Melianvirus String Collapse | [open](https://claude.ai/artifact/DGYY6bVV9rwCyCGNa5ToEB) | [source](reports/melianvirus-string-collapse.html) | 2026-12-02 |
+| Melianvirus Vocabulary Saturation | [open](https://claude.ai/artifact/8PEgAspxvpfgAMqzSA2wB9) | [source](reports/melianvirus-vocabulary-saturation.html) | 2026-12-02 |
+| Melianvirus Genome Map | [open](https://claude.ai/artifact/7oodnB7o4HhqDpnwTVf34X) | [source](reports/melianvirus-genome-map.html) | 2026-12-02 |
+
+### Kolmioviridae
+
+#### Deltavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Deltavirus Coverage Audit | [open](https://claude.ai/artifact/JFSuzM48dHLyjEfsRtiN9S) | [source](reports/deltavirus-coverage-audit.html) | 2026-11-26 |
+| Deltavirus PSSM Registry | [open](https://claude.ai/artifact/EFo8RCXTkAgpAg1fr2ZsQE) | [source](reports/deltavirus-pssm-registry.html) | 2026-11-26 |
+| Deltavirus String Collapse | [open](https://claude.ai/artifact/A8Rwo4SrxNHQKHdbRnD1fk) | [source](reports/deltavirus-collapse.html) | 2026-11-26 |
+| Deltavirus Vocabulary Saturation | [open](https://claude.ai/artifact/P8uFw2rgy8F5v3LVFz8Vdj) | [source](reports/deltavirus-vocabulary-saturation.html) | 2026-11-26 |
+| Deltavirus Genome Map | [open](https://claude.ai/artifact/3BxAaADGQ6oVcyBrzuq1y8) | [source](reports/deltavirus-genome-map.html) | 2026-11-26 |
+
+#### Kolmioviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Kolmioviridae Coverage Audit | [open](https://claude.ai/artifact/Uyt6TyWqbj4XCNpUKFoZhG) | [source](reports/kolmioviridae-coverage-audit.html) | 2026-11-27 |
+| Kolmioviridae PSSM Registry | [open](https://claude.ai/artifact/XFVFn9RirHoTfVWioPwDCJ) | [source](reports/kolmioviridae-pssm-registry.html) | 2026-11-27 |
+| Kolmioviridae String Collapse | [open](https://claude.ai/artifact/NFFjoQzgCLhzPnZDiHMsDM) | [source](reports/kolmioviridae-collapse.html) | 2026-11-27 |
+| Kolmioviridae Vocabulary Saturation | [open](https://claude.ai/artifact/LC28PjG6HhNbGgHTSST3uk) | [source](reports/kolmioviridae-vocabulary-saturation.html) | 2026-11-27 |
+| Kolmioviridae Genome Map | [open](https://claude.ai/artifact/VfbAE1xE3uBKM2FdtK4AFr) | [source](reports/kolmioviridae-genome-map.html) | 2026-11-27 |
+
+### Matonaviridae
+
+#### Matonaviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Matonaviridae Coverage Audit | [open](https://claude.ai/artifact/AxuNuwq21AAiGws5JvQoWo) | [source](reports/matonaviridae-coverage-audit.html) | 2026-11-02 |
+| Matonaviridae PSSM Registry | [open](https://claude.ai/artifact/Pg9oPLPEMsSJwVX1cNaZkj) | [source](reports/matonaviridae-pssm-registry.html) | 2026-09-16 |
+| Rubella Vocabulary Saturation | [open](https://claude.ai/artifact/Py71icixnS8G7aHoRekJ4B) | [source](reports/matonaviridae-vocabulary-saturation.html) | 2026-09-17 |
+
+Built but never published, source is here: [string collapse](reports/matonaviridae-string-collapse.html).
+Not made: genome map.
+
+### Nodaviridae
+
+#### Alphanodavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Alphanodavirus Coverage Audit | [open](https://claude.ai/artifact/YPAxLhtGVXR1tHevRTGf6Z) | [source](reports/alphanodavirus-coverage-audit.html) | 2026-11-22 |
+| Alphanodavirus — the insect nodaviruses PSSM Registry | [open](https://claude.ai/artifact/RadMW8PEM1n1xhZNGgCY6R) | [source](reports/alphanodavirus-pssm-registry.html) | 2026-11-22 |
+| Alphanodavirus — the insect nodaviruses String Collapse | [open](https://claude.ai/artifact/RRRLhkxDkY8memkCXySMXT) | [source](reports/alphanodavirus-string-collapse.html) | 2026-11-22 |
+| Alphanodavirus — the insect nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/CUEET93DRQ9C28b4VFxgZp) | [source](reports/alphanodavirus-vocabulary-saturation.html) | 2026-11-22 |
+
+Built but never published, source is here: [genome map](reports/alphanodavirus-genome-map.html).
+
+#### Betanodavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Betanodavirus Coverage Audit | [open](https://claude.ai/artifact/7X5Vphm7iMdNTbnqnxyJKb) | [source](reports/betanodavirus-coverage-audit.html) | 2026-11-22 |
+| Betanodavirus — the fish nervous necrosis viruses PSSM Registry | [open](https://claude.ai/artifact/QgLtUWKCLfex2v9rMvmwey) | [source](reports/betanodavirus-pssm-registry.html) | 2026-11-22 |
+| Betanodavirus — the fish nervous necrosis viruses String Collapse | [open](https://claude.ai/artifact/NqwBHL2Ne4NTjHhi2TUWXR) | [source](reports/betanodavirus-string-collapse.html) | 2026-11-22 |
+| Betanodavirus — the fish nervous necrosis viruses Vocabulary Saturation | [open](https://claude.ai/artifact/WkqJy9BUfEiPXjLbp9RDSq) | [source](reports/betanodavirus-vocabulary-saturation.html) | 2026-11-22 |
+
+Built but never published, source is here: [genome map](reports/betanodavirus-genome-map.html).
+
+#### Le Blanc nodavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Le Blanc nodavirus Coverage Audit | [open](https://claude.ai/artifact/15pxXKc8HCokJvbpu34Gov) | [source](reports/le-blanc-nodavirus-coverage-audit.html) | 2026-11-22 |
+| Le Blanc nodavirus — the Caenorhabditis nodaviruses PSSM Registry | [open](https://claude.ai/artifact/3YuE57hMktp5hC5JtjWGUB) | [source](reports/le-blanc-nodavirus-pssm-registry.html) | 2026-11-22 |
+| Le Blanc nodavirus — the Caenorhabditis nodaviruses String Collapse | [open](https://claude.ai/artifact/S5HSfuke1vRjptjSJboMEv) | [source](reports/le-blanc-nodavirus-string-collapse.html) | 2026-11-22 |
+| Le Blanc nodavirus — the Caenorhabditis nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/R6dwynrfa9tiHbBHqDzB7L) | [source](reports/le-blanc-nodavirus-vocabulary-saturation.html) | 2026-11-22 |
+
+Built but never published, source is here: [genome map](reports/le-blanc-nodavirus-genome-map.html).
+
+#### Macrobrachium rosenbergii nodavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Macrobrachium rosenbergii nodavirus Coverage Audit | [open](https://claude.ai/artifact/WiEeCV9r6WR6apmLysiYeN) | [source](reports/macrobrachium-rosenbergii-nodavirus-coverage-audit.html) | 2026-11-22 |
+| Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses PSSM Registry | [open](https://claude.ai/artifact/JJtxL2nYcSuy2zN5J9Usmo) | [source](reports/macrobrachium-rosenbergii-nodavirus-pssm-registry.html) | 2026-11-22 |
+| Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses String Collapse | [open](https://claude.ai/artifact/KiMLNvA2iHYMkzEzaecv93) | [source](reports/macrobrachium-rosenbergii-nodavirus-string-collapse.html) | 2026-11-22 |
+| Macrobrachium rosenbergii nodavirus — the crustacean nodaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/SYJmXqc79owHWhvBMrFpva) | [source](reports/macrobrachium-rosenbergii-nodavirus-vocabulary-saturation.html) | 2026-11-22 |
+
+Built but never published, source is here: [genome map](reports/macrobrachium-rosenbergii-nodavirus-genome-map.html).
+
+### Orthoherpesviridae
+
+#### Bossavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Bossavirus Coverage Audit | [open](https://claude.ai/artifact/P8y9hzkonnsQX3rheTHjZr) | [source](reports/bossavirus-coverage-audit.html) | 2026-12-10 |
+| Bossavirus PSSM Registry | [open](https://claude.ai/artifact/SmJuYckqj26fdr2nt5951X) | [source](reports/bossavirus-pssm-registry.html) | 2026-12-10 |
+| Bossavirus String Collapse | [open](https://claude.ai/artifact/P4vsD5wLWSxFRjPoLx5Gme) | [source](reports/bossavirus-string-collapse.html) | 2026-12-10 |
+| Bossavirus Vocabulary Saturation | [open](https://claude.ai/artifact/KsN45Pmc3PAWdZsrwwdt1i) | [source](reports/bossavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Bossavirus Genome Map | [open](https://claude.ai/artifact/Rvtayf27y7h3YD28PV52f6) | [source](reports/bossavirus-genome-map.html) | 2026-12-10 |
+
+#### Cytomegalovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Cytomegalovirus Coverage Audit | [open](https://claude.ai/artifact/KRoyVFXygMuom8PxigyLBT) | [source](reports/cytomegalovirus-coverage-audit.html) | 2026-12-10 |
+| Cytomegalovirus PSSM Registry | [open](https://claude.ai/artifact/WuHchDfL7K9jw1RHyjGKUW) | [source](reports/cytomegalovirus-pssm-registry.html) | 2026-12-10 |
+| Cytomegalovirus String Collapse | [open](https://claude.ai/artifact/W39u8fuZQJofewvVxzpx1L) | [source](reports/cytomegalovirus-string-collapse.html) | 2026-12-10 |
+| Cytomegalovirus Vocabulary Saturation | [open](https://claude.ai/artifact/U8iziLrCzC55ALY45nLopa) | [source](reports/cytomegalovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Cytomegalovirus Genome Map | [open](https://claude.ai/artifact/NxSqtutXUjKjYU8RpAaAWG) | [source](reports/cytomegalovirus-genome-map.html) | 2026-12-10 |
+
+#### Iltovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iltovirus Coverage Audit | [open](https://claude.ai/artifact/Y8gAgvCXyzcCpsjVVDX2To) | [source](reports/iltovirus-coverage-audit.html) | 2026-12-10 |
+| Iltovirus PSSM Registry | [open](https://claude.ai/artifact/H1m4drZthGGNAT5wmx7Rrb) | [source](reports/iltovirus-pssm-registry.html) | 2026-12-10 |
+| Iltovirus String Collapse | [open](https://claude.ai/artifact/DwcC7SMpiANbK6DsPriQUP) | [source](reports/iltovirus-string-collapse.html) | 2026-12-10 |
+| Iltovirus Vocabulary Saturation | [open](https://claude.ai/artifact/QDEhWNoNHoLDJ1wQhdUwVQ) | [source](reports/iltovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Iltovirus Genome Map | [open](https://claude.ai/artifact/Jrrtb48FmgW6shdFH3XNPR) | [source](reports/iltovirus-genome-map.html) | 2026-12-10 |
+
+#### Lymphocryptovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Lymphocryptovirus Coverage Audit | [open](https://claude.ai/artifact/SQ2wq8ZG7u8q2UmipU84qt) | [source](reports/lymphocryptovirus-coverage-audit.html) | 2026-12-10 |
+| Lymphocryptovirus PSSM Registry | [open](https://claude.ai/artifact/MXs91DgQuxSpJmxwM7hEaq) | [source](reports/lymphocryptovirus-pssm-registry.html) | 2026-12-10 |
+| Lymphocryptovirus String Collapse | [open](https://claude.ai/artifact/DDBk9E9CuBmAQwfHjR5rxS) | [source](reports/lymphocryptovirus-string-collapse.html) | 2026-12-10 |
+| Lymphocryptovirus Vocabulary Saturation | [open](https://claude.ai/artifact/Wuczi6WtYa9RiYK5Pidbn7) | [source](reports/lymphocryptovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Lymphocryptovirus Genome Map | [open](https://claude.ai/artifact/3MvHWYS8BNe8w3eM7ADQ6H) | [source](reports/lymphocryptovirus-genome-map.html) | 2026-12-10 |
+
+#### Macavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Macavirus Coverage Audit | [open](https://claude.ai/artifact/KgxKz7r8mUw4ES7dpvakgc) | [source](reports/macavirus-coverage-audit.html) | 2026-12-10 |
+| Macavirus PSSM Registry | [open](https://claude.ai/artifact/5oygaJucb6xCgYQvXSyjRs) | [source](reports/macavirus-pssm-registry.html) | 2026-12-10 |
+| Macavirus String Collapse | [open](https://claude.ai/artifact/MyYsUq5kon11YHPLvVuu49) | [source](reports/macavirus-string-collapse.html) | 2026-12-10 |
+| Macavirus Vocabulary Saturation | [open](https://claude.ai/artifact/2HHEzs7Tb1JQyGTyqZp73w) | [source](reports/macavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Macavirus Genome Map | [open](https://claude.ai/artifact/MorjZzRXKeEN5Agqv3EPFX) | [source](reports/macavirus-genome-map.html) | 2026-12-10 |
+
+#### Manticavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Manticavirus Coverage Audit | [open](https://claude.ai/artifact/5xSUfSz2ZAJ5pAsJSczXuP) | [source](reports/manticavirus-coverage-audit.html) | 2026-12-10 |
+| Manticavirus PSSM Registry | [open](https://claude.ai/artifact/DMHk1RLQPiaNFHL2DWhdyw) | [source](reports/manticavirus-pssm-registry.html) | 2026-12-10 |
+| Manticavirus String Collapse | [open](https://claude.ai/artifact/TwEW3U1x8AYThcFeGfo86y) | [source](reports/manticavirus-string-collapse.html) | 2026-12-10 |
+| Manticavirus Vocabulary Saturation | [open](https://claude.ai/artifact/PpeUoEscTTwe9myp92CLaw) | [source](reports/manticavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Manticavirus Genome Map | [open](https://claude.ai/artifact/F7Tcztd8t1ei49Tbm1FYr1) | [source](reports/manticavirus-genome-map.html) | 2026-12-10 |
+
+#### Mardivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Mardivirus Coverage Audit | [open](https://claude.ai/artifact/TEiZ39VviWFGhdyKSZ6ZZi) | [source](reports/mardivirus-coverage-audit.html) | 2026-12-10 |
+| Mardivirus PSSM Registry | [open](https://claude.ai/artifact/8cnP1d6JLt5zKw9bv5ApMi) | [source](reports/mardivirus-pssm-registry.html) | 2026-12-10 |
+| Mardivirus String Collapse | [open](https://claude.ai/artifact/YE4xtNVYFr5oYLvEy6Btnj) | [source](reports/mardivirus-string-collapse.html) | 2026-12-10 |
+| Mardivirus Vocabulary Saturation | [open](https://claude.ai/artifact/AXQBkmA48KJ7KxwzwDj7p9) | [source](reports/mardivirus-vocabulary-saturation.html) | 2026-12-10 |
+| Mardivirus Genome Map | [open](https://claude.ai/artifact/JsDqob3jmsMy2auDLsWhou) | [source](reports/mardivirus-genome-map.html) | 2026-12-10 |
+
+#### Muromegalovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Muromegalovirus Coverage Audit | [open](https://claude.ai/artifact/FZzgiV3ZTA1xPJdUt2WZX8) | [source](reports/muromegalovirus-coverage-audit.html) | 2026-12-10 |
+| Muromegalovirus PSSM Registry | [open](https://claude.ai/artifact/Xhe8ku3RhdB6vJmMibo2zK) | [source](reports/muromegalovirus-pssm-registry.html) | 2026-12-10 |
+| Muromegalovirus String Collapse | [open](https://claude.ai/artifact/GN3kDwqNt5hAAkKVsAr2Ax) | [source](reports/muromegalovirus-string-collapse.html) | 2026-12-10 |
+| Muromegalovirus Vocabulary Saturation | [open](https://claude.ai/artifact/1RJyCn9SdH4iN2qAmi219c) | [source](reports/muromegalovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Muromegalovirus Genome Map | [open](https://claude.ai/artifact/K5DDtzjka7rzQkKa8XTzhi) | [source](reports/muromegalovirus-genome-map.html) | 2026-12-10 |
+
+#### Percavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Percavirus Coverage Audit | [open](https://claude.ai/artifact/EUPRmkjf8voX9qgsHtayg3) | [source](reports/percavirus-coverage-audit.html) | 2026-12-10 |
+| Percavirus PSSM Registry | [open](https://claude.ai/artifact/HzcAa6xkpuyYYYp1MYAeLk) | [source](reports/percavirus-pssm-registry.html) | 2026-12-10 |
+| Percavirus String Collapse | [open](https://claude.ai/artifact/8arjmBzXhJjd9rTCpeT6UR) | [source](reports/percavirus-string-collapse.html) | 2026-12-10 |
+| Percavirus Vocabulary Saturation | [open](https://claude.ai/artifact/FYcJe44zvdaibicmdW34nn) | [source](reports/percavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Percavirus Genome Map | [open](https://claude.ai/artifact/EzRefwuJp2EbzThyidiL3Q) | [source](reports/percavirus-genome-map.html) | 2026-12-10 |
+
+#### Proboscivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Proboscivirus Coverage Audit | [open](https://claude.ai/artifact/UHZXEBYpk3CGHpkxJBb1RR) | [source](reports/proboscivirus-coverage-audit.html) | 2026-12-10 |
+| Proboscivirus PSSM Registry | [open](https://claude.ai/artifact/Tt2o9RsHWGkV7QFCLhKCCk) | [source](reports/proboscivirus-pssm-registry.html) | 2026-12-10 |
+| Proboscivirus String Collapse | [open](https://claude.ai/artifact/86MUQJkM6jPqJLsvYfWqa3) | [source](reports/proboscivirus-string-collapse.html) | 2026-12-10 |
+| Proboscivirus Vocabulary Saturation | [open](https://claude.ai/artifact/Vmdd2SYpoF4Wo1Yok95Qjj) | [source](reports/proboscivirus-vocabulary-saturation.html) | 2026-12-10 |
+| Proboscivirus Genome Map | [open](https://claude.ai/artifact/Jxhshchmq39DbzogeXLHCZ) | [source](reports/proboscivirus-genome-map.html) | 2026-12-10 |
+
+#### Quwivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Quwivirus Coverage Audit | [open](https://claude.ai/artifact/9j1wQa6PUTdd7FnwQ1jNMw) | [source](reports/quwivirus-coverage-audit.html) | 2026-12-10 |
+| Quwivirus PSSM Registry | [open](https://claude.ai/artifact/XtiK5ggM8QidBVh9WmiGQ6) | [source](reports/quwivirus-pssm-registry.html) | 2026-12-10 |
+| Quwivirus String Collapse | [open](https://claude.ai/artifact/6icAuWUAQpxX8tvjmEGmww) | [source](reports/quwivirus-string-collapse.html) | 2026-12-10 |
+| Quwivirus Vocabulary Saturation | [open](https://claude.ai/artifact/WVhty2e259QyFq6QZHZdz8) | [source](reports/quwivirus-vocabulary-saturation.html) | 2026-12-10 |
+| Quwivirus Genome Map | [open](https://claude.ai/artifact/Bj8z5T5BiGDBYebQmw5HUq) | [source](reports/quwivirus-genome-map.html) | 2026-12-10 |
+
+#### Rhadinovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Rhadinovirus Coverage Audit | [open](https://claude.ai/artifact/5kuVNduBxxDmE4drLiwePN) | [source](reports/rhadinovirus-coverage-audit.html) | 2026-12-10 |
+| Rhadinovirus PSSM Registry | [open](https://claude.ai/artifact/8C1r8BwZzLhApRRQcytbrB) | [source](reports/rhadinovirus-pssm-registry.html) | 2026-12-10 |
+| Rhadinovirus String Collapse | [open](https://claude.ai/artifact/FGSRpM3PC9noaTCN7esUyV) | [source](reports/rhadinovirus-string-collapse.html) | 2026-12-10 |
+| Rhadinovirus Vocabulary Saturation | [open](https://claude.ai/artifact/42ETBQxy8NzC9Z2kwLw8dq) | [source](reports/rhadinovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Rhadinovirus Genome Map | [open](https://claude.ai/artifact/J3QQqTb6NahPqzkptWttXM) | [source](reports/rhadinovirus-genome-map.html) | 2026-12-10 |
+
+#### Roseolovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Roseolovirus Coverage Audit | [open](https://claude.ai/artifact/JebwCQaUXhqYTpcD1bKKZN) | [source](reports/roseolovirus-coverage-audit.html) | 2026-12-10 |
+| Roseolovirus PSSM Registry | [open](https://claude.ai/artifact/NmEUhoVNNtEaMj1osTCc3o) | [source](reports/roseolovirus-pssm-registry.html) | 2026-12-10 |
+| Roseolovirus String Collapse | [open](https://claude.ai/artifact/9UA4qrheUXbJxhmpe9pQ7o) | [source](reports/roseolovirus-string-collapse.html) | 2026-12-10 |
+| Roseolovirus Vocabulary Saturation | [open](https://claude.ai/artifact/MxVi1iwSy9LJTBJd5X6bqA) | [source](reports/roseolovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Roseolovirus Genome Map | [open](https://claude.ai/artifact/6QensAtxUH5PCNFhzMhbuE) | [source](reports/roseolovirus-genome-map.html) | 2026-12-10 |
+
+#### Scutavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Scutavirus Coverage Audit | [open](https://claude.ai/artifact/Lcs55ZDyG1d12vsPK76GLa) | [source](reports/scutavirus-coverage-audit.html) | 2026-12-10 |
+| Scutavirus PSSM Registry | [open](https://claude.ai/artifact/Ai5TT1mEXTBAHsB6suA2JL) | [source](reports/scutavirus-pssm-registry.html) | 2026-12-10 |
+| Scutavirus String Collapse | [open](https://claude.ai/artifact/DNChB7A9KT875jGYKSHopT) | [source](reports/scutavirus-string-collapse.html) | 2026-12-10 |
+| Scutavirus Vocabulary Saturation | [open](https://claude.ai/artifact/9mxQNxEcE74d4ExLEuuJjW) | [source](reports/scutavirus-vocabulary-saturation.html) | 2026-12-10 |
+| Scutavirus Genome Map | [open](https://claude.ai/artifact/8mXssQPgzi5NBcKvPuYv3R) | [source](reports/scutavirus-genome-map.html) | 2026-12-10 |
+
+#### Simplexvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Simplexvirus Coverage Audit | [open](https://claude.ai/artifact/MPQBu8hcEkn6yMRSikaDek) | [source](reports/simplexvirus-coverage-audit.html) | 2026-12-10 |
+| Simplexvirus PSSM Registry | [open](https://claude.ai/artifact/Xr773gLcyTUEkFVRYr9LLN) | [source](reports/simplexvirus-pssm-registry.html) | 2026-12-10 |
+| Simplexvirus String Collapse | [open](https://claude.ai/artifact/SVsQpp5w3njMrjzuLQsfzj) | [source](reports/simplexvirus-string-collapse.html) | 2026-12-10 |
+| Simplexvirus Vocabulary Saturation | [open](https://claude.ai/artifact/KWwBeVc74FuNcAqd3TsiWf) | [source](reports/simplexvirus-vocabulary-saturation.html) | 2026-12-10 |
+| Simplexvirus Genome Map | [open](https://claude.ai/artifact/2QLuWd4XU81zhB3ceKhyZR) | [source](reports/simplexvirus-genome-map.html) | 2026-12-10 |
+
+#### Varicellovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Varicellovirus Coverage Audit | [open](https://claude.ai/artifact/3tGJx5SY4WDupZAx8nR9nV) | [source](reports/varicellovirus-coverage-audit.html) | 2026-12-10 |
+| Varicellovirus PSSM Registry | [open](https://claude.ai/artifact/29cTcZVqoPjemJqB41dKFM) | [source](reports/varicellovirus-pssm-registry.html) | 2026-12-10 |
+| Varicellovirus String Collapse | [open](https://claude.ai/artifact/TSM2P56aurBBRLWQtuqBH9) | [source](reports/varicellovirus-string-collapse.html) | 2026-12-10 |
+| Varicellovirus Vocabulary Saturation | [open](https://claude.ai/artifact/71qfGt391eed41ZCX2Ap1a) | [source](reports/varicellovirus-vocabulary-saturation.html) | 2026-12-10 |
+| Varicellovirus Genome Map | [open](https://claude.ai/artifact/82LEhci3r1zctTsYE1wJCH) | [source](reports/varicellovirus-genome-map.html) | 2026-12-10 |
+
+### Papillomaviridae
+
+#### Alphapapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Alphapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/YSTzZAtP8EvHYa6NEsnzMH) | [source](reports/alphapapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Alphapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/X3fAnbWvPPSLcLMXPsNxAn) | [source](reports/alphapapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Alphapapillomavirus String Collapse | [open](https://claude.ai/artifact/QEBHcHDvwF2s79mj72CNaW) | [source](reports/alphapapillomavirus-string-collapse.html) | 2026-11-26 |
+| Alphapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/PezbpvPjwBABYxN82aF2k4) | [source](reports/alphapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Betapapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Betapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/EnNWJNbcjGBPuMaDtqpRyv) | [source](reports/betapapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Betapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/K7RqnU94mFe9n6gkvW4HeH) | [source](reports/betapapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Betapapillomavirus String Collapse | [open](https://claude.ai/artifact/J6z2kaud9djfE7LD6BerDJ) | [source](reports/betapapillomavirus-string-collapse.html) | 2026-11-26 |
+| Betapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/Kdxn4zBARasmKL1rNfLdw2) | [source](reports/betapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Chipapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Chipapillomavirus Coverage Audit | [open](https://claude.ai/artifact/JXuLQ9yHgnMw2xz9WnPu6a) | [source](reports/chipapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Chipapillomavirus PSSM Registry | [open](https://claude.ai/artifact/E9poUxiDWn7aWoAHcbxRhy) | [source](reports/chipapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Chipapillomavirus String Collapse | [open](https://claude.ai/artifact/CNnhBFv8gMRM7iG9nKNnRQ) | [source](reports/chipapillomavirus-string-collapse.html) | 2026-11-26 |
+| Chipapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/FUwqY13TNRqeTkqqvVbE5g) | [source](reports/chipapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Deltapapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Deltapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/9FS6gDAqbYa9ZJ3pWfqdTC) | [source](reports/deltapapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Deltapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/JcBYKmDtnMMfX7c25oRYAa) | [source](reports/deltapapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Deltapapillomavirus String Collapse | [open](https://claude.ai/artifact/QGWtAfjoDwPXE2S55vdunD) | [source](reports/deltapapillomavirus-string-collapse.html) | 2026-11-26 |
+| Deltapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/RkKPFa1QM4z5xsxzCBpbHp) | [source](reports/deltapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Dyoiotapapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Dyoiotapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/4qVHzGWc18reheha6TAbmA) | [source](reports/dyoiotapapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Dyoiotapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/DcFdWiDpbpMB6R7NtjsfJZ) | [source](reports/dyoiotapapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Dyoiotapapillomavirus String Collapse | [open](https://claude.ai/artifact/Jk3G6d7LRqkzwkcTPrJ3Yn) | [source](reports/dyoiotapapillomavirus-string-collapse.html) | 2026-11-26 |
+| Dyoiotapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/Sk28TPZM24tMA24Ea5VWgg) | [source](reports/dyoiotapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Gammapapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Gammapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/LYE3bn9dxoQyWXzZHg6ju6) | [source](reports/gammapapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Gammapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/WtSHwspwu13yx7XumkFjWD) | [source](reports/gammapapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Gammapapillomavirus String Collapse | [open](https://claude.ai/artifact/Bvuy9bkdm44E8QYZ8MMsLj) | [source](reports/gammapapillomavirus-string-collapse.html) | 2026-11-26 |
+| Gammapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/3NF7N6Tz2N3s1AHoVPB6xA) | [source](reports/gammapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Lambdapapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Lambdapapillomavirus Coverage Audit | [open](https://claude.ai/artifact/4HZcnYzjzviEmJA4r9B9X6) | [source](reports/lambdapapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Lambdapapillomavirus PSSM Registry | [open](https://claude.ai/artifact/KRjbMPujTdk4eLKVzCrEje) | [source](reports/lambdapapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Lambdapapillomavirus String Collapse | [open](https://claude.ai/artifact/WS86xhcSZhxVMy6wMfwjXp) | [source](reports/lambdapapillomavirus-string-collapse.html) | 2026-11-26 |
+| Lambdapapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/JvdPScF6x34V7Ngsgy9bq6) | [source](reports/lambdapapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Pipapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Pipapillomavirus Coverage Audit | [open](https://claude.ai/artifact/F4RqLiXwTPCLSz7zoBiipS) | [source](reports/pipapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Pipapillomavirus PSSM Registry | [open](https://claude.ai/artifact/GFVBtaVfB5aTxDUUHmLfxd) | [source](reports/pipapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Pipapillomavirus String Collapse | [open](https://claude.ai/artifact/T2u57zqLWzZNcYj3WaEjxe) | [source](reports/pipapillomavirus-string-collapse.html) | 2026-11-26 |
+| Pipapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/FNpiMdiFZeWnutbTfqBL5u) | [source](reports/pipapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Taupapillomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Taupapillomavirus Coverage Audit | [open](https://claude.ai/artifact/LTrUoEDJRqKkXDjniCMACh) | [source](reports/taupapillomavirus-coverage-audit.html) | 2026-11-26 |
+| Taupapillomavirus PSSM Registry | [open](https://claude.ai/artifact/KMSCnrxF3E8zgoDm3jj7n6) | [source](reports/taupapillomavirus-pssm-registry.html) | 2026-11-26 |
+| Taupapillomavirus String Collapse | [open](https://claude.ai/artifact/KnDk44HLPd33y8oeWTSiaX) | [source](reports/taupapillomavirus-string-collapse.html) | 2026-11-26 |
+| Taupapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/RKPhU8YP63GoAgu1ft9xC2) | [source](reports/taupapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+#### Xipapillomavirus
 
 | page | live | source | updated |
 |---|---|---|---|
@@ -1739,6 +1021,802 @@ Not made: genome map.
 | Xipapillomavirus PSSM Registry | [open](https://claude.ai/artifact/RG5mnfBQF9e1z3iPu6Vkkv) | [source](reports/xipapillomavirus-pssm-registry.html) | 2026-11-26 |
 | Xipapillomavirus String Collapse | [open](https://claude.ai/artifact/PkWHFqsEHXyFvEAfSEMpXE) | [source](reports/xipapillomavirus-string-collapse.html) | 2026-11-26 |
 | Xipapillomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/9tcM2QUAmWigpae9UyLpBF) | [source](reports/xipapillomavirus-vocabulary-saturation.html) | 2026-11-26 |
+
+Not made: genome map.
+
+### Parvoviridae
+
+#### Amdoparvovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Amdoparvovirus Coverage Audit | [open](https://claude.ai/artifact/DwDcB9syhWAQRbzMP5BB9o) | [source](reports/amdoparvovirus-coverage-audit.html) | 2026-11-17 |
+| Amdoparvovirus String Collapse | [open](https://claude.ai/artifact/PxHeyoB1J2JS6gzPKkpeX7) | [source](reports/amdoparvovirus-string-collapse.html) | 2026-11-02 |
+
+Built but never published, source is here: [PSSM registry](reports/amdoparvovirus-pssm-registry.html), [vocabulary saturation](reports/amdoparvovirus-vocabulary-saturation.html), [genome map](reports/amdoparvovirus-genome-map.html).
+
+#### Bocaparvovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Bocaparvovirus Coverage Audit | [open](https://claude.ai/artifact/JqUwPr1jeg2Qexh1iGZXEh) | [source](reports/bocaparvovirus-coverage-audit.html) | 2026-11-17 |
+| Bocaparvovirus PSSM Registry | [open](https://claude.ai/artifact/Gu41kvU6WiQRrQQGfQS2iq) | [source](reports/bocaparvovirus-pssm-registry.html) | 2026-10-31 |
+| Bocaparvovirus String Collapse | [open](https://claude.ai/artifact/VZJSrH8RoyZhd6DRXLvCSR) | [source](reports/bocaparvovirus-string-collapse.html) | 2026-10-29 |
+| Bocaparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/RRhZe9QT2uziPZDKQSqcZP) | [source](reports/bocaparvovirus-vocabulary-saturation.html) | 2026-10-31 |
+
+Built but never published, source is here: [genome map](reports/bocaparvovirus-genome-map.html).
+
+#### DensovirinaeAmbi
+
+| page | live | source | updated |
+|---|---|---|---|
+| DensovirinaeAmbi Coverage Audit | [open](https://claude.ai/artifact/KwEMFuhTs1Q1CDnbfgHr8G) | [source](reports/densovirinaeambi-coverage-audit.html) | 2026-11-17 |
+| DensovirinaeAmbi String Collapse | [open](https://claude.ai/artifact/L3dvqYNFMgpgMCYdGNBHLw) | [source](reports/densovirinaeambi-string-collapse.html) | 2026-10-29 |
+
+Built but never published, source is here: [PSSM registry](reports/densovirinaeambi-pssm-registry.html), [vocabulary saturation](reports/densovirinaeambi-vocabulary-saturation.html), [genome map](reports/densovirinaeambi-genome-map.html).
+
+#### DensovirinaeMono
+
+| page | live | source | updated |
+|---|---|---|---|
+| DensovirinaeMono Coverage Audit | [open](https://claude.ai/artifact/Nx6tVfTiXDRPF2LrHdKKgV) | [source](reports/densovirinaemono-coverage-audit.html) | 2026-11-17 |
+| DensovirinaeMono PSSM Registry | [open](https://claude.ai/artifact/VGQzYmcXAUzaRhK1FR3oid) | [source](reports/densovirinaemono-pssm-registry.html) | 2026-10-31 |
+| DensovirinaeMono String Collapse | [open](https://claude.ai/artifact/W8KtrAP7RKtxyPFnc7b8f6) | [source](reports/densovirinaemono-string-collapse.html) | 2026-10-29 |
+| DensovirinaeMono Vocabulary Saturation | [open](https://claude.ai/artifact/Kz2VW7uAUBXqhrzbUWVG5c) | [source](reports/densovirinaemono-vocabulary-saturation.html) | 2026-10-31 |
+
+Built but never published, source is here: [genome map](reports/densovirinaemono-genome-map.html).
+
+#### Dependoparvovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Dependoparvovirus Coverage Audit | [open](https://claude.ai/artifact/DQHm1ikoc4QR8R74LLryKB) | [source](reports/dependoparvovirus-coverage-audit.html) | 2026-11-17 |
+| Dependoparvovirus PSSM Registry | [open](https://claude.ai/artifact/FgbPhV6JWJF3vEuGmAzhJV) | [source](reports/dependoparvovirus-pssm-registry.html) | 2026-10-31 |
+| Dependoparvovirus String Collapse | [open](https://claude.ai/artifact/2yjAcCjsvQdjp7BYYsw7by) | [source](reports/dependoparvovirus-string-collapse.html) | 2026-10-29 |
+| Dependoparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/H8oTo9CBskJLahQgv7EUC9) | [source](reports/dependoparvovirus-vocabulary-saturation.html) | 2026-11-02 |
+
+Built but never published, source is here: [genome map](reports/dependoparvovirus-genome-map.html).
+
+#### Erythroparvovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Erythroparvovirus Coverage Audit | [open](https://claude.ai/artifact/RZgn2R3Jjfwuk25Utfkbng) | [source](reports/erythroparvovirus-coverage-audit.html) | 2026-11-17 |
+| Erythroparvovirus PSSM Registry | [open](https://claude.ai/artifact/WDMKiEgje5D3zPZFQnKVkL) | [source](reports/erythroparvovirus-pssm-registry.html) | 2026-10-31 |
+| Erythroparvovirus String Collapse | [open](https://claude.ai/artifact/3MvexZCs6HE9mQQpADMAyd) | [source](reports/erythroparvovirus-string-collapse.html) | 2026-10-29 |
+| Erythroparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/CmWhNFFMrSNrwfu7QLvRUQ) | [source](reports/erythroparvovirus-vocabulary-saturation.html) | 2026-10-31 |
+
+Built but never published, source is here: [genome map](reports/erythroparvovirus-genome-map.html).
+
+#### Hamaparvovirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Hamaparvovirinae Coverage Audit | [open](https://claude.ai/artifact/1UrnLiaRuZqyeyVTvAGmaj) | [source](reports/hamaparvovirinae-coverage-audit.html) | 2026-11-17 |
+| Hamaparvovirinae PSSM Registry | [open](https://claude.ai/artifact/CtjGdJYec31tJVRsbtAtEW) | [source](reports/hamaparvovirinae-pssm-registry.html) | 2026-10-31 |
+| Hamaparvovirinae String Collapse | [open](https://claude.ai/artifact/5EfjTxcX3VK5VJtJZRHebN) | [source](reports/hamaparvovirinae-string-collapse.html) | 2026-10-29 |
+| Hamaparvovirinae Vocabulary Saturation | [open](https://claude.ai/artifact/XqSG3kZMFmgbRmsKuGhvGd) | [source](reports/hamaparvovirinae-vocabulary-saturation.html) | 2026-10-31 |
+
+Built but never published, source is here: [genome map](reports/hamaparvovirinae-genome-map.html).
+
+#### Protoparvovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Protoparvovirus Coverage Audit | [open](https://claude.ai/artifact/Wxh3ffuYKmHzqnFNxzMsfE) | [source](reports/protoparvovirus-coverage-audit.html) | 2026-11-17 |
+| Protoparvovirus String Collapse | [open](https://claude.ai/artifact/KBU1KeEYqBDGco27VKRx1T) | [source](reports/protoparvovirus-string-collapse.html) | 2026-10-29 |
+
+Built but never published, source is here: [PSSM registry](reports/protoparvovirus-pssm-registry.html), [vocabulary saturation](reports/protoparvovirus-vocabulary-saturation.html), [genome map](reports/protoparvovirus-genome-map.html).
+
+#### TetraCopiparvovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| TetraCopiparvovirus Coverage Audit | [open](https://claude.ai/artifact/AwAe6qNhui1fPRsezQY3Wd) | [source](reports/tetracopiparvovirus-coverage-audit.html) | 2026-11-17 |
+| TetraCopiparvovirus PSSM Registry | [open](https://claude.ai/artifact/8cma1NsgkTSgH6zD3oJkMv) | [source](reports/tetracopiparvovirus-pssm-registry.html) | 2026-10-31 |
+| TetraCopiparvovirus String Collapse | [open](https://claude.ai/artifact/FDA8eW1GAFMUnaQRTB6eoq) | [source](reports/tetracopiparvovirus-string-collapse.html) | 2026-10-29 |
+| TetraCopiparvovirus Vocabulary Saturation | [open](https://claude.ai/artifact/B2b8bZqe2en9vgBipMsTDY) | [source](reports/tetracopiparvovirus-vocabulary-saturation.html) | 2026-10-31 |
+
+Built but never published, source is here: [genome map](reports/tetracopiparvovirus-genome-map.html).
+
+### Pestiviridae
+
+#### Pestiviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Pestiviridae Coverage Audit | [open](https://claude.ai/artifact/LEF7bVuNmTvA8vs94ptF26) | [source](reports/pestiviridae-coverage-audit.html) | 2026-11-02 |
+| Pestiviridae PSSM Registry | [open](https://claude.ai/artifact/9UrwQLi5mBSkVmB4UrtLJm) | [source](reports/pestiviridae-pssm-registry.html) | 2026-09-24 |
+| Pestiviridae String Collapse | [open](https://claude.ai/artifact/2wDv9SfmPrtHWSch4gek5c) | [source](reports/pestiviridae-string-collapse.html) | 2026-09-24 |
+| Pestiviridae Vocabulary Saturation | [open](https://claude.ai/artifact/KcbRvV3YqDZWutCDNEWkxh) | [source](reports/pestiviridae-vocabulary-saturation.html) | 2026-09-24 |
+
+Not made: genome map.
+
+### Picobirnaviridae
+
+#### Picobirnaviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Picobirnaviridae Coverage Audit | [open](https://claude.ai/artifact/FCnZ2syzgodd8eXE1cpW3g) | [source](reports/picobirnaviridae-coverage-audit.html) | 2026-11-17 |
+| Picobirnaviridae -- picobirnaviruses PSSM Registry | [open](https://claude.ai/artifact/KSMyiocg9iYnm6s6LS3LpY) | [source](reports/picobirnaviridae-pssm-registry.html) | 2026-11-17 |
+| Picobirnaviridae -- picobirnaviruses String Collapse | [open](https://claude.ai/artifact/TjLjMkHCf1Lodub3LWzYKq) | [source](reports/picobirnaviridae-string-collapse.html) | 2026-11-17 |
+| Picobirnaviridae -- picobirnaviruses Vocabulary Saturation | [open](https://claude.ai/artifact/MA8nCTqMGGp2Loy4W4LNHM) | [source](reports/picobirnaviridae-vocabulary-saturation.html) | 2026-11-17 |
+| Picobirnaviridae Genome Map | [open](https://claude.ai/artifact/2sMCcX1C1gnjUmdFyLzute) | [source](reports/picobirnaviridae-genome-map.html) | 2026-11-18 |
+
+### Picornaviridae
+
+#### Aphthovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Aphthovirus Coverage Audit | [open](https://claude.ai/artifact/1ZtduTvq8yXtbpb1CxTyex) | [source](reports/aphthovirus-coverage-audit.html) | 2026-11-02 |
+| Aphthovirus PSSM Registry | [open](https://claude.ai/artifact/9tbrUrJKKq41HT6MS88stL) | [source](reports/aphthovirus-pssm-registry.html) | 2026-10-05 |
+| Aphthovirus String Collapse | [open](https://claude.ai/artifact/KdaADibFPANEzfuUFHPFKn) | [source](reports/aphthovirus-string-collapse.html) | 2026-10-05 |
+| Aphthovirus Vocabulary Saturation | [open](https://claude.ai/artifact/VG7VGspxEMqfRJvTUNJwzo) | [source](reports/aphthovirus-vocabulary-saturation.html) | 2026-10-05 |
+
+Not made: genome map.
+
+#### Avihepatovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Avihepatovirus Coverage Audit | [open](https://claude.ai/artifact/AUmXPWzEr4vCreQShkZsrz) | [source](reports/avihepatovirus-coverage-audit.html) | 2026-11-02 |
+| Avihepatovirus PSSM Registry | [open](https://claude.ai/artifact/JFVvSbRmU1Fv6nq7Wqi7gC) | [source](reports/avihepatovirus-pssm-registry.html) | 2026-10-04 |
+| Avihepatovirus String Collapse | [open](https://claude.ai/artifact/6RHPEZykKvhFBP9wrrH1qU) | [source](reports/avihepatovirus-string-collapse.html) | 2026-10-04 |
+| Avihepatovirus Vocabulary Saturation | [open](https://claude.ai/artifact/P3wF6BgumacJUGYqZ4v7X8) | [source](reports/avihepatovirus-vocabulary-saturation.html) | 2026-10-04 |
+
+Not made: genome map.
+
+#### Cardiovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Cardiovirus Coverage Audit | [open](https://claude.ai/artifact/CWpYjvdg3sbjLaRp68LFti) | [source](reports/cardiovirus-coverage-audit.html) | 2026-11-02 |
+| Cardiovirus PSSM Registry | [open](https://claude.ai/artifact/WuCYigqaWqd7yeoyQ4PMN5) | [source](reports/cardiovirus-pssm-registry.html) | 2026-10-04 |
+| Cardiovirus String Collapse | [open](https://claude.ai/artifact/44d26MFMAYpvzfoKyDjqS7) | [source](reports/cardiovirus-string-collapse.html) | 2026-10-04 |
+| Cardiovirus Vocabulary Saturation | [open](https://claude.ai/artifact/SiYcBoWrvoLUSpYcuBk47P) | [source](reports/cardiovirus-vocabulary-saturation.html) | 2026-10-04 |
+
+Not made: genome map.
+
+#### Enterovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Enterovirus Coverage Audit | [open](https://claude.ai/artifact/ABCfyDMkAY9UscvKzVQBkk) | [source](reports/enterovirus-coverage-audit.html) | 2026-11-02 |
+| Enterovirus PSSM Registry | [open](https://claude.ai/artifact/U5iDzUcPAhDqpGXnv1qEiQ) | [source](reports/enterovirus-pssm-registry.html) | 2026-10-05 |
+| Enterovirus String Collapse | [open](https://claude.ai/artifact/6iXjyobG19rthE7t53XumV) | [source](reports/enterovirus-string-collapse.html) | 2026-10-05 |
+| Enterovirus Vocabulary Saturation | [open](https://claude.ai/artifact/MwEpMLxryNdhDAyzvpvyC2) | [source](reports/enterovirus-vocabulary-saturation.html) | 2026-10-05 |
+
+Not made: genome map.
+
+#### Hepatovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Hepatovirus Coverage Audit | [open](https://claude.ai/artifact/4EgbaxJcXnos8VjP5o5qwq) | [source](reports/hepatovirus-coverage-audit.html) | 2026-11-02 |
+| Hepatovirus PSSM Registry | [open](https://claude.ai/artifact/HPeVWDKLb1684L7Lksqrug) | [source](reports/hepatovirus-pssm-registry.html) | 2026-10-05 |
+| Hepatovirus String Collapse | [open](https://claude.ai/artifact/93JNSJkTL6tnxWAqqh1Ehj) | [source](reports/hepatovirus-string-collapse.html) | 2026-10-05 |
+| Hepatovirus Vocabulary Saturation | [open](https://claude.ai/artifact/BExLQ7zj3sT4KhFebPsmqK) | [source](reports/hepatovirus-vocabulary-saturation.html) | 2026-10-05 |
+
+Not made: genome map.
+
+#### Kobuvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Kobuvirus Coverage Audit | [open](https://claude.ai/artifact/644ijYfi9wT8E9YRUkxu31) | [source](reports/kobuvirus-coverage-audit.html) | 2026-11-02 |
+| Kobuvirus PSSM Registry | [open](https://claude.ai/artifact/HXpLhyF1AdFbSbKPFcLgEp) | [source](reports/kobuvirus-pssm-registry.html) | 2026-10-05 |
+| Kobuvirus String Collapse | [open](https://claude.ai/artifact/G5BNV47HTuCKGDHstSCYkD) | [source](reports/kobuvirus-string-collapse.html) | 2026-10-05 |
+| Kobuvirus Vocabulary Saturation | [open](https://claude.ai/artifact/JT8vdj6PBbm31asVQdHxGZ) | [source](reports/kobuvirus-vocabulary-saturation.html) | 2026-10-05 |
+
+Not made: genome map.
+
+#### PICO_LDR_VP0
+
+| page | live | source | updated |
+|---|---|---|---|
+| PICO_LDR_VP0 Coverage Audit | [open](https://claude.ai/artifact/RYMzkjW5JdUu8pHae7eBUz) | [source](reports/pico_ldr_vp0-coverage-audit.html) | 2026-11-02 |
+| PICO_LDR_VP0 PSSM Registry | [open](https://claude.ai/artifact/D3DZs4rxzkWXYR8PgSi7Lf) | [source](reports/pico_ldr_vp0-pssm-registry.html) | 2026-10-06 |
+| PICO_LDR_VP0 String Collapse | [open](https://claude.ai/artifact/DsaQvYVYzTqnmZvFZ93BUc) | [source](reports/pico_ldr_vp0-string-collapse.html) | 2026-10-06 |
+| PICO_LDR_VP0 Vocabulary Saturation | [open](https://claude.ai/artifact/X1n5W5t98hjUZTriS1tFdk) | [source](reports/pico_ldr_vp0-vocabulary-saturation.html) | 2026-10-06 |
+
+Not made: genome map.
+
+#### PICO_LDR_VP4
+
+| page | live | source | updated |
+|---|---|---|---|
+| PICO_LDR_VP4 Coverage Audit | [open](https://claude.ai/artifact/B2Hy5H5UF7VbawdnjMMQCU) | [source](reports/pico_ldr_vp4-coverage-audit.html) | 2026-11-02 |
+| PICO_LDR_VP4 PSSM Registry | [open](https://claude.ai/artifact/Pfmpmk7RFRSj9pYXsL4qPZ) | [source](reports/pico_ldr_vp4-pssm-registry.html) | 2026-10-06 |
+| PICO_LDR_VP4 String Collapse | [open](https://claude.ai/artifact/LVc4VEW9iCpooM6ou4iyu7) | [source](reports/pico_ldr_vp4-string-collapse.html) | 2026-10-06 |
+| PICO_LDR_VP4 Vocabulary Saturation | [open](https://claude.ai/artifact/DsoiNuENyGrBgh1tb7TUuy) | [source](reports/pico_ldr_vp4-vocabulary-saturation.html) | 2026-10-06 |
+
+Not made: genome map.
+
+#### PICO_NOLDR_VP0
+
+| page | live | source | updated |
+|---|---|---|---|
+| PICO_NOLDR_VP0 Coverage Audit | [open](https://claude.ai/artifact/3sFkz4f99xuw9FGSzgxE8Z) | [source](reports/pico_noldr_vp0-coverage-audit.html) | 2026-11-02 |
+| PICO_NOLDR_VP0 PSSM Registry | [open](https://claude.ai/artifact/Lr9uABqCQZxhBqiw83BJSS) | [source](reports/pico_noldr_vp0-pssm-registry.html) | 2026-10-06 |
+| PICO_NOLDR_VP0 String Collapse | [open](https://claude.ai/artifact/FPxCxJr26eRtF8PJY8wH4p) | [source](reports/pico_noldr_vp0-string-collapse.html) | 2026-10-06 |
+| PICO_NOLDR_VP0 Vocabulary Saturation | [open](https://claude.ai/artifact/MQxP6qyN2pCqry717Y5ehK) | [source](reports/pico_noldr_vp0-vocabulary-saturation.html) | 2026-10-06 |
+
+Not made: genome map.
+
+#### PICO_NOLDR_VP4
+
+| page | live | source | updated |
+|---|---|---|---|
+| PICO_NOLDR_VP4 Coverage Audit | [open](https://claude.ai/artifact/3Ky6NnngVVgqbc2vTJxL1g) | [source](reports/pico_noldr_vp4-coverage-audit.html) | 2026-11-02 |
+| PICO_NOLDR_VP4 PSSM Registry | [open](https://claude.ai/artifact/CgHakkLnCawRjWZdawJwWB) | [source](reports/pico_noldr_vp4-pssm-registry.html) | 2026-10-06 |
+| PICO_NOLDR_VP4 String Collapse | [open](https://claude.ai/artifact/D4ncL6xGyYttgDBcpqDJzF) | [source](reports/pico_noldr_vp4-string-collapse.html) | 2026-10-06 |
+| PICO_NOLDR_VP4 Vocabulary Saturation | [open](https://claude.ai/artifact/4PMpusDUm7dpDGq1Pp2pxL) | [source](reports/pico_noldr_vp4-vocabulary-saturation.html) | 2026-10-06 |
+
+Not made: genome map.
+
+#### Parechovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Parechovirus Coverage Audit | [open](https://claude.ai/artifact/V6xRs6ePghUPkaTX1SyuBL) | [source](reports/parechovirus-coverage-audit.html) | 2026-11-02 |
+| Parechovirus PSSM Registry | [open](https://claude.ai/artifact/GYiXCX6ammFZUqqK7MbNWs) | [source](reports/parechovirus-pssm-registry.html) | 2026-10-05 |
+| Parechovirus String Collapse | [open](https://claude.ai/artifact/EUx6FLSssTPNRWJ7FcDyL6) | [source](reports/parechovirus-string-collapse.html) | 2026-10-05 |
+| Parechovirus Vocabulary Saturation | [open](https://claude.ai/artifact/6xMJKTWE3i5FXH8yFXBUBf) | [source](reports/parechovirus-vocabulary-saturation.html) | 2026-10-05 |
+
+Not made: genome map.
+
+#### Sapelovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Sapelovirus Coverage Audit | [open](https://claude.ai/artifact/88yMxbSKFycQvTt6m6NvZ2) | [source](reports/sapelovirus-coverage-audit.html) | 2026-11-02 |
+| Sapelovirus PSSM Registry | [open](https://claude.ai/artifact/R3NPTkzAW38A1af9UtGrT1) | [source](reports/sapelovirus-pssm-registry.html) | 2026-10-05 |
+| Sapelovirus String Collapse | [open](https://claude.ai/artifact/57VNf18a2R6sdpqC3k3JAR) | [source](reports/sapelovirus-string-collapse.html) | 2026-10-05 |
+| Sapelovirus Vocabulary Saturation | [open](https://claude.ai/artifact/5pNjSX9oLvh83MCHYMoC6z) | [source](reports/sapelovirus-vocabulary-saturation.html) | 2026-10-05 |
+
+Not made: genome map.
+
+#### Senecavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Senecavirus Coverage Audit | [open](https://claude.ai/artifact/Xr21mDLyZzcSebbLyeU1T7) | [source](reports/senecavirus-coverage-audit.html) | 2026-11-02 |
+| Senecavirus PSSM Registry | [open](https://claude.ai/artifact/XJMxY4EvPdae8nU5LNiJfq) | [source](reports/senecavirus-pssm-registry.html) | 2026-10-05 |
+| Senecavirus String Collapse | [open](https://claude.ai/artifact/Tbtxi52p4gQ7wdFwbsTPLq) | [source](reports/senecavirus-string-collapse.html) | 2026-10-05 |
+| Senecavirus Vocabulary Saturation | [open](https://claude.ai/artifact/5mSFF5p1EuhXYZo5UgtXYZ) | [source](reports/senecavirus-vocabulary-saturation.html) | 2026-10-05 |
+
+Not made: genome map.
+
+#### Teschovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Teschovirus Coverage Audit | [open](https://claude.ai/artifact/F8oSMsDPAmjyKa6UdBAWzs) | [source](reports/teschovirus-coverage-audit.html) | 2026-11-02 |
+| Teschovirus PSSM Registry | [open](https://claude.ai/artifact/47kPusTAJBhgyiPTUpU6Xb) | [source](reports/teschovirus-pssm-registry.html) | 2026-10-04 |
+| Teschovirus String Collapse | [open](https://claude.ai/artifact/JSViGsXAn6XASMFFEnbaHE) | [source](reports/teschovirus-string-collapse.html) | 2026-10-04 |
+| Teschovirus Vocabulary Saturation | [open](https://claude.ai/artifact/UggapRU4xjDyfPTh9GZTmz) | [source](reports/teschovirus-vocabulary-saturation.html) | 2026-10-04 |
+
+Not made: genome map.
+
+### Polyomaviridae
+
+#### Alphapolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Alphapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/K6uXFdydyZw9gWPJFiTxLW) | [source](reports/alphapolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Alphapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/47JC1yKci7fGgE1iJ9wHwV) | [source](reports/alphapolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Alphapolyomavirus String Collapse | [open](https://claude.ai/artifact/MJy1hrpSB7CnnWmFDrRS7v) | [source](reports/alphapolyomavirus-string-collapse.html) | 2026-12-01 |
+| Alphapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/SZjtb97pSvbHMJZHa9h4aL) | [source](reports/alphapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Alphapolyomavirus Genome Map | [open](https://claude.ai/artifact/SArjXHRhCNeVRV1eVpi29i) | [source](reports/alphapolyomavirus-genome-map.html) | 2026-12-01 |
+
+#### Betapolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Betapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/ExbKEDpkjUjVL1VLr6Z9KN) | [source](reports/betapolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Betapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/JYTY3jLq3YkjwGRYGNLHrV) | [source](reports/betapolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Betapolyomavirus String Collapse | [open](https://claude.ai/artifact/SJLuxL58iBcvWrQeiXpS41) | [source](reports/betapolyomavirus-string-collapse.html) | 2026-12-01 |
+| Betapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/6eGCMbSwhM5RvRFCvqkqZz) | [source](reports/betapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Betapolyomavirus Genome Map | [open](https://claude.ai/artifact/X3wzsr4nxv5rBGLXEQuJE2) | [source](reports/betapolyomavirus-genome-map.html) | 2026-12-01 |
+
+#### Deltapolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Deltapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/6i73YKWrxppX2U3K3NLqBG) | [source](reports/deltapolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Deltapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/JrDdrkht1JGZaeuATJnaD6) | [source](reports/deltapolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Deltapolyomavirus String Collapse | [open](https://claude.ai/artifact/MWqM22auBzDkPhzCd54ozE) | [source](reports/deltapolyomavirus-string-collapse.html) | 2026-12-01 |
+| Deltapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/PaNQZmMqabwg67sSmZ4mTd) | [source](reports/deltapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Deltapolyomavirus Genome Map | [open](https://claude.ai/artifact/NZkTzadLfGMTzDQD2cuSRc) | [source](reports/deltapolyomavirus-genome-map.html) | 2026-12-01 |
+
+#### Epsilonpolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Epsilonpolyomavirus Coverage Audit | [open](https://claude.ai/artifact/J58PzPHoW2GtHm49MDkaks) | [source](reports/epsilonpolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Epsilonpolyomavirus PSSM Registry | [open](https://claude.ai/artifact/RJMcGpQ714LHTMHUQvPQQL) | [source](reports/epsilonpolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Epsilonpolyomavirus String Collapse | [open](https://claude.ai/artifact/EszuDSW3j5foe3UmD1Vs4P) | [source](reports/epsilonpolyomavirus-string-collapse.html) | 2026-12-01 |
+| Epsilonpolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/Q2TAib8VoLewESjow6dGvx) | [source](reports/epsilonpolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Epsilonpolyomavirus Genome Map | [open](https://claude.ai/artifact/V8RVGLUWucpeFA3acuT9pB) | [source](reports/epsilonpolyomavirus-genome-map.html) | 2026-12-01 |
+
+#### Gammapolyomavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Gammapolyomavirus Coverage Audit | [open](https://claude.ai/artifact/N8XEgw8e19bv6v1xqRKLF8) | [source](reports/gammapolyomavirus-coverage-audit.html) | 2026-12-01 |
+| Gammapolyomavirus PSSM Registry | [open](https://claude.ai/artifact/18pLPCuhEXufKkitEz1MCd) | [source](reports/gammapolyomavirus-pssm-registry.html) | 2026-12-01 |
+| Gammapolyomavirus String Collapse | [open](https://claude.ai/artifact/Pcw7GGP1Cpy7wkHzJaGnag) | [source](reports/gammapolyomavirus-string-collapse.html) | 2026-12-01 |
+| Gammapolyomavirus Vocabulary Saturation | [open](https://claude.ai/artifact/DyU2YHhsbgvtur8NpjL3BZ) | [source](reports/gammapolyomavirus-vocabulary-saturation.html) | 2026-12-01 |
+| Gammapolyomavirus Genome Map | [open](https://claude.ai/artifact/Unk81XDo2U2oxWhCZrFvWL) | [source](reports/gammapolyomavirus-genome-map.html) | 2026-12-01 |
+
+### Poxviridae
+
+#### Avipoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Avipoxvirus Coverage Audit | [open](https://claude.ai/artifact/BDRMAVMP98CKwKwnotdR9m) | [source](reports/avipoxvirus-coverage-audit.html) | 2026-12-15 |
+| Avipoxvirus PSSM Registry | [open](https://claude.ai/artifact/7rXVBPRZdqv2AMNAiHtdJi) | [source](reports/avipoxvirus-pssm-registry.html) | 2026-12-15 |
+| Avipoxvirus String Collapse | [open](https://claude.ai/artifact/SZphzSgYuCKBMoRnmsmNsq) | [source](reports/avipoxvirus-string-collapse.html) | 2026-12-15 |
+| Avipoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/Qos71MHgeSYmtsnF9Yvaro) | [source](reports/avipoxvirus-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/avipoxvirus-genome-map.html).
+
+#### CapriGroup
+
+| page | live | source | updated |
+|---|---|---|---|
+| CapriGroup Coverage Audit | [open](https://claude.ai/artifact/Kn8QK2zW9s53S7YBBxPMdq) | [source](reports/caprigroup-coverage-audit.html) | 2026-12-15 |
+| CapriGroup PSSM Registry | [open](https://claude.ai/artifact/6sAgxK2rCptWb2F8cDmVaS) | [source](reports/caprigroup-pssm-registry.html) | 2026-12-15 |
+| CapriGroup String Collapse | [open](https://claude.ai/artifact/GDFSBSxLFbMocandTmAUPg) | [source](reports/caprigroup-string-collapse.html) | 2026-12-15 |
+| CapriGroup Vocabulary Saturation | [open](https://claude.ai/artifact/8RrSSmbtxykWLZWnUip4UH) | [source](reports/caprigroup-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/caprigroup-genome-map.html).
+
+#### Centapoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Centapoxvirus Coverage Audit | [open](https://claude.ai/artifact/47FyRHWZxaWkh3bKXS8Dti) | [source](reports/centapoxvirus-coverage-audit.html) | 2026-12-15 |
+| Centapoxvirus PSSM Registry | [open](https://claude.ai/artifact/TLZneBDWH8ostEk2nmKpfg) | [source](reports/centapoxvirus-pssm-registry.html) | 2026-12-15 |
+| Centapoxvirus String Collapse | [open](https://claude.ai/artifact/VvKpHRU7xGYfbQowLHERhY) | [source](reports/centapoxvirus-string-collapse.html) | 2026-12-15 |
+| Centapoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/PU27a5P6BqW6Y79rNdNgox) | [source](reports/centapoxvirus-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/centapoxvirus-genome-map.html).
+
+#### Crocodylidpoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Crocodylidpoxvirus Coverage Audit | [open](https://claude.ai/artifact/R246QtKcrbgrsBsT1EgDPa) | [source](reports/crocodylidpoxvirus-coverage-audit.html) | 2026-12-15 |
+| Crocodylidpoxvirus PSSM Registry | [open](https://claude.ai/artifact/UPciYAnuRimAL1mrJAdEU8) | [source](reports/crocodylidpoxvirus-pssm-registry.html) | 2026-12-15 |
+| Crocodylidpoxvirus String Collapse | [open](https://claude.ai/artifact/UuFAqwjySpmfumGPGuyMtC) | [source](reports/crocodylidpoxvirus-string-collapse.html) | 2026-12-15 |
+| Crocodylidpoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/YKN57JJPXYwZWtUEfDowo7) | [source](reports/crocodylidpoxvirus-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/crocodylidpoxvirus-genome-map.html).
+
+#### Entomopoxvirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Entomopoxvirinae Coverage Audit | [open](https://claude.ai/artifact/36hbVufwbuy62V7oUcAMMd) | [source](reports/entomopoxvirinae-coverage-audit.html) | 2026-12-15 |
+| Entomopoxvirinae PSSM Registry | [open](https://claude.ai/artifact/VXXoB5eJSzxzezMHHSnybd) | [source](reports/entomopoxvirinae-pssm-registry.html) | 2026-12-15 |
+| Entomopoxvirinae String Collapse | [open](https://claude.ai/artifact/6CiLtTqCCiMQvF58uNUdAL) | [source](reports/entomopoxvirinae-string-collapse.html) | 2026-12-15 |
+| Entomopoxvirinae Vocabulary Saturation | [open](https://claude.ai/artifact/XaUQKemRW2yXWZGeFxonH8) | [source](reports/entomopoxvirinae-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/entomopoxvirinae-genome-map.html).
+
+#### Epsilonentomopoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Epsilonentomopoxvirus Coverage Audit | [open](https://claude.ai/artifact/JAK2FC9bjumfjzTJpZRrDB) | [source](reports/epsilonentomopoxvirus-coverage-audit.html) | 2026-12-15 |
+| Epsilonentomopoxvirus PSSM Registry | [open](https://claude.ai/artifact/4AkottMvopLN9hHqvXZdYj) | [source](reports/epsilonentomopoxvirus-pssm-registry.html) | 2026-12-15 |
+| Epsilonentomopoxvirus String Collapse | [open](https://claude.ai/artifact/GXLMe4XDzSEEmmjaCUBH7Q) | [source](reports/epsilonentomopoxvirus-string-collapse.html) | 2026-12-15 |
+| Epsilonentomopoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/5wVgs7yEFTs6BEwacc6KXj) | [source](reports/epsilonentomopoxvirus-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/epsilonentomopoxvirus-genome-map.html).
+
+#### Molluscipoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Molluscipoxvirus Coverage Audit | [open](https://claude.ai/artifact/VKVjFTsMz5McAscaGs711k) | [source](reports/molluscipoxvirus-coverage-audit.html) | 2026-12-15 |
+| Molluscipoxvirus PSSM Registry | [open](https://claude.ai/artifact/6EtN7jN41GAmaT84BfEMqT) | [source](reports/molluscipoxvirus-pssm-registry.html) | 2026-12-15 |
+| Molluscipoxvirus String Collapse | [open](https://claude.ai/artifact/7GoLa6PTNuQ4b7umrKTfBR) | [source](reports/molluscipoxvirus-string-collapse.html) | 2026-12-15 |
+| Molluscipoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/7ZeWkHhvtR2XCa7XwCVBNi) | [source](reports/molluscipoxvirus-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/molluscipoxvirus-genome-map.html).
+
+#### Orthopoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Orthopoxvirus Coverage Audit | [open](https://claude.ai/artifact/Y5GwNLLbTgg2tr61kXwtnq) | [source](reports/orthopoxvirus-coverage-audit.html) | 2026-12-15 |
+| Orthopoxvirus PSSM Registry | [open](https://claude.ai/artifact/4EzQVr4LTdUgjX7XGMURG7) | [source](reports/orthopoxvirus-pssm-registry.html) | 2026-12-15 |
+| Orthopoxvirus String Collapse | [open](https://claude.ai/artifact/UBoVBAFf1D8deKArh1vSZ8) | [source](reports/orthopoxvirus-string-collapse.html) | 2026-12-15 |
+| Orthopoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/KucrKei7X7CUZBebz8XNfn) | [source](reports/orthopoxvirus-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/orthopoxvirus-genome-map.html).
+
+#### Parapoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Parapoxvirus Coverage Audit | [open](https://claude.ai/artifact/V7XcwnYfn5g1RLvnsmNpGP) | [source](reports/parapoxvirus-coverage-audit.html) | 2026-12-15 |
+| Parapoxvirus PSSM Registry | [open](https://claude.ai/artifact/4sg7rxhipEhsUiVUTFkAri) | [source](reports/parapoxvirus-pssm-registry.html) | 2026-12-15 |
+| Parapoxvirus String Collapse | [open](https://claude.ai/artifact/XUBd6THDmJA7vBbLrzh4Hq) | [source](reports/parapoxvirus-string-collapse.html) | 2026-12-15 |
+| Parapoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/HBVkNQYarbAJ2zYcyFJLY6) | [source](reports/parapoxvirus-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/parapoxvirus-genome-map.html).
+
+#### Salmonpoxvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Salmonpoxvirus Coverage Audit | [open](https://claude.ai/artifact/PYohf7yWMpfdzU1kyDLDgS) | [source](reports/salmonpoxvirus-coverage-audit.html) | 2026-12-15 |
+| Salmonpoxvirus PSSM Registry | [open](https://claude.ai/artifact/5JztV1gXNUA8g2Yo21T1nq) | [source](reports/salmonpoxvirus-pssm-registry.html) | 2026-12-15 |
+| Salmonpoxvirus String Collapse | [open](https://claude.ai/artifact/KfV9WxrFa1P5LKvnhPQ4nj) | [source](reports/salmonpoxvirus-string-collapse.html) | 2026-12-15 |
+| Salmonpoxvirus Vocabulary Saturation | [open](https://claude.ai/artifact/LTrvj5EE8RN5moMgs1cL1a) | [source](reports/salmonpoxvirus-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/salmonpoxvirus-genome-map.html).
+
+#### SmallMammalpox
+
+| page | live | source | updated |
+|---|---|---|---|
+| SmallMammalpox Coverage Audit | [open](https://claude.ai/artifact/YT3hjbWVH6koWQBPgxq2jo) | [source](reports/smallmammalpox-coverage-audit.html) | 2026-12-15 |
+| SmallMammalpox PSSM Registry | [open](https://claude.ai/artifact/HYvYrCj82fkmNYZzukdFvj) | [source](reports/smallmammalpox-pssm-registry.html) | 2026-12-15 |
+| SmallMammalpox String Collapse | [open](https://claude.ai/artifact/PZsgrQbVgJDrggdfYSxgbY) | [source](reports/smallmammalpox-string-collapse.html) | 2026-12-15 |
+| SmallMammalpox Vocabulary Saturation | [open](https://claude.ai/artifact/9WAwXDk8ePUyCMReWA1G81) | [source](reports/smallmammalpox-vocabulary-saturation.html) | 2026-12-15 |
+
+Built but never published, source is here: [genome map](reports/smallmammalpox-genome-map.html).
+
+### Redondoviridae
+
+#### Redondoviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Redondoviridae Coverage Audit | [open](https://claude.ai/artifact/TDmibVap8Ayw5maJyhhmMh) | [source](reports/redondoviridae-coverage-audit.html) | 2026-12-02 |
+| Redondoviridae PSSM Registry | [open](https://claude.ai/artifact/TobpXPzSKpy4KFygncLiiV) | [source](reports/redondoviridae-pssm-registry.html) | 2026-12-02 |
+| Redondoviridae String Collapse | [open](https://claude.ai/artifact/P7LT8g3wU2DrbvqVEkaQPh) | [source](reports/redondoviridae-string-collapse.html) | 2026-12-02 |
+| Redondoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/LFhwX9imS1xzxRD5YzsQZU) | [source](reports/redondoviridae-vocabulary-saturation.html) | 2026-12-02 |
+| Redondoviridae Genome Map | [open](https://claude.ai/artifact/Gch8DSR6izbuv9AjyTZtDa) | [source](reports/redondoviridae-genome-map.html) | 2026-12-02 |
+
+### Retroviridae
+
+#### Alpharetrovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Alpharetrovirus Coverage Audit | [open](https://claude.ai/artifact/AnobFFvUDqjQfPHECo2bPp) | [source](reports/alpharetrovirus-coverage-audit.html) | 2026-11-02 |
+| Alpharetrovirus PSSM Registry | [open](https://claude.ai/artifact/79W5AL2FdcGK8mJaEzXVeZ) | [source](reports/alpharetrovirus-pssm-registry.html) | 2026-10-28 |
+| Alpharetrovirus String Collapse | [open](https://claude.ai/artifact/CfpgXESRmcejTpMaqkga2H) | [source](reports/alpharetrovirus-string-collapse.html) | 2026-10-28 |
+| Alpharetrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/2se3RSaF9Cbv1brCHo3uxp) | [source](reports/alpharetrovirus-vocabulary-saturation.html) | 2026-10-28 |
+
+Built but never published, source is here: [genome map](reports/alpharetrovirus-genome-map.html).
+
+#### Betaretrovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Betaretrovirus Coverage Audit | [open](https://claude.ai/artifact/WG4UHp5QzR5NqYy5RFvStr) | [source](reports/betaretrovirus-coverage-audit.html) | 2026-11-02 |
+| Betaretrovirus PSSM Registry | [open](https://claude.ai/artifact/NWA1P4R6gtTixbvjjPva4h) | [source](reports/betaretrovirus-pssm-registry.html) | 2026-10-28 |
+| Betaretrovirus String Collapse | [open](https://claude.ai/artifact/QmBMhMeySeeWx1xSEGB7b2) | [source](reports/betaretrovirus-string-collapse.html) | 2026-10-28 |
+| Betaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/XPJL3x1kDK7NtrULEvg7wi) | [source](reports/betaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
+
+Built but never published, source is here: [genome map](reports/betaretrovirus-genome-map.html).
+
+#### Deltaretrovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Deltaretrovirus Coverage Audit | [open](https://claude.ai/artifact/2tWi5E9gm5KWRKspYdJgDA) | [source](reports/deltaretrovirus-coverage-audit.html) | 2026-11-02 |
+| Deltaretrovirus PSSM Registry | [open](https://claude.ai/artifact/HjGXwXK9GgvjyZx11y5jtt) | [source](reports/deltaretrovirus-pssm-registry.html) | 2026-10-28 |
+| Deltaretrovirus String Collapse | [open](https://claude.ai/artifact/Mvm31NpChCPQJmGEM6RNNy) | [source](reports/deltaretrovirus-string-collapse.html) | 2026-10-28 |
+| Deltaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/1cZ4bd5xSjkYD11d2R2eJA) | [source](reports/deltaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
+
+Built but never published, source is here: [genome map](reports/deltaretrovirus-genome-map.html).
+
+#### EIAV
+
+| page | live | source | updated |
+|---|---|---|---|
+| EIAV Coverage Audit | [open](https://claude.ai/artifact/7yuZ1wHaM3ksJTmMcePeUU) | [source](reports/eiav-coverage-audit.html) | 2026-11-02 |
+| EIAV PSSM Registry | [open](https://claude.ai/artifact/XLLxyNv5KE6HYkH5cZxby6) | [source](reports/eiav-pssm-registry.html) | 2026-10-27 |
+| EIAV String Collapse | [open](https://claude.ai/artifact/DQXCqiqr1tfpqnk8XL4GNP) | [source](reports/eiav-string-collapse.html) | 2026-10-27 |
+| EIAV Vocabulary Saturation | [open](https://claude.ai/artifact/Y7TcE3b757coYzcJbXyVbc) | [source](reports/eiav-vocabulary-saturation.html) | 2026-10-27 |
+
+Built but never published, source is here: [genome map](reports/eiav-genome-map.html).
+
+#### FIV
+
+| page | live | source | updated |
+|---|---|---|---|
+| FIV Coverage Audit | [open](https://claude.ai/artifact/TJB72xxwVzDbucGM97yN6A) | [source](reports/fiv-coverage-audit.html) | 2026-11-02 |
+| FIV PSSM Registry | [open](https://claude.ai/artifact/AWyo7NzappF7JBEySanNcS) | [source](reports/fiv-pssm-registry.html) | 2026-10-27 |
+| FIV String Collapse | [open](https://claude.ai/artifact/3WRzchSem6DgBohmYFQMmL) | [source](reports/fiv-string-collapse.html) | 2026-10-27 |
+| FIV Vocabulary Saturation | [open](https://claude.ai/artifact/QsKfmM4MTshtERZAeNqZHJ) | [source](reports/fiv-vocabulary-saturation.html) | 2026-10-27 |
+
+Built but never published, source is here: [genome map](reports/fiv-genome-map.html).
+
+#### Gammaretrovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Gammaretrovirus Coverage Audit | [open](https://claude.ai/artifact/ELrfaFZbTYfUnVupig7Uxq) | [source](reports/gammaretrovirus-coverage-audit.html) | 2026-11-02 |
+| Gammaretrovirus PSSM Registry | [open](https://claude.ai/artifact/3WcJXhsNk1fqU74ftQ6Stu) | [source](reports/gammaretrovirus-pssm-registry.html) | 2026-10-28 |
+| Gammaretrovirus String Collapse | [open](https://claude.ai/artifact/Q8bws2vKjuyKBb4ZAuCCAF) | [source](reports/gammaretrovirus-string-collapse.html) | 2026-10-28 |
+| Gammaretrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/SnWBfiMoMut4R5Ykff8GEg) | [source](reports/gammaretrovirus-vocabulary-saturation.html) | 2026-10-28 |
+
+Built but never published, source is here: [genome map](reports/gammaretrovirus-genome-map.html).
+
+#### HIV-1
+
+| page | live | source | updated |
+|---|---|---|---|
+| HIV-1 Coverage Audit | [open](https://claude.ai/artifact/7bsqucJtLNCMQdZX4Kk8pL) | [source](reports/hiv1-coverage-audit.html) | 2026-11-02 |
+| HIV-1 PSSM Registry | [open](https://claude.ai/artifact/1m9N8qBAKsy5kA2E8FXqtS) | [source](reports/hiv1-pssm-registry.html) | 2026-10-28 |
+| HIV-1 String Collapse | [open](https://claude.ai/artifact/4MYTtF1b6CK2zVFcffChS2) | [source](reports/hiv1-string-collapse.html) | 2026-10-28 |
+| HIV-1 Vocabulary Saturation | [open](https://claude.ai/artifact/1Cix57VHwBNRs6qCbf6Apm) | [source](reports/hiv1-vocabulary-saturation.html) | 2026-10-28 |
+
+Built but never published, source is here: [genome map](reports/hiv1-genome-map.html).
+
+#### HIV2
+
+| page | live | source | updated |
+|---|---|---|---|
+| HIV2 Coverage Audit | [open](https://claude.ai/artifact/9tzr7kovzhCR8WzHgBuiQN) | [source](reports/hiv2-coverage-audit.html) | 2026-11-02 |
+| HIV2 PSSM Registry | [open](https://claude.ai/artifact/GGGXozTRJwQRXd933xjV82) | [source](reports/hiv2-pssm-registry.html) | 2026-10-27 |
+| HIV2 String Collapse | [open](https://claude.ai/artifact/KbGvBwhAtTVTCawuggMUx9) | [source](reports/hiv2-string-collapse.html) | 2026-10-27 |
+| HIV2 Vocabulary Saturation | [open](https://claude.ai/artifact/P7XMfPgbeAKkVBSRsrLNQL) | [source](reports/hiv2-vocabulary-saturation.html) | 2026-10-27 |
+
+Built but never published, source is here: [genome map](reports/hiv2-genome-map.html).
+
+#### SRLV
+
+| page | live | source | updated |
+|---|---|---|---|
+| SRLV Coverage Audit | [open](https://claude.ai/artifact/GJuFbu4oLdcUQeHyysoG71) | [source](reports/srlv-coverage-audit.html) | 2026-11-02 |
+| SRLV PSSM Registry | [open](https://claude.ai/artifact/2WAMM78cuxKVqKvybvLrho) | [source](reports/srlv-pssm-registry.html) | 2026-10-27 |
+| SRLV String Collapse | [open](https://claude.ai/artifact/Pr3iQ2LZY6i9cAaiWAGRkr) | [source](reports/srlv-string-collapse.html) | 2026-10-27 |
+| SRLV Vocabulary Saturation | [open](https://claude.ai/artifact/Y4AoZKWNjBFUMeYy5B65Dz) | [source](reports/srlv-vocabulary-saturation.html) | 2026-10-27 |
+
+Built but never published, source is here: [genome map](reports/srlv-genome-map.html).
+
+#### Spumaretrovirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Spumaretrovirinae Coverage Audit | [open](https://claude.ai/artifact/SsPLLYtdqDgPaDo6ZrstiU) | [source](reports/spumaretrovirinae-coverage-audit.html) | 2026-11-02 |
+| Spumaretrovirinae PSSM Registry | [open](https://claude.ai/artifact/GGyut8ufvAFnzHX1reqtji) | [source](reports/spumaretrovirinae-pssm-registry.html) | 2026-10-28 |
+| Spumaretrovirinae String Collapse | [open](https://claude.ai/artifact/PY1Bk6CcSTSjPRPeamnCRE) | [source](reports/spumaretrovirinae-string-collapse.html) | 2026-10-28 |
+| Spumaretrovirinae Vocabulary Saturation | [open](https://claude.ai/artifact/85pk6ypS9YZ9Gy3iQXidRM) | [source](reports/spumaretrovirinae-vocabulary-saturation.html) | 2026-10-28 |
+
+Built but never published, source is here: [genome map](reports/spumaretrovirinae-genome-map.html).
+
+### Rhabdoviridae
+
+#### Rhabdoviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Rhabdoviridae Coverage Audit | [open](https://claude.ai/artifact/8VrGZtr14bqGFkqhJTPaY8) | [source](reports/rhabdoviridae-coverage-audit.html) | 2026-11-02 |
+| Rhabdoviridae PSSM Registry | [open](https://claude.ai/artifact/8NDdLrfq9Bbx4NV5rYLqzH) | [source](reports/rhabdoviridae-pssm-registry.html) | 2026-10-25 |
+
+Not made: string collapse, vocabulary saturation, genome map.
+
+### Roniviridae
+
+#### Nimanivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Nimanivirus Coverage Audit | [open](https://claude.ai/artifact/1tXfu2bE7AKJYnDWjrRY72) | [source](reports/nimanivirus-coverage-audit.html) | 2026-11-22 |
+| Nimanivirus PSSM Registry | [open](https://claude.ai/artifact/My8KGt3TRWj3bcaysQXDtz) | [source](reports/nimanivirus-pssm-registry.html) | 2026-11-22 |
+| Nimanivirus String Collapse | [open](https://claude.ai/artifact/YU11Sb1gMRB2HVYKZEdq3q) | [source](reports/nimanivirus-string-collapse.html) | 2026-11-22 |
+| Nimanivirus Vocabulary Saturation | [open](https://claude.ai/artifact/X92kGPhWcnMyuTBPTRjS7A) | [source](reports/nimanivirus-vocabulary-saturation.html) | 2026-11-22 |
+
+Built but never published, source is here: [genome map](reports/nimanivirus-genome-map.html).
+
+#### Okavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Okavirus Coverage Audit | [open](https://claude.ai/artifact/CUfo9HcbNriTFmtfymywyy) | [source](reports/okavirus-coverage-audit.html) | 2026-11-22 |
+| Okavirus PSSM Registry | [open](https://claude.ai/artifact/CfPZkmHrBQmpqDg8UgNKtr) | [source](reports/okavirus-pssm-registry.html) | 2026-11-22 |
+| Okavirus String Collapse | [open](https://claude.ai/artifact/RKNvVrHuJyqtL63buXY65s) | [source](reports/okavirus-string-collapse.html) | 2026-11-22 |
+| Okavirus Vocabulary Saturation | [open](https://claude.ai/artifact/HwqTaFW2dhYuVJcvGQXq1U) | [source](reports/okavirus-vocabulary-saturation.html) | 2026-11-22 |
+
+Built but never published, source is here: [genome map](reports/okavirus-genome-map.html).
+
+### Sedoreoviridae
+
+#### Orbivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Orbivirus Coverage Audit | [open](https://claude.ai/artifact/VDx2X7pCFMv8azLSUjsnqW) | [source](reports/orbivirus-coverage-audit.html) | 2026-11-02 |
+| Orbivirus PSSM Registry | [open](https://claude.ai/artifact/LFgehfnnk7LAVmPsi3YFFL) | [source](reports/orbivirus-pssm-registry.html) | 2026-10-17 |
+| Orbivirus String Collapse | [open](https://claude.ai/artifact/9nzf4UVDgZbLaGG6JHAbmy) | [source](reports/orbivirus-string-collapse.html) | 2026-10-17 |
+| Orbivirus Vocabulary Saturation | [open](https://claude.ai/artifact/2YqPhZurQTMYVv9oFWUfMP) | [source](reports/orbivirus-vocabulary-saturation.html) | 2026-10-17 |
+
+Not made: genome map.
+
+#### Rotavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Rotavirus Coverage Audit | [open](https://claude.ai/artifact/WT969iLo1sBDk7HTbAYc7D) | [source](reports/rotavirus-coverage-audit.html) | 2026-11-02 |
+| Rotavirus PSSM Registry | [open](https://claude.ai/artifact/EtkrQXYZs7E7vhcMmXLjmk) | [source](reports/rotavirus-pssm-registry.html) | 2026-10-17 |
+| Rotavirus String Collapse | [open](https://claude.ai/artifact/FdTKR7uwQR5XcGrCfxEzR6) | [source](reports/rotavirus-string-collapse.html) | 2026-10-17 |
+| Rotavirus Vocabulary Saturation | [open](https://claude.ai/artifact/9cUHtecmAb91ck6yPe2Z86) | [source](reports/rotavirus-vocabulary-saturation.html) | 2026-10-17 |
+
+Not made: genome map.
+
+#### Seadornavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Seadornavirus Coverage Audit | [open](https://claude.ai/artifact/NFQf5bFCAtFttHYWVSSgpH) | [source](reports/seadornavirus-coverage-audit.html) | 2026-11-02 |
+| Seadornavirus PSSM Registry | [open](https://claude.ai/artifact/1VrHtEnoda2Cptd5DJJ8FX) | [source](reports/seadornavirus-pssm-registry.html) | 2026-10-17 |
+| Seadornavirus String Collapse | [open](https://claude.ai/artifact/Kogtes6gSE36mDPFscFveK) | [source](reports/seadornavirus-string-collapse.html) | 2026-10-17 |
+| Seadornavirus Vocabulary Saturation | [open](https://claude.ai/artifact/HGKdASkXhZA7FzjtVdnKc1) | [source](reports/seadornavirus-vocabulary-saturation.html) | 2026-10-17 |
+
+Not made: genome map.
+
+### Spinareoviridae
+
+#### Avian Orthoreovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Avian Orthoreovirus Coverage Audit | [open](https://claude.ai/artifact/2bSDj7BTvk8cuWeLGVdaEi) | [source](reports/avianorthoreovirus-coverage-audit.html) | 2026-11-02 |
+| Avian Orthoreovirus PSSM Registry | [open](https://claude.ai/artifact/GaQucYQdx9YJ1cPotbhr1V) | [source](reports/avianorthoreovirus-pssm-registry.html) | 2026-10-17 |
+| Avian Orthoreovirus String Collapse | [open](https://claude.ai/artifact/2CfEd31Y8bvE6jVxVWBnQ1) | [source](reports/avianorthoreovirus-string-collapse.html) | 2026-10-17 |
+| Avian Orthoreovirus Vocabulary Saturation | [open](https://claude.ai/artifact/AsPEXfHmr2noPAraHssXbS) | [source](reports/avianorthoreovirus-vocabulary-saturation.html) | 2026-10-17 |
+
+Not made: genome map.
+
+#### Coltivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Coltivirus Coverage Audit | [open](https://claude.ai/artifact/NkZzioHk36fSX3H8dq1L6j) | [source](reports/coltivirus-coverage-audit.html) | 2026-11-02 |
+| Coltivirus PSSM Registry | [open](https://claude.ai/artifact/1CpdzQZ1oXpXoCzP2Nmf8p) | [source](reports/coltivirus-pssm-registry.html) | 2026-10-17 |
+| Coltivirus String Collapse | [open](https://claude.ai/artifact/Hin8atCqQSiVD4jULeJpYm) | [source](reports/coltivirus-string-collapse.html) | 2026-10-17 |
+| Coltivirus Vocabulary Saturation | [open](https://claude.ai/artifact/F1uth59wRRvzMvXdY4LAp2) | [source](reports/coltivirus-vocabulary-saturation.html) | 2026-10-17 |
+
+Not made: genome map.
+
+#### MammalianOrthoreovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Mammalian Orthoreovirus Coverage Audit | [open](https://claude.ai/artifact/KTXdUNuMK65nqhqmuCT9ze) | [source](reports/mammalianorthoreovirus-coverage-audit.html) | 2026-11-02 |
+| MammalianOrthoreovirus PSSM Registry | [open](https://claude.ai/artifact/WuUmdRTmfgBPJtNPMgfkrz) | [source](reports/mammalianorthoreovirus-pssm-registry.html) | 2026-10-15 |
+| MammalianOrthoreovirus String Collapse | [open](https://claude.ai/artifact/TxH6j4xiFoJ9CXWxb2Fzcz) | [source](reports/mammalianorthoreovirus-string-collapse.html) | 2026-10-15 |
+| MammalianOrthoreovirus Vocabulary Saturation | [open](https://claude.ai/artifact/SNWumPj4ohg9avxsTTUGek) | [source](reports/mammalianorthoreovirus-vocabulary-saturation.html) | 2026-10-15 |
+
+Not made: genome map.
+
+#### Piscine Orthoreovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Piscine Orthoreovirus Coverage Audit | [open](https://claude.ai/artifact/6YRXypfQ5DiURLw8vr2Tp9) | [source](reports/piscineorthoreovirus-coverage-audit.html) | 2026-11-02 |
+| Piscine Orthoreovirus PSSM Registry | [open](https://claude.ai/artifact/5fvts36gAWRpgtdQzjiCGX) | [source](reports/piscineorthoreovirus-pssm-registry.html) | 2026-10-17 |
+| Piscine Orthoreovirus String Collapse | [open](https://claude.ai/artifact/JEnqCvUGt9SN5f6kuCtT15) | [source](reports/piscineorthoreovirus-string-collapse.html) | 2026-10-17 |
+| Piscine Orthoreovirus Vocabulary Saturation | [open](https://claude.ai/artifact/7tqSe2K6VWU6jeLPRuwkKt) | [source](reports/piscineorthoreovirus-vocabulary-saturation.html) | 2026-10-17 |
+
+Not made: genome map.
+
+#### Pteropine Orthoreovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Pteropine Orthoreovirus Coverage Audit | [open](https://claude.ai/artifact/V4NNnwaPbfJsdDRhDfyKHw) | [source](reports/pteropineorthoreovirus-coverage-audit.html) | 2026-11-02 |
+| Pteropine Orthoreovirus PSSM Registry | [open](https://claude.ai/artifact/KT8pmXT9wJTehrpq2vPWoz) | [source](reports/pteropineorthoreovirus-pssm-registry.html) | 2026-10-17 |
+| Pteropine Orthoreovirus String Collapse | [open](https://claude.ai/artifact/5MK26D2zL5em7CigKff9Fx) | [source](reports/pteropineorthoreovirus-string-collapse.html) | 2026-10-17 |
+| Pteropine Orthoreovirus Vocabulary Saturation | [open](https://claude.ai/artifact/GLg3LzpvhMzbiecgUMpWoQ) | [source](reports/pteropineorthoreovirus-vocabulary-saturation.html) | 2026-10-17 |
+
+Not made: genome map.
+
+### Tobaniviridae
+
+#### Piscanivirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Piscanivirinae Genome Map | [open](https://claude.ai/artifact/EnFm97JEm5cJTjX9cLyPiJ) | [source](reports/tobaniviridae-genome-map-Piscanivirinae.html) | 2026-11-18 |
+
+Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
+
+#### Remotovirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Remotovirinae Genome Map | [open](https://claude.ai/artifact/BxGL4sNd3mnU6vAPDv5nmS) | [source](reports/tobaniviridae-genome-map-Remotovirinae.html) | 2026-11-18 |
+
+Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
+
+#### Serpentovirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Serpentovirinae Genome Map | [open](https://claude.ai/artifact/Tia2iCcyFrJ4Xzhp7VE2Mi) | [source](reports/tobaniviridae-genome-map-Serpentovirinae.html) | 2026-11-18 |
+
+Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
+
+#### Tobaniviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Tobaniviridae Coverage Audit | [open](https://claude.ai/artifact/TBBDh2MVkXhoupg6PTsqvo) | [source](reports/tobaniviridae-coverage-audit.html) | 2026-11-18 |
+| Tobaniviridae PSSM Registry | [open](https://claude.ai/artifact/4XJ6KBJKBeoyUzg9FGBfbv) | [source](reports/tobaniviridae-pssm-registry.html) | 2026-11-18 |
+| Tobaniviridae String Collapse | [open](https://claude.ai/artifact/5c59k9HJW3ddeWxwpqf8Nw) | [source](reports/tobaniviridae-string-collapse.html) | 2026-11-18 |
+| Tobaniviridae Vocabulary Saturation | [open](https://claude.ai/artifact/7VP8cuFrcbcQmsRjAWs44J) | [source](reports/tobaniviridae-vocabulary-saturation.html) | 2026-11-18 |
+
+Not made: genome map.
+
+#### Torovirinae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Torovirinae Genome Map | [open](https://claude.ai/artifact/9a1D8paA4udcgh1rxypBb9) | [source](reports/tobaniviridae-genome-map-Torovirinae.html) | 2026-11-18 |
+
+Not made: coverage audit, PSSM registry, string collapse, vocabulary saturation.
+
+### Togaviridae
+
+#### Togaviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Togaviridae Coverage Audit | [open](https://claude.ai/artifact/LpKQ7FfkD4x8zKEwyUJ2ng) | [source](reports/togaviridae-coverage-audit.html) | 2026-11-02 |
+| Togaviridae PSSM Registry | [open](https://claude.ai/artifact/9o7dqzntv9iHNotvaJJ5H6) | [source](reports/togaviridae-pssm-registry.html) | 2026-10-25 |
+
+Built but never published, source is here: [string collapse](reports/togaviridae-string-collapse.html).
+Not made: vocabulary saturation, genome map.
+
+### Tymoviridae
+
+#### Marafivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Marafivirus Coverage Audit | [open](https://claude.ai/artifact/WPLVahsQ7EMSvzP2MxnZ4k) | [source](reports/marafivirus-coverage-audit.html) | 2026-11-02 |
+| Marafivirus PSSM Registry | [open](https://claude.ai/artifact/BJLdgUbZv3VZyFmBZwPur2) | [source](reports/marafivirus-pssm-registry.html) | 2026-09-29 |
+| Marafivirus String Collapse | [open](https://claude.ai/artifact/8hsgb6VBLoWthJQ5fDekmN) | [source](reports/marafivirus-string-collapse.html) | 2026-09-29 |
+| Marafivirus Vocabulary Saturation | [open](https://claude.ai/artifact/UrU49iSx3Qf1vw7QSUTUSD) | [source](reports/marafivirus-vocabulary-saturation.html) | 2026-09-29 |
+
+Not made: genome map.
+
+#### Tymovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Tymovirus Coverage Audit | [open](https://claude.ai/artifact/BcR2cenCdnFyLZGus2S5up) | [source](reports/tymovirus-coverage-audit.html) | 2026-11-02 |
+| Tymovirus PSSM Registry | [open](https://claude.ai/artifact/Rthyn6HHDwXe4VGhrgvXvt) | [source](reports/tymovirus-pssm-registry.html) | 2026-09-29 |
+| Tymovirus String Collapse | [open](https://claude.ai/artifact/FWqWHTDrJDVku9KhJLAtm1) | [source](reports/tymovirus-string-collapse.html) | 2026-09-29 |
+| Tymovirus Vocabulary Saturation | [open](https://claude.ai/artifact/DBakDPHuHADrHWkDRadqUK) | [source](reports/tymovirus-vocabulary-saturation.html) | 2026-09-29 |
+
+Not made: genome map.
+
+### Virgaviridae
+
+#### Tobamovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Tobamovirus Coverage Audit | [open](https://claude.ai/artifact/Lqb3QrZN9vuQT2tHNnxjjf) | [source](reports/tobamovirus-coverage-audit.html) | 2026-11-02 |
+| Tobamovirus PSSM Registry | [open](https://claude.ai/artifact/Jaxj3wb1cGkEng25cDoXDz) | [source](reports/tobamovirus-pssm-registry.html) | 2026-09-18 |
+| Tobamovirus String Collapse | [open](https://claude.ai/artifact/4r5eFifqQBs3msQyeTDRkd) | [source](reports/tobamovirus-string-collapse.html) | 2026-09-18 |
+| Tobamovirus Vocabulary Saturation | [open](https://claude.ai/artifact/GDgyPgzSQr3PoNyBXKF75F) | [source](reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
 
 Not made: genome map.
 

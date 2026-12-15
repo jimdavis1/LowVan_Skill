@@ -51,6 +51,176 @@ NOT_TAXA = {"BV-BRC", "Rubella", "Mammalian Orthoreovirus",
 #  EMBEDDED in the coverage audit, never published as pages of their own, so
 #  the column is empty for every earlier taxon. That is accurate rather than
 #  missing data: those maps exist, inside their audits.
+#  Family for each taxon heading, so related modules sit together instead of
+#  scattered through one alphabetical run of 150.  Poxviridae was spread from
+#  position 18 to 134, and CapriGroup does not have "pox" in its name at all,
+#  so there was nothing to even search for.
+#
+#  NOT written from memory.  136 of these came from NCBI Taxonomy by name; 10
+#  are our own module names (CapriGroup, SmallMammalpox, ...) resolved through
+#  the taxids in that module's own close_genomes, every reference genome
+#  agreeing on one family; and the 4 PICO_* names from their reference
+#  species (Salivirus A, Erbovirus A, Pasivirus A, Tremovirus A, Human
+#  cosavirus), each confirmed Picornaviridae.  Evidence per taxon is in
+#  reports/family_evidence.json.
+#
+#  A taxon missing here is NOT filed quietly -- it goes under "Family not
+#  assigned" and main() prints a warning.  This file was hardcoded once
+#  before and ten modules vanished into a catch-all heading unnoticed.
+UNASSIGNED = "Family not assigned"
+FAMILY = {
+    'Aglavirus':                           'Kirkoviridae',
+    'Allexivirus':                         'Alphaflexiviridae',
+    'Alphaflexiviridae':                   'Alphaflexiviridae',
+    'Alphanodavirus':                      'Nodaviridae',
+    'Alphapapillomavirus':                 'Papillomaviridae',
+    'Alphapolyomavirus':                   'Polyomaviridae',
+    'Alpharetrovirus':                     'Retroviridae',
+    'Alphatorquevirus':                    'Anelloviridae',
+    'Amdoparvovirus':                      'Parvoviridae',
+    'Ampelovirus':                         'Closteroviridae',
+    'Aphthovirus':                         'Picornaviridae',
+    'Arteriviridae':                       'Arteriviridae',
+    'Avastrovirus':                        'Astroviridae',
+    'Aviadenovirus':                       'Adenoviridae',
+    'Avian Orthoreovirus':                 'Spinareoviridae',
+    'Avihepadnavirus':                     'Hepadnaviridae',
+    'Avihepatovirus':                      'Picornaviridae',
+    'Avipoxvirus':                         'Poxviridae',
+    'Barthadenovirus':                     'Adenoviridae',
+    'Bavovirus':                           'Caliciviridae',
+    'Betanodavirus':                       'Nodaviridae',
+    'Betapapillomavirus':                  'Papillomaviridae',
+    'Betapolyomavirus':                    'Polyomaviridae',
+    'Betaretrovirus':                      'Retroviridae',
+    'Betatorquevirus':                     'Anelloviridae',
+    'Birnaviridae':                        'Birnaviridae',
+    'Bocaparvovirus':                      'Parvoviridae',
+    'Bornaviridae':                        'Bornaviridae',
+    'Bossavirus':                          'Orthoherpesviridae',
+    'Bromoviridae':                        'Bromoviridae',
+    'Capillovirus':                        'Betaflexiviridae',
+    'CapriGroup':                          'Poxviridae',
+    'Cardiovirus':                         'Picornaviridae',
+    'Carlavirus':                          'Betaflexiviridae',
+    'Centapoxvirus':                       'Poxviridae',
+    'Chipapillomavirus':                   'Papillomaviridae',
+    'Circovirus':                          'Circoviridae',
+    'Closterovirus':                       'Closteroviridae',
+    'Coltivirus':                          'Spinareoviridae',
+    'Crinivirus':                          'Closteroviridae',
+    'Crocodylidpoxvirus':                  'Poxviridae',
+    'Cyclovirus':                          'Circoviridae',
+    'Cytomegalovirus':                     'Orthoherpesviridae',
+    'Deltapapillomavirus':                 'Papillomaviridae',
+    'Deltapolyomavirus':                   'Polyomaviridae',
+    'Deltaretrovirus':                     'Retroviridae',
+    'Deltavirus':                          'Kolmioviridae',
+    'DensovirinaeAmbi':                    'Parvoviridae',
+    'DensovirinaeMono':                    'Parvoviridae',
+    'Dependoparvovirus':                   'Parvoviridae',
+    'Dyoiotapapillomavirus':               'Papillomaviridae',
+    'EIAV':                                'Retroviridae',
+    'Enterovirus':                         'Picornaviridae',
+    'Entomopoxvirinae':                    'Poxviridae',
+    'Epsilonentomopoxvirus':               'Poxviridae',
+    'Epsilonpolyomavirus':                 'Polyomaviridae',
+    'Erythroparvovirus':                   'Parvoviridae',
+    'FIV':                                 'Retroviridae',
+    'Gammapapillomavirus':                 'Papillomaviridae',
+    'Gammapolyomavirus':                   'Polyomaviridae',
+    'Gammaretrovirus':                     'Retroviridae',
+    'Gammatorquevirus':                    'Anelloviridae',
+    'Gyrovirus':                           'Anelloviridae',
+    'HIV-1':                               'Retroviridae',
+    'HIV2':                                'Retroviridae',
+    'Hamaparvovirinae':                    'Parvoviridae',
+    'Hepaciviridae':                       'Hepaciviridae',
+    'Hepatovirus':                         'Picornaviridae',
+    'Hepeviridae':                         'Hepeviridae',
+    'Iltovirus':                           'Orthoherpesviridae',
+    'IotaKappatorquevirus':                'Anelloviridae',
+    'Kobuvirus':                           'Picornaviridae',
+    'Kolmioviridae':                       'Kolmioviridae',
+    'Lagovirus':                           'Caliciviridae',
+    'Lambdapapillomavirus':                'Papillomaviridae',
+    'Lambdatorquevirus':                   'Anelloviridae',
+    'Le Blanc nodavirus':                  'Nodaviridae',
+    'Lymphocryptovirus':                   'Orthoherpesviridae',
+    'Macavirus':                           'Orthoherpesviridae',
+    'Macrobrachium rosenbergii nodavirus': 'Nodaviridae',
+    'Mamastrovirus':                       'Astroviridae',
+    'MammalianOrthoreovirus':              'Spinareoviridae',
+    'Manticavirus':                        'Orthoherpesviridae',
+    'Marafivirus':                         'Tymoviridae',
+    'Mardivirus':                          'Orthoherpesviridae',
+    'Mastadenovirus':                      'Adenoviridae',
+    'Mastadenovirus_MultiFiber':           'Adenoviridae',
+    'Matonaviridae':                       'Matonaviridae',
+    'Melianvirus':                         'Kirkoviridae',
+    'Molluscipoxvirus':                    'Poxviridae',
+    'Muromegalovirus':                     'Orthoherpesviridae',
+    'Nebovirus':                           'Caliciviridae',
+    'Nimanivirus':                         'Roniviridae',
+    'Norovirus':                           'Caliciviridae',
+    'Okavirus':                            'Roniviridae',
+    'Orbivirus':                           'Sedoreoviridae',
+    'Orthoflavivirus':                     'Flaviviridae',
+    'Orthohepadnavirus':                   'Hepadnaviridae',
+    'Orthopoxvirus':                       'Poxviridae',
+    'PICO_LDR_VP0':                        'Picornaviridae',
+    'PICO_LDR_VP4':                        'Picornaviridae',
+    'PICO_NOLDR_VP0':                      'Picornaviridae',
+    'PICO_NOLDR_VP4':                      'Picornaviridae',
+    'Parapoxvirus':                        'Poxviridae',
+    'Parechovirus':                        'Picornaviridae',
+    'Pegivirus':                           'Hepaciviridae',
+    'Percavirus':                          'Orthoherpesviridae',
+    'Pestiviridae':                        'Pestiviridae',
+    'Picobirnaviridae':                    'Picobirnaviridae',
+    'Pipapillomavirus':                    'Papillomaviridae',
+    'Piscanivirinae':                      'Tobaniviridae',
+    'Piscine Orthoreovirus':               'Spinareoviridae',
+    'Proboscivirus':                       'Orthoherpesviridae',
+    'Protoparvovirus':                     'Parvoviridae',
+    'Pteropine Orthoreovirus':             'Spinareoviridae',
+    'Quinvirinae':                         'Betaflexiviridae',
+    'Quwivirus':                           'Orthoherpesviridae',
+    'Redondoviridae':                      'Redondoviridae',
+    'Remotovirinae':                       'Tobaniviridae',
+    'Rhabdoviridae':                       'Rhabdoviridae',
+    'Rhadinovirus':                        'Orthoherpesviridae',
+    'Roseolovirus':                        'Orthoherpesviridae',
+    'Rotavirus':                           'Sedoreoviridae',
+    'SRLV':                                'Retroviridae',
+    'Salmonpoxvirus':                      'Poxviridae',
+    'Sapelovirus':                         'Picornaviridae',
+    'Sapovirus':                           'Caliciviridae',
+    'Scutavirus':                          'Orthoherpesviridae',
+    'Seadornavirus':                       'Sedoreoviridae',
+    'Senecavirus':                         'Picornaviridae',
+    'Serpentovirinae':                     'Tobaniviridae',
+    'Siadenovirus':                        'Adenoviridae',
+    'Simarterivirinae':                    'Arteriviridae',
+    'Simplexvirus':                        'Orthoherpesviridae',
+    'SmallMammalpox':                      'Poxviridae',
+    'Spumaretrovirinae':                   'Retroviridae',
+    'Taupapillomavirus':                   'Papillomaviridae',
+    'Teschovirus':                         'Picornaviridae',
+    'TetraCopiparvovirus':                 'Parvoviridae',
+    'Tilapinevirus':                       'Amnoonviridae',
+    'Tobamovirus':                         'Virgaviridae',
+    'Tobaniviridae':                       'Tobaniviridae',
+    'Togaviridae':                         'Togaviridae',
+    'Torovirinae':                         'Tobaniviridae',
+    'Trivirinae':                          'Betaflexiviridae',
+    'Tymovirus':                           'Tymoviridae',
+    'Varicellovirus':                      'Orthoherpesviridae',
+    'Velarivirus':                         'Closteroviridae',
+    'Vesivirus':                           'Caliciviridae',
+    'Xipapillomavirus':                    'Papillomaviridae',
+}
+
 KINDS = [("Coverage Audit", "coverage audit"),
          ("PSSM Registry", "PSSM registry"),
          ("String Collapse", "string collapse"),
@@ -274,7 +444,20 @@ def main():
           "## Per taxon", ""]
 
     used = set()
-    for tax in TAXA:
+    #  Group by family.  Within a family the taxa stay alphabetical, and the
+    #  per-taxon block below is unchanged -- only the order and the family
+    #  heading above it are new.
+    missing_family = sorted(t for t in TAXA if t not in FAMILY)
+    byfam = {}
+    for t in TAXA:
+        byfam.setdefault(FAMILY.get(t, UNASSIGNED), []).append(t)
+    #  "Family not assigned" sorts last wherever its name would fall.
+    fam_order = sorted((f for f in byfam if f != UNASSIGNED)) + \
+                ([UNASSIGNED] if UNASSIGNED in byfam else [])
+
+    for family in fam_order:
+      shown = []
+      for tax in sorted(byfam[family]):
         live, built, never = [], [], []
         for kind, label in KINDS:
             t = title_for(tax, kind)
@@ -286,7 +469,10 @@ def main():
                 (built.append((label, f)) if f else never.append(label))
         if not (live or built):
             continue
-        o += ["### %s" % tax, "", "| page | live | source | updated |", "|---|---|---|---|"]
+        if not shown:
+            o += ["### %s" % family, ""]
+        shown.append(tax)
+        o += ["#### %s" % tax, "", "| page | live | source | updated |", "|---|---|---|---|"]
         o += [row(t) for t in live]
         o.append("")
         if built:
@@ -296,6 +482,11 @@ def main():
             o.append("Not made: " + ", ".join(never) + ".")
         if built or never:
             o.append("")
+
+    if missing_family:
+        sys.stderr.write("WARNING: %d taxon heading(s) have no entry in FAMILY and are "
+                         "filed under %r: %s\n"
+                         % (len(missing_family), UNASSIGNED, ", ".join(missing_family)))
 
     rest = sorted((t for t in best if t not in used), key=lambda t: best[t][1], reverse=True)
     o += ["## Not tied to one taxon", "", "| page | live | source | updated |",
