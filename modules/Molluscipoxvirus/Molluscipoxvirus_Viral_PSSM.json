@@ -1992,8 +1992,8 @@
             "PMID_claude_generated" : [
                "9201214"
             ],
-            "_note" : "D76b: bit_cutoff 60->110, 0.8 x lowest surviving call (137.5) over 27 genomes. D75: window 435-621 -> 402-693 from 37 calls.",
-            "anno" : "Putative non-globular protein, inverted-terminal-repeat copy of",
+            "_note" : "D76b: bit_cutoff 60->110, 0.8 x lowest surviving call (137.5) over 27 genomes. D75: window 435-621 -> 402-693 from 37 calls. | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "Putative non-globular protein, inverted-terminal-repeat copy of MC164L",
             "bit_cutoff" : 110,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2294,7 +2294,7 @@
             "upstream_ext" : 1
          },
          "MC014R" : {
-            "_note" : "D76b: bit_cutoff 37->99, 0.8 x lowest surviving call (124.8) over 38 genomes.",
+            "_note" : "D76b: bit_cutoff 37->99, 0.8 x lowest surviving call (124.8) over 38 genomes. | D123 (15 Dec): window refitted from 38 pass-15 calls (140-235), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized molluscipoxvirus protein, predicted non-globular protein",
             "bit_cutoff" : 99,
             "coverage_cutoff" : 0.65,
@@ -2302,8 +2302,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MC014R",
             "kmers" : 1,
-            "max_len" : 155,
-            "min_len" : 135,
+            "max_len" : 235,
+            "min_len" : 140,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3208,8 +3208,8 @@
             "PMID_claude_generated" : [
                "9201214"
             ],
-            "_note" : "D76b: bit_cutoff 60->97, 0.8 x lowest surviving call (121.3) over 40 genomes. D75: window 420-479 -> 399-477 from 40 calls.",
-            "anno" : "Putative membrane receptor, Ig-domain partner of",
+            "_note" : "D76b: bit_cutoff 60->97, 0.8 x lowest surviving call (121.3) over 40 genomes. D75: window 420-479 -> 399-477 from 40 calls. | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "Putative membrane receptor, Ig-domain partner of MC003L",
             "bit_cutoff" : 97,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,

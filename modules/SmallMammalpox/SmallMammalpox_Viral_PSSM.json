@@ -393,8 +393,8 @@
             "PMID_claude_generated" : [
                "19533319"
             ],
-            "_note" : "D76b: bit_cutoff 60->62, 0.8 x lowest surviving call (77.8) over 4 genomes.",
-            "anno" : "P4c-family protein, kangaroopoxvirus paralogue of",
+            "_note" : "D76b: bit_cutoff 60->62, 0.8 x lowest surviving call (77.8) over 4 genomes. | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "P4c-family protein, kangaroopoxvirus paralogue of A26L",
             "bit_cutoff" : 62,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1729,8 +1729,8 @@
             "PMID_claude_generated" : [
                "11983854"
             ],
-            "_note" : "D76b: bit_cutoff 215->345, 0.8 x lowest surviving call (431.4) over 5 genomes. D75: window 198-231 -> 201-230 from 5 calls.",
-            "anno" : "IMV membrane protein F9, structurally related to",
+            "_note" : "D76b: bit_cutoff 215->345, 0.8 x lowest surviving call (431.4) over 5 genomes. D75: window 198-231 -> 201-230 from 5 calls. | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "IMV membrane protein F9, structurally related to L1R",
             "bit_cutoff" : 345,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,

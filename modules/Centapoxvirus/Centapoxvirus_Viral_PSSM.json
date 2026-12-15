@@ -671,15 +671,15 @@
             "PMID_claude_generated" : [
                "2999438"
             ],
-            "_note" : "D72 (14 Dec): derived by similarity from A3L. Jim's gate -- pre-protein homologous and the I7L AG|X cleavage site conserved (motif AGA at master residue 60). Cut applied at the ALIGNMENT COLUMN so gapped members cut correctly. bit_cutoff 453 is the parent's 500 scaled by length and is PROVISIONAL -- measure it from the next pass trace.",
+            "_note" : "D72 (14 Dec): derived by similarity from A3L. Jim's gate -- pre-protein homologous and the I7L AG|X cleavage site conserved (motif AGA at master residue 60). Cut applied at the ALIGNMENT COLUMN so gapped members cut correctly. bit_cutoff 453 is the parent's 500 scaled by length and is PROVISIONAL -- measure it from the next pass trace. | D123 (15 Dec): window refitted from 3 pass-15 calls (551-615), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Mature major virion core protein 4b, AG/X-cleaved product of P4b (derived)",
             "bit_cutoff" : 453,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
             "feature_type" : "mat_peptide",
             "kmers" : 1,
-            "max_len" : 581,
-            "min_len" : 580,
+            "max_len" : 615,
+            "min_len" : 551,
             "segment" : "Single DNA Segment",
             "type" : "mat_peptide",
             "upstream_ext" : 0
@@ -2542,8 +2542,8 @@
             "PMID_claude_generated" : [
                "11983854"
             ],
-            "_note" : "D76b: bit_cutoff 72->315, 0.8 x lowest surviving call (394.8) over 3 genomes. D75: window 199-224 -> 202-224 from 3 calls.",
-            "anno" : "IMV membrane protein F9, structurally related to",
+            "_note" : "D76b: bit_cutoff 72->315, 0.8 x lowest surviving call (394.8) over 3 genomes. D75: window 199-224 -> 202-224 from 3 calls. | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "IMV membrane protein F9, structurally related to L1R",
             "bit_cutoff" : 315,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -3342,15 +3342,15 @@
             "PMID_claude_generated" : [
                "8009841"
             ],
-            "_note" : "D72 (14 Dec): derived by similarity from L4R. Jim's gate -- pre-protein homologous and the I7L AG|X cleavage site conserved (motif AGA at master residue 31). Cut applied at the ALIGNMENT COLUMN so gapped members cut correctly. bit_cutoff 306 is the parent's 351 scaled by length and is PROVISIONAL -- measure it from the next pass trace.",
+            "_note" : "D72 (14 Dec): derived by similarity from L4R. Jim's gate -- pre-protein homologous and the I7L AG|X cleavage site conserved (motif AGA at master residue 31). Cut applied at the ALIGNMENT COLUMN so gapped members cut correctly. bit_cutoff 306 is the parent's 351 scaled by length and is PROVISIONAL -- measure it from the next pass trace. | D123 (15 Dec): window refitted from 3 pass-15 calls (207-229), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "DNA-binding virion core protein VP8, mature form (derived)",
             "bit_cutoff" : 306,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 0,
             "feature_type" : "mat_peptide",
             "kmers" : 1,
-            "max_len" : 218,
-            "min_len" : 218,
+            "max_len" : 229,
+            "min_len" : 207,
             "segment" : "Single DNA Segment",
             "type" : "mat_peptide",
             "upstream_ext" : 0

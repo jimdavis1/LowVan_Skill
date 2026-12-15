@@ -1692,7 +1692,7 @@
             "PMID_claude_generated" : [
                "25690795"
             ],
-            "_note" : "D76b: bit_cutoff 60->80, 0.8 x lowest surviving call (100.9) over 29 genomes.",
+            "_note" : "D76b: bit_cutoff 60->80, 0.8 x lowest surviving call (100.9) over 29 genomes. | D123 (15 Dec): window refitted from 5 pass-15 calls (207-281), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Ankyrin repeat protein (BTW14_gp176), C-terminal segment of a split BeAn 58058 ankyrin ORF",
             "bit_cutoff" : 80,
             "coverage_cutoff" : 0.65,
@@ -1700,13 +1700,14 @@
             "feature_type" : "CDS",
             "gene_symbol" : "B4R_7",
             "kmers" : 1,
-            "max_len" : 271,
-            "min_len" : 240,
+            "max_len" : 281,
+            "min_len" : 207,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
          },
          "B4R_8" : {
+            "_note" : "D123 (15 Dec): window refitted from 5 pass-15 calls (563-682), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Ankyrin repeat protein (CG743_gp168), uncharacterised Eptesipox virus paralogue",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
@@ -1714,8 +1715,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "B4R_8",
             "kmers" : 1,
-            "max_len" : 686,
-            "min_len" : 609,
+            "max_len" : 682,
+            "min_len" : 563,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -1900,6 +1901,7 @@
             "upstream_ext" : 1
          },
          "BTW14_gp025" : {
+            "_note" : "D123 (15 Dec): window refitted from 5 pass-15 calls (165-183), 0.95x/1.05x the range of the recurrent forms; 2 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -1907,8 +1909,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "BTW14_gp025",
             "kmers" : 1,
-            "max_len" : 206,
-            "min_len" : 183,
+            "max_len" : 183,
+            "min_len" : 165,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2821,6 +2823,7 @@
             "upstream_ext" : 1
          },
          "CG743_gp145" : {
+            "_note" : "D123 (15 Dec): window refitted from 13 pass-15 calls (64-108), 0.95x/1.05x the range of the recurrent forms; 2 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -2828,8 +2831,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CG743_gp145",
             "kmers" : 1,
-            "max_len" : 78,
-            "min_len" : 69,
+            "max_len" : 108,
+            "min_len" : 64,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2863,6 +2866,7 @@
             "upstream_ext" : 1
          },
          "CG743_gp176" : {
+            "_note" : "D123 (15 Dec): window refitted from 14 pass-15 calls (46-77), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -2870,8 +2874,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CG743_gp176",
             "kmers" : 1,
-            "max_len" : 65,
-            "min_len" : 58,
+            "max_len" : 77,
+            "min_len" : 46,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5140,6 +5144,7 @@
             "upstream_ext" : 1
          },
          "SPPV_07" : {
+            "_note" : "D123 (15 Dec): window refitted from 6 pass-15 calls (49-73), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -5147,8 +5152,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "SPPV_07",
             "kmers" : 1,
-            "max_len" : 54,
-            "min_len" : 47,
+            "max_len" : 73,
+            "min_len" : 49,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5303,6 +5308,7 @@
             "upstream_ext" : 1
          },
          "UNC2" : {
+            "_note" : "D123 (15 Dec): window refitted from 8 pass-15 calls (59-79), 0.95x/1.05x the range of the recurrent forms; 2 outlier(s) left outside on purpose. Refits that would have widened the window past 2x were refused (D123_WINDOW_REFUSED.tsv).",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -5310,8 +5316,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "UNC2",
             "kmers" : 1,
-            "max_len" : 93,
-            "min_len" : 82,
+            "max_len" : 79,
+            "min_len" : 59,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5890,15 +5896,15 @@
             "PMID_claude_generated" : [
                "24832205"
             ],
-            "_note" : "D76b: bit_cutoff 166->265, 0.8 x lowest surviving call (332.4) over 20 genomes. D75: window 1236-1952 -> 1250-2092 from 24 calls.",
+            "_note" : "D76b: bit_cutoff 166->265, 0.8 x lowest surviving call (332.4) over 20 genomes. D75: window 1236-1952 -> 1250-2092 from 24 calls. | D123 (15 Dec): window refitted from 3 pass-15 calls (1015-1936), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "B22 family T-cell inactivating protein (orthologue of Orthopoxvirus surface_glycoprotein)",
             "bit_cutoff" : 265,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 2092,
-            "min_len" : 1250,
+            "max_len" : 1936,
+            "min_len" : 1015,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5907,7 +5913,7 @@
       "same_stop_rule" : 1,
       "segments" : {
          "Single DNA Segment" : {
-            "max_len" : 316622,
+            "max_len" : 194396,
             "min_len" : 97501,
             "replicon_geometry" : "linear"
          }

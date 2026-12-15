@@ -827,7 +827,7 @@
             "upstream_ext" : 1
          },
          "CGV03_gp048" : {
-            "_note" : "D76b: bit_cutoff 60->96, 0.8 x lowest surviving call (120.6) over 51 genomes.",
+            "_note" : "D76b: bit_cutoff 60->96, 0.8 x lowest surviving call (120.6) over 51 genomes. | D123 (15 Dec): window refitted from 9 pass-15 calls (89-125), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 96,
             "coverage_cutoff" : 0.65,
@@ -835,8 +835,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CGV03_gp048",
             "kmers" : 1,
-            "max_len" : 118,
-            "min_len" : 105,
+            "max_len" : 125,
+            "min_len" : 89,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2163,7 +2163,7 @@
             "PMID_claude_generated" : [
                "20980501"
             ],
-            "_note" : "D95 (14 Dec): bit 30->43, just above this profile's own noise ceiling (42.7). Removes 1,514 false NF-kB-inhibitor calls across 53 genomes; the gene is retained only where the score separates from that noise.",
+            "_note" : "D95 (14 Dec): bit 30->43, just above this profile's own noise ceiling (42.7). Removes 1,514 false NF-kB-inhibitor calls across 53 genomes; the gene is retained only where the score separates from that noise. | D123 (15 Dec): window refitted from 18 pass-15 calls (100-188), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Nuclear NF-kappaB inhibitor, blocks p300-mediated acetylation of NF-kappaB-p65",
             "bit_cutoff" : 43,
             "coverage_cutoff" : 0.65,
@@ -2171,8 +2171,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "ORF002",
             "kmers" : 1,
-            "max_len" : 126,
-            "min_len" : 108,
+            "max_len" : 188,
+            "min_len" : 100,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2525,7 +2525,7 @@
             "upstream_ext" : 1
          },
          "ORF119_hypothetical_protein_2" : {
-            "_note" : "D76b: bit_cutoff 48->77, 0.8 x lowest surviving call (97.1) over 49 genomes. D75: window 107-186 -> 109-168 from 49 calls. | D87: gene_symbol none -> BPSVgORF119; 100.0% id over all 114 aa",
+            "_note" : "D76b: bit_cutoff 48->77, 0.8 x lowest surviving call (97.1) over 49 genomes. D75: window 107-186 -> 109-168 from 49 calls. | D87: gene_symbol none -> BPSVgORF119; 100.0% id over all 114 aa | D123 (15 Dec): window refitted from 7 pass-15 calls (88-168), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized BPSV protein, no measurable homology to the Rb-binding protein",
             "bit_cutoff" : 77,
             "coverage_cutoff" : 0.65,
@@ -2534,7 +2534,7 @@
             "gene_symbol" : "BPSVgORF119",
             "kmers" : 1,
             "max_len" : 168,
-            "min_len" : 109,
+            "min_len" : 88,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2594,11 +2594,12 @@
          "ORFV020_SH20" : {
             "_note" : "D76b: bit_cutoff 54->87, 0.8 x lowest surviving call (109.0) over 52 genomes. D75: window 96-114 -> 98-115 from 53 calls. | D114 (14 Dec): alt_start 1 -- documented alternative-initiation product (Tseng et al. 2015, PMID_claude_generated 25694596); exempt from the same-stop collision rule.",
             "alt_start" : 1,
-            "anno" : "alternative start at the aligned Met (derived)",
+            "anno" : "dsRNA-binding interferon-resistance protein E3, short form from the downstream initiation codon",
             "bit_cutoff" : 87,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
+            "gene_symbol" : "E3L",
             "kmers" : 1,
             "max_len" : 115,
             "min_len" : 98,

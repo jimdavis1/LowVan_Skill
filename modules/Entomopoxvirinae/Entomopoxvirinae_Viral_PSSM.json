@@ -497,6 +497,7 @@
             "upstream_ext" : 1
          },
          "AHEV_067" : {
+            "_note" : "D123 (15 Dec): window refitted from 3 pass-15 calls (157-223), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -505,7 +506,7 @@
             "gene_symbol" : "AHEV_067",
             "kmers" : 1,
             "max_len" : 223,
-            "min_len" : 198,
+            "min_len" : 157,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -614,6 +615,7 @@
             "upstream_ext" : 1
          },
          "AHEV_118" : {
+            "_note" : "D123 (15 Dec): window refitted from 9 pass-15 calls (98-152), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -621,8 +623,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AHEV_118",
             "kmers" : 1,
-            "max_len" : 151,
-            "min_len" : 134,
+            "max_len" : 152,
+            "min_len" : 98,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -759,6 +761,7 @@
             "upstream_ext" : 1
          },
          "AHEV_223" : {
+            "_note" : "D123 (15 Dec): window refitted from 7 pass-15 calls (71-125), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -767,7 +770,7 @@
             "gene_symbol" : "AHEV_223",
             "kmers" : 1,
             "max_len" : 125,
-            "min_len" : 98,
+            "min_len" : 71,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -930,6 +933,7 @@
             "upstream_ext" : 1
          },
          "AMV046" : {
+            "_note" : "D123 (15 Dec): window refitted from 12 pass-15 calls (47-72), 0.95x/1.05x the range of the recurrent forms; 3 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -937,8 +941,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AMV046",
             "kmers" : 1,
-            "max_len" : 65,
-            "min_len" : 58,
+            "max_len" : 72,
+            "min_len" : 47,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -959,6 +963,7 @@
             "upstream_ext" : 1
          },
          "AMV065" : {
+            "_note" : "D123 (15 Dec): window refitted from 4 pass-15 calls (47-75), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -966,8 +971,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AMV065",
             "kmers" : 1,
-            "max_len" : 68,
-            "min_len" : 61,
+            "max_len" : 75,
+            "min_len" : 47,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -1239,7 +1244,7 @@
             "upstream_ext" : 1
          },
          "AMV155" : {
-            "_note" : "D102 (14 Dec): bit 25->36, set just above this profile's own noise ceiling measured on the audit8 trace (3.9 calls/genome before; keeps 7/7 genomes).",
+            "_note" : "D102 (14 Dec): bit 25->36, set just above this profile's own noise ceiling measured on the audit8 trace (3.9 calls/genome before; keeps 7/7 genomes). | D123 (15 Dec): window refitted from 4 pass-15 calls (62-102), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
@@ -1247,13 +1252,14 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AMV155",
             "kmers" : 1,
-            "max_len" : 68,
-            "min_len" : 61,
+            "max_len" : 102,
+            "min_len" : 62,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
          },
          "AMV158" : {
+            "_note" : "D123 (15 Dec): window refitted from 4 pass-15 calls (76-126), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -1261,8 +1267,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AMV158",
             "kmers" : 1,
-            "max_len" : 122,
-            "min_len" : 109,
+            "max_len" : 126,
+            "min_len" : 76,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -1298,7 +1304,7 @@
             "upstream_ext" : 1
          },
          "AMV188" : {
-            "_note" : "D76b: bit_cutoff 25->26, 0.8 x lowest surviving call (33.5) over 5 genomes. | D111 (14 Dec): bit_cutoff 26 -> 34.5, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 6 owned calls lost).",
+            "_note" : "D76b: bit_cutoff 25->26, 0.8 x lowest surviving call (33.5) over 5 genomes. | D111 (14 Dec): bit_cutoff 26 -> 34.5, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 6 owned calls lost). | D123 (15 Dec): window refitted from 4 pass-15 calls (57-110), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 34.5,
             "coverage_cutoff" : 0.65,
@@ -1306,8 +1312,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AMV188",
             "kmers" : 1,
-            "max_len" : 63,
-            "min_len" : 56,
+            "max_len" : 110,
+            "min_len" : 57,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -1385,7 +1391,7 @@
             "upstream_ext" : 1
          },
          "AMV208" : {
-            "_note" : "D76b: bit_cutoff 25->27, 0.8 x lowest surviving call (34.3) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 25->27, 0.8 x lowest surviving call (34.3) over 7 genomes. | D123 (15 Dec): window refitted from 40 pass-15 calls (41-81), 0.95x/1.05x the range of the recurrent forms; 2 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 27,
             "coverage_cutoff" : 0.65,
@@ -1393,8 +1399,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AMV208",
             "kmers" : 1,
-            "max_len" : 72,
-            "min_len" : 63,
+            "max_len" : 81,
+            "min_len" : 41,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -1474,6 +1480,7 @@
             "upstream_ext" : 1
          },
          "AMV239" : {
+            "_note" : "D123 (15 Dec): window refitted from 13 pass-15 calls (62-114), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -1481,14 +1488,14 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AMV239",
             "kmers" : 1,
-            "max_len" : 97,
-            "min_len" : 86,
+            "max_len" : 114,
+            "min_len" : 62,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
          },
          "AMV244" : {
-            "_note" : "D102 (14 Dec): bit 30->42, set just above this profile's own noise ceiling measured on the audit8 trace (9.1 calls/genome before; keeps 7/7 genomes).",
+            "_note" : "D102 (14 Dec): bit 30->42, set just above this profile's own noise ceiling measured on the audit8 trace (9.1 calls/genome before; keeps 7/7 genomes). | D123 (15 Dec): window refitted from 6 pass-15 calls (89-149), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 42,
             "coverage_cutoff" : 0.65,
@@ -1496,8 +1503,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "AMV244",
             "kmers" : 1,
-            "max_len" : 148,
-            "min_len" : 112,
+            "max_len" : 149,
+            "min_len" : 89,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -1650,15 +1657,15 @@
             "upstream_ext" : 1
          },
          "ATP_dependent_DNA_ligase" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [ATP_dependent_DNA_ligase,unknown_similar_to_AMEV120]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 35->85, 0.8 x lowest surviving call (107.1) over 7 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [ATP_dependent_DNA_ligase,unknown_similar_to_AMEV120]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 35->85, 0.8 x lowest surviving call (107.1) over 7 genomes. | D123 (15 Dec): window refitted from 7 pass-15 calls (133-149), 0.95x/1.05x the range of the recurrent forms; 3 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized conserved entomopoxvirus protein, AMV120 family, ~140 aa; not a DNA ligase",
             "bit_cutoff" : 85,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 145,
-            "min_len" : 140,
+            "max_len" : 149,
+            "min_len" : 133,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2221,7 +2228,7 @@
             "upstream_ext" : 1
          },
          "BA82_gp081" : {
-            "_note" : "D76b: bit_cutoff 30->34, 0.8 x lowest surviving call (43.5) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 30->34, 0.8 x lowest surviving call (43.5) over 7 genomes. | D123 (15 Dec): window refitted from 5 pass-15 calls (179-315), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 34,
             "coverage_cutoff" : 0.65,
@@ -2229,8 +2236,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "BA82_gp081",
             "kmers" : 1,
-            "max_len" : 199,
-            "min_len" : 176,
+            "max_len" : 315,
+            "min_len" : 179,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2281,6 +2288,7 @@
             "upstream_ext" : 1
          },
          "BA82_gp107" : {
+            "_note" : "D123 (15 Dec): window refitted from 3 pass-15 calls (63-95), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -2288,8 +2296,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "BA82_gp107",
             "kmers" : 1,
-            "max_len" : 94,
-            "min_len" : 83,
+            "max_len" : 95,
+            "min_len" : 63,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2441,15 +2449,15 @@
             "upstream_ext" : 1
          },
          "BA82_gp156" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [BA82_gp156,unknown_similar_to_AMEV141]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 77->145, 0.8 x lowest surviving call (181.4) over 7 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [BA82_gp156,unknown_similar_to_AMEV141]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 77->145, 0.8 x lowest surviving call (181.4) over 7 genomes. | D123 (15 Dec): window refitted from 8 pass-15 calls (317-411), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 145,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 467,
-            "min_len" : 390,
+            "max_len" : 411,
+            "min_len" : 317,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2679,15 +2687,15 @@
             "upstream_ext" : 1
          },
          "BA82_gp214" : {
-            "_note" : "D81 (14 Dec): merged from 3 over-split profiles [BA82_gp214,unknown_similar_to_AMEV033,unknown_similar_to_AMEV033_2]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (4 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 65->211, 0.8 x lowest surviving call (263.8) over 7 genomes.",
+            "_note" : "D81 (14 Dec): merged from 3 over-split profiles [BA82_gp214,unknown_similar_to_AMEV033,unknown_similar_to_AMEV033_2]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (4 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 65->211, 0.8 x lowest surviving call (263.8) over 7 genomes. | D123 (15 Dec): window refitted from 9 pass-15 calls (400-460), 0.95x/1.05x the range of the recurrent forms; 2 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 211,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 429,
-            "min_len" : 403,
+            "max_len" : 460,
+            "min_len" : 400,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2955,6 +2963,7 @@
             "upstream_ext" : 1
          },
          "CHBEV_013" : {
+            "_note" : "D123 (15 Dec): window refitted from 3 pass-15 calls (112-151), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -2962,8 +2971,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CHBEV_013",
             "kmers" : 1,
-            "max_len" : 150,
-            "min_len" : 119,
+            "max_len" : 151,
+            "min_len" : 112,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3321,6 +3330,7 @@
             "upstream_ext" : 1
          },
          "CHBEV_211" : {
+            "_note" : "D123 (15 Dec): window refitted from 18 pass-15 calls (38-68), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -3328,8 +3338,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CHBEV_211",
             "kmers" : 1,
-            "max_len" : 53,
-            "min_len" : 46,
+            "max_len" : 68,
+            "min_len" : 38,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3379,6 +3389,7 @@
             "upstream_ext" : 1
          },
          "CHBEV_241" : {
+            "_note" : "D123 (15 Dec): window refitted from 6 pass-15 calls (78-104), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -3386,8 +3397,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CHBEV_241",
             "kmers" : 1,
-            "max_len" : 94,
-            "min_len" : 82,
+            "max_len" : 104,
+            "min_len" : 78,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3437,6 +3448,7 @@
             "upstream_ext" : 1
          },
          "CHBEV_284" : {
+            "_note" : "D123 (15 Dec): window refitted from 13 pass-15 calls (38-76), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -3444,8 +3456,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CHBEV_284",
             "kmers" : 1,
-            "max_len" : 58,
-            "min_len" : 47,
+            "max_len" : 76,
+            "min_len" : 38,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3996,8 +4008,8 @@
             "PMID_claude_generated" : [
                "11983854"
             ],
-            "_note" : "D76b: bit_cutoff 102->163, 0.8 x lowest surviving call (204.9) over 7 genomes. D75: window 216-262 -> 219-262 from 7 calls.",
-            "anno" : "IMV membrane protein F9, structurally related to",
+            "_note" : "D76b: bit_cutoff 102->163, 0.8 x lowest surviving call (204.9) over 7 genomes. D75: window 216-262 -> 219-262 from 7 calls. | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "IMV membrane protein F9, structurally related to L1R",
             "bit_cutoff" : 163,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,
@@ -4270,15 +4282,15 @@
             "PMID_claude_generated" : [
                "1313572"
             ],
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [J3R__s2,J3R__s3]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 66->89, 0.8 x lowest surviving call (112.1) over 7 genomes. | D111 (14 Dec): bit_cutoff 89 -> 144.3, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 6 owned calls lost).",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [J3R__s2,J3R__s3]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 66->89, 0.8 x lowest surviving call (112.1) over 7 genomes. | D111 (14 Dec): bit_cutoff 89 -> 144.3, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 6 owned calls lost). | D123 (15 Dec): window refitted from 6 pass-15 calls (277-311), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Poly(A) polymerase small subunit PAP-S/VP39 (vaccinia J3R homologue), MSEV MseVgp041",
             "bit_cutoff" : 144.3,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 295,
-            "min_len" : 294,
+            "max_len" : 311,
+            "min_len" : 277,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -4444,43 +4456,43 @@
             "upstream_ext" : 0
          },
          "MSV085" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [MSV085,unknown_similar_to_AMEV080]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 40->79, 0.8 x lowest surviving call (99.4) over 7 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [MSV085,unknown_similar_to_AMEV080]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 40->79, 0.8 x lowest surviving call (99.4) over 7 genomes. | D123 (15 Dec): window refitted from 7 pass-15 calls (115-135), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 79,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 126,
-            "min_len" : 118,
+            "max_len" : 135,
+            "min_len" : 115,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
          },
          "MSV099" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [MSV099,unknown_similar_to_AMEV216]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 161->203, 0.8 x lowest surviving call (253.8) over 7 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [MSV099,unknown_similar_to_AMEV216]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 161->203, 0.8 x lowest surviving call (253.8) over 7 genomes. | D123 (15 Dec): window refitted from 7 pass-15 calls (493-579), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 203,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 542,
-            "min_len" : 519,
+            "max_len" : 579,
+            "min_len" : 493,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
          },
          "MSV165" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [MSV165,unknown_similar_to_AMEV168]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 45->78, 0.8 x lowest surviving call (98.2) over 7 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [MSV165,unknown_similar_to_AMEV168]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 45->78, 0.8 x lowest surviving call (98.2) over 7 genomes. | D123 (15 Dec): window refitted from 7 pass-15 calls (97-140), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 78,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 129,
-            "min_len" : 102,
+            "max_len" : 140,
+            "min_len" : 97,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -4665,6 +4677,7 @@
             "upstream_ext" : 1
          },
          "MYSEV_025" : {
+            "_note" : "D123 (15 Dec): window refitted from 14 pass-15 calls (58-102), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -4672,8 +4685,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MYSEV_025",
             "kmers" : 1,
-            "max_len" : 94,
-            "min_len" : 83,
+            "max_len" : 102,
+            "min_len" : 58,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -4853,7 +4866,7 @@
             "upstream_ext" : 1
          },
          "MYSEV_123" : {
-            "_note" : "D76b: bit_cutoff 25->28, 0.8 x lowest surviving call (35.0) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 25->28, 0.8 x lowest surviving call (35.0) over 7 genomes. | D123 (15 Dec): window refitted from 21 pass-15 calls (42-84), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 28,
             "coverage_cutoff" : 0.65,
@@ -4861,8 +4874,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MYSEV_123",
             "kmers" : 1,
-            "max_len" : 68,
-            "min_len" : 61,
+            "max_len" : 84,
+            "min_len" : 42,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5118,7 +5131,7 @@
             "upstream_ext" : 1
          },
          "MYSEV_273" : {
-            "_note" : "D76b: bit_cutoff 25->27, 0.8 x lowest surviving call (34.7) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 25->27, 0.8 x lowest surviving call (34.7) over 7 genomes. | D123 (15 Dec): window refitted from 38 pass-15 calls (33-66), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 27,
             "coverage_cutoff" : 0.65,
@@ -5126,8 +5139,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MYSEV_273",
             "kmers" : 1,
-            "max_len" : 54,
-            "min_len" : 47,
+            "max_len" : 66,
+            "min_len" : 33,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5235,15 +5248,15 @@
             "upstream_ext" : 1
          },
          "N1R_p28_like_protein_10" : {
-            "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (45.1) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (45.1) over 7 genomes. | D123 (15 Dec): window refitted from 4 pass-15 calls (273-323), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose. Refits that would have widened the window past 2x were refused (D123_WINDOW_REFUSED.tsv).",
             "anno" : "N1R/p28-family RING-finger host-range protein, Mythimna separata entomopoxvirus",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 209,
-            "min_len" : 186,
+            "max_len" : 323,
+            "min_len" : 273,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5422,15 +5435,15 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
-            "_note" : "D111 (14 Dec): bit_cutoff 25 -> 43, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 93 owned calls lost).",
+            "_note" : "D111 (14 Dec): bit_cutoff 25 -> 43, above its highest score at a locus another feature owns (separable; 6 shadow calls, 0 of 93 owned calls lost). | D123 (15 Dec): window refitted from 9 pass-15 calls (42-67), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "62-amino-acid tandem repeat gene family protein, Melanoplus sanguinipes entomopoxvirus",
             "bit_cutoff" : 43,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 65,
-            "min_len" : 58,
+            "max_len" : 67,
+            "min_len" : 42,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5547,6 +5560,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV025_hypothetical_protein" : {
+            "_note" : "D123 (15 Dec): window refitted from 4 pass-15 calls (65-96), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized protein (MseVgp026), Melanoplus sanguinipes entomopoxvirus, 68 aa",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -5554,8 +5568,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MSV025",
             "kmers" : 1,
-            "max_len" : 72,
-            "min_len" : 63,
+            "max_len" : 96,
+            "min_len" : 65,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -5887,6 +5901,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV080_hypothetical_protein" : {
+            "_note" : "D123 (15 Dec): window refitted from 4 pass-15 calls (51-81), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized short ORF, MsEPV, nested in-frame region of the 138-aa",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -5894,8 +5909,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MSV080",
             "kmers" : 1,
-            "max_len" : 80,
-            "min_len" : 71,
+            "max_len" : 81,
+            "min_len" : 51,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -6223,6 +6238,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV147_hypothetical_protein" : {
+            "_note" : "D123 (15 Dec): window refitted from 5 pass-15 calls (84-117), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized short ORF, MsEPV MSV147, wholly antisense-nested in MSV146",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -6230,13 +6246,14 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MSV147",
             "kmers" : 1,
-            "max_len" : 111,
-            "min_len" : 98,
+            "max_len" : 117,
+            "min_len" : 84,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
          },
          "ORF_MSV153_hypothetical_protein" : {
+            "_note" : "D123 (15 Dec): window refitted from 3 pass-15 calls (50-76), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized short ORF, MsEPV, 87% antisense to the ser/thr kinase gene",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -6244,8 +6261,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MSV153",
             "kmers" : 1,
-            "max_len" : 75,
-            "min_len" : 66,
+            "max_len" : 76,
+            "min_len" : 50,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -6445,7 +6462,7 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
-            "_note" : "D76b: bit_cutoff 30->37, 0.8 x lowest surviving call (47.0) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 30->37, 0.8 x lowest surviving call (47.0) over 7 genomes. | D123 (15 Dec): window refitted from 4 pass-15 calls (381-423), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose. Refits that would have widened the window past 2x were refused (D123_WINDOW_REFUSED.tsv).",
             "anno" : "MTG motif gene family protein, MsEPV (EPV-wide family; carries no RING finger)",
             "bit_cutoff" : 37,
             "coverage_cutoff" : 0.65,
@@ -6453,8 +6470,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MSV191",
             "kmers" : 1,
-            "max_len" : 215,
-            "min_len" : 190,
+            "max_len" : 423,
+            "min_len" : 381,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -6570,6 +6587,7 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
+            "_note" : "D123 (15 Dec): window refitted from 5 pass-15 calls (173-235), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "ALI-motif gene family protein (MseVgp204), Melanoplus sanguinipes entomopoxvirus",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -6578,7 +6596,7 @@
             "gene_symbol" : "MSV204",
             "kmers" : 1,
             "max_len" : 235,
-            "min_len" : 208,
+            "min_len" : 173,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -6821,6 +6839,7 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
+            "_note" : "D123 (15 Dec): window refitted from 6 pass-15 calls (53-100), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Tandem 12-residue repeat protein pair, Melanoplus sanguinipes entomopoxvirus",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -6828,8 +6847,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MSV231",
             "kmers" : 1,
-            "max_len" : 99,
-            "min_len" : 62,
+            "max_len" : 100,
+            "min_len" : 53,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -6850,7 +6869,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV234_hypthetical_protein" : {
-            "_note" : "D76b: bit_cutoff 30->33, 0.8 x lowest surviving call (42.4) over 5 genomes. MSV045-module repeat family member of Melanoplus sanguinipes entomopoxvirus, 117 aa. Its frame at 201477-201830 contains the nested MSV233 ORF. No function has been proposed in the literature; locus tag in gene_symbol, nesting recorded here.",
+            "_note" : "D76b: bit_cutoff 30->33, 0.8 x lowest surviving call (42.4) over 5 genomes. MSV045-module repeat family member of Melanoplus sanguinipes entomopoxvirus, 117 aa. Its frame at 201477-201830 contains the nested MSV233 ORF. No function has been proposed in the literature; locus tag in gene_symbol, nesting recorded here. | D123 (15 Dec): window refitted from 6 pass-15 calls (79-124), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Module repeat protein, MsEPV, 117 aa; the frame of 201477-201830 that contains",
             "bit_cutoff" : 33,
             "coverage_cutoff" : 0.65,
@@ -6859,7 +6878,7 @@
             "gene_symbol" : "MSV234",
             "kmers" : 1,
             "max_len" : 124,
-            "min_len" : 109,
+            "min_len" : 79,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -6946,6 +6965,7 @@
             "upstream_ext" : 1
          },
          "ORF_MSV246_hypothetical_protein" : {
+            "_note" : "D123 (15 Dec): window refitted from 5 pass-15 calls (50-93), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized 68-aa ORF, MsEPV, wholly antisense-nested inside the ORF",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -6953,13 +6973,14 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MSV246",
             "kmers" : 1,
-            "max_len" : 72,
-            "min_len" : 63,
+            "max_len" : 93,
+            "min_len" : 50,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
          },
          "ORF_MSV247_hypothetical_protein" : {
+            "_note" : "D123 (15 Dec): window refitted from 5 pass-15 calls (95-183), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized protein, MsEPV, 143 aa; contains the antisense ORF, best match 36.2 bits",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
@@ -6967,8 +6988,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "MSV247",
             "kmers" : 1,
-            "max_len" : 151,
-            "min_len" : 134,
+            "max_len" : 183,
+            "min_len" : 95,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -7117,14 +7138,15 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
+            "_note" : "D123 (15 Dec): window refitted from 10 pass-15 calls (39-65), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "60-amino-acid repeat gene family protein, MSEV inverted terminal repeat (one gene, two copies)",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 63,
-            "min_len" : 56,
+            "max_len" : 65,
+            "min_len" : 39,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -7278,15 +7300,15 @@
             "upstream_ext" : 1
          },
          "cation_transport_ATPase" : {
-            "_note" : "D76b: bit_cutoff 30->34, 0.8 x lowest surviving call (43.1) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 30->34, 0.8 x lowest surviving call (43.1) over 7 genomes. | D123 (15 Dec): window refitted from 3 pass-15 calls (146-250), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized 210-aa protein, ACEV gp101, group; no P-loop, no DKTGT, not a P-type ATPase",
             "bit_cutoff" : 34,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 222,
-            "min_len" : 197,
+            "max_len" : 250,
+            "min_len" : 146,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -7357,15 +7379,15 @@
             "PMID_claude_generated" : [
                "25787255"
             ],
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [fusolin,fusolin_MAT]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (4 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 275->276, 0.8 x lowest surviving call (345.5) over 5 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [fusolin,fusolin_MAT]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (4 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 275->276, 0.8 x lowest surviving call (345.5) over 5 genomes. | D123 (15 Dec): window refitted from 5 pass-15 calls (324-393), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Fusolin, spindle-body chitin-binding LPMO-family virulence enhancer, entomopoxvirus",
             "bit_cutoff" : 276,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 341,
-            "min_len" : 321,
+            "max_len" : 393,
+            "min_len" : 324,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -7484,14 +7506,15 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
+            "_note" : "D123 (15 Dec): window refitted from 18 pass-15 calls (333-648), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Leucine-rich repeat family protein, entomopoxvirus paralogue 2",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 652,
-            "min_len" : 405,
+            "max_len" : 648,
+            "min_len" : 333,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -7660,15 +7683,15 @@
             "PMID_claude_generated" : [
                "24606687"
             ],
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [protein_kinase,ser_thr_kinase_Cop_B1R]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 70->162, 0.8 x lowest surviving call (203.4) over 6 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [protein_kinase,ser_thr_kinase_Cop_B1R]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 70->162, 0.8 x lowest surviving call (203.4) over 6 genomes. | D123 (15 Dec): window refitted from 6 pass-15 calls (246-284), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Protein serine/threonine kinase, ACEV gp028, B1R family; catalytic domain matches human TIE2 and PDGFRB",
             "bit_cutoff" : 162,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 269,
-            "min_len" : 266,
+            "max_len" : 284,
+            "min_len" : 246,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -7775,14 +7798,15 @@
             "PMID_claude_generated" : [
                "24606687"
             ],
+            "_note" : "D123 (15 Dec): window refitted from 5 pass-15 calls (133-233), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "BRO/anti-repressor Ant family protein, N-terminal domain, Alphaentomopoxvirus (ITR-duplicated) (BA82_gp259 orthologue group)",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 170,
-            "min_len" : 151,
+            "max_len" : 233,
+            "min_len" : 133,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -7998,15 +8022,15 @@
             "PMID_claude_generated" : [
                "9847359"
             ],
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [tryptophan_repeat_gene_family_3,tryptophan_repeat_gene_family_4]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 33->40, 0.8 x lowest surviving call (50.1) over 7 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [tryptophan_repeat_gene_family_3,tryptophan_repeat_gene_family_4]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 33->40, 0.8 x lowest surviving call (50.1) over 7 genomes. | D123 (15 Dec): window refitted from 7 pass-15 calls (123-227), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Tryptophan repeat gene family (TRGF) protein AHEV_241, Adoxophyes honmai entomopoxvirus",
             "bit_cutoff" : 40,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 139,
-            "min_len" : 108,
+            "max_len" : 227,
+            "min_len" : 123,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -8385,28 +8409,29 @@
             "upstream_ext" : 1
          },
          "unknown_similar_to_AMEV030" : {
+            "_note" : "D123 (15 Dec): window refitted from 7 pass-15 calls (72-109), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "unknown putative",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 108,
-            "min_len" : 95,
+            "max_len" : 109,
+            "min_len" : 72,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
          },
          "unknown_similar_to_AMEV031" : {
-            "_note" : "D76b: bit_cutoff 30->35, 0.8 x lowest surviving call (44.3) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 30->35, 0.8 x lowest surviving call (44.3) over 7 genomes. | D123 (15 Dec): window refitted from 5 pass-15 calls (105-210), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized protein, Entomopoxvirinae AMV031 family, ~150 aa",
             "bit_cutoff" : 35,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 160,
-            "min_len" : 134,
+            "max_len" : 210,
+            "min_len" : 105,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -8894,15 +8919,15 @@
             "upstream_ext" : 1
          },
          "unknown_similar_to_AMEV132" : {
-            "_note" : "D76b: bit_cutoff 30->33, 0.8 x lowest surviving call (42.4) over 7 genomes.",
+            "_note" : "D76b: bit_cutoff 30->33, 0.8 x lowest surviving call (42.4) over 7 genomes. | D123 (15 Dec): window refitted from 8 pass-15 calls (187-357), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "N1R/p28-like RING-finger host range protein, Betaentomopoxvirus group",
             "bit_cutoff" : 33,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 235,
-            "min_len" : 184,
+            "max_len" : 357,
+            "min_len" : 187,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -9253,15 +9278,15 @@
             "upstream_ext" : 1
          },
          "unknown_similar_to_AMEV204" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [ORF_MSV095_hypothetical_protein,unknown_similar_to_AMEV204]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 30->48, 0.8 x lowest surviving call (60.5) over 7 genomes. | D111 (14 Dec): bit_cutoff 48 -> 61.5, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 6 owned calls lost).",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [ORF_MSV095_hypothetical_protein,unknown_similar_to_AMEV204]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 30->48, 0.8 x lowest surviving call (60.5) over 7 genomes. | D111 (14 Dec): bit_cutoff 48 -> 61.5, above its highest score at a locus another feature owns (separable; 1 shadow calls, 0 of 6 owned calls lost). | D123 (15 Dec): window refitted from 6 pass-15 calls (76-97), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized conserved entomopoxvirus protein, AMV204 family, ~83 aa",
             "bit_cutoff" : 61.5,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 83,
-            "min_len" : 80,
+            "max_len" : 97,
+            "min_len" : 76,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -9592,14 +9617,15 @@
             "upstream_ext" : 1
          },
          "unknown_similar_to_AMEV252" : {
+            "_note" : "D123 (15 Dec): window refitted from 6 pass-15 calls (56-91), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized protein, Betaentomopoxvirus AMEV252 orthologue group",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 90,
-            "min_len" : 72,
+            "max_len" : 91,
+            "min_len" : 56,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1

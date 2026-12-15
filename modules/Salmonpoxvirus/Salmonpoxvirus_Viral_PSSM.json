@@ -1287,7 +1287,7 @@
             "upstream_ext" : 1
          },
          "AL387_gp089" : {
-            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (2403.6 over 5 audited genomes, audit1), cap 500. D75: window 1855-2239 -> 1876-2220 from 3 calls.",
+            "_note" : "9 Dec 2026: bit_cutoff 60 -> 500, half the lowest best-per-genome call (2403.6 over 5 audited genomes, audit1), cap 500. D75: window 1855-2239 -> 1876-2220 from 3 calls. | D123 (15 Dec): window refitted from 5 pass-15 calls (1234-2220), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 500,
             "coverage_cutoff" : 0.65,
@@ -1296,7 +1296,7 @@
             "gene_symbol" : "AL387_gp089",
             "kmers" : 1,
             "max_len" : 2220,
-            "min_len" : 1876,
+            "min_len" : 1234,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1

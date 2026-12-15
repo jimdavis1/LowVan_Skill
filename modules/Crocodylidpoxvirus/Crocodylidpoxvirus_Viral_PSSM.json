@@ -2769,7 +2769,7 @@
             "upstream_ext" : 1
          },
          "ORF002" : {
-            "_note" : "D76b: bit_cutoff 34->55, 0.8 x lowest surviving call (68.9) over 9 genomes. | D111 (14 Dec): bit_cutoff 55 -> 69.9, above its highest score at a locus another feature owns (separable; 4 shadow calls, 0 of 12 owned calls lost).",
+            "_note" : "D76b: bit_cutoff 34->55, 0.8 x lowest surviving call (68.9) over 9 genomes. | D111 (14 Dec): bit_cutoff 55 -> 69.9, above its highest score at a locus another feature owns (separable; 4 shadow calls, 0 of 12 owned calls lost). | D123 (15 Dec): window refitted from 12 pass-15 calls (147-293), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 69.9,
             "coverage_cutoff" : 0.65,
@@ -2777,8 +2777,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "ORF002",
             "kmers" : 1,
-            "max_len" : 303,
-            "min_len" : 210,
+            "max_len" : 293,
+            "min_len" : 147,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3441,7 +3441,7 @@
             "upstream_ext" : 1
          },
          "ORF185" : {
-            "_note" : "D76b: bit_cutoff 78->125, 0.8 x lowest surviving call (156.8) over 9 genomes.",
+            "_note" : "D76b: bit_cutoff 78->125, 0.8 x lowest surviving call (156.8) over 9 genomes. | D123 (15 Dec): window refitted from 3 pass-15 calls (78-128), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 125,
             "coverage_cutoff" : 0.65,
@@ -3449,8 +3449,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "ORF185",
             "kmers" : 1,
-            "max_len" : 135,
-            "min_len" : 116,
+            "max_len" : 128,
+            "min_len" : 78,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1

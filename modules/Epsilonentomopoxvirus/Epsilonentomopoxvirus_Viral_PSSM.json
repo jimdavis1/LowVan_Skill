@@ -390,8 +390,8 @@
             "PMID_claude_generated" : [
                "11983854"
             ],
-            "_note" : "D76b: bit_cutoff 30->368, 0.8 x lowest surviving call (460.7) over 1 genomes.",
-            "anno" : "IMV membrane protein F9, structurally related to",
+            "_note" : "D76b: bit_cutoff 30->368, 0.8 x lowest surviving call (460.7) over 1 genomes. | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "IMV membrane protein F9, structurally related to L1R",
             "bit_cutoff" : 368,
             "copy_num" : 1,
             "coverage_cutoff" : 0.65,

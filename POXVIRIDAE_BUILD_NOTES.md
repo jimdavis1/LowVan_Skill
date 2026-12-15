@@ -7006,3 +7006,69 @@ its data is stale) while letting a legitimately-built page through. Backup:
 **Also verified, not assumed:** PG 1 applies `copy_num` unconditionally and `strip_copy_num` runs
 in phase 1 (D69's "PG 2" is a stage inside `run_pages.sh`, not `run_pages2.sh`). The installed
 JSON carries copy_num on **0 of 3,263** features. D3/D69 holds.
+
+## 143. Re-scoring old GTOs is not re-annotating, and that hid a module-wide failure
+
+The quality step counts copies **by annotation string**, and the string it reads is the one
+stored in the GTO when the genome was annotated -- not the one in the JSON you score it
+against. So re-scoring an old GTO against a new JSON answers a question nobody asked.
+
+It surfaced as damage. After the D118 annotation cleanup, re-scoring the pass-15 GTOs took
+**Molluscipoxvirus from 38 good genomes to 0**. The cause was two features whose *stored*
+annotation was the same string: D118 had taken `J5L`'s tag off `G9R`, but the old GTOs still
+carried the pre-D118 text, so every genome counted two copies of a `copy_num=1` feature. The
+features themselves were correct and unedited. Nothing was wrong except the premise of the test.
+
+All 952 genomes were re-annotated against the final JSON. Molluscipoxvirus came back to 38, and
+**all 11 modules reproduced pass 15 exactly** -- not just the same counts but the same genomes:
+
+    Centapox 2/3   Epsilon 1/1    Salmon 7/8     SmallMammal 4/5
+    Crocodyl 8/9   Entomo 7/7     Avipox 31/37   Mollusci 38/40
+    Parapox 41/53  Capri 28/35    Orthopox 422/753
+    ------------------------------------------------------------
+    589 good of 952, zero genomes differing from pass 15 in any module
+
+**Two things that only a real re-annotation could have shown.**
+
+*The selenoprotein stage is not part of the annotator.* `annotate_viral_genome.pl` never calls
+`get_selenoprotein_features.pl`, so a bare re-annotation reports zero selenoproteins and
+`FPV064` went 23 -> 0. That is a harness gap, not a defect: run the stage separately
+(`get_selenoprotein_features.pl -a 1 -i in.gto -o out.gto`) and it returns to 23. Only two
+features are affected, `Avipoxvirus/FPV064` and `Molluscipoxvirus/MC066L`.
+
+*Pass 15 was pinning the module.* It ran with `--taxon <module>`, so a genome in
+`Orthopoxvirus/` was annotated with orthopoxvirus profiles whatever it actually was. Pass 17 let
+the annotator route. **951 of 952 agreed. One did not**: `319748.5`, filed under Orthopoxvirus,
+routes to CapriGroup. At 121,769 bp it is small for an orthopoxvirus (~190 kb), and its nearest
+single reference contig is a CapriGroup genome (best HSP 2311 bits vs 1786; per-reference sum
+6202 vs 4813). Summed over *all* references Orthopoxvirus looks bigger -- 93,565 vs 43,319 bits
+-- but that only measures having 25 reference contigs to CapriGroup's 20. It scored Poor in both
+passes, so no quality number moves; it is held in `audit16/_misrouted/` pending a decision.
+
+## 144. OPG ids belong in gene_symbol, and UniProt will not hand them to you cleanly
+
+D118 stripped locus tags out of the annotations, including 216 OPG ids. They went nowhere:
+`gene_symbol` held the Copenhagen tag (`A11R`, `D4R`), so the OPG series left the file entirely.
+
+Restored, for **Orthopoxvirus only** -- in the other ten modules the OPG id was a cross-reference
+to the vaccinia orthologue rather than the feature's own symbol, and `gene_symbol` is per-taxon.
+
+Not restored from the deleted strings. An earlier audit found **8 wrong ids in 160 claims**, all
+written from recall, so every id was looked up in UniProt's reviewed vaccinia Copenhagen
+proteome (organism 10249). That map is **not 1:1**, and a naive lookup assigns wrong symbols.
+Three cases that must be told apart:
+
+| what you see | example | what it means |
+|---|---|---|
+| one entry, two symbols | P21090 `OPG001 B29R C23L` | the inverted terminal repeat -- one gene at two loci. **Both correct.** Our B29R and C23L carry the same annotation, and this is the only duplicated symbol in the module |
+| two entries, one id | P21007 `OPG197 B11R` (88 aa), P21005 `OPG197 B9R` (77 aa) | UniProt contradicting itself. One is wrong and the data cannot say which. **Both refused** |
+| one entry, four symbols | P21040 `OPG029 B16L C6L D12L D9L`, 151 aa | a synonym list across VACV strain annotations, not one gene. Our `B16L` is a 63-104 aa uncharacterised ORF and our `C6L` is a 99-188 aa Bcl-2-fold IRF3 antagonist. **Refused** -- the first write gave both `OPG029` before this was caught |
+
+Result over 353 Orthopoxvirus features: **78 verified and restored, 66 added** that had never
+carried one, **36 refused**. Zero annotations changed, so no call and no quality verdict moves --
+the quality step does not read `gene_symbol`. The page generators do: `gen_genome_map.py` labels
+the genome map from it.
+
+The general lesson is the one the earlier audit already paid for, in a new costume: **a
+reference that maps many-to-many will answer a one-to-one question anyway, and the answer will
+look fine.** Check both directions before you trust a lookup.

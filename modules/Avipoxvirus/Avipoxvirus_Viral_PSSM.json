@@ -554,15 +554,15 @@
             "PMID_claude_generated" : [
                "14671117"
             ],
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [A34R_2,A40R_3]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. | D78 (14 Dec): annotation text was 'C-type lectin family protein (BamHI-ORF11), terminal-region lectin paralogue'. D76b: bit_cutoff 30->31, 0.8 x lowest surviving call (39.7) over 36 genomes. | D101 (14 Dec): family-level name; merged profile covered more than one gene",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [A34R_2,A40R_3]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. | D78 (14 Dec): annotation text was 'C-type lectin family protein (BamHI-ORF11), terminal-region lectin paralogue'. D76b: bit_cutoff 30->31, 0.8 x lowest surviving call (39.7) over 36 genomes. | D101 (14 Dec): family-level name; merged profile covered more than one gene | D124 (15 Dec): A34R_2 was one profile over two lectin genes ~24 kb apart in the same genome; split by measurement, 20 of 37 pass-15 calls scored to this half. Window from those calls (169-183 aa). | D123 (15 Dec): window refitted from 37 pass-15 calls (136-193), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose. Refits that would have widened the window past 2x were refused (D123_WINDOW_REFUSED.tsv).",
             "anno" : "C-type lectin family protein",
             "bit_cutoff" : 31,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 229,
-            "min_len" : 97,
+            "max_len" : 193,
+            "min_len" : 136,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -658,7 +658,7 @@
             "PMID_claude_generated" : [
                "14671117"
             ],
-            "anno" : "C-type lectin-like protein, A40R-like avipoxvirus lectin paralogue",
+            "anno" : "C-type lectin-like protein, avipoxvirus lectin paralogue",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -1479,7 +1479,7 @@
             "PMID_claude_generated" : [
                "36014996"
             ],
-            "_note" : "D76b: bit_cutoff 75->111, 0.8 x lowest surviving call (139.4) over 28 genomes.",
+            "_note" : "D76b: bit_cutoff 75->111, 0.8 x lowest surviving call (139.4) over 28 genomes. | D123 (15 Dec): window refitted from 11 pass-15 calls (693-891), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Ankyrin repeat/F-box family protein (FPV162-related), 847-residue paralogue",
             "bit_cutoff" : 111,
             "coverage_cutoff" : 0.65,
@@ -1487,8 +1487,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "B4R_13",
             "kmers" : 1,
-            "max_len" : 897,
-            "min_len" : 768,
+            "max_len" : 891,
+            "min_len" : 693,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -1533,7 +1533,7 @@
             "PMID_claude_generated" : [
                "36014996"
             ],
-            "_note" : "D76b: bit_cutoff 60->73, 0.8 x lowest surviving call (92.4) over 28 genomes.",
+            "_note" : "D76b: bit_cutoff 60->73, 0.8 x lowest surviving call (92.4) over 28 genomes. | D123 (15 Dec): window refitted from 15 pass-15 calls (310-465), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Ankyrin repeat/F-box family protein, C9L-like avipoxvirus ANK paralogue",
             "bit_cutoff" : 73,
             "coverage_cutoff" : 0.65,
@@ -1541,8 +1541,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "B4R_16",
             "kmers" : 1,
-            "max_len" : 467,
-            "min_len" : 414,
+            "max_len" : 465,
+            "min_len" : 310,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -1785,7 +1785,7 @@
             "PMID_claude_generated" : [
                "36014996"
             ],
-            "_note" : "D76b: bit_cutoff 96->154, 0.8 x lowest surviving call (193.0) over 27 genomes.",
+            "_note" : "D76b: bit_cutoff 96->154, 0.8 x lowest surviving call (193.0) over 27 genomes. | D123 (15 Dec): window refitted from 15 pass-15 calls (583-809), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Ankyrin repeat/F-box family protein, flamingopox ANK paralogue of the group",
             "bit_cutoff" : 154,
             "coverage_cutoff" : 0.65,
@@ -1793,8 +1793,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "B4R_4__s4",
             "kmers" : 1,
-            "max_len" : 815,
-            "min_len" : 722,
+            "max_len" : 809,
+            "min_len" : 583,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2092,7 +2092,7 @@
             "PMID_claude_generated" : [
                "25690795"
             ],
-            "_note" : "D76b: bit_cutoff 60->123, 0.8 x lowest surviving call (154.1) over 28 genomes.",
+            "_note" : "D76b: bit_cutoff 60->123, 0.8 x lowest surviving call (154.1) over 28 genomes. | D123 (15 Dec): window refitted from 11 pass-15 calls (295-457), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "ankyrin repeat protein, paralogue 24",
             "bit_cutoff" : 123,
             "coverage_cutoff" : 0.65,
@@ -2100,8 +2100,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "B4R__s17",
             "kmers" : 1,
-            "max_len" : 460,
-            "min_len" : 406,
+            "max_len" : 457,
+            "min_len" : 295,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2182,7 +2182,7 @@
             "PMID_claude_generated" : [
                "36014996"
             ],
-            "_note" : "D76b: bit_cutoff 60->108, 0.8 x lowest surviving call (135.2) over 28 genomes. | D111 (14 Dec): bit_cutoff 108 -> 406.2, above its highest score at a locus another feature owns (separable; 345 shadow calls, 0 of 6 owned calls lost).",
+            "_note" : "D76b: bit_cutoff 60->108, 0.8 x lowest surviving call (135.2) over 28 genomes. | D111 (14 Dec): bit_cutoff 108 -> 406.2, above its highest score at a locus another feature owns (separable; 345 shadow calls, 0 of 6 owned calls lost). | D123 (15 Dec): window refitted from 6 pass-15 calls (441-489), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose. Refits that would have widened the window past 2x were refused (D123_WINDOW_REFUSED.tsv).",
             "anno" : "Ankyrin repeat/F-box family protein, crane avipoxvirus paralogue of the flamingopox C1178_gp027 group",
             "bit_cutoff" : 406.2,
             "coverage_cutoff" : 0.65,
@@ -2190,8 +2190,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "B4R__s6",
             "kmers" : 1,
-            "max_len" : 428,
-            "min_len" : 379,
+            "max_len" : 489,
+            "min_len" : 441,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -2831,7 +2831,7 @@
             "PMID_claude_generated" : [
                "14671117"
             ],
-            "anno" : "C-type lectin-like protein, A40R-like avipoxvirus surface lectin",
+            "anno" : "C-type lectin-like protein, avipoxvirus surface lectin",
             "bit_cutoff" : 30,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -2996,7 +2996,7 @@
             "upstream_ext" : 1
          },
          "CNPV066_hypothetical_protein" : {
-            "_note" : "D76b: bit_cutoff 147->235, 0.8 x lowest surviving call (294.7) over 5 genomes.",
+            "_note" : "D76b: bit_cutoff 147->235, 0.8 x lowest surviving call (294.7) over 5 genomes. | D123 (15 Dec): window refitted from 8 pass-15 calls (235-408), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Large tandem-repeat protein, uncharacterised canarypox ORF",
             "bit_cutoff" : 235,
             "coverage_cutoff" : 0.65,
@@ -3004,8 +3004,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CNPV066",
             "kmers" : 1,
-            "max_len" : 303,
-            "min_len" : 268,
+            "max_len" : 408,
+            "min_len" : 235,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3026,15 +3026,15 @@
             "upstream_ext" : 1
          },
          "CNPV072_CC_chemokine_like_protein" : {
-            "_note" : "D76b: bit_cutoff 30->49, 0.8 x lowest surviving call (61.6) over 6 genomes.",
+            "_note" : "D76b: bit_cutoff 30->49, 0.8 x lowest surviving call (61.6) over 6 genomes. | D123 (15 Dec): window refitted from 12 pass-15 calls (186-330), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose. Refits that would have widened the window past 2x were refused (D123_WINDOW_REFUSED.tsv).",
             "anno" : "Amino-terminal fragment of the CC chemokine-like gene, shearwaterpox SWPV2",
             "bit_cutoff" : 49,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 139,
-            "min_len" : 124,
+            "max_len" : 330,
+            "min_len" : 186,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3176,15 +3176,15 @@
             "upstream_ext" : 1
          },
          "CNPV102" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [C1178_gp075,CNPV102]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [C1178_gp075,CNPV102]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (2 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. | D123 (15 Dec): window refitted from 35 pass-15 calls (95-116), 0.95x/1.05x the range of the recurrent forms; 4 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 33,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 105,
-            "min_len" : 104,
+            "max_len" : 116,
+            "min_len" : 95,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3610,6 +3610,7 @@
             "upstream_ext" : 1
          },
          "CNPV317_hypothetical_protein" : {
+            "_note" : "D123 (15 Dec): window refitted from 9 pass-15 calls (37-59), 0.95x/1.05x the range of the recurrent forms; 1 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterised canarypox protein, possible EFc/TM family fragment",
             "bit_cutoff" : 25,
             "coverage_cutoff" : 0.65,
@@ -3617,8 +3618,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CNPV317",
             "kmers" : 1,
-            "max_len" : 58,
-            "min_len" : 51,
+            "max_len" : 59,
+            "min_len" : 37,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3627,6 +3628,7 @@
             "PMID_claude_generated" : [
                "25690795"
             ],
+            "_note" : "D123 (15 Dec): window refitted from 22 pass-15 calls (595-709), 0.95x/1.05x the range of the recurrent forms; 7 outlier(s) left outside on purpose.",
             "anno" : "Ankyrin repeat protein",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
@@ -3634,8 +3636,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "CNPV322",
             "kmers" : 1,
-            "max_len" : 743,
-            "min_len" : 658,
+            "max_len" : 709,
+            "min_len" : 595,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -3659,7 +3661,7 @@
                "14671117"
             ],
             "_note" : "D76b: bit_cutoff 30->36, 0.8 x lowest surviving call (45.1) over 21 genomes. D75: window 191-216 -> 158-220 from 35 calls.",
-            "anno" : "C-type lectin-like protein, ITR-duplicated A40R-like lectin",
+            "anno" : "C-type lectin-like protein, ITR-duplicated avipoxvirus lectin",
             "bit_cutoff" : 36,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -3680,6 +3682,20 @@
             "kmers" : 1,
             "max_len" : 182,
             "min_len" : 74,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "C_type_lectin_like_protein_4" : {
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [A34R_2,A40R_3]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. | D78 (14 Dec): annotation text was 'C-type lectin family protein (BamHI-ORF11), terminal-region lectin paralogue'. D76b: bit_cutoff 30->31, 0.8 x lowest surviving call (39.7) over 36 genomes. | D101 (14 Dec): family-level name; merged profile covered more than one gene | D124 (15 Dec): A34R_2 was one profile over two lectin genes ~24 kb apart in the same genome; split by measurement, 17 of 37 pass-15 calls scored to this half. Window from those calls (144-149 aa).",
+            "anno" : "C-type lectin-like protein, avipoxvirus lectin paralogue adjacent to the A34R-family lectin",
+            "bit_cutoff" : 136,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "kmers" : 1,
+            "max_len" : 157,
+            "min_len" : 136,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -4314,7 +4330,7 @@
             "upstream_ext" : 1
          },
          "FPV045" : {
-            "_note" : "D76b: bit_cutoff 25->35, 0.8 x lowest surviving call (44.3) over 16 genomes.",
+            "_note" : "D76b: bit_cutoff 25->35, 0.8 x lowest surviving call (44.3) over 16 genomes. | D123 (15 Dec): window refitted from 18 pass-15 calls (70-89), 0.95x/1.05x the range of the recurrent forms; 2 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 35,
             "coverage_cutoff" : 0.65,
@@ -4322,8 +4338,8 @@
             "feature_type" : "CDS",
             "gene_symbol" : "FPV045",
             "kmers" : 1,
-            "max_len" : 77,
-            "min_len" : 68,
+            "max_len" : 89,
+            "min_len" : 70,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -4422,15 +4438,15 @@
             "upstream_ext" : 1
          },
          "FPV237" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [C1178_gp256,FPV237]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 44->47, 0.8 x lowest surviving call (59.7) over 21 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [C1178_gp256,FPV237]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 44->47, 0.8 x lowest surviving call (59.7) over 21 genomes. | D123 (15 Dec): window refitted from 21 pass-15 calls (66-84), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 47,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 72,
-            "min_len" : 67,
+            "max_len" : 84,
+            "min_len" : 66,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -4831,15 +4847,15 @@
             "upstream_ext" : 1
          },
          "HM89_gp165" : {
-            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [CNPV211_conserved_hypothetical_protein,HM89_gp165]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 29->54, 0.8 x lowest surviving call (68.2) over 35 genomes.",
+            "_note" : "D81 (14 Dec): merged from 2 over-split profiles [CNPV211_conserved_hypothetical_protein,HM89_gp165]. Each modelled the same gene family and all fired at one locus; no cutoff separates them. Built from the union of their members (3 unique sequences). bit_cutoff is the LOWEST of the parts so no call is lost; D76b will measure it from the next pass. D76b: bit_cutoff 29->54, 0.8 x lowest surviving call (68.2) over 35 genomes. | D123 (15 Dec): window refitted from 35 pass-15 calls (43-58), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterized lineage-specific protein",
             "bit_cutoff" : 54,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 54,
-            "min_len" : 45,
+            "max_len" : 58,
+            "min_len" : 43,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -4905,8 +4921,8 @@
             "upstream_ext" : 1
          },
          "HT_motif_family_protein_2__s3" : {
-            "_note" : "D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 30->81, set just above this profile's own noise ceiling measured on the audit8 trace (2.6 calls/genome before; keeps 35/36 genomes). | D111 (14 Dec): bit_cutoff 81 -> 111.5, above its highest score at a locus another feature owns (separable; 21 shadow calls, 0 of 14 owned calls lost).",
-            "anno" : "HT-motif (His-X-X-Thr) gene family protein, canarypox paralogue of",
+            "_note" : "D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D102 (14 Dec): bit 30->81, set just above this profile's own noise ceiling measured on the audit8 trace (2.6 calls/genome before; keeps 35/36 genomes). | D111 (14 Dec): bit_cutoff 81 -> 111.5, above its highest score at a locus another feature owns (separable; 21 shadow calls, 0 of 14 owned calls lost). | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "HT-motif (His-X-X-Thr) gene family protein, canarypox paralogue of FPV209",
             "bit_cutoff" : 111.5,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -5963,15 +5979,15 @@
             "upstream_ext" : 1
          },
          "N1R_p28_family_protein_7" : {
-            "_note" : "D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
+            "_note" : "D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D123 (15 Dec): window refitted from 28 pass-15 calls (177-294), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "N1R/p28 KilA-N family protein, canarypox-group avipoxvirus paralogue",
             "bit_cutoff" : 60,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 292,
-            "min_len" : 258,
+            "max_len" : 294,
+            "min_len" : 177,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -6117,8 +6133,8 @@
             "PMID_claude_generated" : [
                "14671117"
             ],
-            "_note" : "D76b: bit_cutoff 95->153, 0.8 x lowest surviving call (191.8) over 25 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
-            "anno" : "Ig-like domain protein, B19R-like Ig-superfamily protein, canarypox-clade counterpart of",
+            "_note" : "D76b: bit_cutoff 95->153, 0.8 x lowest surviving call (191.8) over 25 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "Ig-like domain protein, B19R-like Ig-superfamily protein, canarypox-clade counterpart of FPV125",
             "bit_cutoff" : 153,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6162,15 +6178,15 @@
             "upstream_ext" : 1
          },
          "V_type_Ig_domain_protein_2__s5" : {
-            "_note" : "D76b: bit_cutoff 99->159, 0.8 x lowest surviving call (199.5) over 25 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation",
+            "_note" : "D76b: bit_cutoff 99->159, 0.8 x lowest surviving call (199.5) over 25 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D123 (15 Dec): window refitted from 13 pass-15 calls (257-356), 0.95x/1.05x the range of the recurrent forms; 0 outlier(s) left outside on purpose.",
             "anno" : "Ig domain gene family protein CNPV081, canarypox group 2 central-region paralogue",
             "bit_cutoff" : 159,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 352,
-            "min_len" : 313,
+            "max_len" : 356,
+            "min_len" : 257,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
@@ -6244,8 +6260,8 @@
             "PMID_claude_generated" : [
                "14671117"
             ],
-            "_note" : "D76b: bit_cutoff 30->73, 0.8 x lowest surviving call (92.4) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 73 -> 214.4, above its highest score at a locus another feature owns (separable; 76 shadow calls, 0 of 14 owned calls lost).",
-            "anno" : "Ig domain gene family protein, canarypox group 1 terminal-region paralogue of",
+            "_note" : "D76b: bit_cutoff 30->73, 0.8 x lowest surviving call (92.4) over 27 genomes. | D100 (14 Dec): restored after a merge that collapsed distinct genes under a damaged annotation | D111 (14 Dec): bit_cutoff 73 -> 214.4, above its highest score at a locus another feature owns (separable; 76 shadow calls, 0 of 14 owned calls lost). | D127 (15 Dec): the locus-tag strip removed a CROSS-REFERENCE to another gene, not this feature's own tag, leaving the annotation ending on a preposition. Referent restored; the feature's own tag stays out.",
+            "anno" : "Ig domain gene family protein, canarypox group 1 terminal-region paralogue of CNPV033",
             "bit_cutoff" : 214.4,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
@@ -6551,15 +6567,15 @@
             "upstream_ext" : 1
          },
          "vaccinia_B20R_homolog" : {
-            "_note" : "D76b: bit_cutoff 30->39, 0.8 x lowest surviving call (48.9) over 28 genomes.",
+            "_note" : "D76b: bit_cutoff 30->39, 0.8 x lowest surviving call (48.9) over 28 genomes. | D123 (15 Dec): window refitted from 21 pass-15 calls (99-165), 0.95x/1.05x the range of the recurrent forms; 2 outlier(s) left outside on purpose.",
             "anno" : "Uncharacterised 104-residue fowlpox ORF in the terminal ankyrin region; orthology unsupported",
             "bit_cutoff" : 39,
             "coverage_cutoff" : 0.65,
             "downstream_ext" : 1,
             "feature_type" : "CDS",
             "kmers" : 1,
-            "max_len" : 110,
-            "min_len" : 97,
+            "max_len" : 165,
+            "min_len" : 99,
             "segment" : "Single DNA Segment",
             "type" : "CDS",
             "upstream_ext" : 1
