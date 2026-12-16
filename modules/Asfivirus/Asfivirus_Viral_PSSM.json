@@ -148,6 +148,7 @@
         "upstream_ext": 0
       },
       "A118R": {
+        "_note": "Short allele, 60 aa, in 470 of 648 GenBank CDS at this locus. Bounded by its own in-frame stop: 39 of 40 short deposits terminate at exactly 60 codons, so it is not a truncated call of the long allele. One copy per genome (640 of 644 accessions).",
         "anno": "Uncharacterized lineage-specific protein 2",
         "bit_cutoff": 61.4,
         "coverage_cutoff": 0.65,
@@ -159,10 +160,10 @@
         "min_len": 44,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Short allele, 60 aa, bounded by its own in-frame stop: 39 of 40 short deposits terminate at exactly 60 codons, so it is not a truncated call. 471 of 478 deposits are 60 aa. No literature for the split."
+        "upstream_ext": 0
       },
       "A118R_long_form": {
+        "_note": "Long allele, 118 aa -- the codon count the locus name A118R claims. 150 of 648 GenBank CDS at this locus are 115-119 aa (146 at exactly 118), so this is a well-supported lineage allele, not a rare call: it is the ancestral full-length gene, truncated to 60 aa in the lineage that dominates the deposits. The two alleles are mutually exclusive -- A118R is single-copy in 640 of 644 accessions -- and share the same N-terminal ~46 residues. No literature describes the split.",
         "anno": "Uncharacterized lineage-specific protein 2, long form",
         "bit_cutoff": 30,
         "coverage_cutoff": 0.65,
@@ -174,8 +175,7 @@
         "min_len": 110,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Long allele, 118 aa -- which is the codon count the locus name A118R claims, so this is likely the ancestral full-length gene, truncated to 60 aa in the lineage that dominates the deposits. WEAKEST SPLIT IN THE MODULE: no literature and NO deposit support (no deposit in this set falls in its 110-125 window); it rests on 2 calls whose ORF genuinely extends to 118. Both forms share the same N-terminal ~46 residues."
+        "upstream_ext": 0
       },
       "A137R": {
         "anno": "Structural protein",
@@ -1316,6 +1316,7 @@
       },
       "DP71L": {
         "PMID_claude_generated": "39905555; 8971015",
+        "_note": "Short form, NL-S. PMID 8971015 states the gene product exists as a long form of 184 aa (23-NL, Malawi Lil 20/1) or a short form of 70-72 aa, and names the short form NL-S; it is a virulence determinant. 605 of 605 deposits in this set are 70-72 aa.",
         "anno": "Protein phosphatase 1-binding protein",
         "bit_cutoff": 66.4,
         "coverage_cutoff": 0.65,
@@ -1327,11 +1328,11 @@
         "min_len": 65,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Short form, NL-S. PMID 8971015 states the gene product exists as a long form of 184 aa (23-NL, Malawi Lil 20/1) or a short form of 70-72 aa, and names the short form NL-S; it is a virulence determinant. 605 of 605 deposits in this set are 70-72 aa."
+        "upstream_ext": 0
       },
       "DP71L_long_form": {
         "PMID_claude_generated": "39905555; 8971015",
+        "_note": "Long form, 184 aa (23-NL), documented in PMID 8971015. No deposit in this set carries it -- the dump is dominated by the short-form lineage -- but the feature calls it at exactly 184 aa where present.",
         "anno": "Protein phosphatase 1-binding protein, long form",
         "bit_cutoff": 30,
         "coverage_cutoff": 0.65,
@@ -1343,8 +1344,7 @@
         "min_len": 129,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Long form, 184 aa (23-NL), documented in PMID 8971015. No deposit in this set carries it -- the dump is dominated by the short-form lineage -- but the feature calls it at exactly 184 aa where present."
+        "upstream_ext": 0
       },
       "DP79L": {
         "anno": "Uncharacterized lineage-specific protein 36",
@@ -2170,7 +2170,7 @@
         "upstream_ext": 0
       },
       "KP93L": {
-        "_note": "Sibling KP93L_short_form retired: a one-sequence profile left at the floor cutoff of 25, every one of whose calls fell outside its own 27-30 aa window.",
+        "_note": "KP93L/DP93R sits in the TERMINAL INVERTED REPEAT: 34 of 144 accessions annotate it twice, once at genome fraction ~0.00 and once at ~0.99, always at the same length (54/54, 73/73, 82/82, 83/83, 93/93). Length varies by an 11-residue tandem repeat MALIPYTPSNN: the BA71V reference NC_001659 carries two copies (93 aa, matching the locus name) and most deposits carry one (82 aa). max_len 87 therefore excludes the reference form; widen to 95 if the quality flag matters. Sibling KP93L_short_form was retired -- see DECISIONS_FOR_JIM.md D14: the retirement reason given at the time (a one-sequence profile) was wrong, since that one sequence was a cluster representative standing for 54 deposits.",
         "anno": "Uncharacterized lineage-specific protein 57",
         "bit_cutoff": 25,
         "coverage_cutoff": 0.65,
@@ -2300,6 +2300,7 @@
         "upstream_ext": 0
       },
       "MGF_110-10L-14L": {
+        "_note": "The UNFUSED component gene of the MGF 110-10L/14L locus, 112-181 aa. It is called once or twice per genome: 254 of 558 genomes carry two tandem copies, which submitters name 110-10L, -11L, -13L and -14L inconsistently. The two copies are NOT split into separate features because they cannot be separated by sequence: blastp of each against the position-defined upstream and downstream sets scores 96-100 bits BOTH ways for 7 of 16 test members. Only position distinguishes them, and a PSSM scores sequence. No copy_num for the same reason -- it is 2 when unfused and 0 when fused.",
         "anno": "Uncharacterized lineage-specific protein 111",
         "bit_cutoff": 67.6,
         "coverage_cutoff": 0.65,
@@ -2311,10 +2312,10 @@
         "min_len": 105,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 1,
-        "_note": "The UNFUSED component gene of the MGF 110-10L/14L locus, 112-181 aa. It is called once or twice per genome: 254 of 558 genomes carry two tandem copies, which submitters name 110-10L, -11L, -13L and -14L inconsistently. The two copies are NOT split into separate features because they cannot be separated by sequence: blastp of each against the position-defined upstream and downstream sets scores 96-100 bits BOTH ways for 7 of 16 test members. Only position distinguishes them, and a PSSM scores sequence. No copy_num for the same reason -- it is 2 when unfused and 0 when fused."
+        "upstream_ext": 1
       },
       "MGF_110-10L-14L_long_form": {
+        "_note": "The FUSED form, 254-292 aa (median 271), present as a single copy in 303 of 558 genomes: the two tandem components read through as one ORF. This is the documented MGF 110-10L/14L fusion, not a 'long form' of a length-variable gene, and it was mislabelled as such. Distinct from MGF_110-13La/b/c: 496 genomes carry both and NO pair sits at the same start (median separation 1,418 nt, minimum 449), so the 13L-named deposits in this bin are submitter naming drift, not a binding error.",
         "anno": "Uncharacterized lineage-specific protein 111, fusion",
         "bit_cutoff": 60,
         "coverage_cutoff": 0.65,
@@ -2326,8 +2327,7 @@
         "min_len": 254,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "The FUSED form, 254-292 aa (median 271), present as a single copy in 303 of 558 genomes: the two tandem components read through as one ORF. This is the documented MGF 110-10L/14L fusion, not a 'long form' of a length-variable gene, and it was mislabelled as such. Distinct from MGF_110-13La/b/c: 496 genomes carry both and NO pair sits at the same start (median separation 1,418 nt, minimum 449), so the 13L-named deposits in this bin are submitter naming drift, not a binding error."
+        "upstream_ext": 0
       },
       "MGF_110-12L": {
         "anno": "Uncharacterized lineage-specific protein 62",
@@ -3233,6 +3233,7 @@
         "upstream_ext": 0
       },
       "URF23": {
+        "_note": "Short allele, 121-122 aa, bounded by its OWN in-frame stop: translating from the deposit start, 40 of 40 short deposits terminate at exactly 121 or 122 codons. It is not a truncated call of the 250-aa form. 201 deposits split cleanly 116 short / 85 long. No literature -- URF names come from one submitter's reannotation -- but the split is measured.",
         "anno": "Uncharacterized lineage-specific protein 105",
         "bit_cutoff": 126,
         "coverage_cutoff": 0.65,
@@ -3244,10 +3245,10 @@
         "min_len": 113,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Short allele, 121-122 aa, bounded by its OWN in-frame stop: translating from the deposit start, 40 of 40 short deposits terminate at exactly 121 or 122 codons. It is not a truncated call of the 250-aa form. 201 deposits split cleanly 116 short / 85 long. No literature -- URF names come from one submitter's reannotation -- but the split is measured."
+        "upstream_ext": 0
       },
       "URF23_long_form": {
+        "_note": "Long allele, 250 aa, in 85 of 201 deposits; the short allele's stop is absent. Roughly 2x the short form, consistent with read-through or duplication.",
         "anno": "Uncharacterized lineage-specific protein 105, long form",
         "bit_cutoff": 60,
         "coverage_cutoff": 0.65,
@@ -3259,8 +3260,7 @@
         "min_len": 235,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Long allele, 250 aa, in 85 of 201 deposits; the short allele's stop is absent. Roughly 2x the short form, consistent with read-through or duplication."
+        "upstream_ext": 0
       },
       "URF48": {
         "anno": "Uncharacterized lineage-specific protein 106",
@@ -3334,6 +3334,22 @@
         "segment": "Single DNA Segment",
         "type": "CDS",
         "upstream_ext": 0
+      },
+      "KP93L_short_form": {
+        "anno": "Uncharacterized lineage-specific protein 57, short form",
+        "gene_symbol": "KP93L",
+        "min_len": 27,
+        "max_len": 35,
+        "bit_cutoff": 50.0,
+        "upstream_ext": 0,
+        "downstream_ext": 1,
+        "_note": "The 5' ORF of the LEFT terminal-repeat copy of KP93L, terminated by a lineage-specific stop codon. 54 GenBank deposits carry the 29-aa allele MVKNQSYPPKLNVFFGIFRCNMDHWTTKR, 52 of them named KP93L, all at genome fraction 0.0001-0.0082 and never at the right repeat. A second allele, 32 aa, diverges after residue 18 by a frameshift (MVKNQSYPPKLNVFFGIF|KRNHGLLVYQSEDL) and has NO deposits, but is the ORF present in 53 of the 90 exemplar genomes that carry this locus; it is called under the same feature. Where the stop is absent the ORF reads through into KP93L proper at 83-93 aa.\nCUTOFF DEPARTS FROM THE HALF-LOWEST RULE, deliberately. Measured by rpstblastn over 18 genomes: genuine left-repeat calls score 64.7 (29-aa allele) and 65.9 (32-aa allele); the right-repeat copy scores 54.7; read-through genomes where this is NOT a short form score 45.8 and 42.4; noise 31.2. Half of 64.7 would be 32.4 and would admit every decoy. bit_cutoff 50.0 sits 4.2 bits below the lowest genuine hit and 4.2 above the highest decoy. The RIGHT-repeat copy scores 54.7 but its HSP begins 4 residues in and there is NO in-frame ATG upstream of it: upstream_ext 1 was tried and overshot, inventing GRFNSFFSNK. upstream_ext is therefore 0 and require_met_start 1, so the right-repeat copy is not called. That is the honest reading -- it has no start codon.",
+        "type": "CDS",
+        "feature_type": "CDS",
+        "segment": "Single DNA Segment",
+        "kmers": 1,
+        "coverage_cutoff": 0.65,
+        "require_met_start": 1
       }
     },
     "same_stop_rule": 1,
