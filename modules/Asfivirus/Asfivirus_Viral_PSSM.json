@@ -2130,21 +2130,8 @@
         "min_len": 48,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 1
-      },
-      "KP93L_short_form": {
-        "anno": "Uncharacterized lineage-specific protein 57, short form",
-        "bit_cutoff": 25,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "gene_symbol": "KP93L",
-        "kmers": 1,
-        "max_len": 30,
-        "min_len": 27,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0
+        "upstream_ext": 1,
+        "_note": "Sibling KP93L_short_form retired: a one-sequence profile left at the floor cutoff of 25, every one of whose calls fell outside its own 27-30 aa window."
       },
       "L11L": {
         "anno": "IRF3-binding interferon antagonist",
@@ -2416,7 +2403,7 @@
         "segment": "Single DNA Segment",
         "type": "CDS",
         "upstream_ext": 0,
-        "_note": "KNOWN LIMITATION. The profile starts 3 residues past the initiator, so 94% of calls begin at the ATA codon in position 4 and upstream_ext finds no Met to walk to. The fix is to rebuild the profile with its true N-terminus; see DECISIONS_FOR_JIM.md D13.",
+        "_note": "Profile built on the 127-aa form, which is the modal deposit (113 of 218; 102 read VAT and 11 MAT). 103 of the 218 deposits at this locus carry NO initiator Met -- GenBank annotates them from V, and an in-frame stop sits 2-5 codons upstream, so there is nothing to walk back to; upstream_ext is therefore 0. The earlier profile was built on the 124-aa MKV form (21 of 218) and truncated the majority by 3 residues. D13 resolved: the profile was never mis-trimmed.",
         "PMID_claude_generated": "41955654"
       },
       "MGF_110-9L": {
@@ -2572,21 +2559,8 @@
         "min_len": 283,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0
-      },
-      "MGF_360-16R_short_form": {
-        "anno": "Uncharacterized lineage-specific protein 113, short form",
-        "bit_cutoff": 30,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "gene_symbol": "MGF_360-16R",
-        "kmers": 1,
-        "max_len": 138,
-        "min_len": 122,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0
+        "upstream_ext": 0,
+        "_note": "Sibling MGF_360-16R_short_form retired: floor cutoff 30, every call outside its own 122-138 aa window."
       },
       "MGF_360-18R": {
         "anno": "Uncharacterized lineage-specific protein 79",
