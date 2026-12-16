@@ -1,6 +1,6 @@
 # Length audit -- Asfivirus
 
-Collections: `/Users/jdavis/lowvan_scratch/asfar/collections/Asfivirus`
+Collections: `./collections/Asfivirus`
 
 | feature | n | min | median | max | frag | giant | split | lit | reference |
 |---|---|---|---|---|---|---|---|---|---|

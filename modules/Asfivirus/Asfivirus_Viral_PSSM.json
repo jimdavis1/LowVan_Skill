@@ -104,6 +104,7 @@
     },
     "features": {
       "285L": {
+        "PMID_claude_generated": "31361215",
         "anno": "Early structural membrane protein",
         "bit_cutoff": 98.2,
         "coverage_cutoff": 0.65,
@@ -115,10 +116,10 @@
         "min_len": 87,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "31361215"
+        "upstream_ext": 0
       },
       "86R": {
+        "_note": "Called 683 times across 109 exemplars before this cutoff was fitted -- 6.3 per genome, all but one antisense inside the MGF 110 array. Its deposits are a single copy per genome at ~10.5 kb on the + strand. bit_cutoff 87.8 is half the lowest score among panel genomes whose own deposits carry it (175.6); the antisense hits score 47-53. Now 86 calls over 109 exemplars.",
         "anno": "Uncharacterized lineage-specific protein 1",
         "bit_cutoff": 87.8,
         "coverage_cutoff": 0.65,
@@ -130,8 +131,7 @@
         "min_len": 51,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Called 683 times across 109 exemplars before this cutoff was fitted -- 6.3 per genome, all but one antisense inside the MGF 110 array. Its deposits are a single copy per genome at ~10.5 kb on the + strand. bit_cutoff 87.8 is half the lowest score among panel genomes whose own deposits carry it (175.6); the antisense hits score 47-53. Now 86 calls over 109 exemplars."
+        "upstream_ext": 0
       },
       "A104R": {
         "anno": "DNA-binding protein",
@@ -159,7 +159,8 @@
         "min_len": 44,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0
+        "upstream_ext": 0,
+        "_note": "Short allele, 60 aa, bounded by its own in-frame stop: 39 of 40 short deposits terminate at exactly 60 codons, so it is not a truncated call. 471 of 478 deposits are 60 aa. No literature for the split."
       },
       "A118R_long_form": {
         "anno": "Uncharacterized lineage-specific protein 2, long form",
@@ -173,7 +174,8 @@
         "min_len": 110,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0
+        "upstream_ext": 0,
+        "_note": "Long allele, 118 aa -- which is the codon count the locus name A118R claims, so this is likely the ancestral full-length gene, truncated to 60 aa in the lineage that dominates the deposits. WEAKEST SPLIT IN THE MODULE: no literature and NO deposit support (no deposit in this set falls in its 110-125 window); it rests on 2 calls whose ORF genuinely extends to 118. Both forms share the same N-terminal ~46 residues."
       },
       "A137R": {
         "anno": "Structural protein",
@@ -191,6 +193,7 @@
         "upstream_ext": 0
       },
       "A151R": {
+        "PMID_claude_generated": "42725733",
         "anno": "Barrier-to-autointegration factor inhibitor",
         "bit_cutoff": 126.9,
         "coverage_cutoff": 0.65,
@@ -202,8 +205,7 @@
         "min_len": 138,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "42725733"
+        "upstream_ext": 0
       },
       "A179L": {
         "anno": "Apoptosis regulator Bcl-2 homolog",
@@ -237,7 +239,7 @@
       },
       "A238L": {
         "anno": "IkB homolog",
-        "bit_cutoff": 160.0,
+        "bit_cutoff": 160,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -266,7 +268,7 @@
       },
       "A859L": {
         "anno": "putative helicase",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -364,6 +366,7 @@
         "upstream_ext": 0
       },
       "ASFV_G_ACD_00270": {
+        "_note": "TTG initiator in 58 of 58 panel genomes, each with an in-frame stop immediately upstream. start_to_met 1; see DECISIONS_FOR_JIM.md D12.",
         "anno": "Uncharacterized lineage-specific protein 9",
         "bit_cutoff": 41.2,
         "coverage_cutoff": 0.65,
@@ -374,14 +377,13 @@
         "max_len": 48,
         "min_len": 34,
         "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
         "start_to_met": 1,
-        "_note": "TTG initiator in 58 of 58 panel genomes, each with an in-frame stop immediately upstream. start_to_met 1; see DECISIONS_FOR_JIM.md D12."
+        "type": "CDS",
+        "upstream_ext": 0
       },
       "ASFV_G_ACD_00300": {
         "anno": "Uncharacterized lineage-specific protein 10",
-        "bit_cutoff": 47.0,
+        "bit_cutoff": 47,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -395,7 +397,7 @@
       },
       "ASFV_G_ACD_00320": {
         "anno": "Uncharacterized lineage-specific protein 11",
-        "bit_cutoff": 41.0,
+        "bit_cutoff": 41,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -409,7 +411,7 @@
       },
       "ASFV_G_ACD_00330": {
         "anno": "Uncharacterized lineage-specific protein 12",
-        "bit_cutoff": 35.0,
+        "bit_cutoff": 35,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -422,6 +424,7 @@
         "upstream_ext": 0
       },
       "ASFV_G_ACD_00350": {
+        "_note": "KNOWN LIMITATION. A 40-aa ORF in a tandem array of near-identical small hydrophobic ORFs that it shares with ASFV_G_ACD_00320. Deposits give one copy per genome; the profile calls 3.7. Score does not separate the array slots at any cutoff (measured), so no cutoff was imposed beyond the fitted 28.5.",
         "anno": "Uncharacterized lineage-specific protein 13",
         "bit_cutoff": 28.5,
         "coverage_cutoff": 0.65,
@@ -433,8 +436,7 @@
         "min_len": 37,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "KNOWN LIMITATION. A 40-aa ORF in a tandem array of near-identical small hydrophobic ORFs that it shares with ASFV_G_ACD_00320. Deposits give one copy per genome; the profile calls 3.7. Score does not separate the array slots at any cutoff (measured), so no cutoff was imposed beyond the fitted 28.5."
+        "upstream_ext": 0
       },
       "ASFV_G_ACD_00360": {
         "anno": "Uncharacterized lineage-specific protein 14",
@@ -495,6 +497,7 @@
         "upstream_ext": 0
       },
       "ASFV_G_ACD_01870": {
+        "_note": "Never Met-started: the initiator is TTG in 92 of 92 panel genomes, with the in-frame stop 9 nt upstream, so the reading frame opens there and nowhere earlier. Every deposit translates residue 1 as M, the NCBI convention for a non-AUG initiator. start_to_met 1 emits what the deposits say. See DECISIONS_FOR_JIM.md D12.",
         "anno": "Uncharacterized lineage-specific protein 18",
         "bit_cutoff": 48.7,
         "coverage_cutoff": 0.65,
@@ -505,10 +508,9 @@
         "max_len": 47,
         "min_len": 37,
         "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
         "start_to_met": 1,
-        "_note": "Never Met-started: the initiator is TTG in 92 of 92 panel genomes, with the in-frame stop 9 nt upstream, so the reading frame opens there and nowhere earlier. Every deposit translates residue 1 as M, the NCBI convention for a non-AUG initiator. start_to_met 1 emits what the deposits say. See DECISIONS_FOR_JIM.md D12."
+        "type": "CDS",
+        "upstream_ext": 0
       },
       "ASFV_G_ACD_01940": {
         "anno": "Uncharacterized lineage-specific protein 19",
@@ -539,8 +541,9 @@
         "upstream_ext": 0
       },
       "ASFV_G_ACD_01980": {
+        "_note": "TTG initiator in 59 of 63 panel genomes. start_to_met 1; see DECISIONS_FOR_JIM.md D12.",
         "anno": "Uncharacterized lineage-specific protein 21",
-        "bit_cutoff": 67.0,
+        "bit_cutoff": 67,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -549,10 +552,9 @@
         "max_len": 67,
         "min_len": 54,
         "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
         "start_to_met": 1,
-        "_note": "TTG initiator in 59 of 63 panel genomes. start_to_met 1; see DECISIONS_FOR_JIM.md D12."
+        "type": "CDS",
+        "upstream_ext": 0
       },
       "ASFV_G_ACD_01990": {
         "anno": "Uncharacterized lineage-specific protein 22",
@@ -569,8 +571,9 @@
         "upstream_ext": 0
       },
       "B117L": {
+        "PMID_claude_generated": "37212688",
         "anno": "Low pH-activated viroporin",
-        "bit_cutoff": 109.0,
+        "bit_cutoff": 109,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -581,12 +584,11 @@
         "min_len": 86,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "37212688"
+        "upstream_ext": 0
       },
       "B119L": {
         "anno": "FAD-linked sulfhydryl oxidase",
-        "bit_cutoff": 131.0,
+        "bit_cutoff": 131,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -599,6 +601,7 @@
         "upstream_ext": 0
       },
       "B125R": {
+        "PMID_claude_generated": "40270033",
         "anno": "JAK-STAT signalling antagonist",
         "bit_cutoff": 98.4,
         "copy_num": 1,
@@ -611,10 +614,10 @@
         "min_len": 117,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "40270033"
+        "upstream_ext": 0
       },
       "B169L": {
+        "PMID_claude_generated": "41237200",
         "anno": "Calcium-conducting viroporin",
         "bit_cutoff": 146.8,
         "copy_num": 1,
@@ -627,12 +630,11 @@
         "min_len": 136,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "41237200"
+        "upstream_ext": 0
       },
       "B175L": {
         "anno": "Uncharacterized lineage-specific protein 23",
-        "bit_cutoff": 182.0,
+        "bit_cutoff": 182,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -690,6 +692,7 @@
         "upstream_ext": 0
       },
       "B385R": {
+        "_note": "copy_num 1. Refused in 10497.28076, which reports it as a missing essential feature: that genome carries 10,220 Ns and its B385R hit is 188 aa against a 235-428 aa window -- a fragment, not a gene.",
         "anno": "Zinc finger protein",
         "bit_cutoff": 324.3,
         "copy_num": 1,
@@ -702,8 +705,7 @@
         "min_len": 235,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "copy_num 1. Refused in 10497.28076, which reports it as a missing essential feature: that genome carries 10,220 Ns and its B385R hit is 188 aa against a 235-428 aa window -- a fragment, not a gene."
+        "upstream_ext": 0
       },
       "B407L": {
         "anno": "Uncharacterized lineage-specific protein 25",
@@ -735,6 +737,7 @@
         "upstream_ext": 0
       },
       "B475L": {
+        "PMID_claude_generated": "38879005",
         "anno": "STAT2-binding type I interferon antagonist",
         "bit_cutoff": 397.3,
         "copy_num": 1,
@@ -747,8 +750,7 @@
         "min_len": 388,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "38879005"
+        "upstream_ext": 0
       },
       "B602L": {
         "anno": "Uncharacterized lineage-specific protein 26",
@@ -766,7 +768,7 @@
       },
       "B646L": {
         "anno": "Major capsid protein",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -780,8 +782,9 @@
         "upstream_ext": 0
       },
       "B66L": {
+        "PMID_claude_generated": "42203763",
         "anno": "Mitochondrial release-inducing inflammatory protein",
-        "bit_cutoff": 72.0,
+        "bit_cutoff": 72,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -792,12 +795,11 @@
         "min_len": 62,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "42203763"
+        "upstream_ext": 0
       },
       "B962L": {
         "anno": "putative RNA helicase",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -914,7 +916,7 @@
       },
       "C717R": {
         "anno": "Uncharacterized lineage-specific protein 31",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -943,7 +945,7 @@
       },
       "C962R": {
         "anno": "putative primase",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -957,6 +959,7 @@
         "upstream_ext": 0
       },
       "CP123L": {
+        "PMID_claude_generated": "39714165",
         "anno": "Palmitoylated membrane protein",
         "bit_cutoff": 81.1,
         "copy_num": 1,
@@ -969,8 +972,7 @@
         "min_len": 78,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "39714165"
+        "upstream_ext": 0
       },
       "CP204L": {
         "anno": "Phosphoprotein p30",
@@ -988,8 +990,9 @@
         "upstream_ext": 0
       },
       "CP2475L": {
+        "_note": "Polyprotein pp220, cut into five mature peptides (p5, p34, p14, p37, p150) at curated GG dipeptides. Each member is cut at its OWN GG within 30 residues of the curated site, not positionally.",
         "anno": "Polyprotein pp220",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1000,8 +1003,7 @@
         "min_len": 1692,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Polyprotein pp220, cut into five mature peptides (p5, p34, p14, p37, p150) at curated GG dipeptides. Each member is cut at its OWN GG within 30 residues of the curated site, not positionally."
+        "upstream_ext": 0
       },
       "CP2475L_p14": {
         "PMID_claude_generated": "8335009; 30185597",
@@ -1083,6 +1085,7 @@
         "upstream_ext": 0
       },
       "CP312R": {
+        "PMID_claude_generated": "39069039",
         "anno": "Nucleic acid-binding protein",
         "bit_cutoff": 221.1,
         "copy_num": 1,
@@ -1095,12 +1098,12 @@
         "min_len": 282,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 1,
-        "PMID_claude_generated": "39069039"
+        "upstream_ext": 1
       },
       "CP530R": {
+        "_note": "Polyprotein pp62, cut into three mature peptides (p15, p35, p8) at curated GG dipeptides.",
         "anno": "Polyprotein pp62",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1111,8 +1114,7 @@
         "min_len": 321,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Polyprotein pp62, cut into three mature peptides (p15, p35, p8) at curated GG dipeptides."
+        "upstream_ext": 0
       },
       "CP530R_p15": {
         "PMID_claude_generated": "12438573; 30185597",
@@ -1178,8 +1180,9 @@
         "upstream_ext": 0
       },
       "D1133L": {
+        "PMID_claude_generated": "40862675",
         "anno": "DEAD-box helicase",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -1189,12 +1192,11 @@
         "min_len": 803,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "40862675"
+        "upstream_ext": 0
       },
       "D117L": {
         "anno": "Minor capsid protein p17",
-        "bit_cutoff": 58.0,
+        "bit_cutoff": 58,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1218,6 +1220,38 @@
         "kmers": 1,
         "max_len": 169,
         "min_len": 82,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 0
+      },
+      "D205R": {
+        "_note": "Renamed from the generated key D205R_1. Every deposit reads D205R / i2R at 205 aa -- this is the real D205R, the RNA polymerase RPB5 homolog.",
+        "anno": "DNA-directed RNA polymerase subunit RPB5 homolog",
+        "bit_cutoff": 179.1,
+        "copy_num": 1,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "D205R",
+        "kmers": 1,
+        "max_len": 217,
+        "min_len": 167,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 0
+      },
+      "D250R": {
+        "_note": "Renamed from the key D205R. Every deposit reads D250R / pD250R / nudix hydrolase at 250 aa: the ASFV decapping enzyme g5R is D250R, and it had been shipping under a 205-codon locus key.",
+        "anno": "mRNA-decapping enzyme g5R",
+        "bit_cutoff": 224.6,
+        "copy_num": 1,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "D250R",
+        "kmers": 1,
+        "max_len": 265,
+        "min_len": 231,
         "segment": "Single DNA Segment",
         "type": "CDS",
         "upstream_ext": 0
@@ -1252,6 +1286,7 @@
         "upstream_ext": 0
       },
       "DP238L": {
+        "PMID_claude_generated": "42385548",
         "anno": "TBK1 methylation inhibitor",
         "bit_cutoff": 206.3,
         "coverage_cutoff": 0.65,
@@ -1263,8 +1298,7 @@
         "min_len": 220,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "42385548"
+        "upstream_ext": 0
       },
       "DP60R": {
         "anno": "Uncharacterized lineage-specific protein 35",
@@ -1281,6 +1315,7 @@
         "upstream_ext": 1
       },
       "DP71L": {
+        "PMID_claude_generated": "39905555; 8971015",
         "anno": "Protein phosphatase 1-binding protein",
         "bit_cutoff": 66.4,
         "coverage_cutoff": 0.65,
@@ -1293,9 +1328,10 @@
         "segment": "Single DNA Segment",
         "type": "CDS",
         "upstream_ext": 0,
-        "PMID_claude_generated": "39905555"
+        "_note": "Short form, NL-S. PMID 8971015 states the gene product exists as a long form of 184 aa (23-NL, Malawi Lil 20/1) or a short form of 70-72 aa, and names the short form NL-S; it is a virulence determinant. 605 of 605 deposits in this set are 70-72 aa."
       },
       "DP71L_long_form": {
+        "PMID_claude_generated": "39905555; 8971015",
         "anno": "Protein phosphatase 1-binding protein, long form",
         "bit_cutoff": 30,
         "coverage_cutoff": 0.65,
@@ -1308,7 +1344,7 @@
         "segment": "Single DNA Segment",
         "type": "CDS",
         "upstream_ext": 0,
-        "PMID_claude_generated": "39905555"
+        "_note": "Long form, 184 aa (23-NL), documented in PMID 8971015. No deposit in this set carries it -- the dump is dominated by the short-form lineage -- but the feature calls it at exactly 184 aa where present."
       },
       "DP79L": {
         "anno": "Uncharacterized lineage-specific protein 36",
@@ -1368,6 +1404,7 @@
         "upstream_ext": 0
       },
       "E146L": {
+        "PMID_claude_generated": "40767480",
         "anno": "Inner envelope lipid-binding protein",
         "bit_cutoff": 150.4,
         "copy_num": 1,
@@ -1380,8 +1417,7 @@
         "min_len": 137,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "40767480"
+        "upstream_ext": 0
       },
       "E165R": {
         "anno": "Deoxyuridine 5'-triphosphate nucleotidohydrolase",
@@ -1414,8 +1450,9 @@
         "upstream_ext": 0
       },
       "E184L": {
+        "PMID_claude_generated": "36602826",
         "anno": "STING-binding type I interferon antagonist",
-        "bit_cutoff": 187.0,
+        "bit_cutoff": 187,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1426,10 +1463,10 @@
         "min_len": 172,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "36602826"
+        "upstream_ext": 0
       },
       "E199L": {
+        "PMID_claude_generated": "37286393",
         "anno": "Autophagy-inducing protein",
         "bit_cutoff": 206.7,
         "copy_num": 1,
@@ -1442,8 +1479,7 @@
         "min_len": 177,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "37286393"
+        "upstream_ext": 0
       },
       "E248R": {
         "anno": "Uncharacterized lineage-specific protein 38",
@@ -1460,8 +1496,9 @@
         "upstream_ext": 0
       },
       "E301R": {
+        "PMID_claude_generated": "37772878",
         "anno": "DNA polymerase sliding clamp",
-        "bit_cutoff": 261.0,
+        "bit_cutoff": 261,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1472,8 +1509,7 @@
         "min_len": 176,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "37772878"
+        "upstream_ext": 0
       },
       "E423R": {
         "anno": "Uncharacterized lineage-specific protein 39",
@@ -1506,7 +1542,7 @@
       },
       "EP1242L": {
         "anno": "DNA-directed RNA polymerase RPB2 homolog",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -1519,6 +1555,7 @@
         "upstream_ext": 0
       },
       "EP152R": {
+        "PMID_claude_generated": "39560029",
         "anno": "Endoplasmic reticulum stress-inducing membrane protein",
         "bit_cutoff": 143.5,
         "copy_num": 1,
@@ -1531,8 +1568,7 @@
         "min_len": 141,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "39560029"
+        "upstream_ext": 0
       },
       "EP153R": {
         "anno": "C-type lectin",
@@ -1564,7 +1600,7 @@
       },
       "EP364R": {
         "anno": "ERCC4 domain-containing protein",
-        "bit_cutoff": 308.0,
+        "bit_cutoff": 308,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -1605,6 +1641,7 @@
         "upstream_ext": 0
       },
       "EP84R": {
+        "PMID_claude_generated": "36716344",
         "anno": "Core assembly transmembrane protein",
         "bit_cutoff": 69.3,
         "copy_num": 1,
@@ -1617,12 +1654,11 @@
         "min_len": 78,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "36716344"
+        "upstream_ext": 0
       },
       "F1055L": {
         "anno": "putative helicase/primase complex protein",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -1681,7 +1717,7 @@
       },
       "F778R": {
         "anno": "Ribonucleoside-diphosphate reductase large subunit",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1696,7 +1732,7 @@
       },
       "G1211R": {
         "anno": "DNA polymerase beta",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1710,8 +1746,9 @@
         "upstream_ext": 0
       },
       "G1340L": {
+        "PMID_claude_generated": "42833331",
         "anno": "Early transcription factor large subunit",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1722,10 +1759,10 @@
         "min_len": 874,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "42833331"
+        "upstream_ext": 0
       },
       "H108R": {
+        "PMID_claude_generated": "43137251",
         "anno": "TRIM25-recruiting autophagy inhibitor",
         "bit_cutoff": 86.9,
         "coverage_cutoff": 0.65,
@@ -1737,8 +1774,7 @@
         "min_len": 77,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "43137251"
+        "upstream_ext": 0
       },
       "H124R": {
         "anno": "Uncharacterized lineage-specific protein 42",
@@ -1772,7 +1808,7 @@
       },
       "H233R": {
         "anno": "Uncharacterized lineage-specific protein 44",
-        "bit_cutoff": 212.0,
+        "bit_cutoff": 212,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -1830,6 +1866,7 @@
         "upstream_ext": 0
       },
       "I10L": {
+        "PMID_claude_generated": "37607059",
         "anno": "NF-kappa-B pathway inhibitor",
         "bit_cutoff": 76.5,
         "coverage_cutoff": 0.65,
@@ -1841,8 +1878,22 @@
         "min_len": 144,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 1,
-        "PMID_claude_generated": "37607059"
+        "upstream_ext": 1
+      },
+      "I12R": {
+        "_note": "Renamed from the generated key I12R_1, which had been annotated \"Protein MGF 110-1L\". Every deposit reads I12R / pI12R at 91-109 aa.",
+        "anno": "Uncharacterized lineage-specific protein 46",
+        "bit_cutoff": 30,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "I12R",
+        "kmers": 1,
+        "max_len": 115,
+        "min_len": 85,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 0
       },
       "I177L": {
         "anno": "Uncharacterized lineage-specific protein 47",
@@ -1887,6 +1938,7 @@
         "upstream_ext": 0
       },
       "I226R": {
+        "PMID_claude_generated": "35336982",
         "anno": "Innate antiviral response suppressor",
         "bit_cutoff": 195.9,
         "coverage_cutoff": 0.65,
@@ -1898,12 +1950,11 @@
         "min_len": 173,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "35336982"
+        "upstream_ext": 0
       },
       "I243L": {
         "anno": "Transcription factor TFIIS homolog",
-        "bit_cutoff": 207.0,
+        "bit_cutoff": 207,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -1944,6 +1995,7 @@
         "upstream_ext": 0
       },
       "I73R": {
+        "PMID_claude_generated": "42974767",
         "anno": "Z-nucleic acid-binding Zalpha domain protein",
         "bit_cutoff": 52.4,
         "coverage_cutoff": 0.65,
@@ -1955,10 +2007,10 @@
         "min_len": 65,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "42974767"
+        "upstream_ext": 0
       },
       "I7L": {
+        "PMID_claude_generated": "39325821",
         "anno": "STAT1-binding interferon gamma antagonist",
         "bit_cutoff": 90.1,
         "coverage_cutoff": 0.65,
@@ -1970,8 +2022,7 @@
         "min_len": 95,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "39325821"
+        "upstream_ext": 0
       },
       "I8L": {
         "anno": "Uncharacterized lineage-specific protein 51",
@@ -1989,7 +2040,7 @@
       },
       "I9R": {
         "anno": "Uncharacterized lineage-specific protein 52",
-        "bit_cutoff": 74.0,
+        "bit_cutoff": 74,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -2016,6 +2067,7 @@
         "upstream_ext": 0
       },
       "K145R": {
+        "PMID_claude_generated": "31361215",
         "anno": "Late cytoplasmic protein",
         "bit_cutoff": 116.1,
         "coverage_cutoff": 0.65,
@@ -2027,8 +2079,7 @@
         "min_len": 88,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "31361215"
+        "upstream_ext": 0
       },
       "K196R": {
         "anno": "Thymidine kinase",
@@ -2090,6 +2141,7 @@
         "upstream_ext": 0
       },
       "KP177R": {
+        "_note": "The N-terminal correction step trimmed this profile 26 columns past its initiator (collection MFNIKMTIST..., alignment ISTLLIAL...), so 100 of 101 panel calls began at I. upstream_ext 1 recovers the Met in every genome: 0 of 101 non-Met, all within the 205 aa ceiling.",
         "anno": "Inner membrane protein p22",
         "bit_cutoff": 139.6,
         "coverage_cutoff": 0.65,
@@ -2101,8 +2153,7 @@
         "min_len": 152,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 1,
-        "_note": "The N-terminal correction step trimmed this profile 26 columns past its initiator (collection MFNIKMTIST..., alignment ISTLLIAL...), so 100 of 101 panel calls began at I. upstream_ext 1 recovers the Met in every genome: 0 of 101 non-Met, all within the 205 aa ceiling."
+        "upstream_ext": 1
       },
       "KP86R": {
         "anno": "Uncharacterized lineage-specific protein 56",
@@ -2119,6 +2170,7 @@
         "upstream_ext": 0
       },
       "KP93L": {
+        "_note": "Sibling KP93L_short_form retired: a one-sequence profile left at the floor cutoff of 25, every one of whose calls fell outside its own 27-30 aa window.",
         "anno": "Uncharacterized lineage-specific protein 57",
         "bit_cutoff": 25,
         "coverage_cutoff": 0.65,
@@ -2130,10 +2182,10 @@
         "min_len": 48,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 1,
-        "_note": "Sibling KP93L_short_form retired: a one-sequence profile left at the floor cutoff of 25, every one of whose calls fell outside its own 27-30 aa window."
+        "upstream_ext": 1
       },
       "L11L": {
+        "PMID_claude_generated": "41291300",
         "anno": "IRF3-binding interferon antagonist",
         "bit_cutoff": 80.7,
         "coverage_cutoff": 0.65,
@@ -2145,8 +2197,7 @@
         "min_len": 61,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "41291300"
+        "upstream_ext": 0
       },
       "L60L": {
         "anno": "Uncharacterized lineage-specific protein 58",
@@ -2163,6 +2214,7 @@
         "upstream_ext": 0
       },
       "L83L": {
+        "PMID_claude_generated": "36779759",
         "anno": "cGAS-STING pathway inhibitor",
         "bit_cutoff": 82.8,
         "coverage_cutoff": 0.65,
@@ -2174,12 +2226,11 @@
         "min_len": 76,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "36779759"
+        "upstream_ext": 0
       },
       "M1249L": {
         "anno": "Minor capsid protein",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -2236,7 +2287,7 @@
       },
       "MGF_100-3L": {
         "anno": "Uncharacterized lineage-specific protein 61",
-        "bit_cutoff": 93.0,
+        "bit_cutoff": 93,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -2247,6 +2298,36 @@
         "segment": "Single DNA Segment",
         "type": "CDS",
         "upstream_ext": 0
+      },
+      "MGF_110-10L-14L": {
+        "anno": "Uncharacterized lineage-specific protein 111",
+        "bit_cutoff": 67.6,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "MGF_110-11L/14L",
+        "kmers": 1,
+        "max_len": 191,
+        "min_len": 105,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1,
+        "_note": "The UNFUSED component gene of the MGF 110-10L/14L locus, 112-181 aa. It is called once or twice per genome: 254 of 558 genomes carry two tandem copies, which submitters name 110-10L, -11L, -13L and -14L inconsistently. The two copies are NOT split into separate features because they cannot be separated by sequence: blastp of each against the position-defined upstream and downstream sets scores 96-100 bits BOTH ways for 7 of 16 test members. Only position distinguishes them, and a PSSM scores sequence. No copy_num for the same reason -- it is 2 when unfused and 0 when fused."
+      },
+      "MGF_110-10L-14L_long_form": {
+        "anno": "Uncharacterized lineage-specific protein 111, fusion",
+        "bit_cutoff": 60,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "MGF_110-10L-14L",
+        "kmers": 1,
+        "max_len": 292,
+        "min_len": 254,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 0,
+        "_note": "The FUSED form, 254-292 aa (median 271), present as a single copy in 303 of 558 genomes: the two tandem components read through as one ORF. This is the documented MGF 110-10L/14L fusion, not a 'long form' of a length-variable gene, and it was mislabelled as such. Distinct from MGF_110-13La/b/c: 496 genomes carry both and NO pair sits at the same start (median separation 1,418 nt, minimum 449), so the 13L-named deposits in this bin are submitter naming drift, not a binding error."
       },
       "MGF_110-12L": {
         "anno": "Uncharacterized lineage-specific protein 62",
@@ -2347,6 +2428,8 @@
         "upstream_ext": 0
       },
       "MGF_110-3L": {
+        "PMID_claude_generated": "42446133",
+        "_note": "Absorbed the bin MGF_110-3L_1, whose 6 members sit ~700 bp from an MGF_110-3L call in the same genome -- the known tandem duplication, not a second gene. That bin profile is kept here as profile 2 so no sensitivity was lost. Two copies per genome is the deposited norm.",
         "anno": "TLR2-activating inflammatory protein",
         "bit_cutoff": 71.3,
         "coverage_cutoff": 0.65,
@@ -2358,9 +2441,7 @@
         "min_len": 114,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Absorbed the bin MGF_110-3L_1, whose 6 members sit ~700 bp from an MGF_110-3L call in the same genome -- the known tandem duplication, not a second gene. That bin profile is kept here as profile 2 so no sensitivity was lost. Two copies per genome is the deposited norm.",
-        "PMID_claude_generated": "42446133"
+        "upstream_ext": 0
       },
       "MGF_110-5L-6L": {
         "anno": "Uncharacterized lineage-specific protein 68",
@@ -2378,7 +2459,7 @@
       },
       "MGF_110-7L": {
         "anno": "Uncharacterized lineage-specific protein 69",
-        "bit_cutoff": 68.0,
+        "bit_cutoff": 68,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -2391,6 +2472,8 @@
         "upstream_ext": 0
       },
       "MGF_110-8L": {
+        "PMID_claude_generated": "41955654",
+        "_note": "Profile built on the 127-aa form, which is the modal deposit (113 of 218; 102 read VAT and 11 MAT). 103 of the 218 deposits at this locus carry NO initiator Met -- GenBank annotates them from V, and an in-frame stop sits 2-5 codons upstream, so there is nothing to walk back to; upstream_ext is therefore 0. The earlier profile was built on the 124-aa MKV form (21 of 218) and truncated the majority by 3 residues. D13 resolved: the profile was never mis-trimmed.",
         "anno": "Autophagy-inducing interferon antagonist",
         "bit_cutoff": 137.9,
         "coverage_cutoff": 0.65,
@@ -2402,11 +2485,10 @@
         "min_len": 107,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Profile built on the 127-aa form, which is the modal deposit (113 of 218; 102 read VAT and 11 MAT). 103 of the 218 deposits at this locus carry NO initiator Met -- GenBank annotates them from V, and an in-frame stop sits 2-5 codons upstream, so there is nothing to walk back to; upstream_ext is therefore 0. The earlier profile was built on the 124-aa MKV form (21 of 218) and truncated the majority by 3 residues. D13 resolved: the profile was never mis-trimmed.",
-        "PMID_claude_generated": "41955654"
+        "upstream_ext": 0
       },
       "MGF_110-9L": {
+        "PMID_claude_generated": "37144880",
         "anno": "TBK1 autophagic degradation factor",
         "bit_cutoff": 242.1,
         "coverage_cutoff": 0.65,
@@ -2418,8 +2500,7 @@
         "min_len": 176,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "37144880"
+        "upstream_ext": 0
       },
       "MGF_300-1L": {
         "anno": "Uncharacterized lineage-specific protein 70",
@@ -2493,7 +2574,7 @@
       },
       "MGF_360-12L": {
         "anno": "Uncharacterized lineage-specific protein 75",
-        "bit_cutoff": 348.0,
+        "bit_cutoff": 348,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -2507,7 +2588,7 @@
       },
       "MGF_360-13L": {
         "anno": "Uncharacterized lineage-specific protein 76",
-        "bit_cutoff": 261.0,
+        "bit_cutoff": 261,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -2548,6 +2629,7 @@
         "upstream_ext": 0
       },
       "MGF_360-16R": {
+        "_note": "Sibling MGF_360-16R_short_form retired: floor cutoff 30, every call outside its own 122-138 aa window.",
         "anno": "Uncharacterized lineage-specific protein 113, long form",
         "bit_cutoff": 121.1,
         "coverage_cutoff": 0.65,
@@ -2559,8 +2641,7 @@
         "min_len": 283,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Sibling MGF_360-16R_short_form retired: floor cutoff 30, every call outside its own 122-138 aa window."
+        "upstream_ext": 0
       },
       "MGF_360-18R": {
         "anno": "Uncharacterized lineage-specific protein 79",
@@ -2578,7 +2659,7 @@
       },
       "MGF_360-19R": {
         "anno": "Uncharacterized lineage-specific protein 80",
-        "bit_cutoff": 266.0,
+        "bit_cutoff": 266,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -2703,6 +2784,7 @@
         "upstream_ext": 0
       },
       "MGF_360-2L": {
+        "PMID_claude_generated": "41012121",
         "anno": "Host antiviral immunity disruptor",
         "bit_cutoff": 287.9,
         "coverage_cutoff": 0.65,
@@ -2714,12 +2796,11 @@
         "min_len": 292,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "41012121"
+        "upstream_ext": 0
       },
       "MGF_360-3L": {
         "anno": "Uncharacterized lineage-specific protein 89",
-        "bit_cutoff": 207.0,
+        "bit_cutoff": 207,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -2732,6 +2813,7 @@
         "upstream_ext": 1
       },
       "MGF_360-4L": {
+        "PMID_claude_generated": "39998221",
         "anno": "Mitochondrial selenoprotein-recruiting interferon antagonist",
         "bit_cutoff": 278.9,
         "coverage_cutoff": 0.65,
@@ -2743,8 +2825,7 @@
         "min_len": 288,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "39998221"
+        "upstream_ext": 0
       },
       "MGF_360-6L": {
         "anno": "Uncharacterized lineage-specific protein 90",
@@ -2845,6 +2926,7 @@
         "upstream_ext": 0
       },
       "MGF_505-3R": {
+        "PMID_claude_generated": "41673114",
         "anno": "Ubiquitin-mediated innate immunity antagonist",
         "bit_cutoff": 244.4,
         "coverage_cutoff": 0.65,
@@ -2856,8 +2938,7 @@
         "min_len": 188,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 1,
-        "PMID_claude_generated": "41673114"
+        "upstream_ext": 1
       },
       "MGF_505-4R": {
         "anno": "Uncharacterized lineage-specific protein 97",
@@ -2902,6 +2983,7 @@
         "upstream_ext": 0
       },
       "MGF_505-7R": {
+        "PMID_claude_generated": "33712518",
         "anno": "JAK1-binding cGAS-STING pathway inhibitor",
         "bit_cutoff": 394.6,
         "coverage_cutoff": 0.65,
@@ -2913,8 +2995,7 @@
         "min_len": 360,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0,
-        "PMID_claude_generated": "33712518"
+        "upstream_ext": 0
       },
       "MGF_505-9R": {
         "anno": "Uncharacterized lineage-specific protein 100",
@@ -2932,7 +3013,7 @@
       },
       "NP1450L": {
         "anno": "DNA-directed RNA polymerase RPB1 homolog",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -2962,7 +3043,7 @@
       },
       "NP868R": {
         "anno": "mRNA-capping enzyme",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -3004,7 +3085,7 @@
       },
       "P1192R": {
         "anno": "DNA topoisomerase 2",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -3019,7 +3100,7 @@
       },
       "Q706L": {
         "anno": "Termination factor NPH-I homolog",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -3049,7 +3130,7 @@
       },
       "QP509L": {
         "anno": "putative ATP-dependent RNA helicase",
-        "bit_cutoff": 500.0,
+        "bit_cutoff": 500,
         "copy_num": 1,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
@@ -3106,9 +3187,54 @@
         "type": "CDS",
         "upstream_ext": 0
       },
+      "UNC1": {
+        "_note": "No community gene symbol exists for this ORF, so none is declared. Keyed UNC1 rather than the submitter product string it was binned from.",
+        "anno": "Uncharacterized lineage-specific protein 102",
+        "bit_cutoff": 35.6,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "UNC1",
+        "kmers": 1,
+        "max_len": 39,
+        "min_len": 29,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "UNC2": {
+        "_note": "Keyed UNC2; the bin arrived from the submitter product string \"hypthetical\", a misspelling that would otherwise have shipped as a gene symbol.",
+        "anno": "Uncharacterized lineage-specific protein 103",
+        "bit_cutoff": 34.7,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "UNC2",
+        "kmers": 1,
+        "max_len": 37,
+        "min_len": 31,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 0
+      },
+      "UNC3": {
+        "_note": "No community gene symbol exists for this ORF, so none is declared.",
+        "anno": "Uncharacterized lineage-specific protein 104",
+        "bit_cutoff": 35.2,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "UNC3",
+        "kmers": 1,
+        "max_len": 44,
+        "min_len": 32,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 0
+      },
       "URF23": {
         "anno": "Uncharacterized lineage-specific protein 105",
-        "bit_cutoff": 126.0,
+        "bit_cutoff": 126,
         "coverage_cutoff": 0.65,
         "downstream_ext": 1,
         "feature_type": "CDS",
@@ -3118,7 +3244,8 @@
         "min_len": 113,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0
+        "upstream_ext": 0,
+        "_note": "Short allele, 121-122 aa, bounded by its OWN in-frame stop: translating from the deposit start, 40 of 40 short deposits terminate at exactly 121 or 122 codons. It is not a truncated call of the 250-aa form. 201 deposits split cleanly 116 short / 85 long. No literature -- URF names come from one submitter's reannotation -- but the split is measured."
       },
       "URF23_long_form": {
         "anno": "Uncharacterized lineage-specific protein 105, long form",
@@ -3132,7 +3259,8 @@
         "min_len": 235,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 0
+        "upstream_ext": 0,
+        "_note": "Long allele, 250 aa, in 85 of 201 deposits; the short allele's stop is absent. Roughly 2x the short form, consistent with read-through or duplication."
       },
       "URF48": {
         "anno": "Uncharacterized lineage-specific protein 106",
@@ -3164,6 +3292,7 @@
         "upstream_ext": 0
       },
       "URF65": {
+        "_note": "ACG initiator in 74 of 97 panel genomes (ATG in 21) -- the same near-cognate start treated this way in Orthoherpesviridae UL30A. start_to_met 1; see DECISIONS_FOR_JIM.md D12.",
         "anno": "Uncharacterized lineage-specific protein 108",
         "bit_cutoff": 97.6,
         "coverage_cutoff": 0.65,
@@ -3174,10 +3303,9 @@
         "max_len": 116,
         "min_len": 65,
         "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
         "start_to_met": 1,
-        "_note": "ACG initiator in 74 of 97 panel genomes (ATG in 21) -- the same near-cognate start treated this way in Orthoherpesviridae UL30A. start_to_met 1; see DECISIONS_FOR_JIM.md D12."
+        "type": "CDS",
+        "upstream_ext": 0
       },
       "V82L": {
         "anno": "Uncharacterized lineage-specific protein 109",
@@ -3203,126 +3331,6 @@
         "kmers": 1,
         "max_len": 85,
         "min_len": 59,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0
-      },
-      "D250R": {
-        "anno": "mRNA-decapping enzyme g5R",
-        "bit_cutoff": 224.6,
-        "copy_num": 1,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "gene_symbol": "D250R",
-        "kmers": 1,
-        "max_len": 265,
-        "min_len": 231,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Renamed from the key D205R. Every deposit reads D250R / pD250R / nudix hydrolase at 250 aa: the ASFV decapping enzyme g5R is D250R, and it had been shipping under a 205-codon locus key."
-      },
-      "D205R": {
-        "anno": "DNA-directed RNA polymerase subunit RPB5 homolog",
-        "bit_cutoff": 179.1,
-        "copy_num": 1,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "gene_symbol": "D205R",
-        "kmers": 1,
-        "max_len": 217,
-        "min_len": 167,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Renamed from the generated key D205R_1. Every deposit reads D205R / i2R at 205 aa -- this is the real D205R, the RNA polymerase RPB5 homolog."
-      },
-      "I12R": {
-        "anno": "Uncharacterized lineage-specific protein 46",
-        "bit_cutoff": 30,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "gene_symbol": "I12R",
-        "kmers": 1,
-        "max_len": 115,
-        "min_len": 85,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Renamed from the generated key I12R_1, which had been annotated \"Protein MGF 110-1L\". Every deposit reads I12R / pI12R at 91-109 aa."
-      },
-      "UNC1": {
-        "anno": "Uncharacterized lineage-specific protein 102",
-        "bit_cutoff": 35.6,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "kmers": 1,
-        "max_len": 39,
-        "min_len": 29,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 1,
-        "_note": "No community gene symbol exists for this ORF, so none is declared. Keyed UNC1 rather than the submitter product string it was binned from.",
-        "gene_symbol": "UNC1"
-      },
-      "UNC2": {
-        "anno": "Uncharacterized lineage-specific protein 103",
-        "bit_cutoff": 34.7,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "kmers": 1,
-        "max_len": 37,
-        "min_len": 31,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "Keyed UNC2; the bin arrived from the submitter product string \"hypthetical\", a misspelling that would otherwise have shipped as a gene symbol.",
-        "gene_symbol": "UNC2"
-      },
-      "UNC3": {
-        "anno": "Uncharacterized lineage-specific protein 104",
-        "bit_cutoff": 35.2,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "kmers": 1,
-        "max_len": 44,
-        "min_len": 32,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 0,
-        "_note": "No community gene symbol exists for this ORF, so none is declared.",
-        "gene_symbol": "UNC3"
-      },
-      "MGF_110-10L-14L": {
-        "anno": "Uncharacterized lineage-specific protein 111, short form",
-        "bit_cutoff": 67.6,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "gene_symbol": "MGF_110-10L-14L",
-        "kmers": 1,
-        "max_len": 191,
-        "min_len": 105,
-        "segment": "Single DNA Segment",
-        "type": "CDS",
-        "upstream_ext": 1
-      },
-      "MGF_110-10L-14L_long_form": {
-        "anno": "Uncharacterized lineage-specific protein 111, long form",
-        "bit_cutoff": 60,
-        "coverage_cutoff": 0.65,
-        "downstream_ext": 1,
-        "feature_type": "CDS",
-        "gene_symbol": "MGF_110-10L-14L",
-        "kmers": 1,
-        "max_len": 292,
-        "min_len": 254,
         "segment": "Single DNA Segment",
         "type": "CDS",
         "upstream_ext": 0
