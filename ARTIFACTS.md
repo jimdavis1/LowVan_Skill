@@ -29,6 +29,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Ampelovirus** | [live](https://claude.ai/artifact/V77bT21KMdY3A773D7cujf) | [live](https://claude.ai/artifact/PrU3CcqcRtYUGq4Jb8ej8H) | [live](https://claude.ai/artifact/MZUpPrD6pMqZv896inLPdm) | [live](https://claude.ai/artifact/WmyppgnifhqgPwp1Fd11KL) | — |
 | **Aphthovirus** | [live](https://claude.ai/artifact/KdaADibFPANEzfuUFHPFKn) | [live](https://claude.ai/artifact/9tbrUrJKKq41HT6MS88stL) | [live](https://claude.ai/artifact/VG7VGspxEMqfRJvTUNJwzo) | [live](https://claude.ai/artifact/1ZtduTvq8yXtbpb1CxTyex) | — |
 | **Arteriviridae** | [live](https://claude.ai/artifact/9L9ihMnmNdeis1FfyGhb3A) | [live](https://claude.ai/artifact/AXrctUeYQb3BeGq7mmv43N) | [live](https://claude.ai/artifact/DWKLpXVvF5uWNo9vWiKtZe) | [live](https://claude.ai/artifact/93XQEJx2Jx2C8rcQN7JcGy) | [src only](reports/arteriviridae-genome-map.html) |
+| **Asfarviridae** | [live](https://claude.ai/artifact/2rbhL3fdKwjAmibMq5faEb) | [live](https://claude.ai/artifact/KSweerJERB9smM1KaVmdME) | [live](https://claude.ai/artifact/99T3vyPHRq4BhykKhyexJ5) | [live](https://claude.ai/artifact/8d6DBRc5zQepVGQeTSLUMS) | [live](https://claude.ai/artifact/CheLckKMH4uZTtE7m2pZyu) |
 | **Avastrovirus** | [live](https://claude.ai/artifact/VrWfP1iFNxZT5JCJBgHH5w) | [live](https://claude.ai/artifact/6Jpsu5giVraWnVab27PjS8) | [live](https://claude.ai/artifact/RcW23Q2inLy9B7bfVVFBK7) | [live](https://claude.ai/artifact/5RSkHzZqkSbdaRKMzHrNZM) | — |
 | **Aviadenovirus** | [src only](reports/aviadenovirus-string-collapse.html) | [src only](reports/aviadenovirus-pssm-registry.html) | [src only](reports/aviadenovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/9h1S1c4RPid8rcPjHucwtk) | [src only](reports/aviadenovirus-genome-map.html) |
 | **Avian Orthoreovirus** | [live](https://claude.ai/artifact/2CfEd31Y8bvE6jVxVWBnQ1) | [live](https://claude.ai/artifact/GaQucYQdx9YJ1cPotbhr1V) | [live](https://claude.ai/artifact/AsPEXfHmr2noPAraHssXbS) | [live](https://claude.ai/artifact/2bSDj7BTvk8cuWeLGVdaEi) | — |
@@ -1819,6 +1820,18 @@ Not made: genome map.
 | Tobamovirus Vocabulary Saturation | [open](https://claude.ai/artifact/GDgyPgzSQr3PoNyBXKF75F) | [source](reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
 
 Not made: genome map.
+
+### Family not assigned
+
+#### Asfarviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Asfarviridae Coverage Audit | [open](https://claude.ai/artifact/8d6DBRc5zQepVGQeTSLUMS) | [source](reports/asfarviridae-coverage-audit.html) | 2026-12-16 |
+| Asfarviridae PSSM Registry | [open](https://claude.ai/artifact/KSweerJERB9smM1KaVmdME) | [source](reports/asfarviridae-pssm-registry.html) | 2026-12-16 |
+| Asfarviridae String Collapse | [open](https://claude.ai/artifact/2rbhL3fdKwjAmibMq5faEb) | [source](reports/asfarviridae-string-collapse.html) | 2026-12-16 |
+| Asfarviridae Vocabulary Saturation | [open](https://claude.ai/artifact/99T3vyPHRq4BhykKhyexJ5) | [source](reports/asfarviridae-annotation-rarefaction.html) | 2026-12-16 |
+| Asfarviridae Genome Map | [open](https://claude.ai/artifact/CheLckKMH4uZTtE7m2pZyu) | [source](reports/asfarviridae-genome-map.html) | 2026-12-16 |
 
 ## Not tied to one taxon
 
