@@ -66,6 +66,16 @@ Faustovirus E12, an asfarvirus relative, does show complex capsid-gene
 splicing (PMID 30487777) — out of scope for an Asfivirus module, but it means
 "this family does not splice" is NOT a safe general claim.
 
+**B169L -- resolved 17 Dec, and it is NOT a coding splice.** Cackett 2020
+(PMID 32075923) reports an alternatively spliced B169L mRNA encoding tpB169L
+(aa 92-169). Cao 2024 (PMID 39066221) shows the B438L distal promoter, which
+lies inside B169L, drives that transcript, and tests it by mutating "the second
+ATG in B169L". Residue 92 is Met in every collection member and is that second
+ATG; the B169L CDS is a continuous 495 nt ORF translating base-for-base to the
+deposited protein. The splice is in the transcript's 5' region and does not
+interrupt the ORF -- the short protein is an internal-Met start. No
+`special:splice` feature. 0 of 704 deposits carry the short form. See D9.
+
 ## 5. Signal-peptide mature forms — RESOLVED (D8), shipped
 
 Signal peptides ship as `mat_peptide` features, `<PARENT>_SP` and `<PARENT>_MAT`.

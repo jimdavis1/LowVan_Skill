@@ -488,3 +488,23 @@ misleading if trusted: the four GenBank `mat_peptide` N-terminal trims all fail
 signal-peptidase chemistry, and the UniProt sites carry ECO:0000255 (predicted)
 and cut after acidic residues. The skill's "a documented cleavage site beats a
 prediction" rule needs a prior check that the documented site is an observation.
+
+## 16. B169L: a reported splice that does not touch the coding sequence
+
+Cackett 2020 (PMID 32075923) reports an alternatively spliced B169L mRNA
+encoding tpB169L, aa 92-169. That is the only splicing claim in ASFV that bears
+on this module, and it does not produce a spliced CDS.
+
+Cao 2024 (PMID 39066221) names the mechanism without drawing the conclusion:
+they test the short product by mutating "the second ATG in B169L". Checked
+against our own data, residue 92 is Met in **every** collection member and is
+exactly the second ATG of the ORF; the CDS is a continuous 495 nt ORF that
+translates base-for-base to the deposited 164 aa protein. There is no intron in
+the coding sequence. The splice sits in the transcript's 5' region -- the B438L
+distal promoter lies inside B169L -- and the short protein arises from
+initiation at the second in-frame ATG.
+
+**Rule:** "alternatively spliced mRNA" in a paper is a statement about the
+transcript, not about the ORF. Before building a `special:splice` feature,
+translate the locus and check whether the CDS is continuous. Here it is, so the
+product is an alt-start isoform, and 0 of 704 deposits carry it.

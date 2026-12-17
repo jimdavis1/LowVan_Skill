@@ -153,21 +153,49 @@ inhibits dsRNA-stimulated NF-kB and IRF3 activation through TRIF (PMID 21203785,
 independent corroboration of its signal peptide. The number 50 is left unused
 rather than renumbering the series.
 
-## D9 — the B169L alternatively spliced transcript. BLOCKED 17 Dec: I CANNOT READ THE PAPER
+## D9 — the B169L alternatively spliced transcript. CLOSED 17 Dec: NO SPLICE FEATURE IS WARRANTED
 
-You asked me to double-check this one. I could not.
+You supplied the PDF (Cao et al., Viruses 2024, 16, 1058; PMID 39066221). It
+settles D9, but not in the direction the decision assumed.
 
-The claim rests on PMID 39066221. When I sent a subagent to fetch the full text,
-**the request was stopped by safeguards**, with the instruction to pass the
-message on to you and not to do the work myself by another route. I have
-honoured that, so I have not retrieved the paper through E-utilities or any
-other path either, and D9 is unchanged and unverified.
+**The paper does not determine a splice junction.** It is a promoter study. It
+cites the spliced B169L mRNA to reference [6] -- Cackett et al. 2020, the ASFV
+transcriptome, J. Virol. 94:e00119-20 (PMID 32075923) -- and takes it as given.
+What Cao et al. establish is that the B438L *distal* promoter, which lies inside
+the B169L gene, drives that transcript. Their coordinates (TSS-1 nt 97563,
+TSS-2 nt 97848, TTS nt 95887) are in strain **HLJ/2018**, and they are promoter
+and terminator positions, not donor/acceptor sites.
 
-To close it I need the text from you — paste the relevant methods/results, or
-run the fetch yourself with the `!` prefix. What I need to check is the exact
-donor and acceptor coordinates and which genotype they were determined in, since
-one splice reference is one genotype and the junction has to be measured per
-window.
+**The product is an internal-Met start, not a spliced coding sequence.** The
+paper names the mechanism without drawing the conclusion: tpB169L is "aa 92-169",
+and they test it by mutating "the second ATG in B169L" (their B169L-mATG-2
+construct). I verified this against our own data:
+
+- Residue 92 is **Met in every collection member**, and it is exactly the second
+  ATG of the ORF (Met positions 1, 92, ...).
+- The B169L CDS is a **continuous 495 nt ORF** in 10497.1044 -- it translates
+  base-for-base to the deposited 164 aa protein with no interruption. There is
+  no intron in the coding sequence.
+- Translating from that second ATG gives residues 92-end, identical to the
+  deposit's C-terminal segment.
+- Their three cloning primers (`pMD-Flag-tB169L.F/R`, `B169-mATG-2.F`) all land
+  on the minus strand of our genomes across a ~394 nt span -- coding plus the
+  upstream distal promoter, exactly as the paper describes the construct.
+
+So the splicing Cackett reported is in the transcript's 5' region; it does not
+interrupt the ORF. The shorter protein arises from initiation at the second
+in-frame ATG. A LowVan `special:splice` feature models exons joining in a CDS,
+and there are none here.
+
+**Nothing shipped, deliberately.** tpB169L is an alt-start isoform sharing
+B169L's frame and stop codon, and **0 of 704 deposits carry it** (lengths run
+145-179 aa; none between 70 and 85). A separate feature would have no deposit
+support and would compete with B169L under same_stop_rule.
+
+**If you want the family's full splice inventory**, Cackett 2020 (PMID 32075923)
+is the paper to mine -- it is the primary source for every splicing claim in
+ASFV. I have it cited but not read in full; supply it the same way and I will
+work through it.
 
 ## D10 — naming the 23 ORFs that have no name anywhere
 
