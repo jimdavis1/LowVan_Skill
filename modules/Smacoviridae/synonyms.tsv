@@ -1,0 +1,103 @@
+count	annotation	genus	bins_to
+92	capsid protein	Porprismacovirus	CP
+79	replication associated protein	Porprismacovirus	REP
+33	replication-associated protein	Porprismacovirus	REP
+27	replication associated protein	Porprismacovirus	UNASSIGNED
+27	capsid protein	Porprismacovirus	UNASSIGNED
+21	putative capsid protein	Porprismacovirus	CP
+14	hypothetical protein	Porprismacovirus	UNASSIGNED
+12	rep protein	Huchismacovirus	REP
+12	cap protein	Huchismacovirus	CP
+12	Cap protein	Porprismacovirus	CP
+11	Rep protein	Porprismacovirus	REP
+11	capsid protein	unclassified	CP
+10	rep protein	Porprismacovirus	REP
+10	putative capsid protein	Porprismacovirus	UNASSIGNED
+9	replication-associated protein	Porprismacovirus	UNASSIGNED
+8	putative replicase protein	Porprismacovirus	REP
+8	hypothetical protein	unclassified	UNASSIGNED
+8	putative replicase protein	Porprismacovirus	UNASSIGNED
+8	rep	Porprismacovirus	REP
+7	Cap protein	Porprismacovirus	UNASSIGNED
+7	cap protein	Porprismacovirus	CP
+7	cap	Porprismacovirus	CP
+6	Rep	Huchismacovirus	REP
+6	Cap	Huchismacovirus	CP
+6	capsid protein	Huchismacovirus	CP
+6	replication associated protein	Huchismacovirus	UNASSIGNED
+6	capsid protein	Huchismacovirus	UNASSIGNED
+6	rep protein	Porprismacovirus	UNASSIGNED
+6	replication associated protein	unclassified	REP
+6	replication-associated protein	unclassified	REP
+5	cap protein	Porprismacovirus	UNASSIGNED
+5	Rep protein	Porprismacovirus	UNASSIGNED
+4	replication associated protein	Huchismacovirus	REP
+4	hypothetical protein	Drosmacovirus	UNASSIGNED
+4	putative replicase protein	unclassified	UNASSIGNED
+4	rep protein	Huchismacovirus	UNASSIGNED
+4	ORF3 protein	Porprismacovirus	UNASSIGNED
+4	replication associated protein	Babosmacovirus	REP
+4	ORF4	Porprismacovirus	UNC4
+3	hypothetical protein	Porprismacovirus	UNC1
+3	putative capsid protein	unclassified	UNASSIGNED
+3	putative capsid protein	Drosmacovirus	CP
+3	hypothetical protein	Porprismacovirus	UNC1 (outlier)
+3	capsid protein	Porprismacovirus	CP (outlier)
+3	putative capsid protein	Drosmacovirus	UNASSIGNED
+3	ORF3	Porprismacovirus	UNC3
+3	capsid protein	Babosmacovirus	CP
+3	cap	Porprismacovirus	UNASSIGNED
+3	rep	Porprismacovirus	UNASSIGNED
+3	hypothetical protein	unclassified	UNC2
+2	putative capsid protein	Bovismacovirus	CP
+2	cap protein	Huchismacovirus	UNASSIGNED
+2	putative replicase protein	unclassified	REP
+2	putative replicase protein	Drosmacovirus	REP
+2	putative capsid protein	Bovismacovirus	UNASSIGNED
+2	ORF6	Porprismacovirus	UNASSIGNED
+2	capsid protein	Inpeasmacovirus	CP
+2	replication associated protein	Inpeasmacovirus	REP
+2	rep protein	Porprismacovirus	REP (outlier)
+2	ORF9	Porprismacovirus	UNASSIGNED
+2	Cap	Porprismacovirus	CP
+2	ORF3	Porprismacovirus	UNASSIGNED
+1	putative capsid protein	Dragsmacovirus	CP
+1	hypothetical protein	Porprismacovirus	CP
+1	replication associated protein	Bostasmacovirus	REP
+1	replication-associated protein	Bovismacovirus	REP
+1	replication-associated protein	Dragsmacovirus	REP
+1	replication associated protein	Drosmacovirus	REP
+1	putative replicase protein	Drosmacovirus	REP (outlier)
+1	Rep	Huchismacovirus	UNASSIGNED
+1	Cap	Huchismacovirus	UNASSIGNED
+1	replication associated protein	Drosmacovirus	UNASSIGNED
+1	putative capsid protein	Cosmacovirus	CP
+1	replication-associated protein	Bovismacovirus	UNASSIGNED
+1	replication associated protein	Bovismacovirus	REP
+1	replication associated protein	Cosmacovirus	REP
+1	replication protein	unclassified	REP
+1	putative replicase	Bovismacovirus	REP
+1	hypothetical protein	unclassified	UNC1
+1	replication associated protein	Bostasmacovirus	UNASSIGNED
+1	replication associated protein	Cosmacovirus	UNASSIGNED
+1	putative capsid protein	Bonzesmacovirus	CP
+1	replication-associated protein	Dragsmacovirus	UNASSIGNED
+1	replication associated protein	Bovismacovirus	UNASSIGNED
+1	putative replicase	Bovismacovirus	UNASSIGNED
+1	putative replicase protein	Drosmacovirus	UNASSIGNED
+1	replication protein	Huchismacovirus	REP
+1	putative capsid protein	Bostasmacovirus	CP
+1	replicase	Porprismacovirus	REP
+1	replication associated protein	Babosmacovirus	UNASSIGNED
+1	replicase	Porprismacovirus	UNASSIGNED
+1	hypothetical protein	Porprismacovirus	UNC2
+1	capsid protein	Inpeasmacovirus	UNASSIGNED
+1	replication-associated protein	unclassified	UNASSIGNED
+1	ORF10	Porprismacovirus	UNASSIGNED
+1	putative replicase protein	Porprismacovirus	REP (outlier)
+1	ORF7	Porprismacovirus	REP
+1	ORF2 protein	Porprismacovirus	CP
+1	ORF5	Porprismacovirus	UNASSIGNED
+1	ORF8	Porprismacovirus	UNASSIGNED
+1	ORF7	Porprismacovirus	UNASSIGNED
+1	Rep	Porprismacovirus	REP

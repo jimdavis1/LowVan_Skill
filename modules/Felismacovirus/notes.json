@@ -1,0 +1,13 @@
+{
+ "standfirst": "Smacoviridae is built as <b>two modules split on genome organisation</b>, not on phylogeny: <b>Felismacovirus</b> encodes Rep and Cap in the same orientation, while the other eleven genera encode them ambisense (PMID 39167240). Genomes are assigned by <b>measured strand</b>, not by the deposited genus label. Both modules are circular replicons: <code>replicon_geometry: circular</code> doubles each contig for annotation and folds the features back, so a gene that crosses the arbitrary origin of a deposit is called once, whole.",
+ "modules": {
+  "Felismacovirus": "The unidirectional genus: Rep and Cap on the same strand. 31 assigned genomes, 28 complete. Three reference contigs route all 25 annotatable exemplars. Membership is by measured strand, which recovers ICTV's assignment where the deposited genus column is stale."
+ },
+ "gaps": "<b>What is missed, measured.</b> Three of 28 exemplars are not annotated and all three are fragments below the 2,250 nt segment floor: <code>2530496.10</code> (1,760 nt), <code>2762496.3</code> (786) and <code>2762497.3</code> (816). Of the 25 that are complete, every one routes and is annotated. One genome, <code>2213169.3</code>, is knowingly misrouted by the family repo: it is 1,276 bits similar to ambisense Smacoviridae genomes and only 308 to its own module's references. Adding it as a reference captures more Smacoviridae genomes than it rescues.",
+ "derived": "<b>No derived features.</b> All 1,310 GenBank records were surveyed: 0 <code>mat_peptide</code>, 0 <code>ribosomal_slippage</code>, 0 <code>/exception</code>, 0 selenocysteine. The 12 <code>transl_except</code> entries are all <code>aa:Met</code> start declarations. SignalP 6.0 on all 210 capsids returns 209 OTHER and one borderline SP (P=0.635 against P(OTHER)=0.354) &mdash; noise, and the capsid is a nucleocapsid that is never secreted. The two deposits annotating a spliced Rep were tested and <b>rejected</b>: see the coverage audit.",
+ "why": {
+  "CP": "Capsid. 16 members, every one its own profile: the 252 pairs span 21.9-77.9% identity (median 43.0), so nothing reaches the 80% clustering floor. Cutoff 44 = half the lowest genuine call, 88.6, called on 25/25.",
+  "REP": "Rolling-circle replication initiator. 20 members, 4 profiles. Cutoff 181 = half the lowest genuine call, 362.5, called on 25/25.",
+  "UNC1": "Three members, three single-sequence profiles. Own-lineage calls 184.5-224.6 bits against a foreign maximum of 164.1. Half the lowest genuine call (92) would sit BELOW that foreign maximum and make false calls, so the cutoff of 175 is set in the measured gap instead."
+ }
+}

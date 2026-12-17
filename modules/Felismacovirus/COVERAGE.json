@@ -1,0 +1,299 @@
+{
+ "exemplars": 28,
+ "unrouted": [
+  "2530496.10",
+  "2762496.3",
+  "2762497.3"
+ ],
+ "not_annotated": [],
+ "routed_no_calls": [],
+ "per_module": {
+  "Felismacovirus": 25
+ },
+ "features": {
+  "Cap": 24,
+  "UNC1": 3,
+  "Rep": 25
+ },
+ "per_module_features": {
+  "Felismacovirus": {
+   "Cap": 24,
+   "UNC1": 3,
+   "Rep": 25
+  }
+ },
+ "flags": {},
+ "rows": [
+  {
+   "genome": "1114942.3",
+   "len": 2459,
+   "module": "Felismacovirus",
+   "n_calls": 3,
+   "calls": [
+    "Cap",
+    "Rep",
+    "UNC1"
+   ]
+  },
+  {
+   "genome": "1519398.3",
+   "len": 2423,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2213169.3",
+   "len": 2544,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2496634.118",
+   "len": 2917,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2530496.3",
+   "len": 2387,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2530496.4",
+   "len": 2402,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2530496.5",
+   "len": 2378,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2530496.6",
+   "len": 2457,
+   "module": "Felismacovirus",
+   "n_calls": 1,
+   "calls": [
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2530496.7",
+   "len": 2538,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2530496.8",
+   "len": 2379,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2530496.9",
+   "len": 2578,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2530497.3",
+   "len": 2445,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2592414.3",
+   "len": 2435,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2720904.3",
+   "len": 2443,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2720908.3",
+   "len": 2455,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2829091.3",
+   "len": 2536,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2867338.3",
+   "len": 2661,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2867338.4",
+   "len": 2358,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2867338.5",
+   "len": 2627,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2892549.3",
+   "len": 2450,
+   "module": "Felismacovirus",
+   "n_calls": 3,
+   "calls": [
+    "Cap",
+    "Rep",
+    "UNC1"
+   ]
+  },
+  {
+   "genome": "2892550.3",
+   "len": 2442,
+   "module": "Felismacovirus",
+   "n_calls": 3,
+   "calls": [
+    "Cap",
+    "Rep",
+    "UNC1"
+   ]
+  },
+  {
+   "genome": "2970533.4",
+   "len": 2484,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2970533.5",
+   "len": 2389,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2970533.6",
+   "len": 2425,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  },
+  {
+   "genome": "2970533.7",
+   "len": 2414,
+   "module": "Felismacovirus",
+   "n_calls": 2,
+   "calls": [
+    "Cap",
+    "Rep"
+   ]
+  }
+ ],
+ "refs_used": {
+  "module": "Felismacovirus",
+  "own": 3,
+  "all": 3,
+  "by_module": {
+   "Felismacovirus": {
+    "own": 3,
+    "all": 3
+   }
+  }
+ },
+ "genome_quality": {
+  "good": 24,
+  "poor": 1
+ },
+ "calls_by_program": {
+  "LowVan Annotate dev": 52
+ },
+ "source": "GTO pipeline -- special features included"
+}

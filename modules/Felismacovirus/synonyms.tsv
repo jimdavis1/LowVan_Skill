@@ -1,0 +1,18 @@
+count	annotation	genus	bins_to
+10	capsid protein	unclassified	CP
+8	replication associated protein	unclassified	REP
+6	replication-associated protein	unclassified	REP
+4	hypothetical protein	Felismacovirus	UNASSIGNED
+3	replication associated protein	Felismacovirus	REP
+3	capsid protein	Felismacovirus	CP
+2	Cap	unclassified	CP
+2	hypothetical protein	unclassified	UNC1
+2	Rep	unclassified	REP
+1	putative replicase protein	Felismacovirus	REP
+1	putative capsid protein	Felismacovirus	CP
+1	hypothetical protein	Felismacovirus	UNC1
+1	putative capsid protein	Felismacovirus	UNASSIGNED
+1	capsid protein	unclassified	CP (outlier)
+1	replication associated protein	Felismacovirus	UNASSIGNED
+1	replication associated protein	unclassified	UNASSIGNED
+1	capsid protein	Felismacovirus	UNASSIGNED

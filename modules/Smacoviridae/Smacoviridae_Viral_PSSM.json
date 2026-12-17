@@ -1,0 +1,210 @@
+{
+   "Smacoviridae" : {
+      "close_genomes" : {
+         "Smacoviridae.1.dna" : {
+            "genome_ids" : "1127491.3.con.0001",
+            "genome_name" : "Circoviridae bovine stool/BK/KOR/2011 CP11-49-3"
+         },
+         "Smacoviridae.10.dna" : {
+            "genome_ids" : "1843752.3.con.0001",
+            "genome_name" : "Bovine faeces associated smacovirus 4 GP3_45917_cow"
+         },
+         "Smacoviridae.11.dna" : {
+            "genome_ids" : "1843753.3.con.0001",
+            "genome_name" : "Bovine faeces associated smacovirus 5 48_Fec9_cow"
+         },
+         "Smacoviridae.12.dna" : {
+            "genome_ids" : "1843754.3.con.0001",
+            "genome_name" : "Bovine faeces associated smacovirus 6 GP3_46075_cow"
+         },
+         "Smacoviridae.13.dna" : {
+            "genome_ids" : "1843756.3.con.0001",
+            "genome_name" : "Sheep faeces associated smacovirus 1 47_Fec58729_sheep"
+         },
+         "Smacoviridae.14.dna" : {
+            "genome_ids" : "1843758.3.con.0001",
+            "genome_name" : "Sheep faeces associated smacovirus 3 47_Fec58091_sheep"
+         },
+         "Smacoviridae.15.dna" : {
+            "genome_ids" : "1843773.5.con.0001",
+            "genome_name" : "Porcine stool-associated circular virus 59_Coc3310_possum"
+         },
+         "Smacoviridae.16.dna" : {
+            "genome_ids" : "1932006.8.con.0001",
+            "genome_name" : "Chicken associated smacovirus RS/BR/2015/1R-4"
+         },
+         "Smacoviridae.17.dna" : {
+            "genome_ids" : "2170107.3.con.0001",
+            "genome_name" : "Camel associated porprismacovirus 3 DcSCV_c1345"
+         },
+         "Smacoviridae.18.dna" : {
+            "genome_ids" : "2170109.3.con.0001",
+            "genome_name" : "Chimpanzee associated porprismacovirus 1 DP152"
+         },
+         "Smacoviridae.19.dna" : {
+            "genome_ids" : "2170125.3.con.0001",
+            "genome_name" : "Porcine associated porprismacovirus 9 FP1"
+         },
+         "Smacoviridae.2.dna" : {
+            "genome_ids" : "1328031.3.con.0001",
+            "genome_name" : "Porcine stool-associated circular virus 2 f"
+         },
+         "Smacoviridae.20.dna" : {
+            "genome_ids" : "2170126.5.con.0001",
+            "genome_name" : "Rat associated porprismacovirus 1 RnF01/con/CV3"
+         },
+         "Smacoviridae.21.dna" : {
+            "genome_ids" : "2213167.10.con.0001",
+            "genome_name" : "Chlorocebus cynosuros associated smacovirus ZM09-95"
+         },
+         "Smacoviridae.22.dna" : {
+            "genome_ids" : "2496634.101.con.0001",
+            "genome_name" : "Porcine associated porprismacovirus PF101-con-SmaV1"
+         },
+         "Smacoviridae.23.dna" : {
+            "genome_ids" : "2496634.85.con.0001",
+            "genome_name" : "Porcine associated porprismacovirus 17499x12_1370"
+         },
+         "Smacoviridae.24.dna" : {
+            "genome_ids" : "2499223.3.con.0001",
+            "genome_name" : "Macaca mulatta feces associated virus 1 cg6982"
+         },
+         "Smacoviridae.25.dna" : {
+            "genome_ids" : "2720960.3.con.0001",
+            "genome_name" : "Chicken smacovirus mg4_964"
+         },
+         "Smacoviridae.3.dna" : {
+            "genome_ids" : "1574422.10.con.0001",
+            "genome_name" : "Dromedary stool-associated circular ssDNA virus DcSCV_c1566"
+         },
+         "Smacoviridae.4.dna" : {
+            "genome_ids" : "1574422.11.con.0001",
+            "genome_name" : "Dromedary stool-associated circular ssDNA virus DcSCV_c954"
+         },
+         "Smacoviridae.5.dna" : {
+            "genome_ids" : "1592122.3.con.0001",
+            "genome_name" : "Odonata-associated circular virus 21 OdasCV-21-US-1679SC3-12"
+         },
+         "Smacoviridae.6.dna" : {
+            "genome_ids" : "1592125.3.con.0001",
+            "genome_name" : "Odonata-associated circular virus 5 OdasCV-5-US-1683LM1-12"
+         },
+         "Smacoviridae.7.dna" : {
+            "genome_ids" : "1820159.3.con.0001",
+            "genome_name" : "Human feces smacovirus 3 SmaCV3"
+         },
+         "Smacoviridae.8.dna" : {
+            "genome_ids" : "1843749.3.con.0001",
+            "genome_name" : "Bovine faeces associated smacovirus 1 48_Fec59973_cow"
+         },
+         "Smacoviridae.9.dna" : {
+            "genome_ids" : "1843750.3.con.0001",
+            "genome_name" : "Bovine faeces associated smacovirus 2 23_Fec30587_cow"
+         }
+      },
+      "features" : {
+         "CP" : {
+            "PMID_claude_generated" : [
+               "39167240",
+               "29572596"
+            ],
+            "anno" : "Capsid protein",
+            "bit_cutoff" : 80,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "Cap",
+            "kmers" : 1,
+            "max_len" : 557,
+            "min_len" : 249,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "REP" : {
+            "PMID_claude_generated" : [
+               "39167240",
+               "38051309",
+               "29572596"
+            ],
+            "anno" : "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+            "bit_cutoff" : 75,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "Rep",
+            "kmers" : 1,
+            "max_len" : 371,
+            "min_len" : 187,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "UNC1" : {
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 178,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "UNC1",
+            "kmers" : 1,
+            "max_len" : 189,
+            "min_len" : 163,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "UNC2" : {
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 72,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "UNC2",
+            "kmers" : 1,
+            "max_len" : 147,
+            "min_len" : 123,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "UNC3" : {
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 100,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "UNC3",
+            "kmers" : 1,
+            "max_len" : 134,
+            "min_len" : 97,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "UNC4" : {
+            "anno" : "Uncharacterized lineage-specific protein",
+            "bit_cutoff" : 300,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "UNC4",
+            "kmers" : 1,
+            "max_len" : 446,
+            "min_len" : 307,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         }
+      },
+      "segments" : {
+         "Single DNA Segment" : {
+            "max_len" : 3050,
+            "min_len" : 2250,
+            "replicon_geometry" : "circular"
+         }
+      }
+   }
+}
