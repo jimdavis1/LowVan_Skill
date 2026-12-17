@@ -197,18 +197,55 @@ is the paper to mine -- it is the primary source for every splicing claim in
 ASFV. I have it cited but not read in full; supply it the same way and I will
 work through it.
 
-## D10 — naming the 23 ORFs that have no name anywhere
+## D10 — naming the ORFs with no name anywhere. CLOSED 17 Dec: SUPERSEDED BY YOUR RULING, AND SHIPPED
 
-19 `ASFV_G_ACD_*` ORFs (36-74 aa) carry only a Georgia locus tag, and several
-independent submitters use it (GACD00090, G-ACD-00090, ACD_00090). Three more
-have no name at all, not even a tag.
+This entry had been carrying a provisional you overruled, which made the
+decisions log contradict the module. Corrected here.
 
-Provisional: `Uncharacterized protein ACD00090` etc., reading the ACD tag as
-family-name duty — it is the only name these ORFs have anywhere, and more
-than one group uses it — and `Uncharacterized lineage-specific protein 1..3`
-for the nameless three. If you would rather strip the tag entirely, every one
-of the 19 then needs a distinct string, because two features sharing an
-annotation break copy_num.
+The original provisional was `Uncharacterized protein ACD00090` etc., reading
+the Georgia ACD locus tag as doing family-name duty. You ruled against both
+halves of that: `Uncharacterized protein` is forbidden, and locus tags and
+amino-acid-count names belong in `gene_symbol`, not in the annotation string.
+
+**That ruling is applied and shipped.** All 24 such features -- 21
+`ASFV_G_ACD_*` and the 3 that had no name at all -- carry the
+`Uncharacterized lineage-specific protein N` form, with the locus tag preserved
+in `gene_symbol`:
+
+```
+ASFV_G_ACD_00090   gene_symbol ASFV_G_ACD_00090   Uncharacterized lineage-specific protein 3
+...
+UNC1               gene_symbol UNC1               Uncharacterized lineage-specific protein 102
+UNC2               gene_symbol UNC2               Uncharacterized lineage-specific protein 103
+UNC3               gene_symbol UNC3               Uncharacterized lineage-specific protein 104
+```
+
+Module-wide checks: **0** annotations matching `Uncharacterized protein`, **0**
+containing `hypothetical`, **0** with a doubled hedge, and **0** duplicate
+annotation strings (case-insensitive), so `copy_num` is not broken by a shared
+string. The series runs 1..112 with a single gap at 50, freed when I329L was
+renamed `TLR3 signaling inhibitor` -- left unused rather than renumbering.
+
+Note the separate list in LENGTH_AUDIT, "Features with no literature range", is
+a different and smaller set: it is now **9** (it lost `D250R` when the
+D205R/D250R re-key gave it the P0C996 range). Seven of those nine are
+`Uncharacterized lineage-specific protein N`; the other two are `I329L_SP` and
+`I329L_MAT`, which are named. That list is not a defect -- it records what has
+been checked for internal consistency only.
+
+## D18 — three headless calls behind `upstream_ext` (OPEN, small)
+
+`upstream_ext: 1` is set on 18 features. It is mostly harmless here: across the
+18-genome panel those features make 306 calls and only **3** do not start at
+Met -- `KP93L` 2 of 49 and `MGF_360-1La` 1 of 17. They are part of the 114
+module-wide non-Met CDS calls.
+
+The fix would be `require_met_start: 1` on those two, as was done for
+`ASFV_G_ACD_00350`. I have not applied it, because unlike ACD_00350 there is no
+sibling feature standing ready to call those loci correctly, so the likely
+result is 3 lost calls rather than 3 corrected ones. Worth a measurement before
+acting, not a blind flag flip.
+
 
 ## D11 — E66L. CLOSED 17 Dec: the 66-aa drift hypothesis is DISPROVED, and E66L is already built correctly
 
