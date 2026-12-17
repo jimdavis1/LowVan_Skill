@@ -397,93 +397,86 @@ re-measured.
 `max_len` raised 87 -> 95 so the 93-aa BA71V (NC_001659) reference form sits
 inside the window. Applied to both JSONs and shipped.
 
-## D16 — the non-Met calls: ACD_00190 FIXED, ACD_00350 is a slippage site (PARTLY OPEN)
+## D17 — pNG5: a conserved 31-aa gene Cackett found that we do not call (OPEN, one decision)
 
-103 of 3,670 CDS calls (2.81%) do not begin with Met, over 18 features.
-Three features carry 77 of them. Measured, not inferred:
+Cackett 2020 (PMID 32075923) Table 3 lists seven putative novel genes (pNGs) in
+BA71V, 25-56 aa, missed by the original annotation because only ORFs >= 60 aa
+were called. **Six of the seven we already call.** I annotated BA71V
+(NC_001659) and checked each locus:
 
-**No Met is reachable by scanning, in either direction.** In all 77 calls an
-in-frame STOP sits upstream before any ATG (`MGF_110-8L` 3 codons up in 17 of
-18; `ACD_00350` 1-4; `ACD_00190` 1). Scanning downstream is no better:
-`ACD_00190` has no internal M at all, and `ACD_00350` has one in only 13 of 51,
-trimming to 1-12 aa against a 37-46 window.
+| pNG | aa | our call |
+|---|---|---|
+| pNG1 | 25 | `ASFV_G_ACD_00350_short_form`, 24 aa |
+| pNG2 | 50 | `ASFV_G_ACD_00600`, 50 aa exactly |
+| pNG3 | 44 | `ASFV_G_ACD_00320`, 44 aa exactly |
+| pNG4 | 44 | `ASFV_G_ACD_00320`, 44 aa exactly |
+| pNG5 | 31 | **nothing** |
+| pNG6 | 56 | inside the `KP93L` call (terminal repeat) |
+| pNG7 | 32 | `UNC1`, 32 aa exactly |
 
-**`MGF_110-8L` is CORRECT — confirmed, closed.** 14 of 18 calls read
-`VATIKVLILV...` and 102 of 218 deposits read `VAT...` too. The 4 calls with an
-internal M at offset 3 are `VATMKVLILV...`; that M sits where the other 14
-genomes have I, so trimming would start 4 genomes 3 residues later than the
-other 14 AND later than every deposit. V is GTG, a standard near-cognate
-initiator. No change.
+**pNG5 is the gap.** It is `MFPIHFLNEFINPDILLMAWQSANKLSTKYW`, 31 aa, on the plus
+strand at BA71V ~29943 -- **antisense-nested inside `ASFV_G_ACD_00600`**, which
+is pNG2. Cackett has direct transcriptional evidence: its own TSS and its own
+TTS in CAGE-seq, with RNA-seq coverage across the gene, and the paper notes five
+of seven pNG transcripts terminate at a 5-8 nt thymidylate run.
 
-**`ACD_00190` is 5 RESIDUES TOO LONG.** 7 of the 8 non-Met genomes have their
-own deposit and all 7 say 41 aa `MFFFSYFATGNIKW...` where we say 46 aa
-`FVTISLFFFSYFATGNIKW...`. Deposit == M + our residues 7-46. So the true start
-is our residue 6, which we translate L. All three frames were read: the frame is
-right, only the N-terminal boundary is wrong. Deposits hold two length classes,
-41 aa x148 and 47 aa x138; the profile covers the 47-aa form, so in the 41-aa
-lineage its extra N-terminal columns run 5 residues past the real start.
-**Needs a profile rebuild or a form split, not a flag.**
+What I measured: tblastn across all 3,321 contigs finds pNG5 in **815 of the 821
+that carry the host locus (99.3%)**, never outside it, 750 at >= 90% identity
+over >= 28 of 31 residues.
 
-**`ACD_00350` is a GENUINE TANDEM ARRAY — my earlier "mis-assignment" note was
-wrong.** All 79 calls sit at genome fraction 0.08-0.12, one tight cluster, 3-6
-copies per genome, every call sharing the core `GG..S.LIAL.LLW...Y.E.FI.A`.
-Deposits annotate only ONE member per genome (181 of 193 accessions
-single-copy), so the array is real and UNDER-annotated by submitters, not
-over-called by us. Its non-Met calls split in two:
-  * `LIHYFLQLLGGGGGSLIALALLWFADYYVEFIEARLDSNITAV` (43 aa) is byte-identical to
-    the commonest deposit `MIHYFLQLL...` (x72) EXCEPT residue 1. Same length.
-    Near-cognate initiator again.
-  * a second group starts INSIDE the poly-glycine run (`GGGSLIAL...`, 32-35 aa,
-    below the 37 floor): the N-terminal boundary slides because the profile's
-    first columns are a low-complexity Gly repeat.
+**I am not treating that conservation as proof, and I have not built it.** An
+antisense ORF inside a conserved gene is forced to look conserved -- the host's
+constraint carries it. Holding host divergence fixed helps a little but does not
+settle it: in the 54 contigs where the host protein is 95-98% identical, pNG5 is
+100% identical and full-length in all 54; but where the host drops below 95%,
+pNG5 degrades with it (mean 90.9%, full-length in 71%). That is consistent with
+selection and also with hitchhiking.
 
-### RESOLVED: ACD_00190 rebuilt
+**The decision.** The evidence for pNG5 being real is Cackett's transcription
+data, not our sequence data. Against building it: no deposit carries it, it
+would be a 31-aa feature wholly contained in another feature on the opposite
+strand (containment will fight `copy_num`), and its profile would have to be
+derived from genomic ORFs rather than deposits.
 
-The initiator is **TTG**, read straight off the genome in 8 of 8 panel genomes:
-`TTT GTA ACT ATA AGT TTG TTT TTT` -- the TTG was codon 6 of what we used to
-call. GenBank renders a near-cognate initiator as M, which is why all 289
-deposits begin with M and our translation begins L.
+**Provisional: build it**, because the transcriptional evidence is direct and
+because we already call six of the seven pNGs -- excluding only pNG5 is
+inconsistent. Say no and I will record it as a documented exclusion instead.
 
-Rebuilt as three profiles, one per N-terminal lineage (47 / 41 / 36 columns),
-with `upstream_ext` 0 so each defines its own start. Of the 9 panel genomes
-carrying a deposit at this locus, **9 of 9 now agree: 2 exact, 7 identical in
-length and in every residue but the initiator. Before the fix, 2 of 9.**
+## D16 — the non-Met calls. CLOSED 17 Dec: ACD_00350 now calls 100% Met-started
 
-`start_to_met` is NOT set: that needs literature showing this TTG is initiated,
-and none exists for ASFV.
+ACD_00190 was fixed earlier (TTG initiator, three N-terminal lineage profiles).
+ACD_00350 is now closed too, and Cackett 2020 settled it.
 
-### ACD_00350 IS A G-HOMOPOLYMER SLIPPAGE SITE -- decision needed
+I had shipped ACD_00350 as two features (complete 37-47 aa, short form 12-30 aa)
+and left "14 headless fragments" as a documented residual defect. Annotating
+BA71V showed why: at the slippage loci the module emitted **both** a Met-started
+short call and a headless long call, 4 nt apart in different frames --
 
-I had this wrong twice. It is neither a mis-assignment nor a plain tandem array
-of ordinary genes. Measured over the 51 non-Met calls:
+```
+ASFV_G_ACD_00350   13279-13353 +  24 aa  MFDSLLSTITGGGVSHSFSIAMVY     <- short, Met
+ASFV_G_ACD_00350   13283-13408 +  41 aa  LIHYFLQSLGGGSLIALVLLWFTNY..  <- long, HEADLESS
+```
 
-  * **51 of 51** have an upstream ATG within 75 nt, and it is NEVER in our
-    reading frame -- +1 in 33, +2 in 18.
-  * **51 of 51** sit immediately downstream of a G homopolymer, run length
-    8-16 nt (10 nt in 22 of them).
-  * Translating from that upstream ATG gives the deposit's own N-terminus --
-    `MFDSLLPTIT...`, `MFHSLLSTIT...`, `MLNLSSMLIK...` -- and then runs into the
-    G tract and stops.
-  * **Changing the G-run length by 1 or 2 reproduces a full-length deposited
-    protein EXACTLY in 17 of 51 calls**, and reproducibly: G-run 9 +1 G gives
-    `MFHSLLSTITGGGSPLIALVLLWFTNYYVEFIEAYVPESIPTL` in 7 different genomes.
+Across the 18-genome panel: 28 complete calls Met-started, **22 headless**, 11
+short-form calls all Met-started. Every headless call sat at the G-tract.
 
-So the deposited protein can only exist if the mRNA carries a different number
-of Gs than the genome. Two explanations fit the data equally well and I cannot
-separate them from sequence alone:
+**Cackett Table 3 says the short one is the real gene.** pNG1 -- a 25-aa novel
+gene with its own TSS and TTS, homologous to ASFV-G-ACD-00350, and in the
+**top-20 most expressed genes at both early and late infection** -- is exactly
+our 24-aa Met-started short call. The headless long call is the artifact.
 
-  (a) **transcriptional slippage** -- ASFV RNAP stuttering at the G tract.
-      PMID 32075923 documents ASFV RNAP slippage, but only promoter-proximal
-      (quasi-templated AU/AUAU 5' extensions), not at internal homopolymers.
-  (b) **homopolymer miscounting in the assemblies** -- a 9-16 nt G run is the
-      single commonest long-read sequencing error, and the submitters'
-      pipeline then "corrected" the frame.
+**Fix: `require_met_start: 1` on ASFV_G_ACD_00350.** Result on the panel:
 
-Either way the current feature is wrong to emit: it calls the downstream
-fragment, starting inside the G run, as if it were a protein.
+| | before | after |
+|---|---|---|
+| complete, Met-started | 28 | 28 |
+| complete, headless | 22 | **0** |
+| short form, Met-started | 11 | 11 |
 
-**Decision needed.** (a) model as `special:transcript_edit` -- asserts slippage
-we cannot prove; (b) restrict the feature to the conserved C-terminal domain and
-name it so, claiming no start; (c) leave as is.
+All 22 invented N-termini are gone and no genuine call was lost. The cost is
+that 11 loci that previously carried only a headless call now carry none; I
+tested whether the short form could reach them at `coverage_cutoff` 0.75 and it
+could not (identical 11 calls), so 0.90 was kept. Those 11 are a sensitivity
+gap, not a correctness one -- the module no longer emits a protein whose
+N-terminus it invented.
 
-**Provisional:** left as is. Nothing about ACD_00350 or MGF_110-8L changed.

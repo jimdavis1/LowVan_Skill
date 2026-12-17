@@ -508,3 +508,41 @@ initiation at the second in-frame ATG.
 transcript, not about the ORF. Before building a `special:splice` feature,
 translate the locus and check whether the CDS is continuous. Here it is, so the
 product is an alt-start isoform, and 0 of 704 deposits carry it.
+
+## 17. What Cackett 2020 changed, and what it did not
+
+Reading the primary transcriptome paper (PMID 32075923) settled three things.
+
+**It contains no splicing.** Zero occurrences of "splic", "intron" or a real
+"exon"/"junction" in 22 pages. Cao 2024's phrase "the alternatively spliced
+B169L mRNA", cited to this paper, is a mis-citation: Table 1 lists B169L under
+*alternative transcription start sites*, giving a 169-aa ORF from the early
+pTSS and a **78-aa** ORF from the late one. 169 - 92 + 1 = 78 -- exactly the
+internal-Met product we had already derived. Two independent routes to the same
+answer, and neither is a spliced CDS.
+
+**Table 1 is a list of alternative pTSSs, not of corrections we are missing.**
+Every full-length form it gives is inside our declared window (KP93L 83,
+F165R 136, C84L 76, G1211R 1207, CP204L 196, CP312R 307, B169L 169, I243L 243
+and 191). The out-of-window entries -- I177L 66, EP402R 115/148, C84L 38,
+B169L 78, KP93L 36 -- are all the short alternative-start products, the same
+derived class as tpB169L, and no deposit carries any of them. DP93R, which the
+table also lists at 83 aa with the identical comment to K93L, is the right
+terminal-repeat copy of KP93L; our KP93L cutoff of 50.0 already excludes it.
+
+**Table 3 found seven short genes, and we already call six.** pNG7 is our UNC1
+at 32 aa, pNG2 is ACD_00600 at 50 aa, pNG3 and pNG4 are both ACD_00320 at 44 aa,
+pNG6 falls inside the KP93L terminal-repeat call, and pNG1 is our
+ACD_00350_short_form. pNG5 is the one we do not call -- see D17.
+
+**pNG1 is the one that changed a decision.** It is 25 aa, homologous to
+ASFV-G-ACD-00350, carries its own TSS and TTS, and sits in the top 20 most
+expressed genes at both early and late infection. That is independent evidence
+that the short Met-started product at the G-homopolymer is the real gene, and
+therefore that the headless 41-aa call in the shifted frame is an artifact.
+`require_met_start: 1` on ASFV_G_ACD_00350 removed all 22 headless panel calls
+and kept all 28 genuine ones; module-wide non-Met CDS calls fell 136 -> 114.
+
+**Rule:** when a paper cites a claim to another paper, read the paper that
+measured it. The promoter study's one sentence about splicing sent me looking
+for a junction that the transcriptome study never reported.
