@@ -75,6 +75,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Epsilonentomopoxvirus** | [live](https://claude.ai/artifact/GXLMe4XDzSEEmmjaCUBH7Q) | [live](https://claude.ai/artifact/4AkottMvopLN9hHqvXZdYj) | [live](https://claude.ai/artifact/5wVgs7yEFTs6BEwacc6KXj) | [live](https://claude.ai/artifact/JAK2FC9bjumfjzTJpZRrDB) | [src only](reports/epsilonentomopoxvirus-genome-map.html) |
 | **Epsilonpolyomavirus** | [live](https://claude.ai/artifact/EszuDSW3j5foe3UmD1Vs4P) | [live](https://claude.ai/artifact/RJMcGpQ714LHTMHUQvPQQL) | [live](https://claude.ai/artifact/Q2TAib8VoLewESjow6dGvx) | [live](https://claude.ai/artifact/J58PzPHoW2GtHm49MDkaks) | [live](https://claude.ai/artifact/V8RVGLUWucpeFA3acuT9pB) |
 | **Erythroparvovirus** | [live](https://claude.ai/artifact/3MvexZCs6HE9mQQpADMAyd) | [live](https://claude.ai/artifact/WDMKiEgje5D3zPZFQnKVkL) | [live](https://claude.ai/artifact/CmWhNFFMrSNrwfu7QLvRUQ) | [live](https://claude.ai/artifact/RZgn2R3Jjfwuk25Utfkbng) | [src only](reports/erythroparvovirus-genome-map.html) |
+| **Felismacovirus** | [live](https://claude.ai/artifact/4HxLjLhrZizPGedgxpfpM3) | [live](https://claude.ai/artifact/VMXBLSekMUWjn8pdKrS1gZ) | [live](https://claude.ai/artifact/CE3Lfx2A4EGNZgCZuwaLyn) | [live](https://claude.ai/artifact/VUB2UGeH98YFASBecZnsew) | [live](https://claude.ai/artifact/FVM3EoXWNgMnjRFCzh4dJQ) |
 | **FIV** | [live](https://claude.ai/artifact/3WRzchSem6DgBohmYFQMmL) | [live](https://claude.ai/artifact/AWyo7NzappF7JBEySanNcS) | [live](https://claude.ai/artifact/QsKfmM4MTshtERZAeNqZHJ) | [live](https://claude.ai/artifact/TJB72xxwVzDbucGM97yN6A) | [src only](reports/fiv-genome-map.html) |
 | **Gammapapillomavirus** | [live](https://claude.ai/artifact/Bvuy9bkdm44E8QYZ8MMsLj) | [live](https://claude.ai/artifact/WtSHwspwu13yx7XumkFjWD) | [live](https://claude.ai/artifact/3NF7N6Tz2N3s1AHoVPB6xA) | [live](https://claude.ai/artifact/LYE3bn9dxoQyWXzZHg6ju6) | — |
 | **Gammapolyomavirus** | [live](https://claude.ai/artifact/Pcw7GGP1Cpy7wkHzJaGnag) | [live](https://claude.ai/artifact/18pLPCuhEXufKkitEz1MCd) | [live](https://claude.ai/artifact/DyU2YHhsbgvtur8NpjL3BZ) | [live](https://claude.ai/artifact/N8XEgw8e19bv6v1xqRKLF8) | [live](https://claude.ai/artifact/Unk81XDo2U2oxWhCZrFvWL) |
@@ -151,6 +152,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Siadenovirus** | [src only](reports/siadenovirus-string-collapse.html) | [src only](reports/siadenovirus-pssm-registry.html) | [src only](reports/siadenovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/UTYPduDXNR14X5MbdYzww4) | [src only](reports/siadenovirus-genome-map.html) |
 | **Simarterivirinae** | [live](https://claude.ai/artifact/VjzDv9qYihqYz11JF7kHDM) | [live](https://claude.ai/artifact/G9g5jddfjUnZG98qL5oZgm) | [live](https://claude.ai/artifact/3s5Vk73ZD8ZPQJyv25Jf8U) | [live](https://claude.ai/artifact/HVGqUko1vMpuwEL7pzf5by) | [src only](reports/simarterivirinae-genome-map.html) |
 | **Simplexvirus** | [live](https://claude.ai/artifact/SVsQpp5w3njMrjzuLQsfzj) | [live](https://claude.ai/artifact/Xr773gLcyTUEkFVRYr9LLN) | [live](https://claude.ai/artifact/KWwBeVc74FuNcAqd3TsiWf) | [live](https://claude.ai/artifact/MPQBu8hcEkn6yMRSikaDek) | [live](https://claude.ai/artifact/2QLuWd4XU81zhB3ceKhyZR) |
+| **Smacoviridae** | [live](https://claude.ai/artifact/1ut5Dj181W9B3wQ4BJCwMh) | [live](https://claude.ai/artifact/J6ttFY8umqvRUp98GRXaMc) | [live](https://claude.ai/artifact/6buj4ouzxVsEKbbp8oHPhe) | [live](https://claude.ai/artifact/6eeYHkB6AniXZbeNBVzNAU) | [live](https://claude.ai/artifact/VTzqspvbyx8oVTU5EwzAPd) |
 | **SmallMammalpox** | [live](https://claude.ai/artifact/PZsgrQbVgJDrggdfYSxgbY) | [live](https://claude.ai/artifact/HYvYrCj82fkmNYZzukdFvj) | [live](https://claude.ai/artifact/9WAwXDk8ePUyCMReWA1G81) | [live](https://claude.ai/artifact/YT3hjbWVH6koWQBPgxq2jo) | [src only](reports/smallmammalpox-genome-map.html) |
 | **Spumaretrovirinae** | [live](https://claude.ai/artifact/PY1Bk6CcSTSjPRPeamnCRE) | [live](https://claude.ai/artifact/GGyut8ufvAFnzHX1reqtji) | [live](https://claude.ai/artifact/85pk6ypS9YZ9Gy3iQXidRM) | [live](https://claude.ai/artifact/SsPLLYtdqDgPaDo6ZrstiU) | [src only](reports/spumaretrovirinae-genome-map.html) |
 | **SRLV** | [live](https://claude.ai/artifact/Pr3iQ2LZY6i9cAaiWAGRkr) | [live](https://claude.ai/artifact/2WAMM78cuxKVqKvybvLrho) | [live](https://claude.ai/artifact/Y4AoZKWNjBFUMeYy5B65Dz) | [live](https://claude.ai/artifact/GJuFbu4oLdcUQeHyysoG71) | [src only](reports/srlv-genome-map.html) |
@@ -1832,6 +1834,26 @@ Not made: genome map.
 | Asfarviridae String Collapse | [open](https://claude.ai/artifact/2rbhL3fdKwjAmibMq5faEb) | [source](reports/asfarviridae-string-collapse.html) | 2026-12-16 |
 | Asfarviridae Vocabulary Saturation | [open](https://claude.ai/artifact/99T3vyPHRq4BhykKhyexJ5) | [source](reports/asfarviridae-annotation-rarefaction.html) | 2026-12-16 |
 | Asfarviridae Genome Map | [open](https://claude.ai/artifact/CheLckKMH4uZTtE7m2pZyu) | [source](reports/asfarviridae-genome-map.html) | 2026-12-16 |
+
+#### Felismacovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Felismacovirus Coverage Audit | [open](https://claude.ai/artifact/VUB2UGeH98YFASBecZnsew) | [source](reports/felismacovirus-coverage-audit.html) | 2026-12-17 |
+| Felismacovirus PSSM Registry | [open](https://claude.ai/artifact/VMXBLSekMUWjn8pdKrS1gZ) | [source](reports/felismacovirus-pssm-registry.html) | 2026-12-17 |
+| Felismacovirus String Collapse | [open](https://claude.ai/artifact/4HxLjLhrZizPGedgxpfpM3) | [source](reports/felismacovirus-string-collapse.html) | 2026-12-17 |
+| Felismacovirus Vocabulary Saturation | [open](https://claude.ai/artifact/CE3Lfx2A4EGNZgCZuwaLyn) | [source](reports/felismacovirus-vocabulary-saturation.html) | 2026-12-17 |
+| Felismacovirus Genome Map | [open](https://claude.ai/artifact/FVM3EoXWNgMnjRFCzh4dJQ) | [source](reports/felismacovirus-genome-map.html) | 2026-12-17 |
+
+#### Smacoviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Smacoviridae Coverage Audit | [open](https://claude.ai/artifact/6eeYHkB6AniXZbeNBVzNAU) | [source](reports/smacoviridae-coverage-audit.html) | 2026-12-17 |
+| Smacoviridae PSSM Registry | [open](https://claude.ai/artifact/J6ttFY8umqvRUp98GRXaMc) | [source](reports/smacoviridae-pssm-registry.html) | 2026-12-17 |
+| Smacoviridae String Collapse | [open](https://claude.ai/artifact/1ut5Dj181W9B3wQ4BJCwMh) | [source](reports/smacoviridae-string-collapse.html) | 2026-12-17 |
+| Smacoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/6buj4ouzxVsEKbbp8oHPhe) | [source](reports/smacoviridae-vocabulary-saturation.html) | 2026-12-17 |
+| Smacoviridae Genome Map | [open](https://claude.ai/artifact/VTzqspvbyx8oVTU5EwzAPd) | [source](reports/smacoviridae-genome-map.html) | 2026-12-17 |
 
 ## Not tied to one taxon
 
