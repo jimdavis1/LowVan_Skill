@@ -445,3 +445,46 @@ restored. **Two forms need two FEATURES, never two profiles in one feature.**
 0.75 keeps every Met-started call and removes 29 of the 51 headless ones; 0.85
 starts destroying real calls. Fourteen headless fragments remain at this locus
 and are the residual defect.
+
+## 15. Signal peptides: why only one pair ships
+
+SignalP 6.0 predicted a signal peptide on 17 of 214 CDS features, 11 of them in
+>= 85% of their collection members. Only **one** survived the skill's gate.
+
+The method was per-member, not per-master: SignalP was run on all 488 collection
+sequences and each member cut at its own predicted site, so `_SP` and `_MAT` sum
+to the precursor by construction rather than by luck.
+
+**The gate that mattered was not the sum rule — it was cross-reactivity.** The
+sum rule passed at 79% of parent loci on first build, and the residual failures
+were mostly an off-by-one that turned out to be the parent's trailing stop
+codon. The real defect only appeared when I counted calls that landed *away*
+from their own parent's locus:
+
+```
+MGF_110-3L_SP   38.891 bits at 7867   <- its own locus
+MGF_110-3L_SP   38.506 bits at 7179   <- a sibling paralogue
+MGF_110-3L_SP   33.883 bits at 8679   <- another sibling
+```
+
+A 0.4-bit margin is not a discriminator. The MGF110 genes are a paralogous
+family whose members all begin with a near-identical 17-20 aa hydrophobic
+signal, so no `_SP` profile can tell them apart, and a `_MAT` profile is the
+parent minus 18 residues, so it cross-reacts with every sibling at hundreds of
+bits. Spurious rates reached 99%. **No bit_cutoff fixes this**: the competing
+hits are the same protein family, not noise.
+
+I329L is the exception because it is not an MGF110 paralogue — it has no
+cross-reacting family. `I329L_SP` / `I329L_MAT` call 16/16 panel genomes, once
+each, summing to the precursor every time, with zero off-locus calls.
+
+**Rule learned:** before building a mature-peptide feature from a predicted
+cleavage, ask whether the parent belongs to a paralogous family. If it does, the
+fragment profiles inherit the family's cross-reactivity and the cleavage cannot
+be annotated independently, however good the prediction is.
+
+Also note that the deposited evidence was no help, and would have been
+misleading if trusted: the four GenBank `mat_peptide` N-terminal trims all fail
+signal-peptidase chemistry, and the UniProt sites carry ECO:0000255 (predicted)
+and cut after acidic residues. The skill's "a documented cleavage site beats a
+prediction" rule needs a prior check that the documented site is an observation.
