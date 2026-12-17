@@ -533,7 +533,12 @@ terminal-repeat copy of KP93L; our KP93L cutoff of 50.0 already excludes it.
 **Table 3 found seven short genes, and we already call six.** pNG7 is our UNC1
 at 32 aa, pNG2 is ACD_00600 at 50 aa, pNG3 and pNG4 are both ACD_00320 at 44 aa,
 pNG6 falls inside the KP93L terminal-repeat call, and pNG1 is our
-ACD_00350_short_form. pNG5 is the one we do not call -- see D17.
+ACD_00350_short_form. pNG5 is the one we do not call, and deliberately so -- see D17. Cackett does
+not demonstrate its expression: it has no homology, no terminator T-run, is
+not the gene illustrated in Fig 3c, and its transcription unit is a near-exact
+antisense mirror of pNG2 (TSS 10 nt past pNG2's 3' end, 3' end 11 nt short of
+pNG2's TSS). It escaped the antisense filter only because that filter ran
+against annotated U18466.2 ORFs and pNG2 is itself novel.
 
 **pNG1 is the one that changed a decision.** It is 25 aa, homologous to
 ASFV-G-ACD-00350, carries its own TSS and TTS, and sits in the top 20 most
@@ -546,3 +551,26 @@ and kept all 28 genuine ones; module-wide non-Met CDS calls fell 136 -> 114.
 **Rule:** when a paper cites a claim to another paper, read the paper that
 measured it. The promoter study's one sentence about splicing sent me looking
 for a junction that the transcriptome study never reported.
+
+
+## 18. An antisense "gene" needs strand-specific evidence, not conservation
+
+pNG5 is the cautionary case. Conservation said yes loudly -- present in 815 of
+821 contigs carrying the locus, 99.3%, many at 100% identity -- and it was
+worthless, because pNG5 is antisense-nested inside ASFV_G_ACD_00600. An
+antisense ORF inside a conserved gene cannot help but look conserved; the host's
+constraint carries it. Holding host divergence fixed narrowed it but did not
+settle it.
+
+The transcriptional evidence looked strong in summary and dissolved on reading:
+a CAGE TSS and an RNA-seq 3' end, but no homology, no terminator T-run (five of
+the other pNGs have 5-8 Ts), no appearance in the figure that shows coverage
+across a pNG, and a transcription unit that mirrors its antisense partner to
+within ~10 nt at both ends.
+
+**Rule:** for a nested antisense candidate, conservation is not evidence and a
+coverage-based TSS/TTS call is not evidence. Ask what would distinguish the
+candidate from strand leakage of the gene it sits inside -- and check whether
+the source's own antisense filter could even have been applied to it. Here it
+could not: the filter ran against the annotated ORF set, and the host gene was
+itself unannotated.

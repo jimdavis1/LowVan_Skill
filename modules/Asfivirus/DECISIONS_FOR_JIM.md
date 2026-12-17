@@ -397,50 +397,60 @@ re-measured.
 `max_len` raised 87 -> 95 so the 93-aa BA71V (NC_001659) reference form sits
 inside the window. Applied to both JSONs and shipped.
 
-## D17 — pNG5: a conserved 31-aa gene Cackett found that we do not call (OPEN, one decision)
+## D17 — pNG5. CLOSED 17 Dec: NOT BUILT. Cackett does not demonstrate its expression.
 
-Cackett 2020 (PMID 32075923) Table 3 lists seven putative novel genes (pNGs) in
-BA71V, 25-56 aa, missed by the original annotation because only ORFs >= 60 aa
-were called. **Six of the seven we already call.** I annotated BA71V
-(NC_001659) and checked each locus:
+Cackett 2020 Table 3 lists seven putative novel genes; we already call six (pNG7
+= UNC1 32 aa, pNG2 = ACD_00600 50 aa, pNG3 and pNG4 = ACD_00320 44 aa, pNG6
+inside the KP93L terminal-repeat call, pNG1 = ACD_00350_short_form). pNG5 is the
+one we do not call. I first filed this with a provisional to build it. **That
+was wrong and I have reversed it.**
 
-| pNG | aa | our call |
-|---|---|---|
-| pNG1 | 25 | `ASFV_G_ACD_00350_short_form`, 24 aa |
-| pNG2 | 50 | `ASFV_G_ACD_00600`, 50 aa exactly |
-| pNG3 | 44 | `ASFV_G_ACD_00320`, 44 aa exactly |
-| pNG4 | 44 | `ASFV_G_ACD_00320`, 44 aa exactly |
-| pNG5 | 31 | **nothing** |
-| pNG6 | 56 | inside the `KP93L` call (terminal repeat) |
-| pNG7 | 32 | `UNC1`, 32 aa exactly |
+Jim asked the right question: does Cackett demonstrate expression of pNG5? No.
+It is mentioned exactly three times in the paper -- in a clause saying it has no
+similarity, in the Table 3 row, and in a footnote saying it is antisense to
+pNG2. What exists for it is a CAGE-seq TSS coordinate (29817), an RNA-seq 3' end
+(30080), and an ORF that ORFfinder reported in between.
 
-**pNG5 is the gap.** It is `MFPIHFLNEFINPDILLMAWQSANKLSTKYW`, 31 aa, on the plus
-strand at BA71V ~29943 -- **antisense-nested inside `ASFV_G_ACD_00600`**, which
-is pNG2. Cackett has direct transcriptional evidence: its own TSS and its own
-TTS in CAGE-seq, with RNA-seq coverage across the gene, and the paper notes five
-of seven pNG transcripts terminate at a 5-8 nt thymidylate run.
+**pNG5 lacks everything the other six have.**
 
-What I measured: tblastn across all 3,321 contigs finds pNG5 in **815 of the 821
-that carry the host locus (99.3%)**, never outside it, 750 at >= 90% identity
-over >= 28 of 31 residues.
+- No homology -- the only one with "No significant similarity".
+- No prompt terminator. Five of seven pNGs terminate at a 5-8 nt thymidylate
+  run: pNG1 6, pNG2 8, pNG3 6, pNG4 6, pNG6 5. pNG7 has 3 and pNG5 has none.
+- Not in Figure 3c. The "distinct TSSs and TTSs and robust RNA-seq read coverage
+  across the entirety" claim is for **pNG1 and pNG3**. I had carried that over to
+  pNG5 in the first version of this entry; it does not apply.
+- Not among the top-20 expressed genes -- that was pNG1.
 
-**I am not treating that conservation as proof, and I have not built it.** An
-antisense ORF inside a conserved gene is forced to look conserved -- the host's
-constraint carries it. Holding host divergence fixed helps a little but does not
-settle it: in the 54 contigs where the host protein is 95-98% identical, pNG5 is
-100% identical and full-length in all 54; but where the host drops below 95%,
-pNG5 degrades with it (mean 90.9%, full-length in 71%). That is consistent with
-selection and also with hitchhiking.
+**Its coordinates are a near-exact antisense mirror of pNG2.**
 
-**The decision.** The evidence for pNG5 being real is Cackett's transcription
-data, not our sequence data. Against building it: no deposit carries it, it
-would be a 31-aa feature wholly contained in another feature on the opposite
-strand (containment will fight `copy_num`), and its profile would have to be
-derived from genomic ORFs rather than deposits.
+```
+pNG2 (-):  TSS 30091  ->  3' end 29827
+pNG5 (+):  TSS 29817  ->  3' end 30080
+```
 
-**Provisional: build it**, because the transcriptional evidence is direct and
-because we already call six of the seven pNGs -- excluding only pNG5 is
-inconsistent. Say no and I will record it as a documented exclusion instead.
+pNG5's TSS sits 10 nt past pNG2's 3' end and its 3' end 11 nt short of pNG2's
+TSS. That precision is the signature of strand leakage in a stranded library,
+not a convergent gene pair.
+
+**The methods show why it was never filtered.** CAGE clusters were classified
+"antisense if within these regions but antisense relative to the ORF" -- but
+relative to *annotated GenBank U18466.2 ORFs*. pNG2 is itself a novel gene and
+is not in that annotation, so pNG5 never met the antisense test. It came through
+the intergenic route, where the check was "CAGE peak followed by RNA-seq
+coverage downstream" -- and the downstream coverage there is pNG2's own
+transcript. That step cannot tell the two apart.
+
+**Our own conservation data cannot rescue it either**, for the same reason I
+flagged when filing: pNG5 is present in 815 of the 821 contigs carrying the
+locus (99.3%), but an antisense ORF inside a conserved gene is forced to look
+conserved. Holding host divergence fixed is suggestive, not decisive -- where
+the host protein is 95-98% identical pNG5 is 100% and full-length in all 54
+contigs, but below 95% it degrades with the host (mean 90.9%, full-length 71%).
+
+**Not built, and recorded as a documented exclusion.** If a strand-specific
+experiment later shows a pNG5 product, this reverses -- but conserved ORF plus
+a mirrored CAGE peak is not expression.
+
 
 ## D16 — the non-Met calls. CLOSED 17 Dec: ACD_00350 now calls 100% Met-started
 
