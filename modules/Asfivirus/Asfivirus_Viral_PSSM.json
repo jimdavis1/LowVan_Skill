@@ -332,10 +332,12 @@
         "gene_symbol": "ASFV_G_ACD_00190",
         "kmers": 1,
         "max_len": 49,
-        "min_len": 38,
+        "min_len": 36,
         "segment": "Single DNA Segment",
         "type": "CDS",
-        "upstream_ext": 1
+        "upstream_ext": 0,
+        "_note": "Two N-terminal lineages at one locus, now one profile each.\nProfile 1 (47 columns): MICNYKFVFFSYFATGNIKW... , 138 deposits, ATG start.\nProfile 2 (41 columns): the TTG-initiated lineage, 148 deposits.\nProfile 3 (36 columns): the divergent LFFSATGNINVH... lineage, 2 deposits.\nTHE INITIATOR OF LINEAGES 2 AND 3 IS TTG, read directly off the genome in 8 of 8 panel genomes (TTT GTA ACT ATA AGT TTG TTT TTT -- the TTG is codon 6 of what this feature used to call). GenBank renders a near-cognate initiator as M, which is why all 289 deposits at this locus begin with M while our translation begins L. The residue is NOT changed to M: start_to_met would need literature showing this TTG is actually initiated, and no such paper exists for ASFV (PMID 32075923 documents ASFV RNAP slippage only at 5' ends of transcription units).\nWHAT WAS WRONG: the old single profile covered only the shared core FFSY..., and upstream_ext 1 walked past the real TTG start to the next stop, emitting 46 aa where the deposit says 41 -- five spurious residues, in 8 of 15 calls. upstream_ext is now 0 and each lineage's profile defines its own start.\nVALIDATION: of the 9 panel genomes carrying their own deposit at this locus, 9 of 9 now agree -- 2 exact, 7 identical in length and in every residue but the initiator. Before the fix, 2 of 9.",
+        "PMID_claude_generated": "32075923"
       },
       "ASFV_G_ACD_00210": {
         "anno": "Uncharacterized lineage-specific protein 7",
@@ -2184,6 +2186,22 @@
         "type": "CDS",
         "upstream_ext": 1
       },
+      "KP93L_short_form": {
+        "_note": "The 5' ORF of the LEFT terminal-repeat copy of KP93L, terminated by a lineage-specific stop codon. 54 GenBank deposits carry the 29-aa allele MVKNQSYPPKLNVFFGIFRCNMDHWTTKR, 52 of them named KP93L, all at genome fraction 0.0001-0.0082 and never at the right repeat. A second allele, 32 aa, diverges after residue 18 by a frameshift (MVKNQSYPPKLNVFFGIF|KRNHGLLVYQSEDL) and has NO deposits, but is the ORF present in 53 of the 90 exemplar genomes that carry this locus; it is called under the same feature. Where the stop is absent the ORF reads through into KP93L proper at 83-93 aa.\nCUTOFF DEPARTS FROM THE HALF-LOWEST RULE, deliberately. Measured by rpstblastn over 18 genomes: genuine left-repeat calls score 64.7 (29-aa allele) and 65.9 (32-aa allele); the right-repeat copy scores 54.7; read-through genomes where this is NOT a short form score 45.8 and 42.4; noise 31.2. Half of 64.7 would be 32.4 and would admit every decoy. bit_cutoff 50.0 sits 4.2 bits below the lowest genuine hit and 4.2 above the highest decoy. The RIGHT-repeat copy scores 54.7 but its HSP begins 4 residues in and there is NO in-frame ATG upstream of it: upstream_ext 1 was tried and overshot, inventing GRFNSFFSNK. upstream_ext is therefore 0 and require_met_start 1, so the right-repeat copy is not called. That is the honest reading -- it has no start codon.",
+        "anno": "Uncharacterized lineage-specific protein 57, short form",
+        "bit_cutoff": 50,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "KP93L",
+        "kmers": 1,
+        "max_len": 35,
+        "min_len": 27,
+        "require_met_start": 1,
+        "segment": "Single DNA Segment",
+        "type": "CDS",
+        "upstream_ext": 0
+      },
       "L11L": {
         "PMID_claude_generated": "41291300",
         "anno": "IRF3-binding interferon antagonist",
@@ -3334,22 +3352,6 @@
         "segment": "Single DNA Segment",
         "type": "CDS",
         "upstream_ext": 0
-      },
-      "KP93L_short_form": {
-        "anno": "Uncharacterized lineage-specific protein 57, short form",
-        "gene_symbol": "KP93L",
-        "min_len": 27,
-        "max_len": 35,
-        "bit_cutoff": 50.0,
-        "upstream_ext": 0,
-        "downstream_ext": 1,
-        "_note": "The 5' ORF of the LEFT terminal-repeat copy of KP93L, terminated by a lineage-specific stop codon. 54 GenBank deposits carry the 29-aa allele MVKNQSYPPKLNVFFGIFRCNMDHWTTKR, 52 of them named KP93L, all at genome fraction 0.0001-0.0082 and never at the right repeat. A second allele, 32 aa, diverges after residue 18 by a frameshift (MVKNQSYPPKLNVFFGIF|KRNHGLLVYQSEDL) and has NO deposits, but is the ORF present in 53 of the 90 exemplar genomes that carry this locus; it is called under the same feature. Where the stop is absent the ORF reads through into KP93L proper at 83-93 aa.\nCUTOFF DEPARTS FROM THE HALF-LOWEST RULE, deliberately. Measured by rpstblastn over 18 genomes: genuine left-repeat calls score 64.7 (29-aa allele) and 65.9 (32-aa allele); the right-repeat copy scores 54.7; read-through genomes where this is NOT a short form score 45.8 and 42.4; noise 31.2. Half of 64.7 would be 32.4 and would admit every decoy. bit_cutoff 50.0 sits 4.2 bits below the lowest genuine hit and 4.2 above the highest decoy. The RIGHT-repeat copy scores 54.7 but its HSP begins 4 residues in and there is NO in-frame ATG upstream of it: upstream_ext 1 was tried and overshot, inventing GRFNSFFSNK. upstream_ext is therefore 0 and require_met_start 1, so the right-repeat copy is not called. That is the honest reading -- it has no start codon.",
-        "type": "CDS",
-        "feature_type": "CDS",
-        "segment": "Single DNA Segment",
-        "kmers": 1,
-        "coverage_cutoff": 0.65,
-        "require_met_start": 1
       }
     },
     "same_stop_rule": 1,
