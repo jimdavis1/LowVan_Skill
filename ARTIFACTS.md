@@ -19,6 +19,7 @@ per-taxon tables below carry the dates and the source paths.
 |---|---|---|---|---|---|
 | **Aglavirus** | [live](https://claude.ai/artifact/LkmRra1NbRvXAa3dHdE8cF) | [live](https://claude.ai/artifact/ER7bNaYXgkb5naSmyNVuJs) | [live](https://claude.ai/artifact/AHjhfFbRJdohtBjcmuKY35) | [live](https://claude.ai/artifact/HDXbKZvjxFTnx8URjPsBRM) | [live](https://claude.ai/artifact/CiCUpGt3jF5JZMMSfWwB4g) |
 | **Allexivirus** | [live](https://claude.ai/artifact/Nod4NnVCU3arrmBqiTPh1J) | [live](https://claude.ai/artifact/PR148JCFeHCx5rsiqSPe8d) | [live](https://claude.ai/artifact/S5H57Gg1N2DECvutD8JBTS) | [live](https://claude.ai/artifact/KAyMy13QTKUsFASLRsoTwo) | — |
+| **Alongshan Virus** | [live](https://claude.ai/artifact/6JwekeFY36RbLeZLy3ePoG) | [live](https://claude.ai/artifact/VvPMuPt7FLUb68Y948h4e8) | [live](https://claude.ai/artifact/Fhtd9CfC2WS8bGKrjUJ1gF) | [live](https://claude.ai/artifact/McSQVDBvHv7QBb8GEiCZdK) | [live](https://claude.ai/artifact/Jh7QmEUHHbJNpAVuzNiYxf) |
 | **Alphaflexiviridae** | [live](https://claude.ai/artifact/1opeHxTHrAVEx7nsy8DMc1) | [live](https://claude.ai/artifact/TseN29Pu2NS87fMCJRTP1a) | [live](https://claude.ai/artifact/DrNtpzKawMfnQvEFgdvJCP) | [live](https://claude.ai/artifact/MzC77du44ZP2iBnPogQPx1) | — |
 | **Alphanodavirus** | [live](https://claude.ai/artifact/RRRLhkxDkY8memkCXySMXT) | [live](https://claude.ai/artifact/RadMW8PEM1n1xhZNGgCY6R) | [live](https://claude.ai/artifact/CUEET93DRQ9C28b4VFxgZp) | [live](https://claude.ai/artifact/YPAxLhtGVXR1tHevRTGf6Z) | [src only](reports/alphanodavirus-genome-map.html) |
 | **Alphapapillomavirus** | [live](https://claude.ai/artifact/QEBHcHDvwF2s79mj72CNaW) | [live](https://claude.ai/artifact/X3fAnbWvPPSLcLMXPsNxAn) | [live](https://claude.ai/artifact/PezbpvPjwBABYxN82aF2k4) | [live](https://claude.ai/artifact/YSTzZAtP8EvHYa6NEsnzMH) | — |
@@ -91,6 +92,7 @@ per-taxon tables below carry the dates and the source paths.
 | **HIV2** | [live](https://claude.ai/artifact/KbGvBwhAtTVTCawuggMUx9) | [live](https://claude.ai/artifact/GGGXozTRJwQRXd933xjV82) | [live](https://claude.ai/artifact/P7XMfPgbeAKkVBSRsrLNQL) | [live](https://claude.ai/artifact/9tzr7kovzhCR8WzHgBuiQN) | [src only](reports/hiv2-genome-map.html) |
 | **Iltovirus** | [live](https://claude.ai/artifact/DwcC7SMpiANbK6DsPriQUP) | [live](https://claude.ai/artifact/H1m4drZthGGNAT5wmx7Rrb) | [live](https://claude.ai/artifact/QDEhWNoNHoLDJ1wQhdUwVQ) | [live](https://claude.ai/artifact/Y8gAgvCXyzcCpsjVVDX2To) | [live](https://claude.ai/artifact/Jrrtb48FmgW6shdFH3XNPR) |
 | **IotaKappatorquevirus** | [src only](reports/iotakappatorquevirus-string-collapse.html) | [src only](reports/iotakappatorquevirus-pssm-registry.html) | [src only](reports/iotakappatorquevirus-vocabulary-saturation.html) | [src only](reports/iotakappatorquevirus-coverage-audit.html) | [src only](reports/iotakappatorquevirus-genome-map.html) |
+| **Jingmen Tick Virus** | [live](https://claude.ai/artifact/FmpifbWbfyurbBd12uwPbR) | [live](https://claude.ai/artifact/55CQKLoUJ1tJNmZMfgPFsd) | [live](https://claude.ai/artifact/9mbRejkpoYywrYZUKGifLW) | [live](https://claude.ai/artifact/3MAVcGkRcd7x8Ydqkhjteo) | [live](https://claude.ai/artifact/DT413nVoaG1TZXtwnPbiTA) |
 | **Kobuvirus** | [live](https://claude.ai/artifact/G5BNV47HTuCKGDHstSCYkD) | [live](https://claude.ai/artifact/HXpLhyF1AdFbSbKPFcLgEp) | [live](https://claude.ai/artifact/JT8vdj6PBbm31asVQdHxGZ) | [live](https://claude.ai/artifact/644ijYfi9wT8E9YRUkxu31) | — |
 | **Kolmioviridae** | [live](https://claude.ai/artifact/NFFjoQzgCLhzPnZDiHMsDM) | [live](https://claude.ai/artifact/XFVFn9RirHoTfVWioPwDCJ) | [live](https://claude.ai/artifact/LC28PjG6HhNbGgHTSST3uk) | [live](https://claude.ai/artifact/Uyt6TyWqbj4XCNpUKFoZhG) | [live](https://claude.ai/artifact/VfbAE1xE3uBKM2FdtK4AFr) |
 | **Lagovirus** | [live](https://claude.ai/artifact/MaXyiZhw6iYWGgut5PhNJF) | [live](https://claude.ai/artifact/CqYYq1ekytoZf5oVCb5zVK) | [live](https://claude.ai/artifact/HxygdrBS6JjHyAzphnj7eD) | [live](https://claude.ai/artifact/XvhotU5g7M4DcukfBTGGuT) | — |
@@ -590,6 +592,26 @@ Not made: genome map.
 Not made: genome map.
 
 ### Flaviviridae
+
+#### Alongshan Virus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Alongshan Virus Coverage Audit | [open](https://claude.ai/artifact/McSQVDBvHv7QBb8GEiCZdK) | [source](reports/alongshan-virus-coverage-audit.html) | 2026-12-18 |
+| Alongshan Virus PSSM Registry | [open](https://claude.ai/artifact/VvPMuPt7FLUb68Y948h4e8) | [source](reports/alongshan-virus-pssm-registry.html) | 2026-12-18 |
+| Alongshan Virus String Collapse | [open](https://claude.ai/artifact/6JwekeFY36RbLeZLy3ePoG) | [source](reports/alongshan-virus-string-collapse.html) | 2026-12-18 |
+| Alongshan Virus Vocabulary Saturation | [open](https://claude.ai/artifact/Fhtd9CfC2WS8bGKrjUJ1gF) | [source](reports/alongshan-virus-vocabulary-saturation.html) | 2026-12-18 |
+| Alongshan Virus Genome Map | [open](https://claude.ai/artifact/Jh7QmEUHHbJNpAVuzNiYxf) | [source](reports/alongshan-virus-genome-map.html) | 2026-12-18 |
+
+#### Jingmen Tick Virus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Jingmen Tick Virus Coverage Audit | [open](https://claude.ai/artifact/3MAVcGkRcd7x8Ydqkhjteo) | [source](reports/jingmen-tick-virus-coverage-audit.html) | 2026-12-18 |
+| Jingmen Tick Virus PSSM Registry | [open](https://claude.ai/artifact/55CQKLoUJ1tJNmZMfgPFsd) | [source](reports/jingmen-tick-virus-pssm-registry.html) | 2026-12-18 |
+| Jingmen Tick Virus String Collapse | [open](https://claude.ai/artifact/FmpifbWbfyurbBd12uwPbR) | [source](reports/jingmen-tick-virus-string-collapse.html) | 2026-12-18 |
+| Jingmen Tick Virus Vocabulary Saturation | [open](https://claude.ai/artifact/9mbRejkpoYywrYZUKGifLW) | [source](reports/jingmen-tick-virus-vocabulary-saturation.html) | 2026-12-18 |
+| Jingmen Tick Virus Genome Map | [open](https://claude.ai/artifact/DT413nVoaG1TZXtwnPbiTA) | [source](reports/jingmen-tick-virus-genome-map.html) | 2026-12-18 |
 
 #### Orthoflavivirus
 

@@ -169,6 +169,8 @@ FAMILY = {
     'Okavirus':                            'Roniviridae',
     'Orbivirus':                           'Sedoreoviridae',
     'Orthoflavivirus':                     'Flaviviridae',
+    'Alongshan Virus':                     'Flaviviridae',
+    'Jingmen Tick Virus':                  'Flaviviridae',
     'Orthohepadnavirus':                   'Hepadnaviridae',
     'Orthopoxvirus':                       'Poxviridae',
     'PICO_LDR_VP0':                        'Picornaviridae',

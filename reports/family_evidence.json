@@ -1,6 +1,7 @@
 {
  "Aglavirus": "NCBI Taxonomy: name 'Aglavirus' -> taxid 3152944",
  "Allexivirus": "NCBI Taxonomy: name 'Allexivirus' -> taxid 140568",
+ "Alongshan Virus": "BV-BRC genome metadata for all 146 merged genomes in the module reads family Flaviviridae, genus Jingmenvirus. Alongshan virus has no ratified ICTV species as of MSL41 (PMID 43109559); the module is named for the commonest species in it.",
  "Alphaflexiviridae": "NCBI Taxonomy: name 'Alphaflexiviridae' -> taxid 675064",
  "Alphanodavirus": "NCBI Taxonomy: name 'Alphanodavirus' -> taxid 143920",
  "Alphapapillomavirus": "NCBI Taxonomy: name 'Alphapapillomavirus' -> taxid 333750",
@@ -73,6 +74,7 @@
  "Hepeviridae": "NCBI Taxonomy: name 'Hepeviridae' -> taxid 3079366",
  "Iltovirus": "NCBI Taxonomy: name 'Iltovirus' -> taxid 180255",
  "IotaKappatorquevirus": "2 reference genomes, all one family",
+ "Jingmen Tick Virus": "BV-BRC genome metadata for all 172 merged genomes in the module reads family Flaviviridae, genus Jingmenvirus. ICTV MSL41 ratifies the genus Jingmenvirus with one species, Jingmenvirus rhipicephali, which is this virus (PMID 43109559).",
  "Kobuvirus": "NCBI Taxonomy: name 'Kobuvirus' -> taxid 194960",
  "Kolmioviridae": "NCBI Taxonomy: name 'Kolmioviridae' -> taxid 2842321",
  "Lagovirus": "NCBI Taxonomy: name 'Lagovirus' -> taxid 95339",
