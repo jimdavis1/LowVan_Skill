@@ -175,3 +175,34 @@ identity*, yet the genome annotated with no features. The annotator prints 0 for
 any profile below the cutoff, so no trace from that run could ever have shown
 it. Every cutoff was re-measured by dropping them all to 25, re-running the
 panel, and reading the real distribution. REP is now 75.
+
+---
+
+## 8. Three post-ship findings, raised and ACCEPTED AS THEY STAND (17 Dec 2026)
+
+Raised after the modules shipped, on a check of what was left. Jim's answer:
+leave all three. Recorded here so the state is deliberate and not an oversight.
+
+**8a. Four features share one annotation string.** All four uncharacterized
+proteins in `Smacoviridae` are annotated `Uncharacterized lineage-specific
+protein`. On `702718.3`, `702718.6` and `702718.7` two of them are called on
+the same genome — roughly position 1,688 minus strand and 2,358 plus strand —
+so the output cannot distinguish the loci. `copy_num` is not set on any of
+them, so the quality step is not affected. Two of the four carry a unanimous
+deposited name (`ORF3` on every member of one, `ORF4` on every member of the
+other) and could be separated on that evidence alone, the way Circoviridae
+already is; the other two read `hypothetical protein` in every deposit and
+would need a naming decision.
+
+**8b. UNC1 rests on fragments.** Three of its four members come from genomes of
+837, 849 and 860 nt (taxon 1699316), below the module's own 2,250 nt floor, so
+those genomes can never be annotated. The fourth, `fig|1574422.8.peg.2`, is
+from a real 2,922 nt genome and is 39% identical over ~125 aa to the others.
+UNC1 is called on 0 of 226 evaluated genomes. This is a stronger reason than
+§5 had for doubting the feature, and §5's decision to keep it stands anyway.
+
+**8c. Taxon 1574422 does not route.** `1574422.8` is complete and in range at
+2,922 nt, and scores **27 bits** against the best of the 25 references where
+the annotator's floor is 150. It receives no features at all. It is also the
+one genuine genome UNC1 could have fired on, so 8b and 8c are the same gap seen
+twice. Adding a reference for the lineage would likely recover both; not done.

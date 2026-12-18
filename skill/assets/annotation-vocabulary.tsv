@@ -775,3 +775,12 @@ Circovirus	Antiapoptotic ORF4 protein	ORF4	CDS	Single DNA Segment	0
 Circovirus	Uncharacterized lineage-specific ORF5 protein	ORF5	CDS	Single DNA Segment	0	
 Cyclovirus	Replication initiator protein Rep (HUH endonuclease and SF3 helicase)	Rep	CDS	Single DNA Segment	0	
 Cyclovirus	Capsid protein	Cap	CDS	Single DNA Segment	1	
+Smacoviridae	Capsid protein	Cap	CDS	Single DNA Segment	1	
+Smacoviridae	Replication initiator protein Rep (HUH endonuclease and SF3 helicase)	Rep	CDS	Single DNA Segment	1	
+Smacoviridae	Uncharacterized lineage-specific protein	UNC1	CDS	Single DNA Segment	0	
+Smacoviridae	Uncharacterized lineage-specific protein	UNC2	CDS	Single DNA Segment	0	
+Smacoviridae	Uncharacterized lineage-specific protein	UNC3	CDS	Single DNA Segment	0	
+Smacoviridae	Uncharacterized lineage-specific protein	UNC4	CDS	Single DNA Segment	0	
+Felismacovirus	Capsid protein	Cap	CDS	Single DNA Segment	1	
+Felismacovirus	Replication initiator protein Rep (HUH endonuclease and SF3 helicase)	Rep	CDS	Single DNA Segment	1	
+Felismacovirus	Uncharacterized lineage-specific protein	UNC1	CDS	Single DNA Segment	0	
