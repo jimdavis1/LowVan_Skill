@@ -1,0 +1,467 @@
+{
+ "title": "Genomoviridae Coverage Audit",
+ "eyebrow": "LowVan &middot; Genomoviridae module &middot; 18 December 2026",
+ "h1": "Genomoviridae",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page comes from a measurement file in the build directory.",
+ "headline_tiles": [
+  [
+   "3",
+   "features"
+  ],
+  [
+   "492",
+   "PSSMs"
+  ],
+  [
+   "723/1198",
+   "exemplars routed"
+  ],
+  [
+   "90.1%",
+   "held-out genomes genuinely clean"
+  ],
+  [
+   "3.0\u00d7",
+   "string collapse"
+  ],
+  [
+   "4.7\u00d7",
+   "vocabulary collapse at equal proteins sampled"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "One circular ssDNA molecule of about 2.2 kb, ambisense: the capsid on one strand, the replication initiator on the other, and an intron between the endonuclease and the helicase.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "The module covers <strong>Genomoviridae</strong>, a family of circular Rep-encoding single-stranded DNA (CRESS) viruses found in fungi, plants, animals, insects and in sewage and faecal metagenomes. The type species, <em>Sclerotinia sclerotiorum hypovirulence-associated DNA virus 1</em>, is a mycovirus that reduces its host fungus's virulence (PMID 20404139). ICTV recognised the family in 2016 (PMID 27343045) and it now holds ten genera (PMID 34331585), demarcated at <strong>78% genome-wide nucleotide identity</strong> (PMID 28458911)."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count"
+     ],
+     "rows": [
+      [
+       "genomes in the BV-BRC protein dump",
+       "1,151"
+      ],
+      [
+       "protein features",
+       "1,847"
+      ],
+      [
+       "unique sequences",
+       "1,361"
+      ],
+      [
+       "genomes with a contig \u2265 5 kb",
+       "2,207"
+      ],
+      [
+       "species",
+       "0"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The genome is <strong>ambisense</strong> and carries two genes: <code>CP</code> on one strand and the <em>rep</em> gene on the other. In most genomovirids the <em>rep</em> gene carries an <strong>intron</strong> in the linker between its two domains, so it yields two products &mdash; the spliced <code>REP</code>, with the rolling-circle HUH endonuclease from exon 1 and the superfamily-3 helicase from exon 2, and the collinear unspliced <code>REPA</code>. The intron is demonstrated experimentally in SlaGemV-1 (PMID 34132570) by RT-PCR and Sanger sequencing of the spliced transcript. It is <strong>not universal</strong>: SsHADV-1's <em>rep</em> has no intron at all, stated outright in PMID 20404139 and restated in PMID 32284975 and PMID 34132570."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The module declares three features and nothing else, because the family encodes nothing else.</strong> All 2,206 GenBank flatfiles for the taxon were searched: <strong>0</strong> <code>mat_peptide</code>, <strong>0</strong> <code>sig_peptide</code>, <strong>0</strong> <code>/ribosomal_slippage</code>, <strong>0</strong> RNA-editing and <strong>0</strong> selenocysteine annotations. The only non-collinear mechanism in this family is splicing, and 1,281 records carry an internal <code>join()</code> to prove it."
+    },
+    {
+     "type": "figure",
+     "from": "genomoviridae-genome-map.svg"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Profiles come from the annotation strings BV-BRC already carries; the two Rep forms are separated structurally, not by name.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "collection",
+      "profiles",
+      "departures"
+     ],
+     "rows": [
+      [
+       "CP",
+       "Capsid protein",
+       "Cap",
+       "595",
+       "420",
+       "defaults"
+      ],
+      [
+       "REP",
+       "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+       "Rep",
+       "607",
+       "\u2014 (special)",
+       "\u2014"
+      ],
+      [
+       "REPA",
+       "Replication initiator protein RepA (HUH endonuclease)",
+       "RepA",
+       "98",
+       "72",
+       "defaults"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The source collections are <strong>REP 607</strong>, <strong>CP 591</strong> and <strong>REPA 98</strong> unique sequences, cut from 1,847 features over <strong>1,151 in-scope genomes</strong>. Of the taxon's 2,207 BV-BRC genomes, <strong>984 are <code>sp.</code> with no assigned species</strong> and 72 belong to two multipartite lineages (<em>Gemytripvirus</em> and <em>Botrytis cinerea</em> ssDNA virus 1, PMID 32284975, PMID 38114992); neither set defines the single-segment organisation this module models, and both are excluded."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The deposited annotation strings cannot tell Rep from RepA.</strong> Submitters use &ldquo;replication-associated protein&rdquo; for both forms, so every Rep-keyed deposit was assigned <em>structurally</em> instead: the seed set is the sequences deposited as a <code>join()</code> and never collinear, and everything else is decided by whether it aligns at a spliced Rep's N-terminus and whether it carries that Rep's C-terminus. It cannot, unless it is itself spliced &mdash; the intron is not a multiple of three in 89% of records, so the unspliced frame is shifted past the donor. That rule assigned <strong>REP 607, REPA 97, and 44 fragments discarded</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The capsid has no outgroup.</strong> Krupovic et al. state it &ldquo;does not display any recognizable sequence similarity to proteins of geminiviruses or any other group of known viruses&rdquo; (PMID 27343045), and with species demarcated at 78% genome-wide identity, members of different species routinely fall below the project's 80% clustering floor. <strong>326 of 532 leftover capsid sequences are alone in their cluster at that floor</strong> and no clustering pass can reach them, so each becomes its own single-sequence profile rather than being dropped. The floor was never lowered. <strong>383 of the module's 492 profiles are single-sequence</strong>, which is why their cutoffs had to be measured rather than generated."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "Each profile carries a bit-score floor and a length window, and both were measured rather than inherited.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bit_cutoff",
+      "coverage_cutoff",
+      "min_len",
+      "max_len"
+     ],
+     "rows": [
+      [
+       "CP",
+       "94",
+       "0.65",
+       "217",
+       "457"
+      ],
+      [
+       "REP",
+       "\u2014",
+       "\u2014",
+       "174",
+       "407"
+      ],
+      [
+       "REPA",
+       "30",
+       "0.65",
+       "154",
+       "322"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The floors are <strong>CP 94 bits</strong> and <strong>REPA 30</strong>. <code>REP</code> is <code>special: splice</code> and carries no bit-score floor at all: it is emitted by <code>get_splice_variant_features.pl</code> from nucleotide references, not by a profile."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>CP was raised from 80 to 94 on the panel trace, not guessed.</strong> The annotator's stderr carries the winning profile and its bitscore for every accepted locus; the rule is half the lowest genuine call. The weakest real capsid call scores <strong>188.7</strong>, so 94 removes nothing &mdash; it is margin against the false calls a too-low floor lets through. One wrinkle is specific to a circular module: the annotator doubles the contig, so every locus appears twice at an identical score before the fold collapses it, and duplicate calls had to be collapsed before counting or a three-call feature would look like six."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>REPA stays at 30, where the arithmetic said 25.</strong> Half its lowest genuine call (52.0) is a <em>lowering</em>, and the rule exists to raise a floor, not to widen the gap false calls arrive through. It is applied as <code>max(declared, floor/2)</code>. Both features are <strong>97% in-window</strong>, and the out-of-window calls score 140&ndash;386 bits &mdash; far above any floor either feature could carry, so no cutoff removes them. They are short calls on truncated genomes, and the length window catches them, which is where length noise belongs."
+    },
+    {
+     "type": "verdict",
+     "kind": "ok",
+     "html": "Self-recall against each feature's own in-range collection: <b>689 of 689 (100.0%)</b> &mdash; CP 591/591, REPA 98/98. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "Routing is a BLASTn of the query against the reference contigs.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count",
+      "%"
+     ],
+     "rows": [
+      [
+       "genomes \u2265 5 kb, clustered at 95% nucleotide identity",
+       "1,198",
+       "\u2014"
+      ],
+      [
+       "routed to Genomoviridae",
+       "723",
+       "60.4%"
+      ],
+      [
+       "unrouted",
+       "475",
+       "39.6%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Routing was measured against the 25 reference contigs this module ships, of which 25 were drawn on by the exemplar set. Exemplars are the 95% nucleotide-identity cluster representatives of the whole taxon, in scope and out, so the headline rate mixes genomes the module models with genomes it deliberately excludes; the in-scope figure is given in the text."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The clustering proxy said table this family, and it was wrong by 52 points.</strong> <code>repcontig_budget.py</code> clusters at 70% identity and reported 30.6% coverage at the project budget of 25 references. Routing is not that measurement: it is one BLASTn per reference file at <code>-evalue 0.5 -reward 2 -penalty -3 -word_size 11</code>, accepted at 150 bits, which is far more sensitive than a 70% cluster. Measured that way against all <strong>1,077 near-complete in-scope genomes</strong>, the 25 shipped references route <strong>81.2%</strong> &mdash; and every genome has <em>some</em> hit, so none is unreachable."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>A greedily-fitted reference set bought nothing.</strong> An alternative 25, chosen by maximising routed genomes over those same 1,077, measured 82.7% &mdash; an in-sample number, since a set chosen by a measurement cannot lose on the genomes it was chosen from. Run on the 166-genome panel, which holds out every genome either set was built from, the two are <strong>identical at every threshold</strong>, 120/166 apiece, with not one genome routed by one and not the other. The clustering set ships."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Exemplars route lower than genomes, and the gap is the point.</strong> Exemplars are one representative per 95% nucleotide cluster, so they are deliberately enriched for the divergent tail: <strong>469 of 614 in-scope exemplars route, 76.4%</strong>. The 475 unrouted exemplars are mostly not this module's business &mdash; <strong>330 of them are out of scope</strong>, 301 being <code>Genomoviridae sp.</code> deposits with no assigned species and 19 being the two multipartite lineages. Those do not route because the module deliberately does not model them."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "Calling is measured on the exemplars, feature by feature.",
+   "blocks": [
+    {
+     "type": "bars",
+     "rows": [
+      [
+       "Cap",
+       "99.6",
+       99.6,
+       "720 of 723 routed exemplars"
+      ],
+      [
+       "Rep",
+       "56.0",
+       56.0,
+       "405 of 723 routed exemplars"
+      ],
+      [
+       "RepA",
+       "99.7",
+       99.7,
+       "721 of 723 routed exemplars"
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "type": "prose",
+     "html": "<b>718 of 723 routed exemplars get every one of the 2 core features.</b> No core feature trails the best-called one by 20 points or more. Excluded from that count: REP &mdash; called by an external program and absent from this table, or a protein part of the genus does not encode."
+    },
+    {
+     "type": "prose",
+     "html": "On the <strong>469 routed in-scope exemplars</strong>: <code>Cap</code> <strong>467 (99.6%)</strong>, <code>RepA</code> <strong>467 (99.6%)</strong>, <code>Rep</code> <strong>379 (80.8%)</strong>. <strong>No routed genome came back with zero calls.</strong>"
+    },
+    {
+     "type": "prose",
+     "html": "<code>Rep</code> is lower than the other two for a reason the family dictates rather than the module: it is the <em>spliced</em> product, and a genomovirus whose <em>rep</em> gene has no intron has no spliced Rep to call. Those genomes are not missed &mdash; their collinear full-length Rep is recovered by <code>RepA</code>'s profiles, which is why <code>RepA</code> sits at 99.6% and carries the <code>copy_num</code> that makes the locus essential."
+    },
+    {
+     "type": "prose",
+     "html": "<strong><code>copy_num</code> went to <code>CP</code> and <code>RepA</code>, and the choice is a compromise worth stating.</strong> The project rule gives it to the larger, characterised member of a nested pair &mdash; here <code>REP</code> &mdash; and <code>REP</code> cannot take it, because a special feature is emitted by another program and because intron-less genomes legitimately lack it. The alternative was to mark nothing, which would mean the quality model never checks that a genome carries a Rep at all. <code>RepA</code> at 99.6% asserts that every genomovirus genome carries a Rep-family protein at that locus, which is true."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "The panel is scored on the annotator's own quality model, and it is genuinely held out.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "121",
+       "held-out genomes"
+      ],
+      [
+       "109",
+       "no genome/contig flags"
+      ],
+      [
+       "109",
+       "genuinely clean"
+      ],
+      [
+       "8",
+       "flagged"
+      ],
+      [
+       "4",
+       "called nothing"
+      ],
+      [
+       "90.1%",
+       "clean"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The panel is 121 genomes drawn across 119 species, and it is genuinely held out: every genome that contributed a reference contig or a splice reference is excluded, so no panel genome appears in anything the module was built from. Genuinely clean."
+    },
+    {
+     "type": "pre",
+     "text": "   7  Contig is too short\n   4  Contig is missing: Single DNA Segment\n   1  Contig has too many ambiguous bases, Frac > 0.01"
+    },
+    {
+     "type": "prose",
+     "html": "Across the whole-taxon run the quality model scores <strong>673 genomes Good and 50 Poor</strong>. The flags are overwhelmingly about the deposit rather than the annotation: contigs too short, contigs missing, and one contig over the 1% ambiguous-base ceiling."
+    },
+    {
+     "type": "prose",
+     "html": "The panel is a <strong>worst case by construction</strong>, and its numbers should be read that way. Holding out every genome that contributed a splice reference removes the well-sampled part of the family and leaves the divergent tail, so the panel routes at 72.3% where the full in-scope population routes at 81.2%. Both figures are honest; they answer different questions."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>8 genomes were excluded before clustering</strong> for carrying more than 1% ambiguous bases, the worst at 6.2%. Two capsid sequences were dropped from the collections for the same reason, one of them carrying five <code>X</code> residues &mdash; over twice the project's limit &mdash; which had entered through the homology rescue, a path that does not apply the ambiguity gate the binner enforces."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "The limits, each measured rather than supposed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>The spliced Rep is right where the module has a reference for the genome, and silent where it does not.</strong> This is the module's sharpest limit and it was measured against the submitters' own <code>/translation</code> records, which is the one test coordinate arithmetic cannot satisfy. On a 25-genome control whose genomes each have their own splice reference, <strong>17 of 22 checkable calls reproduce the deposit byte for byte (77.3%)</strong>. On the 166-genome held-out panel, where the caller has no reference for the genome in front of it, <strong>2 of 56 (3.6%)</strong>. Carrying references rather than deriving junctions is not a convenience here; it is the only thing that works."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>But the caller never overrode a credible deposit.</strong> Of the nine held-out calls that disagree with a deposited <code>join()</code>, <strong>every single one is a disagreement with a non-canonical junction</strong> &mdash; CC..TA, AG..GA, GG..CG, TG..TA, AT..AG, AA..AG. <strong>Canonical GT..AG deposits contradicted: zero.</strong> These are the caller placing a canonical junction where the submitter placed an unsupported one, which is the opposite of a defect. The module's failure mode on an unfamiliar genome is silence, not error."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Relaxing the splice thresholds was tried and rejected on the measurement.</strong> The caller's 95% identity / 95% coverage default leaves 27.5% of genomes out of reach of any reference but their own, so the whole panel was re-annotated at 85/80. The call rate rose from 19.7% to 31.6% and bought <strong>not one additional correct call</strong> &mdash; every added call was either a disagreement or unverifiable &mdash; while producing <strong>the first contradiction of a canonical deposit</strong>. The module ships at the default, and the 27.5% is recorded as a ceiling rather than bought off with precision."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>84 deposited junctions could not be reproduced and are not used.</strong> 88 of 946 in-scope deposited Rep <code>join()</code>s have a non-canonical junction; the reference builder refuses them, and a second pass scanning every GT..AG within &plusmn;12 nt recovered only 13. The rest are left out rather than forced, which is why the held-out panel &mdash; drawn from exactly the genomes that have no reference &mdash; shows a 78.6% no-call rate. That figure is this refusal measured back at us."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>RepA has never been observed as a protein.</strong> The naming follows Zhao et al. (PMID 30635078), who write that these ORFs are &ldquo;known <em>or predicted</em> to express&rdquo; RepA. No genomovirus RepA has been detected experimentally. The feature is structurally real &mdash; of 122 genomes depositing both forms, 106 share a start coordinate &mdash; but it is an ORF-level claim, not a protein-level one."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Use this module on <strong>complete, single-segment genomovirus genomes with an assigned species</strong>. It calls the capsid and a Rep-family protein on essentially every genome it routes, and the spliced Rep wherever the family's deposited junctions reach. It is <strong>not</strong> for the two multipartite lineages, which are excluded by design, and the 984 <code>sp.</code> deposits are outside its scope rather than beyond its reach."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "What the build turned up that was not expected.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>The accessory pool was a labelling artefact, not a set of new proteins.</strong> Every one of the eleven sequences named <code>putative V1/V2/V3 protein</code> or similar aligns at the N-terminus of a Rep or RepA member &mdash; RepA under a position label. After the multipartite exclusion the module declares exactly three features and has no uncharacterised bin at all."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The kit's rescue bar sits above this family's species boundary.</strong> A <code>putative</code> prefix sends a deposit to the unassigned pool on purpose, to be earned back by homology at 80% identity. With species demarcated at 78% genome-wide identity, 23 full-length capsids could not clear it. The bar was replaced by one measured here: 100 capsids searched against the entire Rep collection produce <strong>one</strong> hit at E &lt; 1e-3, at 26.3% identity over <strong>coverage 0.34, E = 6.6e-04</strong>. So a wrong-protein hit cannot reach coverage 0.80 or E = 1e-30, and the adoption rule is written in those terms and never mentions identity. <strong>20 capsids and one RepA were adopted; 18 sequences stayed tabled.</strong> The medians did not move."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Inside a protected pair, bitscore decides nothing.</strong> Run on best-hit, that rule put a 191 aa RepA into <code>REP</code>, because <code>REP</code> is the larger collection and the two share exon 1 &mdash; the same failure that had already put a 204 aa RepA there earlier in the build. The form is structural and has to be asked structurally, of <em>every</em> hit rather than the top one: this sequence's best Rep alignment starts at subject residue 33 and says &ldquo;not N-terminal&rdquo;, while the next one down aligns its residue 4 to that Rep's residue 7 and says the opposite."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>One capsid profile was built on six residues that are not protein.</strong> <code>fig|1542744.102.peg.1</code> is deposited as 307 aa beginning <code>PPPNPEM&hellip;</code>, and its CDS starts at contig position 1 &mdash; which on a circular genome is where the linear file was cut, not where the gene starts. Two independent homologues align their residue 1 to its residue 7, the Met. Trimmed to 301 aa; all 492 profiles now begin at their protein's start."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>51 cross-feature &ldquo;mislabel&rdquo; flags were all the protected pair.</strong> Two flagged pairs from the same genome are byte-identical for <strong>217</strong> and <strong>206</strong> residues and then part company exactly at the junction, the Rep continuing into the SF3 helicase with an intact Walker A motif (<code>GKSRTGKT</code>, <code>GESRTGKT</code>) and the RepA into the shifted unspliced frame. That is the definition of the pair, not evidence against it. None of the 51 involves the capsid, which is the result that would have mattered."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "What collapsing the vocabulary actually bought.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "genomoviridae-vocabulary-saturation.html"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation string",
+      "source strings absorbed"
+     ],
+     "rows": [
+      [
+       "CP",
+       "Capsid protein",
+       "7"
+      ],
+      [
+       "REP",
+       "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+       "1"
+      ],
+      [
+       "REPA",
+       "Replication initiator protein RepA (HUH endonuclease)",
+       "1"
+      ],
+      [
+       "<i>unbound</i>",
+       "\u2014",
+       "6"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Rarefaction over proteins: every annotated protein in the 419 genomes both sources annotate (751 source product records, 1,188 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>14</b> distinct strings, the module's <b>3</b>. At the depth both reach, 751 proteins, free text has used <b>14.0 strings against 3.0 &mdash; a 4.7-fold difference.</b> The source reaches 95% of its final size after 542 proteins, the module after 8."
+    },
+    {
+     "type": "prose",
+     "html": "The module replaces the source's many ways of naming two genes with <strong>three controlled strings</strong>: <code>Capsid protein</code>, <code>Replication initiator protein Rep (HUH endonuclease and SF3 helicase)</code> and <code>Replication initiator protein RepA (HUH endonuclease)</code>, carrying the gene symbols <code>Cap</code>, <code>Rep</code> and <code>RepA</code>."
+    },
+    {
+     "type": "prose",
+     "html": "The collapse does more than tidy. The source writes <em>replication-associated protein</em> for both Rep forms indiscriminately, so the deposited strings cannot distinguish the spliced product from the unspliced one &mdash; a distinction that is the whole architecture of the family. The controlled strings carry it, and the structural assignment behind them is recorded with the build."
+    },
+    {
+     "type": "prose",
+     "html": "Two strings remain in the unassigned pool above the reporting floor and are <strong>tabled rather than solved</strong>: seven <code>hypothetical protein</code> deposits with no homology to anything in the module, and six <code>putative ORF3 protein</code> deposits that reach the Rep family at only 0.46&ndash;0.76 coverage. They are named here because an absence recorded is a finding and an absence unrecorded is an omission."
+    }
+   ]
+  }
+ ],
+ "source_note": "Generated from <code>genomoviridae_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Genomoviridae/work/Genomoviridae/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator."
+}

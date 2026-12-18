@@ -131,6 +131,7 @@ FAMILY = {
     'Gammapolyomavirus':                   'Polyomaviridae',
     'Gammaretrovirus':                     'Retroviridae',
     'Gammatorquevirus':                    'Anelloviridae',
+    'Genomoviridae':                       'Genomoviridae',
     'Gyrovirus':                           'Anelloviridae',
     'HIV-1':                               'Retroviridae',
     'HIV2':                                'Retroviridae',

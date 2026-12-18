@@ -1,0 +1,3 @@
+header	aa	ambiguous_residues	note
+fig|2576454.8.peg.1	308	X	gap translation: an N run in the deposited genome read through. fasta-cluster-pssm-2.pl had already discarded both (it drops /[BJXZ]/ unless -x), so no profile was built from either; this removes them from the collection so the collection matches what was built.
+fig|1128422.3.peg.1|Gemygorvirus|9a2525e312da1a0aca55d82d5f7bad44	310	XXXXX	gap translation: an N run in the deposited genome read through. fasta-cluster-pssm-2.pl had already discarded both (it drops /[BJXZ]/ unless -x), so no profile was built from either; this removes them from the collection so the collection matches what was built.

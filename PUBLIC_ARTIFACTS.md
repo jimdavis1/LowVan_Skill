@@ -85,6 +85,7 @@ Treat them as leads, not references.
 | **Gammapolyomavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammapolyomavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammapolyomavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammapolyomavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammapolyomavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammapolyomavirus-genome-map.html) |
 | **Gammaretrovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammaretrovirus-genome-map.html) |
 | **Gammatorquevirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammatorquevirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammatorquevirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammatorquevirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammatorquevirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gammatorquevirus-genome-map.html) |
+| **Genomoviridae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-genome-map.html) |
 | **Gyrovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gyrovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gyrovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gyrovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gyrovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/gyrovirus-genome-map.html) |
 | **Hamaparvovirinae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hamaparvovirinae-genome-map.html) |
 | **Hepaciviridae** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hepaciviridae-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hepaciviridae-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hepaciviridae-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hepaciviridae-coverage-audit.html) | — |
@@ -592,6 +593,18 @@ Not made: genome map.
 | Orthoflavivirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/orthoflavivirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/orthoflavivirus-vocabulary-saturation.html) | 2026-09-22 |
 
 Not made: genome map.
+
+### Genomoviridae
+
+#### Genomoviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Genomoviridae Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-coverage-audit.html) | 2026-12-18 |
+| Genomoviridae PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-pssm-registry.html) | 2026-12-18 |
+| Genomoviridae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-string-collapse.html) | 2026-12-18 |
+| Genomoviridae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-vocabulary-saturation.html) | 2026-12-18 |
+| Genomoviridae Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/genomoviridae-genome-map.html) | 2026-12-18 |
 
 ### Hepaciviridae
 

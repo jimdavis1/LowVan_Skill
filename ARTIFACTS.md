@@ -81,6 +81,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Gammapolyomavirus** | [live](https://claude.ai/artifact/Pcw7GGP1Cpy7wkHzJaGnag) | [live](https://claude.ai/artifact/18pLPCuhEXufKkitEz1MCd) | [live](https://claude.ai/artifact/DyU2YHhsbgvtur8NpjL3BZ) | [live](https://claude.ai/artifact/N8XEgw8e19bv6v1xqRKLF8) | [live](https://claude.ai/artifact/Unk81XDo2U2oxWhCZrFvWL) |
 | **Gammaretrovirus** | [live](https://claude.ai/artifact/Q8bws2vKjuyKBb4ZAuCCAF) | [live](https://claude.ai/artifact/3WcJXhsNk1fqU74ftQ6Stu) | [live](https://claude.ai/artifact/SnWBfiMoMut4R5Ykff8GEg) | [live](https://claude.ai/artifact/ELrfaFZbTYfUnVupig7Uxq) | [src only](reports/gammaretrovirus-genome-map.html) |
 | **Gammatorquevirus** | [src only](reports/gammatorquevirus-string-collapse.html) | [src only](reports/gammatorquevirus-pssm-registry.html) | [src only](reports/gammatorquevirus-vocabulary-saturation.html) | [src only](reports/gammatorquevirus-coverage-audit.html) | [src only](reports/gammatorquevirus-genome-map.html) |
+| **Genomoviridae** | [live](https://claude.ai/artifact/B3n2hEWiKpJuE25WwHDsnf) | [live](https://claude.ai/artifact/Mqg27sNtH2LxaQLd2Q7e56) | [live](https://claude.ai/artifact/AktnUpXZd4uWJvSc5Fk9px) | [live](https://claude.ai/artifact/GFYRCHPecKo5Maah56Uanv) | [live](https://claude.ai/artifact/NFThM2YYKW8pP2z5ExN9jf) |
 | **Gyrovirus** | [src only](reports/gyrovirus-string-collapse.html) | [src only](reports/gyrovirus-pssm-registry.html) | [src only](reports/gyrovirus-vocabulary-saturation.html) | [src only](reports/gyrovirus-coverage-audit.html) | [src only](reports/gyrovirus-genome-map.html) |
 | **Hamaparvovirinae** | [live](https://claude.ai/artifact/5EfjTxcX3VK5VJtJZRHebN) | [live](https://claude.ai/artifact/CtjGdJYec31tJVRsbtAtEW) | [live](https://claude.ai/artifact/XqSG3kZMFmgbRmsKuGhvGd) | [live](https://claude.ai/artifact/1UrnLiaRuZqyeyVTvAGmaj) | [src only](reports/hamaparvovirinae-genome-map.html) |
 | **Hepaciviridae** | [live](https://claude.ai/artifact/SuSzzD4Lgid5Nqh4wsAUsw) | [live](https://claude.ai/artifact/G2CDRQ1g7bPZQwJCAeVCNR) | [live](https://claude.ai/artifact/PFSG6T5FP4Pdv82KTtpRb3) | [live](https://claude.ai/artifact/8vMTNVAXKjhCEqmbsUBcry) | — |
@@ -588,6 +589,18 @@ Not made: genome map.
 | Orthoflavivirus Vocabulary Saturation | [open](https://claude.ai/artifact/9c5gUBxFf4jHNfYizWHw7m) | [source](reports/orthoflavivirus-vocabulary-saturation.html) | 2026-09-22 |
 
 Not made: genome map.
+
+### Genomoviridae
+
+#### Genomoviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Genomoviridae Coverage Audit | [open](https://claude.ai/artifact/GFYRCHPecKo5Maah56Uanv) | [source](reports/genomoviridae-coverage-audit.html) | 2026-12-18 |
+| Genomoviridae PSSM Registry | [open](https://claude.ai/artifact/Mqg27sNtH2LxaQLd2Q7e56) | [source](reports/genomoviridae-pssm-registry.html) | 2026-12-18 |
+| Genomoviridae String Collapse | [open](https://claude.ai/artifact/B3n2hEWiKpJuE25WwHDsnf) | [source](reports/genomoviridae-string-collapse.html) | 2026-12-18 |
+| Genomoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/AktnUpXZd4uWJvSc5Fk9px) | [source](reports/genomoviridae-vocabulary-saturation.html) | 2026-12-18 |
+| Genomoviridae Genome Map | [open](https://claude.ai/artifact/NFThM2YYKW8pP2z5ExN9jf) | [source](reports/genomoviridae-genome-map.html) | 2026-12-18 |
 
 ### Hepaciviridae
 

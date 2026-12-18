@@ -1,0 +1,186 @@
+{
+   "Genomoviridae" : {
+      "close_genomes" : {
+         "Genomoviridae.1.dna" : {
+            "genome_ids" : "MK570214",
+            "genome_name" : "Tortoise genomovirus 14 Tor_219"
+         },
+         "Genomoviridae.10.dna" : {
+            "genome_ids" : "MW182926",
+            "genome_name" : "Gemycircularvirus fcc172gen1"
+         },
+         "Genomoviridae.11.dna" : {
+            "genome_ids" : "MH545498",
+            "genome_name" : "Fly associated circular virus 2 Barts_I1077B_G7"
+         },
+         "Genomoviridae.12.dna" : {
+            "genome_ids" : "GQ365709",
+            "genome_name" : "sclerotinia gemycircularvirus 1"
+         },
+         "Genomoviridae.13.dna" : {
+            "genome_ids" : "KJ547637",
+            "genome_name" : "Sewage-associated gemycircularvirus-7a BS3939"
+         },
+         "Genomoviridae.14.dna" : {
+            "genome_ids" : "KY214442",
+            "genome_name" : "Lupine feces-associated gemycircularvirus 2 South Douro"
+         },
+         "Genomoviridae.15.dna" : {
+            "genome_ids" : "MH939415",
+            "genome_name" : "Plant associated genomovirus 2 GnOP3_BA759"
+         },
+         "Genomoviridae.16.dna" : {
+            "genome_ids" : "NC_025729",
+            "genome_name" : "Faeces associated gemycircularvirus 11 as35"
+         },
+         "Genomoviridae.17.dna" : {
+            "genome_ids" : "NC_038498",
+            "genome_name" : "Pacific flying fox faeces associated gemycircularvirus-12 Tbat_A_64418"
+         },
+         "Genomoviridae.18.dna" : {
+            "genome_ids" : "MK249300",
+            "genome_name" : "Finch associated genomovirus 2 S30P_B"
+         },
+         "Genomoviridae.19.dna" : {
+            "genome_ids" : "MW182903",
+            "genome_name" : "Gemycircularvirus ybb117gen1"
+         },
+         "Genomoviridae.2.dna" : {
+            "genome_ids" : "MK249280",
+            "genome_name" : "Finch associated genomovirus 5 E48N_B"
+         },
+         "Genomoviridae.20.dna" : {
+            "genome_ids" : "KT862240",
+            "genome_name" : "Sewage associated gemycircularvirus 3 27_BS14149_chicken"
+         },
+         "Genomoviridae.21.dna" : {
+            "genome_ids" : "KY230614",
+            "genome_name" : "Bemisia-associated genomovirus AdO"
+         },
+         "Genomoviridae.22.dna" : {
+            "genome_ids" : "NC_076270",
+            "genome_name" : "Plant associated genomovirus 1 206_BA536"
+         },
+         "Genomoviridae.23.dna" : {
+            "genome_ids" : "MH939452",
+            "genome_name" : "Plant associated genomovirus 14 QS70_F28"
+         },
+         "Genomoviridae.24.dna" : {
+            "genome_ids" : "NC_026161",
+            "genome_name" : "Sewage-associated gemycircularvirus 5 BS3963"
+         },
+         "Genomoviridae.25.dna" : {
+            "genome_ids" : "NC_030144",
+            "genome_name" : "Faeces associated gemycircularvirus 16 47_Fec80064_sheep"
+         },
+         "Genomoviridae.3.dna" : {
+            "genome_ids" : "MH734235",
+            "genome_name" : "Human associated gemykibivirus 2 LV-dog/Paraiba/Brazil"
+         },
+         "Genomoviridae.4.dna" : {
+            "genome_ids" : "MK249274",
+            "genome_name" : "Finch associated genomovirus 4 E45N_A"
+         },
+         "Genomoviridae.5.dna" : {
+            "genome_ids" : "MW183010",
+            "genome_name" : "Gemykolovirus gbt105gen8"
+         },
+         "Genomoviridae.6.dna" : {
+            "genome_ids" : "MK433235",
+            "genome_name" : "Blackfly genomovirus 3 SF02_1766"
+         },
+         "Genomoviridae.7.dna" : {
+            "genome_ids" : "MW182941",
+            "genome_name" : "Gemykolovirus cra70gen3"
+         },
+         "Genomoviridae.8.dna" : {
+            "genome_ids" : "KJ938717",
+            "genome_name" : "Caribou associated gemykrogvirus 1 FaGmCV-13"
+         },
+         "Genomoviridae.9.dna" : {
+            "genome_ids" : "MG641210",
+            "genome_name" : "Lepus americanus faeces associated genomovirus SHP7"
+         }
+      },
+      "features" : {
+         "CP" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "34132570"
+               ],
+               "function" : [
+                  "27343045",
+                  "20404139",
+                  "34132570"
+               ]
+            },
+            "anno" : "Capsid protein",
+            "bit_cutoff" : 94,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "Cap",
+            "kmers" : 1,
+            "max_len" : 457,
+            "min_len" : 217,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         },
+         "REP" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "34132570"
+               ],
+               "function" : [
+                  "27343045",
+                  "28458911",
+                  "34132570",
+                  "41452919"
+               ]
+            },
+            "anno" : "Replication initiator protein Rep (HUH endonuclease and SF3 helicase)",
+            "comment" : "THE SPLICED product of the rep gene, and the full-length Rep: exon 1 carries the rolling-circle-replication HUH endonuclease (motifs I uuTYxQ, II xHxHx, III YxxK, plus the geminivirus GRS motif) and exon 2 the superfamily-3 helicase (Walker A GxxxxGKT, Walker B uuDDu, motif C uxxN) -- motif set from PMID 28458911. The intron falls in the linker between the two domains.\n\nThe intron is demonstrated experimentally in SlaGemV-1 (PMID 34132570): Rep transcripts were amplified without the intron by RT-PCR from transfected Sf9 cells and from a Botrytis cinerea transformant, and intron removal was confirmed by Sanger sequencing. NC_028460.3 complement(join(1054..1512,1667..2206)) = 332 aa, intron 154 nt, canonical GT..AG on the minus strand. The paper states 332 aa and a 156 nt intron; the 2 nt difference is a RefSeq update (NC_028460.3, Jan 2022) that post-dates it.\n\nSSHADV-1 IS NOT THE EXEMPLAR AND MUST NOT BE USED AS ONE. Yu et al. 2010 (PMID 20404139) state outright that 'the Rep gene on the complementary strand lacks an intron', and that is restated in PMID 32284975 and PMID 34132570. NC_013116.1 annotates its Rep as a single exon of 324 aa.\n\nSo the intron is real but NOT universal, and the feature is built to call both cases: references are installed for the spliced form, and a genome whose Rep carries no intron is called by REPA's profiles, which recover the collinear full-length product. 862 nucleotide references, one per genome, each of which reproduces that genome's own deposited translation byte for byte.",
+            "feature_type" : "CDS",
+            "gene_symbol" : "Rep",
+            "max_len" : 407,
+            "min_len" : 174,
+            "segment" : "Single DNA Segment",
+            "special" : "splice",
+            "type" : "CDS"
+         },
+         "REPA" : {
+            "PMID_claude_generated" : {
+               "coordinates" : [
+                  "30635078"
+               ],
+               "function" : [
+                  "30635078",
+                  "28458911"
+               ]
+            },
+            "anno" : "Replication initiator protein RepA (HUH endonuclease)",
+            "bit_cutoff" : 30,
+            "copy_num" : 1,
+            "coverage_cutoff" : 0.65,
+            "downstream_ext" : 1,
+            "feature_type" : "CDS",
+            "gene_symbol" : "RepA",
+            "kmers" : 1,
+            "max_len" : 322,
+            "min_len" : 154,
+            "segment" : "Single DNA Segment",
+            "type" : "CDS",
+            "upstream_ext" : 1
+         }
+      },
+      "segments" : {
+         "Single DNA Segment" : {
+            "max_len" : 2900,
+            "min_len" : 1800,
+            "replicon_geometry" : "circular"
+         }
+      }
+   }
+}
