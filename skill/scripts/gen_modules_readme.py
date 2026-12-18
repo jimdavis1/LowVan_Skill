@@ -24,6 +24,8 @@ END = "<!-- INVENTORY:END -->"
 #  Modules whose shape needs a word of explanation. Anything not named here is
 #  described by its numbers alone.
 NOTES = {
+    "JingmenTickVirus": "one 754 aa envelope ORF; VP2-3 transcript edit; nuORF not on RefSeq",
+    "AlongshanVirus": "envelope split into VP1a/VP1b in two frames; two -1 frameshift fusions",
     "Alpharhabdovirinae": "largest module in the kit",
     "Allexivirus": "TGB3 `upstream_ext: 0`, non-AUG (CUG) start",
     "Alphaflexiviridae": "Potexvirus + Lolavirus; split from Allexivirus over TGB3",
