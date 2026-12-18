@@ -337,6 +337,18 @@ Built but never published, source is here: [genome map](https://jimdavis1.github
 
 Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/simarterivirinae-genome-map.html).
 
+### Asfarviridae
+
+#### Asfarviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Asfarviridae Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-coverage-audit.html) | 2026-12-16 |
+| Asfarviridae PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-pssm-registry.html) | 2026-12-16 |
+| Asfarviridae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-string-collapse.html) | 2026-12-16 |
+| Asfarviridae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-annotation-rarefaction.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-annotation-rarefaction.html) | 2026-12-16 |
+| Asfarviridae Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-genome-map.html) | 2026-12-16 |
+
 ### Astroviridae
 
 #### Avastrovirus
@@ -1689,6 +1701,28 @@ Not made: genome map.
 
 Not made: genome map.
 
+### Smacoviridae
+
+#### Felismacovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Felismacovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-coverage-audit.html) | 2026-12-17 |
+| Felismacovirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-pssm-registry.html) | 2026-12-17 |
+| Felismacovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-string-collapse.html) | 2026-12-17 |
+| Felismacovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-vocabulary-saturation.html) | 2026-12-17 |
+| Felismacovirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-genome-map.html) | 2026-12-17 |
+
+#### Smacoviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Smacoviridae Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-coverage-audit.html) | 2026-12-17 |
+| Smacoviridae PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-pssm-registry.html) | 2026-12-17 |
+| Smacoviridae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-string-collapse.html) | 2026-12-17 |
+| Smacoviridae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-vocabulary-saturation.html) | 2026-12-17 |
+| Smacoviridae Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-genome-map.html) | 2026-12-17 |
+
 ### Spinareoviridae
 
 #### Avian Orthoreovirus
@@ -1839,38 +1873,6 @@ Not made: genome map.
 | Tobamovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/tobamovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
 
 Not made: genome map.
-
-### Family not assigned
-
-#### Asfarviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Asfarviridae Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-coverage-audit.html) | 2026-12-16 |
-| Asfarviridae PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-pssm-registry.html) | 2026-12-16 |
-| Asfarviridae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-string-collapse.html) | 2026-12-16 |
-| Asfarviridae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-annotation-rarefaction.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-annotation-rarefaction.html) | 2026-12-16 |
-| Asfarviridae Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/asfarviridae-genome-map.html) | 2026-12-16 |
-
-#### Felismacovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Felismacovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-coverage-audit.html) | 2026-12-17 |
-| Felismacovirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-pssm-registry.html) | 2026-12-17 |
-| Felismacovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-string-collapse.html) | 2026-12-17 |
-| Felismacovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-vocabulary-saturation.html) | 2026-12-17 |
-| Felismacovirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/felismacovirus-genome-map.html) | 2026-12-17 |
-
-#### Smacoviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Smacoviridae Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-coverage-audit.html) | 2026-12-17 |
-| Smacoviridae PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-pssm-registry.html) | 2026-12-17 |
-| Smacoviridae String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-string-collapse.html) | 2026-12-17 |
-| Smacoviridae Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-vocabulary-saturation.html) | 2026-12-17 |
-| Smacoviridae Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/smacoviridae-genome-map.html) | 2026-12-17 |
 
 ## Not tied to one taxon
 

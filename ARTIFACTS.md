@@ -333,6 +333,18 @@ Built but never published, source is here: [genome map](reports/arteriviridae-ge
 
 Built but never published, source is here: [genome map](reports/simarterivirinae-genome-map.html).
 
+### Asfarviridae
+
+#### Asfarviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Asfarviridae Coverage Audit | [open](https://claude.ai/artifact/8d6DBRc5zQepVGQeTSLUMS) | [source](reports/asfarviridae-coverage-audit.html) | 2026-12-16 |
+| Asfarviridae PSSM Registry | [open](https://claude.ai/artifact/KSweerJERB9smM1KaVmdME) | [source](reports/asfarviridae-pssm-registry.html) | 2026-12-16 |
+| Asfarviridae String Collapse | [open](https://claude.ai/artifact/2rbhL3fdKwjAmibMq5faEb) | [source](reports/asfarviridae-string-collapse.html) | 2026-12-16 |
+| Asfarviridae Vocabulary Saturation | [open](https://claude.ai/artifact/99T3vyPHRq4BhykKhyexJ5) | [source](reports/asfarviridae-annotation-rarefaction.html) | 2026-12-16 |
+| Asfarviridae Genome Map | [open](https://claude.ai/artifact/CheLckKMH4uZTtE7m2pZyu) | [source](reports/asfarviridae-genome-map.html) | 2026-12-16 |
+
 ### Astroviridae
 
 #### Avastrovirus
@@ -1685,6 +1697,28 @@ Not made: genome map.
 
 Not made: genome map.
 
+### Smacoviridae
+
+#### Felismacovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Felismacovirus Coverage Audit | [open](https://claude.ai/artifact/VUB2UGeH98YFASBecZnsew) | [source](reports/felismacovirus-coverage-audit.html) | 2026-12-17 |
+| Felismacovirus PSSM Registry | [open](https://claude.ai/artifact/VMXBLSekMUWjn8pdKrS1gZ) | [source](reports/felismacovirus-pssm-registry.html) | 2026-12-17 |
+| Felismacovirus String Collapse | [open](https://claude.ai/artifact/4HxLjLhrZizPGedgxpfpM3) | [source](reports/felismacovirus-string-collapse.html) | 2026-12-17 |
+| Felismacovirus Vocabulary Saturation | [open](https://claude.ai/artifact/CE3Lfx2A4EGNZgCZuwaLyn) | [source](reports/felismacovirus-vocabulary-saturation.html) | 2026-12-17 |
+| Felismacovirus Genome Map | [open](https://claude.ai/artifact/FVM3EoXWNgMnjRFCzh4dJQ) | [source](reports/felismacovirus-genome-map.html) | 2026-12-17 |
+
+#### Smacoviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Smacoviridae Coverage Audit | [open](https://claude.ai/artifact/6eeYHkB6AniXZbeNBVzNAU) | [source](reports/smacoviridae-coverage-audit.html) | 2026-12-17 |
+| Smacoviridae PSSM Registry | [open](https://claude.ai/artifact/J6ttFY8umqvRUp98GRXaMc) | [source](reports/smacoviridae-pssm-registry.html) | 2026-12-17 |
+| Smacoviridae String Collapse | [open](https://claude.ai/artifact/1ut5Dj181W9B3wQ4BJCwMh) | [source](reports/smacoviridae-string-collapse.html) | 2026-12-17 |
+| Smacoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/6buj4ouzxVsEKbbp8oHPhe) | [source](reports/smacoviridae-vocabulary-saturation.html) | 2026-12-17 |
+| Smacoviridae Genome Map | [open](https://claude.ai/artifact/VTzqspvbyx8oVTU5EwzAPd) | [source](reports/smacoviridae-genome-map.html) | 2026-12-17 |
+
 ### Spinareoviridae
 
 #### Avian Orthoreovirus
@@ -1835,38 +1869,6 @@ Not made: genome map.
 | Tobamovirus Vocabulary Saturation | [open](https://claude.ai/artifact/GDgyPgzSQr3PoNyBXKF75F) | [source](reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
 
 Not made: genome map.
-
-### Family not assigned
-
-#### Asfarviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Asfarviridae Coverage Audit | [open](https://claude.ai/artifact/8d6DBRc5zQepVGQeTSLUMS) | [source](reports/asfarviridae-coverage-audit.html) | 2026-12-16 |
-| Asfarviridae PSSM Registry | [open](https://claude.ai/artifact/KSweerJERB9smM1KaVmdME) | [source](reports/asfarviridae-pssm-registry.html) | 2026-12-16 |
-| Asfarviridae String Collapse | [open](https://claude.ai/artifact/2rbhL3fdKwjAmibMq5faEb) | [source](reports/asfarviridae-string-collapse.html) | 2026-12-16 |
-| Asfarviridae Vocabulary Saturation | [open](https://claude.ai/artifact/99T3vyPHRq4BhykKhyexJ5) | [source](reports/asfarviridae-annotation-rarefaction.html) | 2026-12-16 |
-| Asfarviridae Genome Map | [open](https://claude.ai/artifact/CheLckKMH4uZTtE7m2pZyu) | [source](reports/asfarviridae-genome-map.html) | 2026-12-16 |
-
-#### Felismacovirus
-
-| page | live | source | updated |
-|---|---|---|---|
-| Felismacovirus Coverage Audit | [open](https://claude.ai/artifact/VUB2UGeH98YFASBecZnsew) | [source](reports/felismacovirus-coverage-audit.html) | 2026-12-17 |
-| Felismacovirus PSSM Registry | [open](https://claude.ai/artifact/VMXBLSekMUWjn8pdKrS1gZ) | [source](reports/felismacovirus-pssm-registry.html) | 2026-12-17 |
-| Felismacovirus String Collapse | [open](https://claude.ai/artifact/4HxLjLhrZizPGedgxpfpM3) | [source](reports/felismacovirus-string-collapse.html) | 2026-12-17 |
-| Felismacovirus Vocabulary Saturation | [open](https://claude.ai/artifact/CE3Lfx2A4EGNZgCZuwaLyn) | [source](reports/felismacovirus-vocabulary-saturation.html) | 2026-12-17 |
-| Felismacovirus Genome Map | [open](https://claude.ai/artifact/FVM3EoXWNgMnjRFCzh4dJQ) | [source](reports/felismacovirus-genome-map.html) | 2026-12-17 |
-
-#### Smacoviridae
-
-| page | live | source | updated |
-|---|---|---|---|
-| Smacoviridae Coverage Audit | [open](https://claude.ai/artifact/6eeYHkB6AniXZbeNBVzNAU) | [source](reports/smacoviridae-coverage-audit.html) | 2026-12-17 |
-| Smacoviridae PSSM Registry | [open](https://claude.ai/artifact/J6ttFY8umqvRUp98GRXaMc) | [source](reports/smacoviridae-pssm-registry.html) | 2026-12-17 |
-| Smacoviridae String Collapse | [open](https://claude.ai/artifact/1ut5Dj181W9B3wQ4BJCwMh) | [source](reports/smacoviridae-string-collapse.html) | 2026-12-17 |
-| Smacoviridae Vocabulary Saturation | [open](https://claude.ai/artifact/6buj4ouzxVsEKbbp8oHPhe) | [source](reports/smacoviridae-vocabulary-saturation.html) | 2026-12-17 |
-| Smacoviridae Genome Map | [open](https://claude.ai/artifact/VTzqspvbyx8oVTU5EwzAPd) | [source](reports/smacoviridae-genome-map.html) | 2026-12-17 |
 
 ## Not tied to one taxon
 
