@@ -1,0 +1,188 @@
+{
+ "_module_note": "No mature peptide, spliced product or selenoprotein is declared in either module, and each refusal is measured rather than assumed: 0 of 2,308 GenBank records in the jingmen group carry mat_peptide, sig_peptide or proprotein; the published residue ranges (PMID 32431821, 38296832, 42904039) are crystallography constructs; these are cytoplasmic positive-sense RNA viruses with no nuclear phase and no spliced CDS is deposited anywhere in the group; and the three Flaviviridae selenoprotein papers (PMID 10535520, 10554520, 15530818) are 1999-2004 computational predictions about HCV and JEV that were never substantiated. check_literature_gaps.py probes for all three and returns ABSENT. require_met_start: 1 is set on every CDS in both modules; the first taxon-wide run produced 35 calls that did not begin with a methionine and the shipped build produces 0.",
+ "NSP1": {
+  "PMID_claude_generated": [
+   "31141633",
+   "42904039"
+  ],
+  "anno": "Methyltransferase and RNA-dependent RNA polymerase",
+  "bit_cutoff": 444,
+  "comment": "858-914 aa, the sole ORF of the NSP1 segment (ALSV type strain H3, MH158415, 135..2879, 914 aa). The NS5-like protein: N-terminal methyltransferase, C-terminal RNA-dependent RNA polymerase. NSP1 is the POLYMERASE and NSP2 the helicase, verified against the deposits' own /note and /product qualifiers in this group. ALSV HAS NO RATIFIED ICTV SPECIES as of MSL41 (PMID 43109559); the ratified genus Jingmenvirus holds one species, Jingmenvirus rhipicephali, which is JMTV. The module is named for the commonest species in it. Published RdRp construct 294-914 (PMID 42904039) is a crystallography boundary, not a cleavage site.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "NSP1",
+  "kmers": 1,
+  "max_len": 968,
+  "min_len": 806,
+  "require_met_start": 1,
+  "segment": "NSP1 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "bit_cutoff 60 -> 444; lowest score producing a call taxon-wide 888.6, on 2982807.223 (Jingmenvirus sp. MTG), the most divergent genome routing here."
+ },
+ "NSP2": {
+  "PMID_claude_generated": [
+   "31141633",
+   "32431821"
+  ],
+  "anno": "Protease and RNA helicase",
+  "bit_cutoff": 500,
+  "comment": "761-815 aa, the sole ORF of the NSP2 segment (MH158417, 120..2552, 810 aa). N-terminal serine protease domain, C-terminal superfamily-2 RNA helicase. The published helicase structure used residues 322-810 (PMID 32431821); that is a construct boundary. The segment is monocistronic, there is no polyprotein and no mat_peptide is deposited anywhere in the Jingmenvirus group, so none is declared.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "NSP2",
+  "kmers": 1,
+  "max_len": 863,
+  "min_len": 715,
+  "require_met_start": 1,
+  "segment": "NSP2 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "bit_cutoff 60 -> 500 (the cap). Lowest call score 1392.5 on 2560020.142."
+ },
+ "NUORF": {
+  "PMID_claude_generated": [
+   "32224888"
+  ],
+  "anno": "Uncharacterized lineage-specific protein",
+  "bit_cutoff": 78,
+  "comment": "120-132 aa, recovered by extraction rather than from deposits (MH158416 177..575, frame 1, 132 aa), 5-prime of and in a different frame from VP1a. PMID 32224888 predicts a transmembrane segment and proposes a small membrane protein; no function has been demonstrated and no product detected in an infected cell, so the annotation says uncharacterized rather than naming a function. It aligns to the JMTV nuORF at 62.3% identity, which is within the range of the other orthologous pairs, so the two modules' nuORFs are the same gene.",
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "NUORF",
+  "kmers": 1,
+  "max_len": 139,
+  "min_len": 112,
+  "require_met_start": 1,
+  "segment": "VP1a Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "Recovered by extraction, not from deposits. Aligns to the JingmenTickVirus nuORF at 62.3% identity, inside the range of every other orthologous pair, so the two modules' nuORFs are the same gene. copy_num deliberately NOT set. bit_cutoff 30 -> 78."
+ },
+ "VP1A": {
+  "PMID_claude_generated": [
+   "31141633",
+   "32224888",
+   "32120884"
+  ],
+  "anno": "N-terminal envelope glycoprotein",
+  "bit_cutoff": 248,
+  "comment": "460-498 aa (MH158416, 211..1656, 481 aa, frame 2). THE SPLIT OF THIS SEGMENT INTO TWO OVERLAPPING ORFS IN DIFFERENT FRAMES IS WHAT SEPARATES THIS MODULE FROM JingmenTickVirus, whose homologous segment carries one 754 aa ORF; ALSV VP1a aligns to JMTV VP1 at 44% identity and VP1b at 59%, while every other orthologous pair in the two modules sits at 60-79%. MET LADDER MEASURED on the module's own genomes: the first Met gives 481 aa in 146 of 151 genomes, so the 498 aa deposits begin upstream of any initiator codon. No signal peptide is declared: predictions give only a 26-42 aa range (PMID 32120884) and PMID 32224888 disputes that a cleaved peptide exists. ONE COLLECTION, NOT TWO. The 498 aa deposits start 17 residues upstream at an ATG carried by 25 of 151 genomes; the Met ladder gives 481 in 146 of 151. Split into two profiles and merged, the 498-form profile won on 481-form genomes, began its HSP upstream of their own initiator and was then vetoed by require_met_start, taking the feature from 100% of the panel to 22.7%. The 498 members are in VP1A.outliers.fasta.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "VP1a",
+  "kmers": 1,
+  "max_len": 509,
+  "min_len": 452,
+  "require_met_start": 1,
+  "segment": "VP1a Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "ONE COLLECTION, AND THE SPLIT WAS REVERTED. 25 of 151 genomes deposit a 498 aa form starting 17 residues upstream of the 481 aa form carried by 146 of 151. Built as VP1A_L + VP1A_S and merged, the 498-form profile outscored the 481-form on 481-form genomes, opened its HSP upstream of their initiator and was vetoed by require_met_start: the feature fell from 100% of the panel to 22.7%. It now ships as the 481-form collection alone, with the 498 aa members in VP1A.outliers.fasta. bit_cutoff 60 -> 248; lowest call score 496.9."
+ },
+ "VP1AB": {
+  "PMID_claude_generated": [
+   "32224888",
+   "40297511"
+  ],
+  "anno": "Envelope glycoprotein transframe fusion protein",
+  "comment": "The SECOND -1 frameshift in this module, and the one JingmenTickVirus does not have: ALSV segment 2 is split into VP1a and VP1b in different frames and a -1 shift at an A_AAA_AAC heptamer in the 246 nt overlap joins them (PMID 32224888). No PSSM; called from a nucleotide reference set. EVIDENCE CLASS: weakest of the three transcript-edit features in this build. The heptamer class is the Serpentovirinae A_AAA_AAC form, whose tandem-slippage junction rests on the general rule alone rather than on any mass spectrometry, and the exact slip nucleotide in ALSV was derived here from the genomes rather than quoted from a paper. Stated as an inference on the module's pages.",
+  "feature_type": "CDS",
+  "gene_symbol": "VP1a-b",
+  "max_len": 790,
+  "min_len": 650,
+  "segment": "VP1a Segment",
+  "special": "transcript_edit",
+  "type": "CDS",
+  "_note": "special: transcript_edit, no PSSM, and the weakest evidence class in this build. 75 nucleotide references, 100% with the duplicated base inside the A_AAA_AAC heptamer, all converging on 735 aa. PMID 32224888 names the heptamer class but not the ALSV nucleotide, so the slip site was derived here from the genomes. Corrected on only 7 of 21 panel genomes carrying the region: the annotator reports 67 of 75 references 'below the gates' at 95% identity. Tested for a thin-input defect -- rebuilt from deposits rather than from the curated collections (136 VP1a and 125 VP1b deposits, 124 genomes with both) the builder produced 74 references against the 75 shipped. The population is divergent, not the input thin. copy_num deliberately NOT set."
+ },
+ "VP1B": {
+  "PMID_claude_generated": [
+   "31141633",
+   "32224888"
+  ],
+  "anno": "C-terminal envelope glycoprotein",
+  "bit_cutoff": 191,
+  "comment": "266 aa. TWO INITIATORS EXIST AND ONLY THE SHORT ONE IS MODELLED, MEASURED. Alongshan virus segment-2 deposits split cleanly by start codon: 104 genomes deposit a 266 aa VP1b beginning MATPLSSAIPPA and 53 deposit a 335 aa form beginning MAGVQCDKKRHQ, whose start sits 69 codons upstream in the same frame. No genome deposits both, and the difference is real rather than editorial: in a 266-form genome the upstream position is not an ATG at all (verified on 2269360.129, which reads ...WGFVVGVQCDKK... where the long form reads MAGVQCDKK). Built as two profiles and merged, the long profile outscores the short one on short-form genomes by its extra columns, begins its HSP upstream of their own initiator, and is then vetoed by require_met_start -- and the annotator takes ONE profile per feature per genome and does not fall back to the next. Measured over all 318 complete genomes: two profiles called VP1b on 56, the short profile alone calls it on 22 of 22 panel genomes, every call Met-started at 266 aa. So the short profile ships alone. The cost is stated: on the 53 genomes carrying the upstream initiator the call is 69 residues short of their own deposit. Every residue it does emit is in frame and real; nothing spurious is added. VP1B_L remains in collections/ as the build record.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "VP1b",
+  "kmers": 1,
+  "max_len": 281,
+  "min_len": 250,
+  "require_met_start": 1,
+  "segment": "VP1a Segment",
+  "type": "CDS",
+  "upstream_ext": 0,
+  "_note": "ONLY THE SHORT INITIATOR IS MODELLED, AND THE COST IS STATED. 104 genomes deposit 266 aa beginning MATPLSSAIPPA; 53 deposit 335 aa beginning MAGVQCDKKRHQ, 69 codons upstream in the same frame. No genome deposits both, and in a 266-form genome the upstream position is not an ATG at all (verified on 2269360.129, which reads ...WGFVVGVQCDKK...). With both profiles shipped VP1b was called on 56 of 318 complete genomes; with the short profile alone it is called on 143 of 146 ALSV genomes and 22 of 22 panel genomes, every call Met-started at 266 aa. COST: on the 53 long-initiator genomes the call is 69 residues shorter than that genome's own deposit. VP1B_L remains in collections/ so the decision can be reversed. bit_cutoff 60 -> 191; lowest call score 382.9."
+ },
+ "VP2": {
+  "PMID_claude_generated": [
+   "31141633",
+   "40297511"
+  ],
+  "anno": "Capsid protein",
+  "bit_cutoff": 99,
+  "comment": "252-265 aa (MH158418, 103..861, 252 aa). Overlaps the downstream VP3 ORF in a different frame; the -1 frameshift in that overlap makes VP23.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "VP2",
+  "kmers": 1,
+  "max_len": 280,
+  "min_len": 236,
+  "require_met_start": 1,
+  "segment": "VP2 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "bit_cutoff 60 -> 99; lowest score producing a call taxon-wide 198.7, on 2982807.223. Measured on the 60-genome panel alone the rule gave 226, which deleted that genuine call; the floor was re-measured over all 318 genomes."
+ },
+ "VP23": {
+  "PMID_claude_generated": [
+   "40297511",
+   "32224888",
+   "27569558"
+  ],
+  "anno": "Capsid-membrane transframe fusion protein",
+  "comment": "Made by a -1 PROGRAMMED RIBOSOMAL FRAMESHIFT in the VP2/VP3 overlap at a G_GTT_TTT heptamer shared with JMTV (PMID 40297511), so it is not collinear with the genome: no PSSM, called from a nucleotide reference set under Transcript-Editing/. EVIDENCE CLASS: the heptamer is read off the genomes and the junction is an inference from the tandem-slippage rule. No jingmenvirus VP2-3 has been sequenced; only the GCXV homologue is mass-spec confirmed (PMID 27569558). 0 of 775 ALSV records carry /ribosomal_slippage, which is a submitter convention and not evidence against the product.",
+  "feature_type": "CDS",
+  "gene_symbol": "VP2-3",
+  "max_len": 830,
+  "min_len": 700,
+  "segment": "VP2 Segment",
+  "special": "transcript_edit",
+  "type": "CDS",
+  "_note": "special: transcript_edit, no PSSM. 100 nucleotide references, 100% with the duplicated base inside the G_GTT_TTT heptamer shared with JingmenTickVirus, all converging on 781 aa. Corrected on 17 of 21 panel genomes carrying the region. copy_num deliberately NOT set."
+ },
+ "VP3": {
+  "PMID_claude_generated": [
+   "31141633"
+  ],
+  "anno": "Membrane protein",
+  "bit_cutoff": 50,
+  "comment": "471-484 aa. MET LADDER MEASURED on the module's own genomes: the first Met gives 484 aa in about 110 of 120 genomes and 538 aa in exactly one -- the H3 type strain MH158418, whose deposited 538 aa form begins at an upstream Met that no other genome carries. 484 is therefore the consensus start and the collection is built on it; the H3 deposit is kept but is not the reference length.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "VP3",
+  "kmers": 1,
+  "max_len": 513,
+  "min_len": 442,
+  "require_met_start": 1,
+  "segment": "VP2 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "bit_cutoff 60 -> 50, BELOW the generated floor, and deliberately. The lowest score producing a VP3 call anywhere in the taxon is 100.5, on 2982807.223 (Jingmenvirus sp. MTG). A panel-only measurement gave 289 and deleted that call. Nothing competes for this locus: a dc-megablast screen of all 8,826 contigs in the group against all 506 rep contigs in the repository produced no hit from any module outside these two at E<1e-5."
+ }
+}

@@ -1,0 +1,270 @@
+{
+   "JingmenTickVirus": {
+      "close_genomes": {
+         "JingmenTickVirus.1.dna": {
+            "genome_ids": "PV622648",
+            "genome_name": "Jingmen tick virus Rm1"
+         },
+         "JingmenTickVirus.10.dna": {
+            "genome_ids": "BK082853",
+            "genome_name": "Jingmen tick virus JMTV_ERR2844017"
+         },
+         "JingmenTickVirus.11.dna": {
+            "genome_ids": "PP975083",
+            "genome_name": "Mogiana tick virus JMTV/19AH-T1"
+         },
+         "JingmenTickVirus.12.dna": {
+            "genome_ids": "LC866917",
+            "genome_name": "Jingmen tick virus 24-Oka-149"
+         },
+         "JingmenTickVirus.13.dna": {
+            "genome_ids": "BK082869",
+            "genome_name": "Jingmen tick virus JMTV_SRR10740626"
+         },
+         "JingmenTickVirus.14.dna": {
+            "genome_ids": "BK082861",
+            "genome_name": "Jingmen tick virus JMTV_SRR10257635"
+         },
+         "JingmenTickVirus.15.dna": {
+            "genome_ids": "MK174255",
+            "genome_name": "Jingmen tick virus XJ335"
+         },
+         "JingmenTickVirus.16.dna": {
+            "genome_ids": "MW721970",
+            "genome_name": "Jingmen tick virus JTV/SZWH3"
+         },
+         "JingmenTickVirus.17.dna": {
+            "genome_ids": "OR892601",
+            "genome_name": "Jingmen tick virus GSTM2202"
+         },
+         "JingmenTickVirus.18.dna": {
+            "genome_ids": "PV384491",
+            "genome_name": "Jingmen tick virus SP28"
+         },
+         "JingmenTickVirus.19.dna": {
+            "genome_ids": "PV384487",
+            "genome_name": "Jingmen tick virus SP59"
+         },
+         "JingmenTickVirus.2.dna": {
+            "genome_ids": "MK721561",
+            "genome_name": "Jingmen tick virus JMTV/Haemaphysalis hystricis/Wenzhou/WZHu19/2012"
+         },
+         "JingmenTickVirus.20.dna": {
+            "genome_ids": "OQ320763",
+            "genome_name": "Sichuan tick virus PC-19"
+         },
+         "JingmenTickVirus.21.dna": {
+            "genome_ids": "OQ320755",
+            "genome_name": "Sichuan tick virus PC-13"
+         },
+         "JingmenTickVirus.22.dna": {
+            "genome_ids": "BK082857",
+            "genome_name": "Jingmen tick virus JMTV_ERR2844018"
+         },
+         "JingmenTickVirus.23.dna": {
+            "genome_ids": "PZ569428",
+            "genome_name": "Jingmen tick virus VCT013"
+         },
+         "JingmenTickVirus.24.dna": {
+            "genome_ids": "MN025512",
+            "genome_name": "Jingmen tick virus TTP-Pool-3b"
+         },
+         "JingmenTickVirus.25.dna": {
+            "genome_ids": "MK174251",
+            "genome_name": "Jingmen tick virus XJ58"
+         },
+         "JingmenTickVirus.3.dna": {
+            "genome_ids": "PP975670",
+            "genome_name": "Jingmen tick virus GXTV-77H"
+         },
+         "JingmenTickVirus.4.dna": {
+            "genome_ids": "MW721955",
+            "genome_name": "Jingmen tick virus JTV/HAHH1"
+         },
+         "JingmenTickVirus.5.dna": {
+            "genome_ids": "BK082889",
+            "genome_name": "Jingmen tick virus JMTV_SRR14866276"
+         },
+         "JingmenTickVirus.6.dna": {
+            "genome_ids": "PP975079",
+            "genome_name": "Mogiana tick virus JMTV/19JL09"
+         },
+         "JingmenTickVirus.7.dna": {
+            "genome_ids": "MH155896",
+            "genome_name": "Jingmen tick virus JTMV_3"
+         },
+         "JingmenTickVirus.8.dna": {
+            "genome_ids": "MK721641",
+            "genome_name": "Jingmen tick virus JMTV/Rhinolophus sinicus/Anlong/ALRs146/2012"
+         },
+         "JingmenTickVirus.9.dna": {
+            "genome_ids": "MW561147",
+            "genome_name": "Jingmen tick virus Tulcea1"
+         }
+      },
+      "features": {
+         "NSP1": {
+            "PMID_claude_generated": [
+               "24753611",
+               "38296832",
+               "42904039"
+            ],
+            "anno": "Methyltransferase and RNA-dependent RNA polymerase",
+            "bit_cutoff": 500,
+            "comment": "881-946 aa, the sole ORF of the NSP1 segment (JMTV NC_024113, 105..2849, 914 aa). This is the NS5-like protein of the flavivirus-related half of the genome: an N-terminal methyltransferase and a C-terminal RNA-dependent RNA polymerase. THE NUMBERING IS NOT THE OBVIOUS ONE AND WAS VERIFIED AGAINST THE DEPOSITS: NC_034222 carries /note=\"NSP1\" with /product=\"putative NS5-like protein\" and NC_034223 carries /note=\"NSP2\" with /product=\"putative NS3-like protein\", so NSP1 is the POLYMERASE and NSP2 is the helicase, not the reverse. Every deposit in this taxon is self-consistent on that point. Published RdRp residue ranges (308-915, PMID 38296832; 294-914, PMID 42904039) are crystallography constructs, not cleavage sites: no mature peptide is declared for this feature and no GenBank record in the group carries mat_peptide, sig_peptide or proprotein.",
+            "copy_num": 1,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "NSP1",
+            "kmers": 1,
+            "max_len": 1002,
+            "min_len": 828,
+            "require_met_start": 1,
+            "segment": "NSP1 Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "NSP2": {
+            "PMID_claude_generated": [
+               "24753611",
+               "32431821"
+            ],
+            "anno": "Protease and RNA helicase",
+            "bit_cutoff": 500,
+            "comment": "773-808 aa, the sole ORF of the NSP2 segment (JMTV NC_024114, 117..2543, 808 aa). The NS3-like protein: an N-terminal serine protease domain and a C-terminal superfamily-2 RNA helicase. The segment is monocistronic and the protein is not a polyprotein precursor -- there is no prM, no furin site, and no deposited mat_peptide anywhere in the Jingmenvirus group. The published helicase range (ALSV 322-810, PMID 32431821) is a crystallography construct.",
+            "copy_num": 1,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "NSP2",
+            "kmers": 1,
+            "max_len": 856,
+            "min_len": 726,
+            "require_met_start": 1,
+            "segment": "NSP2 Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "NUORF": {
+            "PMID_claude_generated": [
+               "32224888"
+            ],
+            "anno": "Uncharacterized lineage-specific protein",
+            "bit_cutoff": 57,
+            "comment": "95-106 aa, NOT ANNOTATED ON REFSEQ and recovered by extraction: JMTV NC_024112 167..487, frame 2, 106 aa, lying 5-prime of and in a different frame from VP1. The first AUG on the segment is this ORF's (167) and the second is VP1's (174), so VP1 is reached by leaky scanning. PMID 32224888 predicts a transmembrane segment and proposes it as a small membrane protein; no function has been demonstrated and no product has been detected in an infected cell, so the annotation states that rather than a function. 46 of the 170 extracted sequences are unique and 169 of 170 are exactly 106 aa.",
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "NUORF",
+            "kmers": 1,
+            "max_len": 112,
+            "min_len": 89,
+            "require_met_start": 1,
+            "segment": "VP1 Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "VP1": {
+            "PMID_claude_generated": [
+               "24753611",
+               "32120884",
+               "32224888"
+            ],
+            "anno": "Envelope glycoprotein",
+            "bit_cutoff": 328,
+            "comment": "741-754 aa, ONE OPEN READING FRAME (JMTV NC_024112, 174..2438, 754 aa, frame 3). This is the measurement that separates this module from AlongshanVirus, whose homologous segment carries two overlapping ORFs in different frames joined by a -1 frameshift. Signal-peptide predictions for this protein are reported only as a 26-42 aa range (PMID 32120884) and PMID 32224888 disputes that any cleaved signal peptide exists, so no _SP or _MAT product is declared: the source never annotated one and this build does not invent one. ALTERNATIVE INITIATORS, SEVERAL PROFILES, MERGED. This feature's members start at two different in-frame ATGs, so it is built from several collections and merged by merge_feature_profiles.py. upstream_ext stays 1: the scan fires only when the chosen hit does not already begin at Met, and with require_met_start also on, 0 of 224 JingmenTickVirus panel calls and 0 of 173 AlongshanVirus panel calls are headless.",
+            "copy_num": 1,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "VP1",
+            "kmers": 1,
+            "max_len": 799,
+            "min_len": 696,
+            "require_met_start": 1,
+            "segment": "VP1 Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "VP2": {
+            "PMID_claude_generated": [
+               "24753611",
+               "40297511"
+            ],
+            "anno": "Capsid protein",
+            "bit_cutoff": 220,
+            "comment": "248-254 aa (JMTV NC_024111, 146..910, 254 aa, frame 2). It overlaps the downstream VP3 ORF by 31 nt in a different frame; a -1 programmed ribosomal frameshift in that overlap produces the VP23 transframe fusion, which is declared separately as special: transcript_edit.",
+            "copy_num": 1,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "VP2",
+            "kmers": 1,
+            "max_len": 269,
+            "min_len": 233,
+            "require_met_start": 1,
+            "segment": "VP2 Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "VP23": {
+            "PMID_claude_generated": [
+               "40297511",
+               "32224888",
+               "27569558"
+            ],
+            "anno": "Capsid-membrane transframe fusion protein",
+            "comment": "Made by a -1 PROGRAMMED RIBOSOMAL FRAMESHIFT in the VP2/VP3 overlap, so it is not collinear with the genome: it has no PSSM and is called from a nucleotide reference set under Transcript-Editing/ by get_transcript_edited_features.pl. GenBank's own join(131..889,889..2481) /ribosomal_slippage on NC_034224 repeats the slipped base, and the frameshift was verified independently here by tblastn of the deposited MGTV VP2-3 (783 aa) against its own genome 1172985.6: two HSPs, qstart 1-279 in sframe 2 and qstart 253-783 in sframe 1, which is a -1 shift. EVIDENCE CLASS: the heptamer is read off the genomes and the junction is an inference from the tandem-slippage rule. Only the Guaiacol/GCXV homologue of this fusion has been confirmed by mass spectrometry (PMID 27569558); no jingmenvirus VP2-3 product has been sequenced. Only 3 of 1,155 JMTV records carry /ribosomal_slippage, so the source's silence is not evidence against it.",
+            "feature_type": "CDS",
+            "gene_symbol": "VP2-3",
+            "max_len": 830,
+            "min_len": 700,
+            "segment": "VP2 Segment",
+            "special": "transcript_edit",
+            "type": "CDS"
+         },
+         "VP3": {
+            "PMID_claude_generated": [
+               "24753611"
+            ],
+            "anno": "Membrane protein",
+            "bit_cutoff": 484,
+            "comment": "501-538 aa (JMTV NC_024111, 880..2496, 538 aa, frame 1). MET LADDER MEASURED on the module's own genomes: the first Met gives 538 aa in most genomes and 501 in 13, so 538 is the consensus start and the 501 aa form is a genuine downstream initiator, not a truncation. ALTERNATIVE INITIATORS, SEVERAL PROFILES, MERGED. This feature's members start at two different in-frame ATGs, so it is built from several collections and merged by merge_feature_profiles.py. upstream_ext stays 1: the scan fires only when the chosen hit does not already begin at Met, and with require_met_start also on, 0 of 224 JingmenTickVirus panel calls and 0 of 173 AlongshanVirus panel calls are headless.",
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "VP3",
+            "kmers": 1,
+            "max_len": 570,
+            "min_len": 470,
+            "require_met_start": 1,
+            "segment": "VP2 Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         }
+      },
+      "segments": {
+         "NSP1 Segment": {
+            "max_len": 3401,
+            "min_len": 2849,
+            "replicon_geometry": "linear"
+         },
+         "NSP2 Segment": {
+            "max_len": 2984,
+            "min_len": 2543,
+            "replicon_geometry": "linear"
+         },
+         "VP1 Segment": {
+            "max_len": 2997,
+            "min_len": 2438,
+            "replicon_geometry": "linear"
+         },
+         "VP2 Segment": {
+            "max_len": 3182,
+            "min_len": 2496,
+            "replicon_geometry": "linear"
+         }
+      }
+   }
+}

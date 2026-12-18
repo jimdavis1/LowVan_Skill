@@ -1,0 +1,102 @@
+{
+ "JingmenTickVirus.1.dna": {
+  "genome_ids": "PV622648",
+  "genome_name": "Jingmen tick virus Rm1"
+ },
+ "JingmenTickVirus.10.dna": {
+  "genome_ids": "BK082853",
+  "genome_name": "Jingmen tick virus JMTV_ERR2844017"
+ },
+ "JingmenTickVirus.11.dna": {
+  "genome_ids": "PP975083",
+  "genome_name": "Mogiana tick virus JMTV/19AH-T1"
+ },
+ "JingmenTickVirus.12.dna": {
+  "genome_ids": "LC866917",
+  "genome_name": "Jingmen tick virus 24-Oka-149"
+ },
+ "JingmenTickVirus.13.dna": {
+  "genome_ids": "BK082869",
+  "genome_name": "Jingmen tick virus JMTV_SRR10740626"
+ },
+ "JingmenTickVirus.14.dna": {
+  "genome_ids": "BK082861",
+  "genome_name": "Jingmen tick virus JMTV_SRR10257635"
+ },
+ "JingmenTickVirus.15.dna": {
+  "genome_ids": "MK174255",
+  "genome_name": "Jingmen tick virus XJ335"
+ },
+ "JingmenTickVirus.16.dna": {
+  "genome_ids": "MW721970",
+  "genome_name": "Jingmen tick virus JTV/SZWH3"
+ },
+ "JingmenTickVirus.17.dna": {
+  "genome_ids": "OR892601",
+  "genome_name": "Jingmen tick virus GSTM2202"
+ },
+ "JingmenTickVirus.18.dna": {
+  "genome_ids": "PV384491",
+  "genome_name": "Jingmen tick virus SP28"
+ },
+ "JingmenTickVirus.19.dna": {
+  "genome_ids": "PV384487",
+  "genome_name": "Jingmen tick virus SP59"
+ },
+ "JingmenTickVirus.2.dna": {
+  "genome_ids": "MK721561",
+  "genome_name": "Jingmen tick virus JMTV/Haemaphysalis hystricis/Wenzhou/WZHu19/2012"
+ },
+ "JingmenTickVirus.20.dna": {
+  "genome_ids": "OQ320763",
+  "genome_name": "Sichuan tick virus PC-19"
+ },
+ "JingmenTickVirus.21.dna": {
+  "genome_ids": "OQ320755",
+  "genome_name": "Sichuan tick virus PC-13"
+ },
+ "JingmenTickVirus.22.dna": {
+  "genome_ids": "BK082857",
+  "genome_name": "Jingmen tick virus JMTV_ERR2844018"
+ },
+ "JingmenTickVirus.23.dna": {
+  "genome_ids": "PZ569428",
+  "genome_name": "Jingmen tick virus VCT013"
+ },
+ "JingmenTickVirus.24.dna": {
+  "genome_ids": "MN025512",
+  "genome_name": "Jingmen tick virus TTP-Pool-3b"
+ },
+ "JingmenTickVirus.25.dna": {
+  "genome_ids": "MK174251",
+  "genome_name": "Jingmen tick virus XJ58"
+ },
+ "JingmenTickVirus.3.dna": {
+  "genome_ids": "PP975670",
+  "genome_name": "Jingmen tick virus GXTV-77H"
+ },
+ "JingmenTickVirus.4.dna": {
+  "genome_ids": "MW721955",
+  "genome_name": "Jingmen tick virus JTV/HAHH1"
+ },
+ "JingmenTickVirus.5.dna": {
+  "genome_ids": "BK082889",
+  "genome_name": "Jingmen tick virus JMTV_SRR14866276"
+ },
+ "JingmenTickVirus.6.dna": {
+  "genome_ids": "PP975079",
+  "genome_name": "Mogiana tick virus JMTV/19JL09"
+ },
+ "JingmenTickVirus.7.dna": {
+  "genome_ids": "MH155896",
+  "genome_name": "Jingmen tick virus JTMV_3"
+ },
+ "JingmenTickVirus.8.dna": {
+  "genome_ids": "MK721641",
+  "genome_name": "Jingmen tick virus JMTV/Rhinolophus sinicus/Anlong/ALRs146/2012"
+ },
+ "JingmenTickVirus.9.dna": {
+  "genome_ids": "MW561147",
+  "genome_name": "Jingmen tick virus Tulcea1"
+ }
+}

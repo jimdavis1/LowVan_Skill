@@ -263,7 +263,7 @@ if (scalar @to_analyze)
 				#  may well be right.
 				my $corrected = 0;
 				my ($rank, $used_rank, $used_ref) = (0, 0, "");
-				my ($n_gate, $n_stop, $n_amb, $n_mixed) = (0, 0, 0, 0);
+				my ($n_gate, $n_stop, $n_amb, $n_mixed, $n_nomet) = (0, 0, 0, 0, 0);
 				my $first_reason = "";
 
 				CANDIDATE: for my $cand (@cands)
@@ -383,6 +383,18 @@ if (scalar @to_analyze)
 						next CANDIDATE;
 					}
 
+					#  A CDS must begin at its own initiator. A corrected product that
+					#  starts mid-protein is what a 5'-truncated contig looks like: the
+					#  region is real, the protein is not the protein. Demote it the same
+					#  way an internal stop is demoted rather than emit a headless CDS.
+					#  mat_peptide is exempt -- a cleavage product has no initiator.
+					if ($ft eq 'CDS' && $aa_body !~ /^M/i)
+					{
+						$n_nomet++;
+						$first_reason ||= "gap-filled sequence translates without an initiator Met";
+						next CANDIDATE;
+					}
+
 					my ($len, $strand);
 					if ($cfrom < $to)
 					{
@@ -427,8 +439,8 @@ if (scalar @to_analyze)
 				{
 					if (@cands)
 					{
-						printf STDERR "\t%s: none of %d matching reference(s) produced a clean product (%d below the gates, %d internal stop, %d ambiguous, %d mixed-direction); demoting to partial_cds\n",
-						       $name, scalar(@cands), $n_gate, $n_stop, $n_amb, $n_mixed;
+						printf STDERR "\t%s: none of %d matching reference(s) produced a clean product (%d below the gates, %d internal stop, %d ambiguous, %d mixed-direction, %d no initiator Met); demoting to partial_cds\n",
+						       $name, scalar(@cands), $n_gate, $n_stop, $n_amb, $n_mixed, $n_nomet;
 					}
 					my $to = $slot->{TO};
 					my $feature_type = "partial_cds";

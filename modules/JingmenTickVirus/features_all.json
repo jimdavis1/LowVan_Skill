@@ -1,0 +1,150 @@
+{
+ "_module_note": "No mature peptide, spliced product or selenoprotein is declared in either module, and each refusal is measured rather than assumed: 0 of 2,308 GenBank records in the jingmen group carry mat_peptide, sig_peptide or proprotein; the published residue ranges (PMID 32431821, 38296832, 42904039) are crystallography constructs; these are cytoplasmic positive-sense RNA viruses with no nuclear phase and no spliced CDS is deposited anywhere in the group; and the three Flaviviridae selenoprotein papers (PMID 10535520, 10554520, 15530818) are 1999-2004 computational predictions about HCV and JEV that were never substantiated. check_literature_gaps.py probes for all three and returns ABSENT. require_met_start: 1 is set on every CDS in both modules; the first taxon-wide run produced 35 calls that did not begin with a methionine and the shipped build produces 0.",
+ "NSP1": {
+  "PMID_claude_generated": [
+   "24753611",
+   "38296832",
+   "42904039"
+  ],
+  "anno": "Methyltransferase and RNA-dependent RNA polymerase",
+  "bit_cutoff": 500,
+  "comment": "881-946 aa, the sole ORF of the NSP1 segment (JMTV NC_024113, 105..2849, 914 aa). This is the NS5-like protein of the flavivirus-related half of the genome: an N-terminal methyltransferase and a C-terminal RNA-dependent RNA polymerase. THE NUMBERING IS NOT THE OBVIOUS ONE AND WAS VERIFIED AGAINST THE DEPOSITS: NC_034222 carries /note=\"NSP1\" with /product=\"putative NS5-like protein\" and NC_034223 carries /note=\"NSP2\" with /product=\"putative NS3-like protein\", so NSP1 is the POLYMERASE and NSP2 is the helicase, not the reverse. Every deposit in this taxon is self-consistent on that point. Published RdRp residue ranges (308-915, PMID 38296832; 294-914, PMID 42904039) are crystallography constructs, not cleavage sites: no mature peptide is declared for this feature and no GenBank record in the group carries mat_peptide, sig_peptide or proprotein.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "NSP1",
+  "kmers": 1,
+  "max_len": 1002,
+  "min_len": 828,
+  "require_met_start": 1,
+  "segment": "NSP1 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "bit_cutoff raised 60 -> 500 (the cap) on 18 Dec 2026 from the annotator trace over all 318 complete genomes: the lowest score that produced an NSP1 call anywhere in the taxon is 1435.2, on 2824649.7. Uncapped the rule would have given 717."
+ },
+ "NSP2": {
+  "PMID_claude_generated": [
+   "24753611",
+   "32431821"
+  ],
+  "anno": "Protease and RNA helicase",
+  "bit_cutoff": 500,
+  "comment": "773-808 aa, the sole ORF of the NSP2 segment (JMTV NC_024114, 117..2543, 808 aa). The NS3-like protein: an N-terminal serine protease domain and a C-terminal superfamily-2 RNA helicase. The segment is monocistronic and the protein is not a polyprotein precursor -- there is no prM, no furin site, and no deposited mat_peptide anywhere in the Jingmenvirus group. The published helicase range (ALSV 322-810, PMID 32431821) is a crystallography construct.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "NSP2",
+  "kmers": 1,
+  "max_len": 856,
+  "min_len": 726,
+  "require_met_start": 1,
+  "segment": "NSP2 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "bit_cutoff raised 60 -> 500 (the cap). Lowest score producing a call taxon-wide 1129.8, on 2824649.7."
+ },
+ "NUORF": {
+  "PMID_claude_generated": [
+   "32224888"
+  ],
+  "anno": "Uncharacterized lineage-specific protein",
+  "bit_cutoff": 57,
+  "comment": "95-106 aa, NOT ANNOTATED ON REFSEQ and recovered by extraction: JMTV NC_024112 167..487, frame 2, 106 aa, lying 5-prime of and in a different frame from VP1. The first AUG on the segment is this ORF's (167) and the second is VP1's (174), so VP1 is reached by leaky scanning. PMID 32224888 predicts a transmembrane segment and proposes it as a small membrane protein; no function has been demonstrated and no product has been detected in an infected cell, so the annotation states that rather than a function. 46 of the 170 extracted sequences are unique and 169 of 170 are exactly 106 aa.",
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "NUORF",
+  "kmers": 1,
+  "max_len": 112,
+  "min_len": 89,
+  "require_met_start": 1,
+  "segment": "VP1 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "NOT ANNOTATED ON REFSEQ; recovered by extraction. copy_num deliberately NOT set: an uncharacterized protein must not mark a genome defective. bit_cutoff 30 -> 57; lowest call score 115.5."
+ },
+ "VP1": {
+  "PMID_claude_generated": [
+   "24753611",
+   "32120884",
+   "32224888"
+  ],
+  "anno": "Envelope glycoprotein",
+  "bit_cutoff": 328,
+  "comment": "741-754 aa, ONE OPEN READING FRAME (JMTV NC_024112, 174..2438, 754 aa, frame 3). This is the measurement that separates this module from AlongshanVirus, whose homologous segment carries two overlapping ORFs in different frames joined by a -1 frameshift. Signal-peptide predictions for this protein are reported only as a 26-42 aa range (PMID 32120884) and PMID 32224888 disputes that any cleaved signal peptide exists, so no _SP or _MAT product is declared: the source never annotated one and this build does not invent one. ALTERNATIVE INITIATORS, SEVERAL PROFILES, MERGED. This feature's members start at two different in-frame ATGs, so it is built from several collections and merged by merge_feature_profiles.py. upstream_ext stays 1: the scan fires only when the chosen hit does not already begin at Met, and with require_met_start also on, 0 of 224 JingmenTickVirus panel calls and 0 of 173 AlongshanVirus panel calls are headless.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "VP1",
+  "kmers": 1,
+  "max_len": 799,
+  "min_len": 696,
+  "require_met_start": 1,
+  "segment": "VP1 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "Built from TWO collections, VP1_L (754 aa initiator, 95 seqs) and VP1_S (741 aa, 19 seqs), merged by merge_feature_profiles.py into 2 profiles. One profile cannot serve both initiators: the long profile outscores the short on a short-form genome, opens upstream of that genome's own Met and is then vetoed by require_met_start, and the annotator does not fall back. bit_cutoff 60 -> 328; lowest call score 656.8."
+ },
+ "VP2": {
+  "PMID_claude_generated": [
+   "24753611",
+   "40297511"
+  ],
+  "anno": "Capsid protein",
+  "bit_cutoff": 220,
+  "comment": "248-254 aa (JMTV NC_024111, 146..910, 254 aa, frame 2). It overlaps the downstream VP3 ORF by 31 nt in a different frame; a -1 programmed ribosomal frameshift in that overlap produces the VP23 transframe fusion, which is declared separately as special: transcript_edit.",
+  "copy_num": 1,
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "VP2",
+  "kmers": 1,
+  "max_len": 269,
+  "min_len": 233,
+  "require_met_start": 1,
+  "segment": "VP2 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "bit_cutoff 60 -> 220; lowest call score 441.4 on 1172985.129."
+ },
+ "VP23": {
+  "PMID_claude_generated": [
+   "40297511",
+   "32224888",
+   "27569558"
+  ],
+  "anno": "Capsid-membrane transframe fusion protein",
+  "comment": "Made by a -1 PROGRAMMED RIBOSOMAL FRAMESHIFT in the VP2/VP3 overlap, so it is not collinear with the genome: it has no PSSM and is called from a nucleotide reference set under Transcript-Editing/ by get_transcript_edited_features.pl. GenBank's own join(131..889,889..2481) /ribosomal_slippage on NC_034224 repeats the slipped base, and the frameshift was verified independently here by tblastn of the deposited MGTV VP2-3 (783 aa) against its own genome 1172985.6: two HSPs, qstart 1-279 in sframe 2 and qstart 253-783 in sframe 1, which is a -1 shift. EVIDENCE CLASS: the heptamer is read off the genomes and the junction is an inference from the tandem-slippage rule. Only the Guaiacol/GCXV homologue of this fusion has been confirmed by mass spectrometry (PMID 27569558); no jingmenvirus VP2-3 product has been sequenced. Only 3 of 1,155 JMTV records carry /ribosomal_slippage, so the source's silence is not evidence against it.",
+  "feature_type": "CDS",
+  "gene_symbol": "VP2-3",
+  "max_len": 830,
+  "min_len": 700,
+  "segment": "VP2 Segment",
+  "special": "transcript_edit",
+  "type": "CDS",
+  "_note": "special: transcript_edit, no PSSM. 145 nucleotide references, 100% with the duplicated base inside the G_GTT_TTT heptamer, all converging on 783 aa. Corrected on 17 of 37 panel genomes carrying the region; the rest degrade to partial_cds 'Uncorrected capsid-membrane transframe fusion protein encoding region' because the 95%-identity correction gate finds no donor within 5%. The reference set was NOT grown from this module's own calls. copy_num deliberately NOT set: a special feature has no profile to count."
+ },
+ "VP3": {
+  "PMID_claude_generated": [
+   "24753611"
+  ],
+  "anno": "Membrane protein",
+  "bit_cutoff": 484,
+  "comment": "501-538 aa (JMTV NC_024111, 880..2496, 538 aa, frame 1). MET LADDER MEASURED on the module's own genomes: the first Met gives 538 aa in most genomes and 501 in 13, so 538 is the consensus start and the 501 aa form is a genuine downstream initiator, not a truncation. ALTERNATIVE INITIATORS, SEVERAL PROFILES, MERGED. This feature's members start at two different in-frame ATGs, so it is built from several collections and merged by merge_feature_profiles.py. upstream_ext stays 1: the scan fires only when the chosen hit does not already begin at Met, and with require_met_start also on, 0 of 224 JingmenTickVirus panel calls and 0 of 173 AlongshanVirus panel calls are headless.",
+  "coverage_cutoff": 0.65,
+  "downstream_ext": 1,
+  "feature_type": "CDS",
+  "gene_symbol": "VP3",
+  "kmers": 1,
+  "max_len": 570,
+  "min_len": 470,
+  "require_met_start": 1,
+  "segment": "VP2 Segment",
+  "type": "CDS",
+  "upstream_ext": 1,
+  "_note": "Built from TWO collections, VP3_L (538 aa initiator, 82 seqs) and VP3_S (501 aa, 18 seqs in 2 clusters), merged into 3 profiles. CALL RATE 73.7% ON THE PANEL AND ALL TEN MISSES WERE TRACED TO THE NUCLEOTIDE: in nine the codon at the VP3 initiator is not ATG (GTG, CGA or CTA) with an in-frame stop immediately upstream, and in the tenth (JMTV_SRR6912096) every profile scores stop-free 0 against a gap-ridden assembly. Seven of those nine are deposited by their own submitters as 'nonfunctional VP3 due to mutation' (JMTV MT290, MT293, MT297, MT299, MT304, MT308, MT328). The other two, JTMV_1 and JTMV_100, deposit a 254 aa 'membrane protein' beginning MPNTRTALLLVTLAGLALGG, which is the capsid. No genuine VP3 is missed. bit_cutoff 60 -> 484; lowest score producing a call taxon-wide 968.4."
+ }
+}
