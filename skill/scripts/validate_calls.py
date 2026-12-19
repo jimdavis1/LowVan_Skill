@@ -17,13 +17,19 @@ Per called feature it checks the protein the annotator actually emitted:
                 before its C-terminus. More stops than declared is still a
                 defect, and is reported as INTERNAL_STOP_EXCESS.
   LENGTH        outside the min_len/max_len the JSON declares for that feature.
-  BOUNDS        coordinates reversed, or running off the end of the contig.
+  BOUNDS        coordinates disagree with the strand column, or run off the
+                end of the contig. A minus-strand call is written start > end;
+                that is the strand, not a defect, and is NOT reported.
 
 And across the genome:
 
   DUPLICATE     two features on identical coordinates. Always a defect -- some
                 cluster is binned under the wrong feature. See qc_cross_feature.py.
-  MISSING       a feature the module declares with copy_num that was not called.
+  SAME_STOP     two keys ending on the same base, same strand -- one locus
+                called from two N-termini. Either a bin split by length class
+                (merge them) or a real alternative start (declare it). It is
+                never two genes.
+  MISSING      a feature the module declares with copy_num that was not called.
   DERIVED_GAP   a CDS was called but its mature peptide / signal peptide was not.
                 Usually means the derived feature covers fewer clusters than its
                 parent, so some genomes get the CDS and nothing else.
@@ -161,14 +167,40 @@ def main():
             findings.append(("DUPLICATE", "/".join(keys),
                              "%s:%d-%d called under %d keys" % (coord[0], coord[1], coord[2], len(keys))))
 
+    # Two keys ending on the same base are one locus called twice from two
+    # N-termini -- a bin that was split by length class, or a real alternative
+    # start. Either way the module must say which: it is never two genes.
+    # The stop is r["end"] on both strands, so group on (contig, end, strand).
+    bystop = defaultdict(list)
+    for r in rows:
+        if r["type"] == "CDS":
+            bystop[(r["contig"], r["end"], r["strand"])].append((r["key"], r["start"]))
+    for (contig, end, strand), hits in bystop.items():
+        if len(hits) > 1 and len({k for k, _ in hits}) > 1:
+            hits.sort(key=lambda t: t[1])
+            findings.append(("SAME_STOP", "/".join(k for k, _ in hits),
+                             "%s one locus ending %d (%s) called from %d starts: %s"
+                             % (contig, end, strand, len(hits),
+                                ", ".join("%s@%d" % (k, s) for k, s in hits))))
+
     for r in rows:
         p = prot.get(r["fid"], "")
         spec = declared.get(r["key"], {})
-        if r["end"] < r["start"]:
-            findings.append(("BOUNDS", r["key"], "end %d < start %d" % (r["end"], r["start"])))
+        # On the minus strand the annotator writes start > end -- that IS the
+        # strand, not a defect. Reversed coordinates are only wrong when they
+        # disagree with the strand column. Read the span through lo/hi so the
+        # off-the-end test works on both strands.
+        lo, hi = min(r["start"], r["end"]), max(r["start"], r["end"])
+        reversed_coords = r["end"] < r["start"]
+        if reversed_coords != (r["strand"] == "-"):
+            findings.append(("BOUNDS", r["key"],
+                             "start %d end %d disagree with strand %s"
+                             % (r["start"], r["end"], r["strand"] or "?")))
         cl = contig_len.get(r["contig"])
-        if cl and r["end"] > cl:
-            findings.append(("BOUNDS", r["key"], "end %d beyond contig length %d" % (r["end"], cl)))
+        if cl and hi > cl:
+            findings.append(("BOUNDS", r["key"], "end %d beyond contig length %d" % (hi, cl)))
+        if lo < 1:
+            findings.append(("BOUNDS", r["key"], "start %d before contig start" % lo))
         if not p:
             continue
         body = p[:-1] if p.endswith("*") else p
