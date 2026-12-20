@@ -1073,7 +1073,26 @@ def report(ex, seqs, outd, out):
                 if f[4] == "no_features_called":
                     sentinel = True
                 continue
-            calls.append(f[6])
+            #  COLUMN 7 IS NO LONGER THE FEATURE NAME. The annotator now
+            #  leaves it blank and names the winning profile in column 17
+            #  ("<Module>.<KEY>.<n>.pssm"), with the annotation string in 18.
+            #  `calls.append(f[6])` therefore filed every CDS under "" --
+            #  measured on AnguillidHerpesvirus, 20 Dec 2026: 1,812 calls over
+            #  15 exemplars, all under a single empty feature name, so the
+            #  coverage report named no feature at all and gen_facts had
+            #  nothing to tabulate. Fall back to the profile column and reduce
+            #  it to the same lowercase key the GTO path emits.
+            name = f[6]
+            if not name and len(f) > 16 and f[16]:
+                prof = f[16].strip()
+                if prof.endswith(".pssm"):
+                    prof = prof[:-5]
+                _m, _d, rest = prof.partition(".")
+                head, dot, tail = rest.rpartition(".")
+                if dot and tail.replace("_", "").isdigit():
+                    rest = head
+                name = rest.lower() or prof
+            calls.append(name)
         #  Three outcomes, not two. A genome that no rep contig matched is
         #  UNROUTED. A genome that routed but whose every profile fell below
         #  threshold is a different animal -- the module reached it and had

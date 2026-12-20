@@ -645,7 +645,11 @@ def main():
               html.escape(claim), where, tail))
 
     if a.standalone:
-        fig = ('<!doctype html><meta charset="utf-8"><title>%s genome map</title>'
+        #  NO <meta charset>: check_artifact_html.py fails any meta that is
+        #  not name="claude:*", because the publisher supplies the document
+        #  head. Every other page generator in the kit opens with doctype +
+        #  title, and the shipped maps of the earlier families do too.
+        fig = ('<!doctype html><title>%s genome map</title>'
                '<style>:root{--built:#2a78d6;--muted:#898781;--warn:#b07d18;'
                'color-scheme:light dark}'
                '@media (prefers-color-scheme:dark){:root{--built:#3987e5;'
