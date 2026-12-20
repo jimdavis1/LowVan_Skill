@@ -124,11 +124,26 @@ def collections_dir(workdir, module):
 
 
 def load_protected(cdir, extra):
-    """Pairs that are near-identical BY DESIGN and must never be judged."""
+    """Pairs that are near-identical BY DESIGN and must never be judged.
+
+    Two shapes are accepted. A bare list of pairs is the original:
+
+        [["CAPSID_MATURATION_PROTEASE", "CAPSID_SCAFFOLD_PROTEIN"], ...]
+
+    An object carrying the same list under "pairs" is also read, and every
+    other key in it is ignored. Protection SUPPRESSES findings, and this file
+    is what a later reader has to reconstruct the decision from, so the
+    evidence for each pair has to be able to live beside it -- JSON has no
+    comments, and a bare list leaves nowhere to write any of it down. The
+    skill asks for that reasoning; this lets the file hold it.
+    """
     pairs = set()
     p = os.path.join(cdir, "protected_pairs.json")
     if os.path.exists(p):
-        for a, b in json.load(open(p)):
+        doc = json.load(open(p))
+        if isinstance(doc, dict):
+            doc = doc.get("pairs", [])
+        for a, b in doc:
             pairs.add((a, b)); pairs.add((b, a))
     for item in extra:
         a, _, b = item.partition(":")
