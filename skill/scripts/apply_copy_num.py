@@ -280,6 +280,10 @@ def main():
     #  and Orthoebolavirus GPC are principal ORFs that happen to be reached by
     #  a frameshift, and they are correctly essential.
     add, drop, keep, blocked, spliced = [], [], [], [], []
+    collide = []
+    import collections as _c
+    shared_anno = _c.Counter(str(x.get("anno", "")) for x in feats.values()
+                             if isinstance(x, dict))
     outofframe = []
     for k, v in sorted(feats.items()):
         frac = raw[k] / routed
@@ -316,6 +320,21 @@ def main():
         #  collide with their non-P paralogue on one ORF.
         if str(v.get("anno", "")).lower().startswith("uncharacterized"):
             spliced.append((k, frac, has))
+            continue
+
+        #  NOR IS A FEATURE WHOSE ANNOTATION STRING IS NOT UNIQUE IN THE MODULE.
+        #
+        #  viral_genome_quality.pl counts calls BY ANNOTATION STRING, not by
+        #  feature. So copy_num 1 on eleven CyprinidHerpesvirus features that
+        #  all read "Membrane protein" asks for one call and gets twenty-two:
+        #  every genome in the module came back flagged "too many HSPs for:
+        #  Membrane protein; Count = 22", 41 good genomes to 0, with nothing
+        #  wrong in the calls themselves. The same shape hit Anguillid (21
+        #  features, one string) and Acipenserid (25 across five strings).
+        #  The constraint is arithmetic, not taxonomic: while the string is
+        #  shared, copy_num on it cannot be satisfied by any genome.
+        if shared_anno.get(str(v.get("anno", "")), 0) > 1:
+            collide.append((k, frac, has, str(v.get("anno", ""))))
             continue
         if k in required:
             (keep if has else add).append((k, frac) if has else (k, frac, sa))
@@ -389,6 +408,15 @@ def main():
     #  alone: it was marked in error and leaving it would keep flagging
     #  genomes the splice vocabulary simply did not reach.
     unmark = [k for k, _f, has in spliced if has]
+    unmark += [k for k, _f, has, _a in collide if has]
+    if collide:
+        print("\n  never marked essential -- the quality step counts calls by")
+        print("  ANNOTATION STRING, and these share one with another feature,")
+        print("  so copy_num on them can never be satisfied:")
+        for k, f, has, an in collide:
+            print("    %-28s %5.1f%% called   anno shared by %d features: %s%s"
+                  % (k, 100 * f, shared_anno[an], an,
+                     "   STRIPPING copy_num" if has else ""))
     if spliced:
         print("\n  never marked essential -- a special feature is emitted by")
         print("  another program, and an uncharacterized one is by definition")
