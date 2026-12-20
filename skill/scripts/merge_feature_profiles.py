@@ -79,11 +79,21 @@ def main():
                              % (src, sd))
         for p in pss:
             num = re.sub(r"\.pssm$", "", os.path.basename(p)).split(".")[-1]
-            fa = os.path.join(sd, "corrected_alis", num + ".fa")
-            if not os.path.exists(fa):
-                fa = os.path.join(sd, "alis", num + ".fa")
-            if not os.path.exists(fa):
-                raise SystemExit("%s profile %s has no alignment beside it"
+            #  A profile that came out of the N-terminal reclustering pass is
+            #  numbered `<n>_<m>` and its alignment is written to
+            #  reclustered_alis/, not corrected_alis/. Looking in only the
+            #  first two directories refused a whole Botourmiaviridae merge --
+            #  31 RdRp orthogroups of one gene -- on a single such profile,
+            #  after the other 30 sources had validated.
+            fa = next((p for p in (os.path.join(sd, "corrected_alis", num + ".fa"),
+                                   os.path.join(sd, "alis", num + ".fa"),
+                                   os.path.join(sd, "reclustered_alis", num + ".fa"),
+                                   os.path.join(sd, "truncated_alis", num + ".fa"))
+                       if os.path.exists(p)), None)
+            if not fa:
+                raise SystemExit("%s profile %s has no alignment beside it "
+                                 "(looked in corrected_alis, alis, "
+                                 "reclustered_alis, truncated_alis)"
                                  % (src, num))
             pairs.append((src, num, p, fa))
 
