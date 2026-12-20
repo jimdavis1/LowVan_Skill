@@ -1,0 +1,78 @@
+{
+ "CyprinidHerpesvirus.1.dna": {
+  "genome_ids": "317878.151.con.0001",
+  "genome_name": "Cyprinid herpesvirus 2 ST-J1"
+ },
+ "CyprinidHerpesvirus.10.dna": {
+  "genome_ids": "180230.330.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 PP3_070411"
+ },
+ "CyprinidHerpesvirus.11.dna": {
+  "genome_ids": "180230.374.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 Cavoy"
+ },
+ "CyprinidHerpesvirus.12.dna": {
+  "genome_ids": "180230.376.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 GZ11-SC"
+ },
+ "CyprinidHerpesvirus.13.dna": {
+  "genome_ids": "180230.382.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 GY-01"
+ },
+ "CyprinidHerpesvirus.14.dna": {
+  "genome_ids": "180230.514.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 MN"
+ },
+ "CyprinidHerpesvirus.15.dna": {
+  "genome_ids": "3050270.12.con.0001",
+  "genome_name": "Cyvirus cyprinidallo2 SS24"
+ },
+ "CyprinidHerpesvirus.16.dna": {
+  "genome_ids": "317858.12.con.0001",
+  "genome_name": "Cyprinid herpesvirus 1 NG-J1"
+ },
+ "CyprinidHerpesvirus.17.dna": {
+  "genome_ids": "317878.15.con.0001",
+  "genome_name": "Cyprinid herpesvirus 2 NL-1"
+ },
+ "CyprinidHerpesvirus.18.dna": {
+  "genome_ids": "317878.61.con.0001",
+  "genome_name": "Cyprinid herpesvirus 2 SY-C1"
+ },
+ "CyprinidHerpesvirus.19.dna": {
+  "genome_ids": "317878.99.con.0001",
+  "genome_name": "Cyprinid herpesvirus 2 YZ-01"
+ },
+ "CyprinidHerpesvirus.2.dna": {
+  "genome_ids": "180230.317.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 FL"
+ },
+ "CyprinidHerpesvirus.3.dna": {
+  "genome_ids": "180230.298.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 KHV-GZ11"
+ },
+ "CyprinidHerpesvirus.4.dna": {
+  "genome_ids": "180230.379.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 M3"
+ },
+ "CyprinidHerpesvirus.5.dna": {
+  "genome_ids": "180230.324.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 J2_101110"
+ },
+ "CyprinidHerpesvirus.6.dna": {
+  "genome_ids": "180230.378.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 T"
+ },
+ "CyprinidHerpesvirus.7.dna": {
+  "genome_ids": "317878.14.con.0001",
+  "genome_name": "Cyprinid herpesvirus 2 NL-2"
+ },
+ "CyprinidHerpesvirus.8.dna": {
+  "genome_ids": "317878.16.con.0001",
+  "genome_name": "Cyprinid herpesvirus 2 NL-3"
+ },
+ "CyprinidHerpesvirus.9.dna": {
+  "genome_ids": "180230.327.con.0001",
+  "genome_name": "Cyprinid herpesvirus 3 I_10_3"
+ }
+}

@@ -68,6 +68,18 @@ def pages_base():
         if m:
             url = m.group(1).strip()
     url = os.environ.get("LOWVAN_PAGES_REMOTE", url)
+    #  AND THE ORIGIN HAS TO BE ON GITHUB. The chained checkouts on this
+    #  machine point kit-new12's origin at the local path
+    #  /Users/jdavis/lowvan_runtime/kit-verify, which matches the pattern
+    #  below and yielded "https://lowvan_runtime.github.io/kit-verify/" --
+    #  so running this from the wrong checkout rewrote 1,227 public links to
+    #  a site that does not exist, with no error. Measured 20 Dec 2026.
+    #  Refuse a remote that is not a GitHub URL instead of inventing a host.
+    if not re.search(r"(^git@github\.com[:/]|//github\.com/)", url):
+        sys.exit("refusing to derive a Pages URL from a non-GitHub origin: %r\n"
+                 "  (%s)\n"
+                 "  Run this in the checkout whose origin IS the GitHub repo, "
+                 "or set LOWVAN_PAGES_REMOTE to that repo URL." % (url, cfg))
     m = re.search(r"[:/]([^/:]+)/([^/]+?)(?:\.git)?$", url)
     if not m:
         sys.exit("cannot derive the Pages URL: no origin remote in %s (got "

@@ -1,0 +1,290 @@
+# Length audit -- CyprinidHerpesvirus
+
+Collections: `work/CyprinidHerpesvirus/collections/CyprinidHerpesvirus`
+
+| feature | n | min | median | max | frag | giant | split | lit | reference |
+|---|---|---|---|---|---|---|---|---|---|
+| `BZIP_JUN` | 1 | 119 | 119 | 119 |  |  |  |  | — |
+| `BZIP_JUN_2` | 1 | 88 | 88 | 88 |  |  |  |  | — |
+| `CAPSID_MATURATION_PROTEASE` | 12 | 682 | 720 | 746 |  |  |  |  | — |
+| `CAPSID_TRIPLEX_SUBUNIT_1` | 5 | 396 | 396 | 401 |  |  |  |  | — |
+| `CAPSID_TRIPLEX_SUBUNIT_2` | 5 | 367 | 370 | 370 |  |  |  |  | — |
+| `DEOXYGUANOSINE_KINASE` | 5 | 232 | 241 | 293 |  |  |  |  | — |
+| `DEOXYURIDINE_TRIPHOSPHATAS` | 8 | 156 | 223 | 280 |  |  |  |  | — |
+| `DNA_PACKAGING_TERMINASE_SU` | 8 | 611 | 788 | 797 |  |  |  |  | — |
+| `DNA_POLYMERASE_CATALYTIC_S` | 6 | 1674 | 1704 | 1709 |  |  |  |  | — |
+| `GLYCOPROTEIN` | 5 | 497 | 505 | 516 |  |  |  |  | — |
+| `HELICASE_PRIMASE_HELICASE` | 9 | 555 | 667 | 671 |  |  |  |  | — |
+| `HELICASE_PRIMASE_PRIMASE_S` | 8 | 814 | 862 | 878 |  |  |  |  | — |
+| `HERPESVIRUS_ENTRY_MEDIATOR` | 4 | 127 | 140 | 166 |  |  |  |  | — |
+| `IG` | 1 | 142 | 142 | 142 |  |  |  |  | — |
+| `INTERLEUKIN_10` | 2 | 134 | 156 | 179 |  |  |  |  | — |
+| `MAJOR_CAPSID_PROTEIN` | 7 | 1262 | 1268 | 1269 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN` | 6 | 192 | 225 | 232 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_10` | 6 | 319 | 321 | 332 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_11` | 10 | 447 | 721 | 736 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_12` | 5 | 290 | 358 | 371 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_12_2` | 6 | 529 | 670 | 719 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_13` | 12 | 2352 | 2353 | 2360 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_14` | 15 | 601 | 686 | 898 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_15` | 3 | 281 | 281 | 287 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_16` | 9 | 272 | 281 | 293 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_17` | 2 | 170 | 170 | 170 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_18` | 4 | 272 | 273 | 273 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_19` | 4 | 101 | 103 | 104 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_2` | 9 | 601 | 605 | 695 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_20` | 7 | 526 | 595 | 596 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_21` | 2 | 219 | 221 | 223 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_22` | 5 | 415 | 427 | 468 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_23` | 4 | 95 | 156 | 233 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_24` | 2 | 226 | 243 | 261 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_25` | 1 | 159 | 159 | 159 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_26` | 2 | 285 | 285 | 285 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_27` | 2 | 214 | 217 | 220 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_28` | 3 | 282 | 282 | 295 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_29` | 4 | 486 | 486 | 486 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_3` | 4 | 253 | 258 | 261 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_30` | 2 | 250 | 250 | 251 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_31` | 5 | 123 | 160 | 175 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_32` | 17 | 562 | 626 | 799 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_33` | 5 | 95 | 119 | 155 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_34` | 4 | 389 | 460 | 497 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_35` | 1 | 201 | 201 | 201 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_36` | 1 | 330 | 330 | 330 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_37` | 1 | 274 | 274 | 274 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_38` | 1 | 577 | 577 | 577 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_39` | 1 | 174 | 174 | 174 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_4` | 5 | 153 | 161 | 162 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_40` | 1 | 282 | 282 | 282 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_5` | 11 | 296 | 307 | 323 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_6` | 8 | 168 | 290 | 303 |  | 1 |  |  | — |
+| `MEMBRANE_PROTEIN_7` | 8 | 530 | 768 | 1072 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_8` | 12 | 1100 | 1480 | 1541 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_9` | 11 | 314 | 419 | 491 |  |  |  |  | — |
+| `MEMBRANE_PROTEIN_ORF30` | 6 | 248 | 313 | 361 |  |  |  |  | — |
+| `OTU` | 10 | 3959 | 3986 | 3986 |  |  |  |  | — |
+| `OTU_2` | 12 | 3399 | 4111 | 4121 |  |  |  |  | — |
+| `OTU_3` | 1 | 3611 | 3611 | 3611 |  |  |  |  | — |
+| `PLAC8` | 3 | 122 | 122 | 122 |  |  |  |  | — |
+| `RIBONUCLEOTIDE_REDUCTASE_S` | 4 | 335 | 338 | 369 |  |  |  |  | — |
+| `RIBONUCLEOTIDE_REDUCTASE_S_2` | 6 | 798 | 806 | 824 |  |  |  |  | — |
+| `RING_HC` | 5 | 218 | 291 | 298 |  |  |  |  | — |
+| `RING_HC_2` | 7 | 603 | 605 | 628 |  |  |  |  | — |
+| `RING_HC_3` | 7 | 636 | 650 | 676 |  |  |  |  | — |
+| `RING_HC_4` | 2 | 488 | 498 | 508 |  |  |  |  | — |
+| `RING_HC_5` | 3 | 438 | 462 | 463 |  |  |  |  | — |
+| `RING_HC_6` | 1 | 453 | 453 | 453 |  |  |  |  | — |
+| `SMC` | 8 | 418 | 438 | 449 |  |  |  |  | — |
+| `SMC_PROK_B` | 1 | 1250 | 1250 | 1250 |  |  |  |  | — |
+| `SPRY_PRY` | 8 | 382 | 449 | 452 |  |  |  |  | — |
+| `S_TKC` | 9 | 405 | 629 | 658 |  |  |  |  | — |
+| `THYMIDINE_KINASE` | 7 | 181 | 214 | 224 |  |  |  |  | — |
+| `THYMIDYLATE_KINASE` | 3 | 232 | 233 | 253 |  |  |  |  | — |
+| `TNFRSF` | 5 | 313 | 345 | 350 |  |  |  |  | — |
+| `TNFRSF1B` | 1 | 609 | 609 | 609 |  |  |  |  | — |
+| `TNFRSF1B_TELEOST` | 1 | 225 | 225 | 225 |  |  |  |  | — |
+| `TNFRSF1B_TELEOST_2` | 1 | 138 | 138 | 138 |  |  |  |  | — |
+| `TRYP_SPC` | 7 | 284 | 365 | 368 |  |  |  |  | — |
+| `UDP_G4E_4_SDR_E` | 9 | 369 | 388 | 405 |  |  |  |  | — |
+| `UNC1` | 6 | 428 | 519 | 539 |  |  |  |  | — |
+| `UNC10` | 5 | 181 | 186 | 192 |  |  |  |  | — |
+| `UNC100` | 1 | 77 | 77 | 77 |  |  |  |  | — |
+| `UNC102` | 1 | 62 | 62 | 62 |  |  |  |  | — |
+| `UNC103` | 1 | 135 | 135 | 135 |  |  |  |  | — |
+| `UNC106` | 14 | 1528 | 1623 | 1626 |  |  |  |  | — |
+| `UNC108` | 4 | 148 | 151 | 151 |  |  |  |  | — |
+| `UNC109` | 5 | 529 | 606 | 606 |  |  |  |  | — |
+| `UNC11` | 4 | 923 | 1024 | 1025 |  |  |  |  | — |
+| `UNC110` | 3 | 273 | 274 | 274 |  |  |  |  | — |
+| `UNC111` | 9 | 239 | 294 | 306 |  |  |  |  | — |
+| `UNC112` | 5 | 422 | 423 | 423 |  |  |  |  | — |
+| `UNC113` | 13 | 691 | 720 | 777 |  |  |  |  | — |
+| `UNC116` | 1 | 99 | 99 | 99 |  |  |  |  | — |
+| `UNC118` | 3 | 155 | 155 | 155 |  |  |  |  | — |
+| `UNC119` | 2 | 117 | 129 | 141 |  |  |  |  | — |
+| `UNC12` | 4 | 143 | 152 | 205 |  |  |  |  | — |
+| `UNC121` | 1 | 490 | 490 | 490 |  |  |  |  | — |
+| `UNC123` | 2 | 155 | 156 | 158 |  |  |  |  | — |
+| `UNC124` | 4 | 205 | 313 | 313 |  |  |  |  | — |
+| `UNC126` | 2 | 339 | 339 | 340 |  |  |  |  | — |
+| `UNC127` | 2 | 324 | 324 | 324 |  |  |  |  | — |
+| `UNC13` | 12 | 258 | 272 | 350 |  |  |  |  | — |
+| `UNC130` | 4 | 263 | 264 | 265 |  |  |  |  | — |
+| `UNC136` | 3 | 169 | 170 | 170 |  |  |  |  | — |
+| `UNC138` | 8 | 238 | 318 | 359 |  |  |  |  | — |
+| `UNC14` | 4 | 208 | 230 | 237 |  |  |  |  | — |
+| `UNC140` | 9 | 112 | 173 | 195 |  |  |  |  | — |
+| `UNC141` | 9 | 338 | 489 | 512 |  |  |  |  | — |
+| `UNC142` | 7 | 539 | 543 | 559 |  |  |  |  | — |
+| `UNC143` | 1 | 91 | 91 | 91 |  |  |  |  | — |
+| `UNC145` | 4 | 599 | 599 | 600 |  |  |  |  | — |
+| `UNC146` | 8 | 414 | 441 | 442 |  |  |  |  | — |
+| `UNC147` | 5 | 1235 | 1236 | 1244 |  |  |  |  | — |
+| `UNC149` | 2 | 136 | 150 | 165 |  |  |  |  | — |
+| `UNC15` | 3 | 233 | 236 | 262 |  |  |  |  | — |
+| `UNC150` | 4 | 196 | 217 | 221 |  |  |  |  | — |
+| `UNC151` | 8 | 306 | 360 | 362 |  |  |  |  | — |
+| `UNC153` | 6 | 162 | 223 | 280 |  |  |  |  | — |
+| `UNC155` | 5 | 244 | 318 | 344 |  |  |  |  | — |
+| `UNC156` | 7 | 1262 | 1401 | 1414 |  |  |  |  | — |
+| `UNC157` | 8 | 995 | 1003 | 1020 |  |  |  |  | — |
+| `UNC158` | 8 | 746 | 754 | 768 |  |  |  |  | — |
+| `UNC159` | 4 | 166 | 210 | 263 |  |  |  |  | — |
+| `UNC16` | 16 | 760 | 832 | 856 |  |  |  |  | — |
+| `UNC161` | 3 | 205 | 214 | 223 |  |  |  |  | — |
+| `UNC162` | 8 | 531 | 568 | 602 |  |  |  |  | — |
+| `UNC163` | 2 | 214 | 215 | 217 |  |  |  |  | — |
+| `UNC164` | 1 | 112 | 112 | 112 |  |  |  |  | — |
+| `UNC166` | 1 | 32 | 32 | 32 |  |  |  |  | — |
+| `UNC167` | 2 | 65 | 67 | 70 |  |  |  |  | — |
+| `UNC168` | 1 | 70 | 70 | 70 |  |  |  |  | — |
+| `UNC169` | 2 | 77 | 79 | 81 |  |  |  |  | — |
+| `UNC17` | 6 | 805 | 817 | 829 |  |  |  |  | — |
+| `UNC170` | 1 | 35 | 35 | 35 |  |  |  |  | — |
+| `UNC171` | 1 | 54 | 54 | 54 |  |  |  |  | — |
+| `UNC173` | 1 | 90 | 90 | 90 |  |  |  |  | — |
+| `UNC174` | 1 | 62 | 62 | 62 |  |  |  |  | — |
+| `UNC175` | 1 | 72 | 72 | 72 |  |  |  |  | — |
+| `UNC176` | 1 | 71 | 71 | 71 |  |  |  |  | — |
+| `UNC177` | 2 | 81 | 81 | 81 |  |  |  |  | — |
+| `UNC178` | 1 | 127 | 127 | 127 |  |  |  |  | — |
+| `UNC179` | 1 | 162 | 162 | 162 |  |  |  |  | — |
+| `UNC18` | 3 | 224 | 228 | 228 |  |  |  |  | — |
+| `UNC180` | 1 | 32 | 32 | 32 |  |  |  |  | — |
+| `UNC181` | 1 | 48 | 48 | 48 |  |  |  |  | — |
+| `UNC182` | 1 | 54 | 54 | 54 |  |  |  |  | — |
+| `UNC183` | 1 | 90 | 90 | 90 |  |  |  |  | — |
+| `UNC184` | 2 | 95 | 126 | 157 |  |  |  |  | — |
+| `UNC185` | 1 | 50 | 50 | 50 |  |  |  |  | — |
+| `UNC186` | 1 | 61 | 61 | 61 |  |  |  |  | — |
+| `UNC187` | 2 | 100 | 101 | 102 |  |  |  |  | — |
+| `UNC188` | 1 | 89 | 89 | 89 |  |  |  |  | — |
+| `UNC189` | 1 | 36 | 36 | 36 |  |  |  |  | — |
+| `UNC19` | 5 | 249 | 255 | 267 |  |  |  |  | — |
+| `UNC190` | 2 | 334 | 334 | 334 |  |  |  |  | — |
+| `UNC191` | 1 | 227 | 227 | 227 |  |  |  |  | — |
+| `UNC193` | 1 | 179 | 179 | 179 |  |  |  |  | — |
+| `UNC194` | 1 | 216 | 216 | 216 |  |  |  |  | — |
+| `UNC198` | 1 | 783 | 783 | 783 |  |  |  |  | — |
+| `UNC199` | 1 | 457 | 457 | 457 |  |  |  |  | — |
+| `UNC2` | 2 | 647 | 647 | 647 |  |  |  |  | — |
+| `UNC20` | 11 | 562 | 637 | 668 |  |  |  |  | — |
+| `UNC200` | 1 | 679 | 679 | 679 |  |  |  |  | — |
+| `UNC203` | 2 | 73 | 79 | 86 |  |  |  |  | — |
+| `UNC204` | 1 | 194 | 194 | 194 |  |  |  |  | — |
+| `UNC205` | 1 | 822 | 822 | 822 |  |  |  |  | — |
+| `UNC207` | 2 | 178 | 178 | 179 |  |  |  |  | — |
+| `UNC208` | 1 | 298 | 298 | 298 |  |  |  |  | — |
+| `UNC209` | 2 | 135 | 151 | 167 |  |  |  |  | — |
+| `UNC211` | 2 | 540 | 560 | 581 |  |  |  |  | — |
+| `UNC212` | 1 | 245 | 245 | 245 |  |  |  |  | — |
+| `UNC213` | 1 | 221 | 221 | 221 |  |  |  |  | — |
+| `UNC214` | 1 | 88 | 88 | 88 |  |  |  |  | — |
+| `UNC217` | 1 | 78 | 78 | 78 |  |  |  |  | — |
+| `UNC218` | 1 | 194 | 194 | 194 |  |  |  |  | — |
+| `UNC219` | 1 | 203 | 203 | 203 |  |  |  |  | — |
+| `UNC22` | 9 | 453 | 567 | 625 |  |  |  |  | — |
+| `UNC223` | 1 | 121 | 121 | 121 |  |  |  |  | — |
+| `UNC226` | 1 | 465 | 465 | 465 |  |  |  |  | — |
+| `UNC228` | 1 | 138 | 138 | 138 |  |  |  |  | — |
+| `UNC23` | 3 | 234 | 236 | 245 |  |  |  |  | — |
+| `UNC230` | 1 | 132 | 132 | 132 |  |  |  |  | — |
+| `UNC233` | 1 | 299 | 299 | 299 |  |  |  |  | — |
+| `UNC236` | 1 | 64 | 64 | 64 |  |  |  |  | — |
+| `UNC239` | 2 | 280 | 281 | 283 |  |  |  |  | — |
+| `UNC24` | 9 | 476 | 522 | 528 |  |  |  |  | — |
+| `UNC242` | 1 | 129 | 129 | 129 |  |  |  |  | — |
+| `UNC243` | 1 | 460 | 460 | 460 |  |  |  |  | — |
+| `UNC246` | 1 | 1286 | 1286 | 1286 |  |  |  |  | — |
+| `UNC249` | 1 | 160 | 160 | 160 |  |  |  |  | — |
+| `UNC25` | 8 | 216 | 227 | 229 |  |  |  |  | — |
+| `UNC250` | 1 | 104 | 104 | 104 |  |  |  |  | — |
+| `UNC26` | 6 | 425 | 465 | 477 |  |  |  |  | — |
+| `UNC27` | 13 | 1348 | 2102 | 2117 |  |  |  |  | — |
+| `UNC28` | 10 | 523 | 651 | 732 |  |  |  |  | — |
+| `UNC29` | 8 | 156 | 215 | 231 |  |  |  |  | — |
+| `UNC3` | 3 | 189 | 193 | 194 |  |  |  |  | — |
+| `UNC30` | 9 | 118 | 142 | 144 |  |  |  |  | — |
+| `UNC31` | 8 | 1416 | 1525 | 1535 |  |  |  |  | — |
+| `UNC32` | 10 | 738 | 760 | 773 |  |  |  |  | — |
+| `UNC33` | 12 | 1076 | 1106 | 1163 |  |  |  |  | — |
+| `UNC36` | 12 | 207 | 285 | 302 |  |  |  |  | — |
+| `UNC37` | 7 | 629 | 660 | 745 |  |  |  |  | — |
+| `UNC38` | 13 | 925 | 1041 | 1167 |  |  |  |  | — |
+| `UNC39` | 6 | 332 | 336 | 459 |  |  |  |  | — |
+| `UNC4` | 6 | 260 | 289 | 293 |  |  |  |  | — |
+| `UNC40` | 9 | 294 | 447 | 449 |  |  |  |  | — |
+| `UNC41` | 6 | 194 | 218 | 219 |  |  |  |  | — |
+| `UNC42` | 5 | 257 | 270 | 314 |  |  |  |  | — |
+| `UNC43` | 4 | 364 | 382 | 385 |  |  |  |  | — |
+| `UNC44` | 3 | 288 | 315 | 336 |  |  |  |  | — |
+| `UNC45` | 8 | 1574 | 1593 | 1622 |  |  |  |  | — |
+| `UNC46` | 5 | 104 | 114 | 136 |  |  |  |  | — |
+| `UNC48` | 4 | 202 | 205 | 216 |  |  |  |  | — |
+| `UNC49` | 13 | 299 | 485 | 493 |  |  |  |  | — |
+| `UNC5` | 7 | 403 | 437 | 442 |  |  |  |  | — |
+| `UNC50` | 14 | 1149 | 1357 | 1360 |  |  |  |  | — |
+| `UNC51` | 9 | 593 | 854 | 897 |  |  |  |  | — |
+| `UNC52` | 7 | 495 | 553 | 555 |  |  |  |  | — |
+| `UNC53` | 2 | 62 | 70 | 78 |  |  |  |  | — |
+| `UNC54` | 9 | 312 | 418 | 434 |  |  |  |  | — |
+| `UNC56` | 3 | 181 | 184 | 188 |  |  |  |  | — |
+| `UNC58` | 7 | 493 | 565 | 572 |  |  |  |  | — |
+| `UNC59` | 19 | 700 | 877 | 892 |  |  |  |  | — |
+| `UNC60` | 6 | 196 | 239 | 298 |  |  |  |  | — |
+| `UNC62` | 10 | 389 | 399 | 417 |  |  |  |  | — |
+| `UNC63` | 3 | 256 | 322 | 323 |  |  |  |  | — |
+| `UNC64` | 5 | 586 | 692 | 769 |  |  |  |  | — |
+| `UNC65` | 14 | 596 | 722 | 823 |  |  |  |  | — |
+| `UNC66` | 2 | 110 | 110 | 110 |  |  |  |  | — |
+| `UNC67` | 4 | 320 | 328 | 328 |  |  |  |  | — |
+| `UNC68` | 5 | 806 | 808 | 870 |  |  |  |  | — |
+| `UNC69` | 4 | 579 | 581 | 585 |  |  |  |  | — |
+| `UNC7` | 8 | 879 | 892 | 908 |  |  |  |  | — |
+| `UNC70` | 7 | 763 | 836 | 839 |  |  |  |  | — |
+| `UNC72` | 4 | 289 | 289 | 330 |  |  |  |  | — |
+| `UNC74` | 2 | 378 | 438 | 498 |  |  |  |  | — |
+| `UNC75` | 2 | 143 | 146 | 149 |  |  |  |  | — |
+| `UNC76` | 14 | 492 | 622 | 661 |  |  |  |  | — |
+| `UNC77` | 16 | 847 | 871 | 900 |  |  |  |  | — |
+| `UNC78` | 2 | 110 | 111 | 113 |  |  |  |  | — |
+| `UNC79` | 4 | 119 | 120 | 127 |  |  |  |  | — |
+| `UNC81` | 2 | 91 | 92 | 94 |  |  |  |  | — |
+| `UNC82` | 3 | 256 | 257 | 257 |  |  |  |  | — |
+| `UNC83` | 5 | 674 | 674 | 676 |  |  |  |  | — |
+| `UNC86` | 3 | 214 | 309 | 311 |  |  |  |  | — |
+| `UNC87` | 4 | 595 | 598 | 603 |  |  |  |  | — |
+| `UNC88` | 3 | 170 | 172 | 176 |  |  |  |  | — |
+| `UNC91` | 5 | 223 | 238 | 248 |  |  |  |  | — |
+| `UNC93` | 17 | 741 | 886 | 893 |  |  |  |  | — |
+| `UNC94` | 2 | 367 | 367 | 367 |  |  |  |  | — |
+| `UNC96` | 1 | 392 | 392 | 392 |  |  |  |  | — |
+| `UNC97` | 2 | 188 | 188 | 188 |  |  |  |  | — |
+| `UNC98` | 11 | 1062 | 1454 | 1463 |  |  |  |  | — |
+| `UNC99` | 14 | 267 | 324 | 355 |  |  |  |  | — |
+| `URACIL_DNA_GLYCOSYLASE` | 5 | 293 | 317 | 321 |  |  |  |  | — |
+| `WCAG` | 4 | 340 | 350 | 358 |  |  |  |  | — |
+| `YHAN` | 10 | 2250 | 2263 | 2273 |  |  |  |  | — |
+| `YHAN_2` | 11 | 2015 | 2023 | 2027 |  |  |  |  | — |
+| `ZALPHA` | 1 | 125 | 125 | 125 |  |  |  |  | — |
+
+## Features with no literature range (263)
+
+Not a defect. It records that these have been checked for internal
+consistency only, so that what is verified stays distinguishable
+from what has merely not failed yet.
+
+`BZIP_JUN`, `BZIP_JUN_2`, `CAPSID_MATURATION_PROTEASE`, `CAPSID_TRIPLEX_SUBUNIT_1`, `CAPSID_TRIPLEX_SUBUNIT_2`, `DEOXYGUANOSINE_KINASE`, `DEOXYURIDINE_TRIPHOSPHATAS`, `DNA_PACKAGING_TERMINASE_SU`, `DNA_POLYMERASE_CATALYTIC_S`, `GLYCOPROTEIN`, `HELICASE_PRIMASE_HELICASE`, `HELICASE_PRIMASE_PRIMASE_S`, `HERPESVIRUS_ENTRY_MEDIATOR`, `IG`, `INTERLEUKIN_10`, `MAJOR_CAPSID_PROTEIN`, `MEMBRANE_PROTEIN`, `MEMBRANE_PROTEIN_10`, `MEMBRANE_PROTEIN_11`, `MEMBRANE_PROTEIN_12`, `MEMBRANE_PROTEIN_12_2`, `MEMBRANE_PROTEIN_13`, `MEMBRANE_PROTEIN_14`, `MEMBRANE_PROTEIN_15`, `MEMBRANE_PROTEIN_16`, `MEMBRANE_PROTEIN_17`, `MEMBRANE_PROTEIN_18`, `MEMBRANE_PROTEIN_19`, `MEMBRANE_PROTEIN_2`, `MEMBRANE_PROTEIN_20`, `MEMBRANE_PROTEIN_21`, `MEMBRANE_PROTEIN_22`, `MEMBRANE_PROTEIN_23`, `MEMBRANE_PROTEIN_24`, `MEMBRANE_PROTEIN_25`, `MEMBRANE_PROTEIN_26`, `MEMBRANE_PROTEIN_27`, `MEMBRANE_PROTEIN_28`, `MEMBRANE_PROTEIN_29`, `MEMBRANE_PROTEIN_3`, `MEMBRANE_PROTEIN_30`, `MEMBRANE_PROTEIN_31`, `MEMBRANE_PROTEIN_32`, `MEMBRANE_PROTEIN_33`, `MEMBRANE_PROTEIN_34`, `MEMBRANE_PROTEIN_35`, `MEMBRANE_PROTEIN_36`, `MEMBRANE_PROTEIN_37`, `MEMBRANE_PROTEIN_38`, `MEMBRANE_PROTEIN_39`, `MEMBRANE_PROTEIN_4`, `MEMBRANE_PROTEIN_40`, `MEMBRANE_PROTEIN_5`, `MEMBRANE_PROTEIN_6`, `MEMBRANE_PROTEIN_7`, `MEMBRANE_PROTEIN_8`, `MEMBRANE_PROTEIN_9`, `MEMBRANE_PROTEIN_ORF30`, `OTU`, `OTU_2`, `OTU_3`, `PLAC8`, `RIBONUCLEOTIDE_REDUCTASE_S`, `RIBONUCLEOTIDE_REDUCTASE_S_2`, `RING_HC`, `RING_HC_2`, `RING_HC_3`, `RING_HC_4`, `RING_HC_5`, `RING_HC_6`, `SMC`, `SMC_PROK_B`, `SPRY_PRY`, `S_TKC`, `THYMIDINE_KINASE`, `THYMIDYLATE_KINASE`, `TNFRSF`, `TNFRSF1B`, `TNFRSF1B_TELEOST`, `TNFRSF1B_TELEOST_2`, `TRYP_SPC`, `UDP_G4E_4_SDR_E`, `UNC1`, `UNC10`, `UNC100`, `UNC102`, `UNC103`, `UNC106`, `UNC108`, `UNC109`, `UNC11`, `UNC110`, `UNC111`, `UNC112`, `UNC113`, `UNC116`, `UNC118`, `UNC119`, `UNC12`, `UNC121`, `UNC123`, `UNC124`, `UNC126`, `UNC127`, `UNC13`, `UNC130`, `UNC136`, `UNC138`, `UNC14`, `UNC140`, `UNC141`, `UNC142`, `UNC143`, `UNC145`, `UNC146`, `UNC147`, `UNC149`, `UNC15`, `UNC150`, `UNC151`, `UNC153`, `UNC155`, `UNC156`, `UNC157`, `UNC158`, `UNC159`, `UNC16`, `UNC161`, `UNC162`, `UNC163`, `UNC164`, `UNC166`, `UNC167`, `UNC168`, `UNC169`, `UNC17`, `UNC170`, `UNC171`, `UNC173`, `UNC174`, `UNC175`, `UNC176`, `UNC177`, `UNC178`, `UNC179`, `UNC18`, `UNC180`, `UNC181`, `UNC182`, `UNC183`, `UNC184`, `UNC185`, `UNC186`, `UNC187`, `UNC188`, `UNC189`, `UNC19`, `UNC190`, `UNC191`, `UNC193`, `UNC194`, `UNC198`, `UNC199`, `UNC2`, `UNC20`, `UNC200`, `UNC203`, `UNC204`, `UNC205`, `UNC207`, `UNC208`, `UNC209`, `UNC211`, `UNC212`, `UNC213`, `UNC214`, `UNC217`, `UNC218`, `UNC219`, `UNC22`, `UNC223`, `UNC226`, `UNC228`, `UNC23`, `UNC230`, `UNC233`, `UNC236`, `UNC239`, `UNC24`, `UNC242`, `UNC243`, `UNC246`, `UNC249`, `UNC25`, `UNC250`, `UNC26`, `UNC27`, `UNC28`, `UNC29`, `UNC3`, `UNC30`, `UNC31`, `UNC32`, `UNC33`, `UNC36`, `UNC37`, `UNC38`, `UNC39`, `UNC4`, `UNC40`, `UNC41`, `UNC42`, `UNC43`, `UNC44`, `UNC45`, `UNC46`, `UNC48`, `UNC49`, `UNC5`, `UNC50`, `UNC51`, `UNC52`, `UNC53`, `UNC54`, `UNC56`, `UNC58`, `UNC59`, `UNC60`, `UNC62`, `UNC63`, `UNC64`, `UNC65`, `UNC66`, `UNC67`, `UNC68`, `UNC69`, `UNC7`, `UNC70`, `UNC72`, `UNC74`, `UNC75`, `UNC76`, `UNC77`, `UNC78`, `UNC79`, `UNC81`, `UNC82`, `UNC83`, `UNC86`, `UNC87`, `UNC88`, `UNC91`, `UNC93`, `UNC94`, `UNC96`, `UNC97`, `UNC98`, `UNC99`, `URACIL_DNA_GLYCOSYLASE`, `WCAG`, `YHAN`, `YHAN_2`, `ZALPHA`
+
+## Findings
+
+**Unresolved: 0.**
+
+## Signed off (1)
+
+Checked and accepted, with the reason. These still describe the
+collections -- they are not suppressed, only answered.
+
+| kind | feature | member | measurement | why it is correct |
+|---|---|---|---|---|
+| GIANT | `MEMBRANE_PROTEIN_6` | fig|317878.16.peg.77 | 284 aa vs 317878 median 170 | Measured, not a length outlier: covered end to end -- residues 1-168 at 100% identity against the 168-170 aa members, 1-282 at 68% against a 297 aa member. The bin holds two length classes and this member spans both. |

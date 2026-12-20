@@ -1,0 +1,38 @@
+{
+ "AnguillidHerpesvirus.1.dna": {
+  "genome_ids": "150286.51.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 HVA_LucGFP"
+ },
+ "AnguillidHerpesvirus.2.dna": {
+  "genome_ids": "150286.21.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 500138"
+ },
+ "AnguillidHerpesvirus.3.dna": {
+  "genome_ids": "150286.49.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 DK3_LucGFP"
+ },
+ "AnguillidHerpesvirus.4.dna": {
+  "genome_ids": "150286.52.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 UK_LucGFP"
+ },
+ "AnguillidHerpesvirus.5.dna": {
+  "genome_ids": "150286.33.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 DK-2008-50-66-1"
+ },
+ "AnguillidHerpesvirus.6.dna": {
+  "genome_ids": "150286.36.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 DK-206116-1"
+ },
+ "AnguillidHerpesvirus.7.dna": {
+  "genome_ids": "150286.40.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 FC2021"
+ },
+ "AnguillidHerpesvirus.8.dna": {
+  "genome_ids": "150286.53.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 UK"
+ },
+ "AnguillidHerpesvirus.9.dna": {
+  "genome_ids": "150286.62.con.0001",
+  "genome_name": "Anguillid herpesvirus 1 NF2025"
+ }
+}

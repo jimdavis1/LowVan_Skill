@@ -1,0 +1,22 @@
+{
+ "IctaluridHerpesvirus.1.dna": {
+  "genome_ids": "10401.31.con.0001",
+  "genome_name": "Ictalurid herpesvirus 1 Auburn 1"
+ },
+ "IctaluridHerpesvirus.2.dna": {
+  "genome_ids": "508441.8.con.0001",
+  "genome_name": "black bullhead herpesvirus 760/94"
+ },
+ "IctaluridHerpesvirus.3.dna": {
+  "genome_ids": "10401.4.con.0001",
+  "genome_name": "Ictalurid herpesvirus 1 IcHV1-JS01"
+ },
+ "IctaluridHerpesvirus.4.dna": {
+  "genome_ids": "10401.40.con.0001",
+  "genome_name": "Ictalurid herpesvirus 1 S98-675"
+ },
+ "IctaluridHerpesvirus.5.dna": {
+  "genome_ids": "1862332.4.con.0001",
+  "genome_name": "Silurid herpesvirus 1 KRB14001"
+ }
+}
