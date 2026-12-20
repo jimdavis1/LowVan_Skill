@@ -1080,3 +1080,47 @@ index a ~235 kb Cytomegalovirus genome peaks at 127-140 MB and takes about 19 s
 
 When the memory blows up, suspect the index before the genome: one genome
 was fine and three were not, and every one of them is fine on a clean build.
+
+## The duplicate-call gate was blind to any two features sharing an annotation string
+
+`qc_duplicate_calls.py` is what the skill's definition of done rests on —
+"the held-out panel reports **0 duplicates**". Until 20 Dec 2026 it keyed every
+call by its annotation string rather than by its feature key:
+
+```python
+a2k = {v["anno"]: k for k, v in blk["features"].items()}
+```
+
+Features are *allowed* to share a string, and by convention they do: every
+uncharacterized lineage-specific feature emits
+`Uncharacterized lineage-specific protein`. That dict collapses them to one
+entry, last writer winning, and the `k2 == k` guard in the nesting loop then
+treats the pair as one feature and skips it. Two features sharing a string
+could not be reported as colliding, however completely they overlapped.
+
+Measured on CyprinidHerpesvirus: **265 features, 21 distinct annotation
+strings, 244 features invisible to the gate** — 205 of them under that one
+generic string.
+
+What it was hiding, on the four Alloherpesviridae modules:
+
+| module | reported before | reported after |
+|---|---|---|
+| Acipenserid | 0 | 3 |
+| Anguillid | 1 | 1 |
+| Ictalurid | 0 | 2 |
+| Cyprinid | **0** | **12** |
+
+Eight of Cyprinid's twelve fire on 100% of their calls. `PLAC8` is called
+inside `UNC209` on 98% of 41 genomes and `MEMBRANE_PROTEIN_3` inside `UNC2` on
+98%; neither had ever been reported. `validate_calls` had independently found
+three of them as `SAME_STOP` pairs, and the disagreement between the two tools
+is what exposed this — a clean report from one checker beside a finding from
+another is a reason to doubt the checker, not the finding.
+
+The fix keys on the LOWVAN `family_assignments` entry, falling back to the
+annotation string only when a call carries no assignment.
+
+**Any module shipped before this date may carry undetected duplicate calls**,
+and the ones at risk are exactly those with many `UNC` features. Re-running the
+gate costs seconds and needs no rebuild.

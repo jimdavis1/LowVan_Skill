@@ -142,7 +142,30 @@ def main():
             expected.add((c.strip(), par.strip()))
 
     blk = json.load(open(a.json))[a.module]
+    #  Key a call by its LOWVAN family assignment, NOT by its annotation
+    #  string.  Two features are allowed to share a string -- every UNC
+    #  feature emits "Uncharacterized lineage-specific protein" -- and an
+    #  anno->key dict collapses them to one entry, last writer winning.  The
+    #  "k2 == k" guard below then treats the pair as one feature and skips it,
+    #  so a collision between any two of them is undetectable.  Measured on
+    #  CyprinidHerpesvirus, 20 Dec 2026: 265 features, 21 distinct strings,
+    #  244 features invisible to this gate, including all three same-stop
+    #  pairs validate_calls had already reported.
     a2k = {v["anno"]: k for k, v in blk["features"].items()}
+
+    def keyof(f):
+        for fa in (f.get("family_assignments") or []):
+            if fa and fa[0] == "LOWVAN" and str(fa[1]).startswith(a.module + "."):
+                #  Module.FEAT.cluster.pssm -> FEAT
+                p = str(fa[1]).split(".")
+                if len(p) > 2 and p[-1] == "pssm":
+                    p = p[:-1]
+                if len(p) > 2 and p[-1].isdigit():
+                    p = p[:-1]
+                k = ".".join(p[1:])
+                if k in blk["features"]:
+                    return k
+        return a2k.get(f.get("function") or "")
 
     exact = collections.Counter()
     nested = collections.Counter()
@@ -163,7 +186,7 @@ def main():
         #  reported them as one feature emitted twice on identical
         #  coordinates, in 5 of 33 Deltaretrovirus genomes, when the published
         #  annotation gives them separate accessions.
-        fs = [(a2k.get(f.get("function") or ""), span(f),
+        fs = [(keyof(f), span(f),
                tuple(tuple(x) for x in (f.get("location") or [[None]])),
                exon_frames(f.get("location")))
               for f in (d.get("features") or [])]
