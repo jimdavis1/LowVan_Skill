@@ -17,6 +17,7 @@ per-taxon tables below carry the dates and the source paths.
 
 | taxon | collapse | registry | saturation | audit | map |
 |---|---|---|---|---|---|
+| **AcipenseridHerpesvirus** | [src only](reports/acipenseridherpesvirus-string-collapse.html) | [src only](reports/acipenseridherpesvirus-pssm-registry.html) | [src only](reports/acipenseridherpesvirus-vocabulary-saturation.html) | [src only](reports/acipenseridherpesvirus-coverage-audit.html) | [src only](reports/acipenseridherpesvirus-genome-map.html) |
 | **Aglavirus** | [live](https://claude.ai/artifact/LkmRra1NbRvXAa3dHdE8cF) | [live](https://claude.ai/artifact/ER7bNaYXgkb5naSmyNVuJs) | [live](https://claude.ai/artifact/AHjhfFbRJdohtBjcmuKY35) | [live](https://claude.ai/artifact/HDXbKZvjxFTnx8URjPsBRM) | [live](https://claude.ai/artifact/CiCUpGt3jF5JZMMSfWwB4g) |
 | **Allexivirus** | [live](https://claude.ai/artifact/Nod4NnVCU3arrmBqiTPh1J) | [live](https://claude.ai/artifact/PR148JCFeHCx5rsiqSPe8d) | [live](https://claude.ai/artifact/S5H57Gg1N2DECvutD8JBTS) | [live](https://claude.ai/artifact/KAyMy13QTKUsFASLRsoTwo) | — |
 | **Alongshan Virus** | [live](https://claude.ai/artifact/6JwekeFY36RbLeZLy3ePoG) | [live](https://claude.ai/artifact/VvPMuPt7FLUb68Y948h4e8) | [live](https://claude.ai/artifact/Fhtd9CfC2WS8bGKrjUJ1gF) | [live](https://claude.ai/artifact/McSQVDBvHv7QBb8GEiCZdK) | [live](https://claude.ai/artifact/Jh7QmEUHHbJNpAVuzNiYxf) |
@@ -28,6 +29,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Alphatorquevirus** | [src only](reports/alphatorquevirus-string-collapse.html) | [src only](reports/alphatorquevirus-pssm-registry.html) | [src only](reports/alphatorquevirus-vocabulary-saturation.html) | [src only](reports/alphatorquevirus-coverage-audit.html) | [src only](reports/alphatorquevirus-genome-map.html) |
 | **Amdoparvovirus** | [live](https://claude.ai/artifact/PxHeyoB1J2JS6gzPKkpeX7) | [src only](reports/amdoparvovirus-pssm-registry.html) | [src only](reports/amdoparvovirus-vocabulary-saturation.html) | [live](https://claude.ai/artifact/DwDcB9syhWAQRbzMP5BB9o) | [src only](reports/amdoparvovirus-genome-map.html) |
 | **Ampelovirus** | [live](https://claude.ai/artifact/V77bT21KMdY3A773D7cujf) | [live](https://claude.ai/artifact/PrU3CcqcRtYUGq4Jb8ej8H) | [live](https://claude.ai/artifact/MZUpPrD6pMqZv896inLPdm) | [live](https://claude.ai/artifact/WmyppgnifhqgPwp1Fd11KL) | — |
+| **AnguillidHerpesvirus** | [src only](reports/anguillidherpesvirus-string-collapse.html) | [src only](reports/anguillidherpesvirus-pssm-registry.html) | [src only](reports/anguillidherpesvirus-vocabulary-saturation.html) | [src only](reports/anguillidherpesvirus-coverage-audit.html) | [src only](reports/anguillidherpesvirus-genome-map.html) |
 | **Aphthovirus** | [live](https://claude.ai/artifact/KdaADibFPANEzfuUFHPFKn) | [live](https://claude.ai/artifact/9tbrUrJKKq41HT6MS88stL) | [live](https://claude.ai/artifact/VG7VGspxEMqfRJvTUNJwzo) | [live](https://claude.ai/artifact/1ZtduTvq8yXtbpb1CxTyex) | — |
 | **Arteriviridae** | [live](https://claude.ai/artifact/9L9ihMnmNdeis1FfyGhb3A) | [live](https://claude.ai/artifact/AXrctUeYQb3BeGq7mmv43N) | [live](https://claude.ai/artifact/DWKLpXVvF5uWNo9vWiKtZe) | [live](https://claude.ai/artifact/93XQEJx2Jx2C8rcQN7JcGy) | [src only](reports/arteriviridae-genome-map.html) |
 | **Asfarviridae** | [live](https://claude.ai/artifact/2rbhL3fdKwjAmibMq5faEb) | [live](https://claude.ai/artifact/KSweerJERB9smM1KaVmdME) | [live](https://claude.ai/artifact/99T3vyPHRq4BhykKhyexJ5) | [live](https://claude.ai/artifact/8d6DBRc5zQepVGQeTSLUMS) | [live](https://claude.ai/artifact/CheLckKMH4uZTtE7m2pZyu) |
@@ -61,6 +63,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Crinivirus** | [live](https://claude.ai/artifact/9vSCiWfRo6gZzrfYcvWzYQ) | [live](https://claude.ai/artifact/NvZDJv9BTWvY2B4dz1F1dQ) | [live](https://claude.ai/artifact/FNs7pvEmyyGY3KjHdooNV1) | [live](https://claude.ai/artifact/8sUQEueUJmA6CkFU4nziGF) | — |
 | **Crocodylidpoxvirus** | [live](https://claude.ai/artifact/UuFAqwjySpmfumGPGuyMtC) | [live](https://claude.ai/artifact/UPciYAnuRimAL1mrJAdEU8) | [live](https://claude.ai/artifact/YKN57JJPXYwZWtUEfDowo7) | [live](https://claude.ai/artifact/R246QtKcrbgrsBsT1EgDPa) | [src only](reports/crocodylidpoxvirus-genome-map.html) |
 | **Cyclovirus** | [live](https://claude.ai/artifact/GpqetyKGgaDZwrXhkKCjwu) | [live](https://claude.ai/artifact/J8G91Ny4VC74HDVtf39S7i) | [live](https://claude.ai/artifact/83CX8ymhveWaBXuw4rv2Fd) | [live](https://claude.ai/artifact/WMG6D5DmyhFxwNe9kWXbxV) | [live](https://claude.ai/artifact/K8duaQ4X5M4VH7LPrwrUZV) |
+| **CyprinidHerpesvirus** | [src only](reports/cyprinidherpesvirus-string-collapse.html) | [src only](reports/cyprinidherpesvirus-pssm-registry.html) | [src only](reports/cyprinidherpesvirus-vocabulary-saturation.html) | [src only](reports/cyprinidherpesvirus-coverage-audit.html) | [src only](reports/cyprinidherpesvirus-genome-map.html) |
 | **Cytomegalovirus** | [live](https://claude.ai/artifact/W39u8fuZQJofewvVxzpx1L) | [live](https://claude.ai/artifact/WuHchDfL7K9jw1RHyjGKUW) | [live](https://claude.ai/artifact/U8iziLrCzC55ALY45nLopa) | [live](https://claude.ai/artifact/KRoyVFXygMuom8PxigyLBT) | [live](https://claude.ai/artifact/NxSqtutXUjKjYU8RpAaAWG) |
 | **Deltapapillomavirus** | [live](https://claude.ai/artifact/QGWtAfjoDwPXE2S55vdunD) | [live](https://claude.ai/artifact/JcBYKmDtnMMfX7c25oRYAa) | [live](https://claude.ai/artifact/RkKPFa1QM4z5xsxzCBpbHp) | [live](https://claude.ai/artifact/9FS6gDAqbYa9ZJ3pWfqdTC) | — |
 | **Deltapolyomavirus** | [live](https://claude.ai/artifact/MWqM22auBzDkPhzCd54ozE) | [live](https://claude.ai/artifact/JrDdrkht1JGZaeuATJnaD6) | [live](https://claude.ai/artifact/PaNQZmMqabwg67sSmZ4mTd) | [live](https://claude.ai/artifact/6i73YKWrxppX2U3K3NLqBG) | [live](https://claude.ai/artifact/NZkTzadLfGMTzDQD2cuSRc) |
@@ -90,6 +93,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Hepeviridae** | [src only](reports/hepeviridae-string-collapse.html) | [live](https://claude.ai/artifact/Rv8Qtd6yogBhSxwxN83zUB) | [live](https://claude.ai/artifact/Lhe1p5zfzv6drE9XPXWB9n) | [live](https://claude.ai/artifact/9rab6t9Wg2jyUjpd31FCmz) | — |
 | **HIV-1** | [live](https://claude.ai/artifact/4MYTtF1b6CK2zVFcffChS2) | [live](https://claude.ai/artifact/1m9N8qBAKsy5kA2E8FXqtS) | [live](https://claude.ai/artifact/1Cix57VHwBNRs6qCbf6Apm) | [live](https://claude.ai/artifact/7bsqucJtLNCMQdZX4Kk8pL) | [src only](reports/hiv1-genome-map.html) |
 | **HIV2** | [live](https://claude.ai/artifact/KbGvBwhAtTVTCawuggMUx9) | [live](https://claude.ai/artifact/GGGXozTRJwQRXd933xjV82) | [live](https://claude.ai/artifact/P7XMfPgbeAKkVBSRsrLNQL) | [live](https://claude.ai/artifact/9tzr7kovzhCR8WzHgBuiQN) | [src only](reports/hiv2-genome-map.html) |
+| **IctaluridHerpesvirus** | [src only](reports/ictaluridherpesvirus-string-collapse.html) | [src only](reports/ictaluridherpesvirus-pssm-registry.html) | [src only](reports/ictaluridherpesvirus-vocabulary-saturation.html) | [src only](reports/ictaluridherpesvirus-coverage-audit.html) | [src only](reports/ictaluridherpesvirus-genome-map.html) |
 | **Iltovirus** | [live](https://claude.ai/artifact/DwcC7SMpiANbK6DsPriQUP) | [live](https://claude.ai/artifact/H1m4drZthGGNAT5wmx7Rrb) | [live](https://claude.ai/artifact/QDEhWNoNHoLDJ1wQhdUwVQ) | [live](https://claude.ai/artifact/Y8gAgvCXyzcCpsjVVDX2To) | [live](https://claude.ai/artifact/Jrrtb48FmgW6shdFH3XNPR) |
 | **IotaKappatorquevirus** | [src only](reports/iotakappatorquevirus-string-collapse.html) | [src only](reports/iotakappatorquevirus-pssm-registry.html) | [src only](reports/iotakappatorquevirus-vocabulary-saturation.html) | [src only](reports/iotakappatorquevirus-coverage-audit.html) | [src only](reports/iotakappatorquevirus-genome-map.html) |
 | **Jingmen Tick Virus** | [live](https://claude.ai/artifact/FmpifbWbfyurbBd12uwPbR) | [live](https://claude.ai/artifact/55CQKLoUJ1tJNmZMfgPFsd) | [live](https://claude.ai/artifact/9mbRejkpoYywrYZUKGifLW) | [live](https://claude.ai/artifact/3MAVcGkRcd7x8Ydqkhjteo) | [live](https://claude.ai/artifact/DT413nVoaG1TZXtwnPbiTA) |
@@ -1891,6 +1895,36 @@ Not made: genome map.
 | Tobamovirus Vocabulary Saturation | [open](https://claude.ai/artifact/GDgyPgzSQr3PoNyBXKF75F) | [source](reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
 
 Not made: genome map.
+
+### Family not assigned
+
+#### AcipenseridHerpesvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/acipenseridherpesvirus-coverage-audit.html), [PSSM registry](reports/acipenseridherpesvirus-pssm-registry.html), [string collapse](reports/acipenseridherpesvirus-string-collapse.html), [vocabulary saturation](reports/acipenseridherpesvirus-vocabulary-saturation.html), [genome map](reports/acipenseridherpesvirus-genome-map.html).
+
+#### AnguillidHerpesvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/anguillidherpesvirus-coverage-audit.html), [PSSM registry](reports/anguillidherpesvirus-pssm-registry.html), [string collapse](reports/anguillidherpesvirus-string-collapse.html), [vocabulary saturation](reports/anguillidherpesvirus-vocabulary-saturation.html), [genome map](reports/anguillidherpesvirus-genome-map.html).
+
+#### CyprinidHerpesvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/cyprinidherpesvirus-coverage-audit.html), [PSSM registry](reports/cyprinidherpesvirus-pssm-registry.html), [string collapse](reports/cyprinidherpesvirus-string-collapse.html), [vocabulary saturation](reports/cyprinidherpesvirus-vocabulary-saturation.html), [genome map](reports/cyprinidherpesvirus-genome-map.html).
+
+#### IctaluridHerpesvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+
+Built but never published, source is here: [coverage audit](reports/ictaluridherpesvirus-coverage-audit.html), [PSSM registry](reports/ictaluridherpesvirus-pssm-registry.html), [string collapse](reports/ictaluridherpesvirus-string-collapse.html), [vocabulary saturation](reports/ictaluridherpesvirus-vocabulary-saturation.html), [genome map](reports/ictaluridherpesvirus-genome-map.html).
 
 ## Not tied to one taxon
 
