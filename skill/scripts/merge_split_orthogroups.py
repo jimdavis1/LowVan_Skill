@@ -23,6 +23,10 @@ So a pair is merged only when every one of these holds:
     members have the same FLANKING bins, and a tie at zero synteny is left
     unmerged as AMBIGUOUS rather than guessed at.
   * the best HSP covers --cov of the shorter sequence, at --evalue or better
+  * the best HSP reaches --min-pident. An e-value is NOT an identity test:
+    a long alignment at the cross-genus null clears 1e-5 easily, and without
+    this the tool merged 14 Cyprinid bin pairs sitting at 24.6-39.6% against
+    a family null of 26-29%. Measure the null for your own taxon.
   * the median lengths agree within --len-ratio, so a fragment bin is not
     merged into the full-length gene (resolve_split_calls.py owns that case)
 
@@ -113,6 +117,20 @@ def main():
     ap.add_argument("--collections", required=True,
                     help="collections/<Module> directory of .fasta bins")
     ap.add_argument("--evalue", type=float, default=1e-5)
+    ap.add_argument("--min-pident", type=float, default=50.0,
+                    help="minimum identity of the best HSP. Without this the "
+                         "tool had no identity test at all, and e-value plus "
+                         "coverage do not supply one: a 400-residue alignment "
+                         "at the cross-genus NULL clears 1e-5 comfortably. "
+                         "Measured on CyprinidHerpesvirus, 20 Dec 2026 -- 15 "
+                         "merges accepted, 14 of them at 24.6-39.6% against a "
+                         "family null of 26-29%, i.e. no evidence of homology "
+                         "at all. The bin audit caught it independently: SPLIT "
+                         "bins went from 9 to 18, five of the new ones being "
+                         "merge targets. Only the one pair at 68.3% was real. "
+                         "Measure YOUR taxon's null before trusting 50 -- the "
+                         "point is to sit well clear of it, not to hit a "
+                         "universal number.")
     ap.add_argument("--cov", type=float, default=0.5,
                     help="fraction of the SHORTER sequence the HSP must cover")
     ap.add_argument("--len-ratio", type=float, default=2.0,
@@ -262,6 +280,8 @@ def main():
             why.append("evalue %.1e > %.1e" % (h["evalue"], a.evalue))
         if h["cov"] < a.cov:
             why.append("coverage %.2f < %.2f" % (h["cov"], a.cov))
+        if h["pident"] < a.min_pident:
+            why.append("identity %.1f%% < %.1f%%" % (h["pident"], a.min_pident))
         if ratio > a.len_ratio:
             why.append("median length %d vs %d, ratio %.1f" %
                        (bins[x]["medlen"], bins[y]["medlen"], ratio))
