@@ -128,6 +128,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Norovirus** | [live](https://claude.ai/artifact/644emf4jt3fEr5S4zeSbjX) | [live](https://claude.ai/artifact/8JJCLLLQTgcKBBZLu1ebYT) | [live](https://claude.ai/artifact/RedVLm5rXTmTJ3aRyrnbJy) | [live](https://claude.ai/artifact/DE433uyrZxsw1yNkeyCE3H) | — |
 | **Okavirus** | [live](https://claude.ai/artifact/RKNvVrHuJyqtL63buXY65s) | [live](https://claude.ai/artifact/CfPZkmHrBQmpqDg8UgNKtr) | [live](https://claude.ai/artifact/HwqTaFW2dhYuVJcvGQXq1U) | [live](https://claude.ai/artifact/CUfo9HcbNriTFmtfymywyy) | [src only](reports/okavirus-genome-map.html) |
 | **Orbivirus** | [live](https://claude.ai/artifact/9nzf4UVDgZbLaGG6JHAbmy) | [live](https://claude.ai/artifact/LFgehfnnk7LAVmPsi3YFFL) | [live](https://claude.ai/artifact/2YqPhZurQTMYVv9oFWUfMP) | [live](https://claude.ai/artifact/VDx2X7pCFMv8azLSUjsnqW) | — |
+| **Orthocurvulavirus** | [live](https://claude.ai/artifact/KrowgQTfKbndFi8wbitHLC) | [live](https://claude.ai/artifact/AQ74UkoiYDZpYmtaHrxp1w) | [live](https://claude.ai/artifact/G3sfxptiuFZwdbyNWTVLpm) | [live](https://claude.ai/artifact/YJdPaGCQ4LCWjeXLWU68Ug) | [live](https://claude.ai/artifact/6Rvg4mC1sdzAdC5TJDZfm5) |
 | **Orthoflavivirus** | [live](https://claude.ai/artifact/MFXjT53roYWz1ymQkrh1ur) | [live](https://claude.ai/artifact/AkjDvmo28d4bVZCndjymXP) | [live](https://claude.ai/artifact/9c5gUBxFf4jHNfYizWHw7m) | [live](https://claude.ai/artifact/RokLyf9pujJnw37CAri2DR) | — |
 | **Orthohepadnavirus** | [live](https://claude.ai/artifact/P2wNPGuDaFzPmoLPxWEz7E) | [live](https://claude.ai/artifact/WBZ6gMhZmjdLi4rjTEH6yQ) | [live](https://claude.ai/artifact/MDap5Qy7hQomabuketWN2S) | [live](https://claude.ai/artifact/4BoA4AoWy3T4diXEtfHZSR) | [src only](reports/orthohepadnavirus-genome-map.html) |
 | **Orthopoxvirus** | [live](https://claude.ai/artifact/UBoVBAFf1D8deKArh1vSZ8) | [live](https://claude.ai/artifact/4EzQVr4LTdUgjX7XGMURG7) | [live](https://claude.ai/artifact/KucrKei7X7CUZBebz8XNfn) | [live](https://claude.ai/artifact/Y5GwNLLbTgg2tr61kXwtnq) | [src only](reports/orthopoxvirus-genome-map.html) |
@@ -2062,6 +2063,18 @@ Not made: genome map.
 | Tobamovirus Vocabulary Saturation | [open](https://claude.ai/artifact/GDgyPgzSQr3PoNyBXKF75F) | [source](reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
 
 Not made: genome map.
+
+### Family not assigned
+
+#### Orthocurvulavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Orthocurvulavirus Coverage Audit | [open](https://claude.ai/artifact/YJdPaGCQ4LCWjeXLWU68Ug) | [source](reports/orthocurvulavirus-coverage-audit.html) | 2026-12-21 |
+| Orthocurvulavirus PSSM Registry | [open](https://claude.ai/artifact/AQ74UkoiYDZpYmtaHrxp1w) | [source](reports/orthocurvulavirus-pssm-registry.html) | 2026-12-21 |
+| Orthocurvulavirus String Collapse | [open](https://claude.ai/artifact/KrowgQTfKbndFi8wbitHLC) | [source](reports/orthocurvulavirus-string-collapse.html) | 2026-12-21 |
+| Orthocurvulavirus Vocabulary Saturation | [open](https://claude.ai/artifact/G3sfxptiuFZwdbyNWTVLpm) | [source](reports/orthocurvulavirus-vocabulary-saturation.html) | 2026-12-21 |
+| Orthocurvulavirus Genome Map | [open](https://claude.ai/artifact/6Rvg4mC1sdzAdC5TJDZfm5) | [source](reports/orthocurvulavirus-genome-map.html) | 2026-12-21 |
 
 ## Not tied to one taxon
 

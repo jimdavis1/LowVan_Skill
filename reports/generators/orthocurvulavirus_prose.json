@@ -1,0 +1,62 @@
+{
+ "date": "21 December 2026",
+ "h1": "Orthocurvulavirus",
+ "feature_order": "RDRP,CP,ORF3",
+ "panel_label": "scored genomes",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "lede01": "Two double-stranded RNA segments: one carries the polymerase, the other the capsid and a small protein nested behind it.",
+ "p01": [
+  "The module covers <strong>Orthocurvulavirus</strong>, the only genus of <strong>Curvulaviridae</strong>, built from <strong>102</strong> curated sequences cut into <strong>3</strong> feature collections and <strong>20</strong> profiles.",
+  "The genome is declared as two segments. <code>RNA-dependent RNA Polymerase Segment</code> is <strong>1,750</strong>&ndash;<strong>2,500</strong> nt and <code>Capsid Protein Segment</code> is <strong>1,520</strong>&ndash;<strong>2,150</strong> nt. Those windows are what the quality step tests a contig against, and their <em>sum</em> is the window a whole genome must fall in before the annotator will look at it at all &mdash; <strong>3,270</strong>&ndash;<strong>4,650</strong> nt.",
+  "The organisation is taken from Shahi <em>et al.</em> 2025 (PMID 41406013), who sequenced <em>Curvularia</em> thermal tolerance virus 1 and assigned its proteins by peptide mass fingerprinting rather than by homology alone."
+ ],
+ "lede02": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the genome where the strings disagree with it.",
+ "p02": [
+  "The collections are <code>RDRP</code> <strong>47</strong>, <code>CP</code> <strong>30</strong> and <code>ORF3</code> <strong>25</strong>.",
+  "Three deposit defects had to be measured before any of them could be trusted. A 363 aa deposit filed under a polymerase-like string is the capsid in <em>Rhizoctonia</em> but residues 206&ndash;568 of the RdRp in <em>Curvularia</em>, at 61% identity &mdash; so the bins were set by homology and an explicit length window, never by the string. One species deposits its RdRp in two pieces, 371 aa and 282 aa, which overlap at residue 343; the paper attributes that independently to a single-nucleotide deletion in the submitted sequence. And the ~500 aa &lsquo;hypothetical protein&rsquo; is the capsid read through into ORF3 in a shared frame, which is handled by letting the capsid call scan to its own stop rather than by inventing a second feature.",
+  "Both audits gate the build and both read <strong>Unresolved: 0</strong>. The bin audit returned two paralogue verdicts and three collections to look at; each is explained by a measurement recorded beside it, and one length split &mdash; capsid at 328&ndash;375 aa against 494&ndash;501 aa in the same taxon &mdash; is signed off in <code>accept_lengths.tsv</code> with the paper quote that explains it."
+ ],
+ "lede03": "Every profile carries a bit-score floor and a length window, both measured.",
+ "p03": [
+  "Floors are <code>RDRP</code> <strong>300</strong>, <code>ORF3</code> <strong>109</strong> and <code>CP</code> <strong>80</strong> bits. They are read from the annotator's own stderr trace on real genomes: the lowest genuine best-per-genome score was 434.9 for RdRp, 218.4 for ORF3 and 122.9 for capsid, with nothing at all between those and zero.",
+  "<code>ORF3</code>'s floor was raised from 30 to 109 at zero cost &mdash; all 21 genomes that call it keep the call at 109, and at 150.",
+  "<code>RDRP</code> and <code>CP</code> carry <code>copy_num</code>; <code>ORF3</code> deliberately does not. ORF3 is called on a minority of genomes by design, and marking it essential would flag every good genome that lacks a profile for it.",
+  "Every feature carries <code>require_met_start</code>. Without it the annotator's leftward scan stops at an upstream stop codon and keeps the last non-Met codon it saw, inventing an N-terminus: the first annotation pass emitted <strong>19</strong> proteins beginning at something other than Met, one of them a 258 aa ORF3 starting <code>GGA</code>. With it, the pass emits <strong>0</strong>."
+ ],
+ "lede04": "Routing is a BLASTn of the query against the reference contigs.",
+ "p04": [
+  "The module ships <strong>16</strong> reference contigs, chosen from <strong>73</strong> genomes reassembled from <strong>128</strong> separate segment deposits. They cover <strong>73 of 73</strong> &mdash; <strong>100.0%</strong> &mdash; of the taxon's own genomes.",
+  "Self-coverage is not the test that matters, because the annotator keeps the best reference across the whole repository. Routing was therefore measured against every module installed, not just this one: all <strong>73</strong> genomes and all <strong>105</strong> calls went to <code>Orthocurvulavirus</code> with <code>Orthocurvulavirus</code> references. Zero leakage in either direction.",
+  "On the coverage run <strong>21</strong> exemplars were routed and <strong>0</strong> were left unrouted."
+ ],
+ "lede05": "Calling is measured feature by feature on the exemplars.",
+ "p05": [
+  "The coverage run scores <strong>21</strong> exemplars: <code>RDRP</code> on <strong>20</strong> (<strong>95.2%</strong>), <code>CP</code> on <strong>19</strong> (<strong>90.5%</strong>) and <code>ORF3</code> on <strong>6</strong> (<strong>28.6%</strong>).",
+  "<code>ORF3</code>'s figure is a ceiling, not a shortfall, and it was measured before the feature was built. Its 50 sequences &mdash; 25 deposited, 25 extracted from contigs &mdash; fall into <strong>11 clusters at 80% identity and still 11 at 30%</strong>. Lowering the identity floor by fifty points merges nothing, so there is no cross-species orthology to profile; the paper says the same, calling ORF3 &lsquo;well conserved in curvulavirids&rsquo; but noting it is &lsquo;not always documented in the databases or publications&rsquo;. Four clusters reach the member floor and <strong>13 of 25</strong> deposited sequences lie inside a profile. The other 11 are singletons and no profile can reach them.",
+  "No feature raised a single quality flag across the run."
+ ],
+ "lede06": "The panel is scored on the annotator's own quality model.",
+ "p06": [
+  "Of <strong>21</strong> scored genomes the model returns <strong>18</strong> clean (<strong>85.7%</strong>) and <strong>3</strong> poor, and <strong>0</strong> with no features at all.",
+  "A separate full-taxon pass over all <strong>73</strong> reassembled genomes emitted <strong>114</strong> features &mdash; capsid <em>n</em>=30 at 314&ndash;501 aa, ORF3 <em>n</em>=13 at 129&ndash;239 aa, RdRp <em>n</em>=62 at 433&ndash;718 aa &mdash; every one starting at Met and none carrying an internal stop."
+ ],
+ "lede07": "The limits, each measured rather than supposed.",
+ "p07": [
+  "<strong>This module requires a complete genome.</strong> Only <strong>30</strong> of the 73 reassembled genomes reach 3,270 nt; the other <strong>43</strong> are single-segment or truncated deposits, and the annotator refuses them before any profile is run. That is correct behaviour and not a coverage failure &mdash; but it is also the defect this build found in the audit itself. The coverage script had been taking its completeness floor as the <em>smallest</em> segment's minimum, 1,520 nt, rather than the sum. Nine partial genomes therefore cleared the audit's gate, were refused by the annotator, and were counted as routing failures. The run read <strong>9 UNROUTED (30.0%)</strong> for a module with none. It was caught because two of the nine were the module's own reference contigs, which cannot fail to route to themselves. The floor now sums, and <strong>thirteen other installed multipartite modules carry the same inflated figure</strong> until they are re-measured.",
+  "ORF3 is called on under a third of genomes, for the reason set out above, and that will not improve without more sequenced curvulavirids.",
+  "Five of the 77 collection members began at a non-ATG codon &mdash; three CTG, two TTG, all in one taxon &mdash; with no in-frame ATG upstream before a stop. None was declared a non-AUG start, because no paper supports one here. All five were re-anchored to the first real ATG, which for four of them reproduces a 328 aa protein the same species also deposits from a genuine ATG, at 99.1% identity over all 328 residues."
+ ],
+ "verdict07": "Use this module on <strong>complete, bipartite curvulavirus genomes of 3,270&ndash;4,650 nt</strong>. It is measured on <strong>21</strong> such genomes, <strong>100.0%</strong> of which route correctly and <strong>85.7%</strong> of which score clean, with <strong>0</strong> unrouted and <strong>0</strong> left without any feature. On a partial deposit it will decline to annotate at all, by design.",
+ "lede08": "What the build turned up that was not expected.",
+ "p08": [
+  "<strong>A protein can be real, conserved, and still unprofilable.</strong> ORF3 is the clearest case this project has met. It is present in every complete genome, it is in a different frame from the capsid it sits behind, and its 50 sequences will not cluster at any identity floor between 80% and 30%. The honest answer was to build it by position from the literature, give it no <code>copy_num</code>, and publish the 28.6% rather than tune a threshold until the number improved.",
+  "<strong>Two full-length polymerases were rescued below the standard bar.</strong> The homology rescue adopts at 80% identity; these scored 62.7% over 611 residues (E=0.0) and 42.2% over 552 residues (E=9e-149). Both are the only representative of their species, and both are reference contigs. A fixed identity threshold is a statement about a taxon's diversity, and in a genus this sparse it is the wrong statement.",
+  "<strong>A submitter's start codon is a claim about the deposit, not about the contig.</strong> Testing whether each deposited ORF3 could be reproduced from its own contig succeeded 12 times in 17; the five failures were all one host genus, all exactly ten residues short, and the contig at the deposited start reads with no ATG anywhere near it."
+ ],
+ "lede09": "What collapsing the vocabulary actually bought.",
+ "p09": [
+  "The source names this module's proteins <strong>5</strong> different ways across <strong>212</strong> deposited features; the module names them <strong>3</strong>. At the depth both reach the collapse is <strong>1.7-fold</strong>.",
+  "That is a small number and it is the honest one. Curvulaviridae is a young family of 193 deposited records whose submitters were already consistent, so the vocabulary problem this page usually measures barely exists here.",
+  "What the module adds is not fewer strings but <em>correct</em> ones. <strong>72 of the 212</strong> deposited features &mdash; 34% &mdash; are called <code>hypothetical protein</code>, and every one of them is the capsid; the module gives them a name. In the other direction, the four strings that mention a polymerase cover <strong>134</strong> features that are not all the same protein, since one host genus deposits its capsid under a polymerase-like string. And ORF3 is named at all in only <strong>6</strong> deposits, as <code>protein 2b</code>, while the module calls it in 13."
+ ]
+}

@@ -132,6 +132,7 @@ Treat them as leads, not references.
 | **Norovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/norovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/norovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/norovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/norovirus-coverage-audit.html) | — |
 | **Okavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/okavirus-genome-map.html) |
 | **Orbivirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orbivirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orbivirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orbivirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orbivirus-coverage-audit.html) | — |
+| **Orthocurvulavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-genome-map.html) |
 | **Orthoflavivirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthoflavivirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthoflavivirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthoflavivirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthoflavivirus-coverage-audit.html) | — |
 | **Orthohepadnavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthohepadnavirus-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthohepadnavirus-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthohepadnavirus-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthohepadnavirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthohepadnavirus-genome-map.html) |
 | **Orthopoxvirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthopoxvirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthopoxvirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthopoxvirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthopoxvirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/orthopoxvirus-genome-map.html) |
@@ -2066,6 +2067,18 @@ Not made: genome map.
 | Tobamovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/tobamovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
 
 Not made: genome map.
+
+### Family not assigned
+
+#### Orthocurvulavirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Orthocurvulavirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-coverage-audit.html) | 2026-12-21 |
+| Orthocurvulavirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-pssm-registry.html) | 2026-12-21 |
+| Orthocurvulavirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-string-collapse.html) | 2026-12-21 |
+| Orthocurvulavirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-vocabulary-saturation.html) | 2026-12-21 |
+| Orthocurvulavirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/orthocurvulavirus-genome-map.html) | 2026-12-21 |
 
 ## Not tied to one taxon
 
