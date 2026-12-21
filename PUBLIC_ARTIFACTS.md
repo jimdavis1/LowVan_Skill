@@ -238,6 +238,48 @@ Built but never published, source is here: [PSSM registry](https://jimdavis1.git
 
 Built but never published, source is here: [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/siadenovirus-genome-map.html).
 
+### Alloherpesviridae
+
+#### AcipenseridHerpesvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| AcipenseridHerpesvirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-coverage-audit.html) | 2026-12-20 |
+| AcipenseridHerpesvirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-pssm-registry.html) | 2026-12-20 |
+| AcipenseridHerpesvirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-string-collapse.html) | 2026-12-20 |
+| AcipenseridHerpesvirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-vocabulary-saturation.html) | 2026-12-20 |
+| AcipenseridHerpesvirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-genome-map.html) | 2026-12-20 |
+
+#### AnguillidHerpesvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| AnguillidHerpesvirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-coverage-audit.html) | 2026-12-20 |
+| AnguillidHerpesvirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-pssm-registry.html) | 2026-12-20 |
+| AnguillidHerpesvirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-string-collapse.html) | 2026-12-20 |
+| AnguillidHerpesvirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-vocabulary-saturation.html) | 2026-12-20 |
+| AnguillidHerpesvirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-genome-map.html) | 2026-12-20 |
+
+#### CyprinidHerpesvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| CyprinidHerpesvirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-coverage-audit.html) | 2026-12-20 |
+| CyprinidHerpesvirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-pssm-registry.html) | 2026-12-20 |
+| CyprinidHerpesvirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-string-collapse.html) | 2026-12-20 |
+| CyprinidHerpesvirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-vocabulary-saturation.html) | 2026-12-20 |
+| CyprinidHerpesvirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-genome-map.html) | 2026-12-20 |
+
+#### IctaluridHerpesvirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| IctaluridHerpesvirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-coverage-audit.html) | 2026-12-20 |
+| IctaluridHerpesvirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-pssm-registry.html) | 2026-12-20 |
+| IctaluridHerpesvirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-string-collapse.html) | 2026-12-20 |
+| IctaluridHerpesvirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-vocabulary-saturation.html) | 2026-12-20 |
+| IctaluridHerpesvirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-genome-map.html) | 2026-12-20 |
+
 ### Alphaflexiviridae
 
 #### Allexivirus
@@ -1899,36 +1941,6 @@ Not made: genome map.
 | Tobamovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/tobamovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/tobamovirus-vocabulary-saturation.html) | 2026-09-18 |
 
 Not made: genome map.
-
-### Family not assigned
-
-#### AcipenseridHerpesvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-coverage-audit.html), [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/acipenseridherpesvirus-genome-map.html).
-
-#### AnguillidHerpesvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-coverage-audit.html), [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/anguillidherpesvirus-genome-map.html).
-
-#### CyprinidHerpesvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-coverage-audit.html), [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/cyprinidherpesvirus-genome-map.html).
-
-#### IctaluridHerpesvirus
-
-| page | live | source | updated |
-|---|---|---|---|
-
-Built but never published, source is here: [coverage audit](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-coverage-audit.html), [PSSM registry](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-pssm-registry.html), [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-string-collapse.html), [vocabulary saturation](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-vocabulary-saturation.html), [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-genome-map.html).
 
 ## Not tied to one taxon
 
