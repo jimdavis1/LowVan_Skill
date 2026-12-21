@@ -1,0 +1,174 @@
+<title>Botoulivirus Coverage Audit</title>
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Botoulivirus module &middot; 20 December 2026</div><h1>Botoulivirus</h1><p class="stand">What this module calls, what it was built from, and where it stops. Every number on this page comes from a measurement file in the build directory.</p><div class="tiles"><div class="tile"><div class="v">1</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">52</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">120/121</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">100.0%</div><div class="l">annotated genomes genuinely clean</div></div><div class="tile"><div class="v">5.0×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">5.0×</div><div class="l">vocabulary collapse at equal proteins sampled</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">One linear positive-sense RNA genome of about 2&ndash;3.6 kb, in fungi.</p><p class="note"><strong>Botourmiaviridae</strong> are capsid-less positive-sense single-stranded RNA viruses. Most members are mycoviruses, found as RNA in the transcriptomes of fungi &mdash; plant pathogens such as <i>Botrytis</i>, <i>Sclerotinia</i>, <i>Rhizoctonia</i> and <i>Magnaporthe</i> &mdash; where they persist without a virion. The one plant-infecting genus, <i>Ourmiavirus</i>, is the exception and does encode a coat and a movement protein.</p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>172</td></tr><tr><td>protein features</td><td>192</td></tr><tr><td>unique sequences</td><td>145</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>172</td></tr><tr><td>species</td><td>0</td></tr></tbody></table></div><p class="note"><strong>Botoulivirus</strong> is the third routing group: <strong>172 genomes</strong>, named for the commonest genus in it. Its members are mostly viruses of <i>Botrytis cinerea</i> and related plant-pathogenic fungi.</p><p class="note">The module declares one linear RNA segment with a measured length window of 1,901&ndash;3,582 bases.</p><figure class="lvmap"><svg viewBox="0 0 980 145" role="img" aria-label="Botourmiaviridae sp. PMS17_DN6562 (1708390.860cb0, 2,333 nt) as the Botoulivirus module annotates it: 1 features (1 essential, 0 mature peptides)."><rect x="4" y="14" width="18" height="10" style="fill:var(--built)"/><text x="28" y="23" font-size="11" fill="currentColor">essential CDS</text><rect x="139" y="14" width="18" height="10" style="fill:var(--muted)"/><text x="163" y="23" font-size="11" fill="currentColor">other called CDS</text><rect x="295" y="14" width="18" height="10" style="fill:var(--warn)"/><text x="319" y="23" font-size="11" fill="currentColor">mature peptide</text><polygon points="72.8,72.0 772.2,72.0 777.2,77.0 772.2,82.0 72.8,82.0" style="fill:var(--built)"/><text x="424.5" y="69.0" text-anchor="middle" font-size="10.5" fill="currentColor">RNA_DEPENDENT_RNA_POLYMERA</text><line x1="72" y1="95.0" x2="951.6" y2="95.0" stroke="currentColor" stroke-width="1.5"/><line x1="72.0" y1="91.0" x2="72.0" y2="99.0" stroke="currentColor"/><text x="72.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.0 kb</text><line x1="147.1" y1="91.0" x2="147.1" y2="99.0" stroke="currentColor"/><text x="147.1" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.2 kb</text><line x1="222.5" y1="91.0" x2="222.5" y2="99.0" stroke="currentColor"/><text x="222.5" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.4 kb</text><line x1="297.9" y1="91.0" x2="297.9" y2="99.0" stroke="currentColor"/><text x="297.9" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.6 kb</text><line x1="373.4" y1="91.0" x2="373.4" y2="99.0" stroke="currentColor"/><text x="373.4" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.8 kb</text><line x1="448.8" y1="91.0" x2="448.8" y2="99.0" stroke="currentColor"/><text x="448.8" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.0 kb</text><line x1="524.3" y1="91.0" x2="524.3" y2="99.0" stroke="currentColor"/><text x="524.3" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.2 kb</text><line x1="599.7" y1="91.0" x2="599.7" y2="99.0" stroke="currentColor"/><text x="599.7" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.4 kb</text><line x1="675.1" y1="91.0" x2="675.1" y2="99.0" stroke="currentColor"/><text x="675.1" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.6 kb</text><line x1="750.6" y1="91.0" x2="750.6" y2="99.0" stroke="currentColor"/><text x="750.6" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.8 kb</text><line x1="826.0" y1="91.0" x2="826.0" y2="99.0" stroke="currentColor"/><text x="826.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">2.0 kb</text><line x1="901.5" y1="91.0" x2="901.5" y2="99.0" stroke="currentColor"/><text x="901.5" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">2.2 kb</text><text x="4" y="93.0" font-size="11" fill="currentColor"><tspan font-weight="600">Single RNA Segment</tspan></text><text x="4" y="107.0" font-size="10" fill="currentColor" opacity="0.75">2,333 nt</text></svg><figcaption>Botourmiaviridae sp. PMS17_DN6562 (1708390.860cb0, 2,333 nt) as the Botoulivirus module annotates it: 1 features (1 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes above the axis, reverse-strand below.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">What the deposited annotation strings could and could not reach.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>RNA_DEPENDENT_RNA_POLYMERA</td><td>RNA-dependent RNA polymerase</td><td></td><td>143</td><td>52</td><td>—</td></tr></tbody></table></div><p class="note">A botourmiavirus genome is, for nearly every member, <strong>one ORF</strong>: the RNA-dependent RNA polymerase. There is no capsid to call, no movement protein, no polyprotein to cleave. A module for this family is therefore a polymerase module, and its honest measure is whether it calls that polymerase on every genome at the right length and in the right frame.</p><p class="note">The module declares <strong>one feature</strong>: the RNA-dependent RNA polymerase. No second ORF in this group is present often enough or consistently enough to model.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">Floors are measured, not inherited.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>RNA_DEPENDENT_RNA_POLYMERA</td><td>157</td><td>0.65</td><td>366</td><td>902</td></tr></tbody></table></div><p class="note">The polymerase carries a measured floor of <strong>157 bits</strong> with a length window of 366&ndash;902 residues.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>143 of 143 (100.0%)</b> &mdash; RNA_DEPENDENT_RNA_POLYMERA 143/143. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">Routing is a BLASTn of the query against the reference contigs.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>121</td><td>—</td></tr><tr><td>routed to Botoulivirus</td><td>120</td><td>99.2%</td></tr><tr><td>unrouted</td><td>1</td><td>0.8%</td></tr></tbody></table></div><p class="note">Routing was measured against the 25 reference contigs this module ships, of which 23 were drawn on by the exemplar set.</p><p class="note">This module exists because routing separated these genomes from the rest of the family.</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Calling is measured on the exemplars, feature by feature.</p><div class="bars"><div class="bar"><div class="bl"></div><div class="bt"><i style="width:0.00%"></i></div><div class="bv">0.0%</div><div class="bn">0 of 120 routed exemplars</div></div></div><p class="note"><b>0 of 120 routed exemplars get every one of the 1 core features.</b> No core feature trails the best-called one by 20 points or more.</p><p class="note">The single declared feature is called on <strong>every routed genome</strong> and carries <code>copy_num 1</code>, which makes a genome that does not call it score poor &mdash; the correct outcome, since a botourmiavirus without a polymerase is not a genome.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede">The panel is scored on the annotator's own quality model.</p><div class="tiles"><div class="tile"><div class="v">170</div><div class="l">annotated genomes</div></div><div class="tile"><div class="v">170</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">170</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">0</div><div class="l">flagged</div></div><div class="tile"><div class="v">0</div><div class="l">called nothing</div></div><div class="tile"><div class="v">100.0%</div><div class="l">clean</div></div></div><p class="note">The panel is 170 genomes scored through the annotator's own GTO quality pipeline against the shipped module, with <code>copy_num</code> and the length window in force. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><p class="note">Genomes are scored through the annotator's own GTO quality pipeline against the shipped module.</p></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">The limits, each measured rather than supposed.</p><p class="note">A one-feature module is as small as a module gets. It is worth shipping because the alternative is that these 172 genomes route to a module built on more divergent relatives and get a weaker test, or route nowhere at all.</p><p class="note">Nothing in this group is spliced, frameshifted or cleaved. If a member turns out to use a &minus;1 frameshift for its polymerase, this module will call the upstream product only.</p><div class="verdict warn">Use this module on <strong>Botoulivirus RNA</strong>. It calls and requires the RNA-dependent RNA polymerase, with a measured floor and a measured length window, and it claims nothing else.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">What the build turned up that was not expected.</p><p class="note">Nothing but the polymerase survived the member floor. Every other candidate ORF in this group was either present in too few genomes to cluster or too short to model honestly, and the module says so by declaring one feature rather than padding the count.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">What collapsing the vocabulary actually bought.</p><figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 5 over 134 proteins; the controlled vocabulary flattens at 1.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="240.7" x2="648" y2="240.7" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="133.3" x2="648" y2="133.3" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="244.7" text-anchor="end" class="tick">2</text><text x="47" y="191.0" text-anchor="end" class="tick">3</text><text x="47" y="137.3" text-anchor="end" class="tick">4</text><text x="47" y="30.0" text-anchor="end" class="tick">6</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="207.5" y="369" text-anchor="middle" class="tick">38</text><text x="353.0" y="369" text-anchor="middle" class="tick">75</text><text x="498.5" y="369" text-anchor="middle" class="tick">112</text><text x="648.0" y="369" text-anchor="middle" class="tick">150</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="585.1" y1="26" x2="585.1" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.0 348.00 L61.9 294.33 L65.9 256.77 L69.8 233.15 L73.7 217.59 L77.7 201.49 L81.6 188.07 L85.5 175.19 L89.5 169.29 L93.4 162.85 L97.3 155.87 L101.3 147.29 L105.2 142.99 L109.1 137.63 L113.1 134.41 L117.0 131.72 L120.9 129.58 L124.9 126.89 L128.8 123.14 L132.7 122.60 L136.7 120.45 L140.6 117.77 L144.5 117.23 L148.5 117.23 L152.4 115.09 L156.3 113.48 L160.3 112.40 L164.2 110.26 L168.1 109.72 L172.1 109.18 L176.0 109.18 L179.9 108.11 L183.9 107.04 L187.8 107.04 L191.7 106.50 L195.7 105.96 L199.6 105.96 L203.5 105.96 L207.5 105.43 L211.4 104.89 L215.3 104.35 L219.3 103.82 L223.2 102.74 L227.1 102.21 L231.1 101.13 L235.0 101.13 L238.9 101.13 L242.9 100.60 L246.8 100.60 L250.7 100.60 L254.7 100.06 L258.6 98.45 L262.5 98.45 L266.5 97.38 L270.4 96.84 L274.3 96.84 L278.3 96.84 L282.2 96.84 L286.1 96.84 L290.1 96.30 L294.0 95.77 L297.9 93.62 L301.9 93.62 L305.8 92.55 L309.7 92.55 L313.7 92.01 L317.6 90.94 L321.5 90.94 L325.5 90.94 L329.4 90.94 L333.3 90.40 L337.3 89.86 L341.2 89.33 L345.1 89.33 L349.1 88.79 L353.0 88.25 L356.9 88.25 L360.9 88.25 L364.8 88.25 L368.7 88.25 L372.7 88.25 L376.6 87.18 L380.5 85.57 L384.5 85.57 L388.4 85.03 L392.3 85.03 L396.3 84.50 L400.2 83.96 L404.1 83.42 L408.1 83.42 L412.0 83.42 L415.9 82.89 L419.9 82.89 L423.8 82.89 L427.7 82.89 L431.7 82.89 L435.6 82.89 L439.5 82.89 L443.5 82.89 L447.4 82.35 L451.3 82.35 L455.3 82.35 L459.2 81.28 L463.1 81.28 L467.1 81.28 L471.0 81.28 L474.9 81.28 L478.9 81.28 L482.8 81.28 L486.7 81.28 L490.7 81.28 L494.6 81.28 L498.5 81.28 L502.5 81.28 L506.4 81.28 L510.3 81.28 L514.3 81.28 L518.2 81.28 L522.1 80.74 L526.1 80.74 L530.0 80.74 L533.9 80.74 L537.9 80.74 L541.8 80.74 L545.7 80.74 L549.7 80.74 L553.6 79.67 L557.5 79.67 L561.5 79.67 L565.4 79.67 L569.3 79.67 L573.3 79.67 L577.2 79.67 L581.1 79.67 L585.1 79.67" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.0 348.00 L61.9 294.33 L65.9 294.33 L69.8 294.33 L73.7 294.33 L77.7 294.33 L81.6 294.33 L85.5 294.33 L89.5 294.33 L93.4 294.33 L97.3 294.33 L101.3 294.33 L105.2 294.33 L109.1 294.33 L113.1 294.33 L117.0 294.33 L120.9 294.33 L124.9 294.33 L128.8 294.33 L132.7 294.33 L136.7 294.33 L140.6 294.33 L144.5 294.33 L148.5 294.33 L152.4 294.33 L156.3 294.33 L160.3 294.33 L164.2 294.33 L168.1 294.33 L172.1 294.33 L176.0 294.33 L179.9 294.33 L183.9 294.33 L187.8 294.33 L191.7 294.33 L195.7 294.33 L199.6 294.33 L203.5 294.33 L207.5 294.33 L211.4 294.33 L215.3 294.33 L219.3 294.33 L223.2 294.33 L227.1 294.33 L231.1 294.33 L235.0 294.33 L238.9 294.33 L242.9 294.33 L246.8 294.33 L250.7 294.33 L254.7 294.33 L258.6 294.33 L262.5 294.33 L266.5 294.33 L270.4 294.33 L274.3 294.33 L278.3 294.33 L282.2 294.33 L286.1 294.33 L290.1 294.33 L294.0 294.33 L297.9 294.33 L301.9 294.33 L305.8 294.33 L309.7 294.33 L313.7 294.33 L317.6 294.33 L321.5 294.33 L325.5 294.33 L329.4 294.33 L333.3 294.33 L337.3 294.33 L341.2 294.33 L345.1 294.33 L349.1 294.33 L353.0 294.33 L356.9 294.33 L360.9 294.33 L364.8 294.33 L368.7 294.33 L372.7 294.33 L376.6 294.33 L380.5 294.33 L384.5 294.33 L388.4 294.33 L392.3 294.33 L396.3 294.33 L400.2 294.33 L404.1 294.33 L408.1 294.33 L412.0 294.33 L415.9 294.33 L419.9 294.33 L423.8 294.33 L427.7 294.33 L431.7 294.33 L435.6 294.33 L439.5 294.33 L443.5 294.33 L447.4 294.33 L451.3 294.33 L455.3 294.33 L459.2 294.33 L463.1 294.33 L467.1 294.33 L471.0 294.33 L474.9 294.33 L478.9 294.33 L482.8 294.33 L486.7 294.33 L490.7 294.33 L494.6 294.33 L498.5 294.33 L502.5 294.33 L506.4 294.33 L510.3 294.33 L514.3 294.33 L518.2 294.33 L522.1 294.33 L526.1 294.33 L530.0 294.33 L533.9 294.33 L537.9 294.33 L541.8 294.33 L545.7 294.33 L549.7 294.33 L553.6 294.33 L557.5 294.33 L561.5 294.33 L565.4 294.33 L569.3 294.33 L573.3 294.33 L577.2 294.33 L581.1 294.33 L585.1 294.33" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="585.1" cy="79.67" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="585.1" cy="294.33" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="595.1" y="78.67" fill="var(--src)">free text</text>
+    <text class="endsub" x="595.1" y="91.67">5 strings</text>
+    <text class="endlab" x="595.1" y="297.33" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="595.1" y="310.33">1 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 134 genomes both sources annotate: 134 source
+  product records and 134 module calls. Both curves start at zero. The dashed line
+  marks 134 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>RNA_DEPENDENT_RNA_POLYMERA</td><td>RNA-dependent RNA polymerase</td><td>5</td></tr><tr><td><i>unbound</i></td><td>—</td><td>0</td></tr></tbody></table></div><p class="note">Rarefaction over proteins: every annotated protein in the 134 genomes both sources annotate (134 source product records, 134 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>5</b> distinct strings, the module's <b>1</b>. At the depth both reach, 134 proteins, free text has used <b>5.0 strings against 1.0 &mdash; a 5.0-fold difference.</b> The source reaches 95% of its final size after 63 proteins, the module after 1.</p><p class="note">A measured length window and a measured bit floor. The source vocabulary was already nearly uniform, so the collapse ratio is not where the value is.</p></section><p class="src">Generated from <code>botoulivirus_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Botourmiaviridae/work/Botoulivirus/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>

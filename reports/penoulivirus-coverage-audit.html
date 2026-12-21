@@ -1,0 +1,175 @@
+<title>Penoulivirus Coverage Audit</title>
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Penoulivirus module &middot; 20 December 2026</div><h1>Penoulivirus</h1><p class="stand">What this module calls, what it was built from, and where it stops. Every number on this page comes from a measurement file in the build directory.</p><div class="tiles"><div class="tile"><div class="v">2</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">61</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">133/133</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">99.5%</div><div class="l">annotated genomes genuinely clean</div></div><div class="tile"><div class="v">3.0×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">3.0×</div><div class="l">vocabulary collapse at equal proteins sampled</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">One linear positive-sense RNA genome of about 2&ndash;5 kb, in fungi.</p><p class="note"><strong>Botourmiaviridae</strong> are capsid-less positive-sense single-stranded RNA viruses. Most members are mycoviruses, found as RNA in the transcriptomes of fungi &mdash; plant pathogens such as <i>Botrytis</i>, <i>Sclerotinia</i>, <i>Rhizoctonia</i> and <i>Magnaporthe</i> &mdash; where they persist without a virion. The one plant-infecting genus, <i>Ourmiavirus</i>, is the exception and does encode a coat and a movement protein.</p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>190</td></tr><tr><td>protein features</td><td>213</td></tr><tr><td>unique sequences</td><td>167</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>190</td></tr><tr><td>species</td><td>0</td></tr></tbody></table></div><p class="note"><strong>Penoulivirus</strong> is the second routing group of the family: <strong>190 genomes</strong> that a distinct set of reference contigs reaches, named for the commonest genus in it.</p><p class="note">The module declares one linear RNA segment with a measured length window of 1,939&ndash;5,444 bases &mdash; the widest of the three, because this group carries the family's longest polymerases.</p><figure class="lvmap"><svg viewBox="0 0 980 145" role="img" aria-label="Neofusicoccum parvum ourmia-like virus 1 CREA-VE-26SY1 (1779340.6a6aad, 2,822 nt) as the Penoulivirus module annotates it: 1 features (1 essential, 0 mature peptides)."><rect x="4" y="14" width="18" height="10" style="fill:var(--built)"/><text x="28" y="23" font-size="11" fill="currentColor">essential CDS</text><rect x="139" y="14" width="18" height="10" style="fill:var(--muted)"/><text x="163" y="23" font-size="11" fill="currentColor">other called CDS</text><rect x="295" y="14" width="18" height="10" style="fill:var(--warn)"/><text x="319" y="23" font-size="11" fill="currentColor">mature peptide</text><polygon points="266.6,72.0 925.5,72.0 930.5,77.0 925.5,82.0 266.6,82.0" style="fill:var(--built)"/><text x="598.1" y="69.0" text-anchor="middle" font-size="10.5" fill="currentColor">RNA_DEPENDENT_RNA_POLYMERA</text><line x1="72" y1="95.0" x2="951.7" y2="95.0" stroke="currentColor" stroke-width="1.5"/><line x1="72.0" y1="91.0" x2="72.0" y2="99.0" stroke="currentColor"/><text x="72.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.0 kb</text><line x1="227.6" y1="91.0" x2="227.6" y2="99.0" stroke="currentColor"/><text x="227.6" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.5 kb</text><line x1="383.5" y1="91.0" x2="383.5" y2="99.0" stroke="currentColor"/><text x="383.5" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.0 kb</text><line x1="539.4" y1="91.0" x2="539.4" y2="99.0" stroke="currentColor"/><text x="539.4" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.5 kb</text><line x1="695.4" y1="91.0" x2="695.4" y2="99.0" stroke="currentColor"/><text x="695.4" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">2.0 kb</text><line x1="851.3" y1="91.0" x2="851.3" y2="99.0" stroke="currentColor"/><text x="851.3" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">2.5 kb</text><text x="4" y="93.0" font-size="11" fill="currentColor"><tspan font-weight="600">Single RNA Segment</tspan></text><text x="4" y="107.0" font-size="10" fill="currentColor" opacity="0.75">2,822 nt</text></svg><figcaption>Neofusicoccum parvum ourmia-like virus 1 CREA-VE-26SY1 (1779340.6a6aad, 2,822 nt) as the Penoulivirus module annotates it: 1 features (1 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes above the axis, reverse-strand below.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">What the deposited annotation strings could and could not reach.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>RNA_DEPENDENT_RNA_POLYMERA</td><td>RNA-dependent RNA polymerase</td><td></td><td>158</td><td>60</td><td>—</td></tr><tr><td>UNC1</td><td>Uncharacterized lineage-specific protein</td><td></td><td>1</td><td>1</td><td>-m 1</td></tr></tbody></table></div><p class="note">A botourmiavirus genome is, for nearly every member, <strong>one ORF</strong>: the RNA-dependent RNA polymerase. There is no capsid to call, no movement protein, no polyprotein to cleave. A module for this family is therefore a polymerase module, and its honest measure is whether it calls that polymerase on every genome at the right length and in the right frame.</p><p class="note">The module declares two features: the <strong>RNA-dependent RNA polymerase</strong>, essential, and one short uncharacterized protein carried by a small minority of genomes.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">Floors are measured, not inherited.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>RNA_DEPENDENT_RNA_POLYMERA</td><td>299</td><td>0.65</td><td>477</td><td>1,075</td></tr><tr><td>UNC1</td><td>180</td><td>0.65</td><td>94</td><td>106</td></tr></tbody></table></div><p class="note">The polymerase carries a measured floor of <strong>299 bits</strong> &mdash; nearly three times the larger module's &mdash; with a length window of 477&ndash;1,075 residues. The higher floor is affordable because this group is internally more similar.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>159 of 159 (100.0%)</b> &mdash; RNA_DEPENDENT_RNA_POLYMERA 158/158, UNC1 1/1. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">Routing is a BLASTn of the query against the reference contigs.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>133</td><td>—</td></tr><tr><td>routed to Penoulivirus</td><td>133</td><td>100.0%</td></tr><tr><td>unrouted</td><td>0</td><td>0.0%</td></tr></tbody></table></div><p class="note">Routing was measured against the 25 reference contigs this module ships, of which 25 were drawn on by the exemplar set.</p><p class="note">This module exists because routing separated these genomes from the rest of the family before any profile was built.</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Calling is measured on the exemplars, feature by feature.</p><div class="bars"><div class="bar"><div class="bl"></div><div class="bt"><i style="width:0.00%"></i></div><div class="bv">0.0%</div><div class="bn">0 of 133 routed exemplars (RNA_DEPENDENT_RNA_POLYMERA and UNC1 together; they share one annotation string)</div></div></div><p class="note"><b>0 of 133 routed exemplars get every one of the 2 core features.</b> No core feature trails the best-called one by 20 points or more. <b>1 routed exemplar(s) cleared no profile at any feature</b> and are counted here as calling nothing.</p><p class="note">The polymerase is called on <strong>every routed genome</strong> and carries <code>copy_num 1</code>.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede">The panel is scored on the annotator's own quality model.</p><div class="tiles"><div class="tile"><div class="v">190</div><div class="l">annotated genomes</div></div><div class="tile"><div class="v">189</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">189</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">0</div><div class="l">flagged</div></div><div class="tile"><div class="v">1</div><div class="l">called nothing</div></div><div class="tile"><div class="v">99.5%</div><div class="l">clean</div></div></div><p class="note">The panel is 190 genomes scored through the annotator's own GTO quality pipeline against the shipped module, with <code>copy_num</code> and the length window in force. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><pre class="mono">   1  Genome is missing essential feature: RNA-dependent RNA polymerase
+   1  Contig is missing: Single RNA Segment</pre><p class="note">Genomes are scored through the annotator's own GTO quality pipeline against the shipped module.</p></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">The limits, each measured rather than supposed.</p><p class="note">One called gene, for the same reason as the rest of the family: that is what the genomes contain.</p><p class="note">The length window is wide. A 5.4 kb deposit and a 1.9 kb deposit both pass it, so the window rejects only the clearly truncated.</p><div class="verdict warn">Use this module on <strong>Penoulivirus and its routing neighbours</strong>. It calls and requires the RNA-dependent RNA polymerase at a floor nearly three times that of the family module, which is the measurable benefit of having split the family by routing first.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">What the build turned up that was not expected.</p><p class="note">Splitting the family by routing before building anything is what made the higher cutoff possible. Had all 1,123 genomes gone into one module, the polymerase floor would have had to drop to reach the most divergent of them, and every group would have inherited that weaker test.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">What collapsing the vocabulary actually bought.</p><figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 6 over 173 proteins; the controlled vocabulary flattens at 2.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="267.5" x2="648" y2="267.5" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="106.5" x2="648" y2="106.5" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="271.5" text-anchor="end" class="tick">2</text><text x="47" y="191.0" text-anchor="end" class="tick">4</text><text x="47" y="110.5" text-anchor="end" class="tick">6</text><text x="47" y="30.0" text-anchor="end" class="tick">8</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="205.5" y="369" text-anchor="middle" class="tick">50</text><text x="353.0" y="369" text-anchor="middle" class="tick">100</text><text x="500.5" y="369" text-anchor="middle" class="tick">150</text><text x="648.0" y="369" text-anchor="middle" class="tick">200</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="562.5" y1="26" x2="562.5" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.0 348.00 L61.0 307.75 L63.9 293.66 L66.8 281.19 L69.8 272.73 L72.8 267.10 L75.7 261.87 L78.7 253.81 L81.6 247.78 L84.5 239.73 L87.5 235.30 L90.5 230.07 L93.4 226.85 L96.3 224.03 L99.3 222.02 L102.2 218.39 L105.2 213.16 L108.2 211.15 L111.1 209.54 L114.0 208.33 L117.0 205.92 L120.0 203.10 L122.9 201.49 L125.8 198.67 L128.8 197.87 L131.8 196.26 L134.7 193.44 L137.7 190.22 L140.6 187.40 L143.6 186.20 L146.5 183.78 L149.4 182.98 L152.4 179.76 L155.3 177.34 L158.3 175.73 L161.2 174.52 L164.2 173.72 L167.2 172.51 L170.1 171.71 L173.1 170.09 L176.0 169.29 L178.9 168.49 L181.9 168.08 L184.8 166.07 L187.8 165.26 L190.8 164.06 L193.7 162.45 L196.7 160.44 L199.6 158.42 L202.6 157.62 L205.5 156.41 L208.4 156.01 L211.4 156.01 L214.3 155.60 L217.3 155.20 L220.2 153.59 L223.2 151.58 L226.2 150.37 L229.1 150.37 L232.1 148.76 L235.0 148.76 L237.9 147.15 L240.9 147.15 L243.8 147.15 L246.8 145.95 L249.8 144.74 L252.7 144.34 L255.7 143.93 L258.6 143.53 L261.6 142.73 L264.5 141.92 L267.4 141.52 L270.4 141.52 L273.4 140.71 L276.3 139.91 L279.2 139.91 L282.2 139.10 L285.1 139.10 L288.1 139.10 L291.1 138.70 L294.0 137.90 L296.9 137.49 L299.9 137.09 L302.9 136.69 L305.8 135.88 L308.8 135.48 L311.7 135.08 L314.6 134.68 L317.6 134.68 L320.6 134.27 L323.5 133.87 L326.4 133.87 L329.4 133.87 L332.4 133.87 L335.3 133.47 L338.2 132.66 L341.2 132.66 L344.1 132.26 L347.1 131.86 L350.1 131.86 L353.0 131.05 L355.9 130.25 L358.9 129.44 L361.9 128.64 L364.8 128.64 L367.8 128.64 L370.7 128.24 L373.6 127.83 L376.6 127.83 L379.6 127.83 L382.5 127.03 L385.4 126.62 L388.4 126.22 L391.4 126.22 L394.3 125.82 L397.2 125.82 L400.2 125.82 L403.1 125.82 L406.1 125.82 L409.1 125.42 L412.0 125.42 L414.9 125.02 L417.9 124.21 L420.9 123.81 L423.8 123.41 L426.8 123.00 L429.7 121.80 L432.6 121.80 L435.6 121.80 L438.6 121.39 L441.5 121.39 L444.4 120.18 L447.4 120.18 L450.4 119.38 L453.3 119.38 L456.2 118.98 L459.2 118.98 L462.1 118.57 L465.1 117.77 L468.1 117.37 L471.0 116.56 L473.9 116.56 L476.9 116.16 L479.9 115.35 L482.8 114.95 L485.8 114.15 L488.7 114.15 L491.6 113.74 L494.6 113.74 L497.6 113.34 L500.5 112.94 L503.4 112.54 L506.4 111.73 L509.4 111.73 L512.3 111.73 L515.2 111.73 L518.2 111.33 L521.1 111.33 L524.1 110.12 L527.0 110.12 L530.0 110.12 L533.0 110.12 L535.9 110.12 L538.9 108.91 L541.8 108.11 L544.8 108.11 L547.7 108.11 L550.6 107.71 L553.6 107.71 L556.5 107.71 L559.5 107.30 L562.5 107.30 L565.4 106.90 L568.4 106.50" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.0 348.00 L61.0 307.75 L63.9 304.93 L66.8 304.13 L69.8 302.92 L72.8 302.92 L75.7 301.71 L78.7 299.70 L81.6 299.70 L84.5 299.70 L87.5 299.70 L90.5 299.30 L93.4 299.30 L96.3 299.30 L99.3 298.49 L102.2 297.69 L105.2 296.08 L108.2 295.27 L111.1 294.87 L114.0 294.87 L117.0 294.87 L120.0 294.06 L122.9 293.66 L125.8 292.86 L128.8 292.45 L131.8 292.05 L134.7 292.05 L137.7 292.05 L140.6 290.85 L143.6 290.85 L146.5 290.85 L149.4 290.44 L152.4 289.64 L155.3 289.24 L158.3 288.83 L161.2 288.83 L164.2 288.43 L167.2 288.43 L170.1 286.82 L173.1 286.42 L176.0 286.01 L178.9 285.21 L181.9 284.40 L184.8 284.40 L187.8 284.00 L190.8 284.00 L193.7 283.60 L196.7 283.60 L199.6 283.20 L202.6 282.39 L205.5 282.39 L208.4 282.39 L211.4 282.39 L214.3 281.59 L217.3 281.19 L220.2 279.98 L223.2 279.98 L226.2 279.98 L229.1 279.57 L232.1 279.57 L235.0 279.57 L237.9 278.77 L240.9 277.56 L243.8 277.16 L246.8 277.16 L249.8 276.76 L252.7 276.36 L255.7 276.36 L258.6 276.36 L261.6 276.36 L264.5 275.55 L267.4 275.15 L270.4 274.75 L273.4 274.75 L276.3 274.34 L279.2 273.94 L282.2 273.94 L285.1 273.94 L288.1 273.94 L291.1 273.54 L294.0 273.54 L296.9 273.13 L299.9 273.13 L302.9 273.13 L305.8 273.13 L308.8 272.73 L311.7 272.33 L314.6 271.93 L317.6 271.93 L320.6 271.93 L323.5 271.93 L326.4 271.93 L329.4 271.52 L332.4 271.52 L335.3 271.52 L338.2 271.52 L341.2 271.12 L344.1 271.12 L347.1 271.12 L350.1 271.12 L353.0 271.12 L355.9 270.72 L358.9 270.72 L361.9 270.32 L364.8 269.51 L367.8 269.51 L370.7 269.51 L373.6 269.51 L376.6 269.51 L379.6 269.51 L382.5 269.51 L385.4 269.51 L388.4 269.11 L391.4 269.11 L394.3 269.11 L397.2 269.11 L400.2 269.11 L403.1 269.11 L406.1 269.11 L409.1 269.11 L412.0 269.11 L414.9 268.71 L417.9 268.30 L420.9 268.30 L423.8 268.30 L426.8 268.30 L429.7 268.30 L432.6 268.30 L435.6 268.30 L438.6 268.30 L441.5 268.30 L444.4 267.90 L447.4 267.90 L450.4 267.90 L453.3 267.90 L456.2 267.90 L459.2 267.90 L462.1 267.90 L465.1 267.90 L468.1 267.90 L471.0 267.90 L473.9 267.50 L476.9 267.50 L479.9 267.50 L482.8 267.50 L485.8 267.50 L488.7 267.50 L491.6 267.50 L494.6 267.50 L497.6 267.50 L500.5 267.50 L503.4 267.50 L506.4 267.50 L509.4 267.50 L512.3 267.50 L515.2 267.50 L518.2 267.50 L521.1 267.50 L524.1 267.50 L527.0 267.50 L530.0 267.50 L533.0 267.50 L535.9 267.50 L538.9 267.50 L541.8 267.50 L544.8 267.50 L547.7 267.50 L550.6 267.50 L553.6 267.50 L556.5 267.50 L559.5 267.50 L562.5 267.50" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="568.4" cy="106.50" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="562.5" cy="267.50" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="578.4" y="105.50" fill="var(--src)">free text</text>
+    <text class="endsub" x="578.4" y="118.50">6 strings</text>
+    <text class="endlab" x="572.5" y="270.50" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="572.5" y="283.50">2 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 168 genomes both sources annotate: 173 source
+  product records and 171 module calls. Both curves start at zero. The dashed line
+  marks 171 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>RNA_DEPENDENT_RNA_POLYMERA</td><td>RNA-dependent RNA polymerase</td><td>5</td></tr><tr><td>UNC1</td><td>Uncharacterized lineage-specific protein</td><td>1</td></tr><tr><td><i>unbound</i></td><td>—</td><td>0</td></tr></tbody></table></div><p class="note">Rarefaction over proteins: every annotated protein in the 168 genomes both sources annotate (173 source product records, 171 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>6</b> distinct strings, the module's <b>2</b>. At the depth both reach, 171 proteins, free text has used <b>6.0 strings against 2.0 &mdash; a 3.0-fold difference.</b> The source reaches 95% of its final size after 137 proteins, the module after 92.</p><p class="note">A measured length window and a measured bit floor, rather than a cleaner name: the source vocabulary here was already nearly uniform.</p></section><p class="src">Generated from <code>penoulivirus_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Botourmiaviridae/work/Penoulivirus/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>

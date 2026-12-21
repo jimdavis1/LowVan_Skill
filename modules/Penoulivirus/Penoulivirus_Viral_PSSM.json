@@ -1,0 +1,144 @@
+{
+   "Penoulivirus": {
+      "close_genomes": {
+         "Penoulivirus.1.dna": {
+            "genome_ids": "2808997.306.con.0001",
+            "genome_name": "Botourmiaviridae sp. TIGMIC_12"
+         },
+         "Penoulivirus.10.dna": {
+            "genome_ids": "2686559.5.con.0001",
+            "genome_name": "Plasmopara viticola lesion associated ourmia-like virus 85 TIGMIC_1"
+         },
+         "Penoulivirus.11.dna": {
+            "genome_ids": "2735943.3.con.0001",
+            "genome_name": "Botrytis cinerea ourmia-like virus 1 BCS12_DN83"
+         },
+         "Penoulivirus.12.dna": {
+            "genome_ids": "2808997.147.con.0001",
+            "genome_name": "Botourmiaviridae sp. PMS7_DN3277"
+         },
+         "Penoulivirus.13.dna": {
+            "genome_ids": "2808997.251.con.0001",
+            "genome_name": "Botourmiaviridae sp. TIGMIC_3"
+         },
+         "Penoulivirus.14.dna": {
+            "genome_ids": "2600101.5.con.0001",
+            "genome_name": "Magnaporthe oryzae ourmia-like virus 4 MTXG192"
+         },
+         "Penoulivirus.15.dna": {
+            "genome_ids": "2718722.3.con.0001",
+            "genome_name": "Phoma matteucciicola ourmia-like virus 1 LG915-1"
+         },
+         "Penoulivirus.16.dna": {
+            "genome_ids": "2741801.4.con.0001",
+            "genome_name": "Erysiphe necator associated ourmia-like virus 21 RDPM33"
+         },
+         "Penoulivirus.17.dna": {
+            "genome_ids": "2741838.3.con.0001",
+            "genome_name": "Erysiphe necator associated ourmia-like virus 58 PMS16_DN270"
+         },
+         "Penoulivirus.18.dna": {
+            "genome_ids": "2741856.3.con.0001",
+            "genome_name": "Erysiphe necator associated ourmia-like virus 76 PMS2_DN33113"
+         },
+         "Penoulivirus.19.dna": {
+            "genome_ids": "2808997.250.con.0001",
+            "genome_name": "Botourmiaviridae sp. TIGMIC_1"
+         },
+         "Penoulivirus.2.dna": {
+            "genome_ids": "2686557.3.con.0001",
+            "genome_name": "Plasmopara viticola lesion associated ourmia-like virus 83 DMS6_43509"
+         },
+         "Penoulivirus.20.dna": {
+            "genome_ids": "2972072.3.con.0001",
+            "genome_name": "Suizhou Botou tick virus 1 TIGMIC 4"
+         },
+         "Penoulivirus.21.dna": {
+            "genome_ids": "1779340.3.con.0001",
+            "genome_name": "Phomopsis longicolla RNA virus 1 KY"
+         },
+         "Penoulivirus.22.dna": {
+            "genome_ids": "2291940.3.con.0001",
+            "genome_name": "Pyricularia oryzae ourmia-like virus 1 PoOLV1"
+         },
+         "Penoulivirus.23.dna": {
+            "genome_ids": "2501288.3.con.0001",
+            "genome_name": "Aspergillus neoniger ourmia-like virus 1 AnOlv1CBS 115656"
+         },
+         "Penoulivirus.24.dna": {
+            "genome_ids": "2686556.3.con.0001",
+            "genome_name": "Plasmopara viticola lesion associated ourmia-like virus 82 DMS4_33408"
+         },
+         "Penoulivirus.25.dna": {
+            "genome_ids": "2709319.3.con.0001",
+            "genome_name": "Apple ourmia-like virus 2 WA1"
+         },
+         "Penoulivirus.3.dna": {
+            "genome_ids": "2741872.3.con.0001",
+            "genome_name": "Erysiphe necator associated ourmia-like virus 92 PMS5_247"
+         },
+         "Penoulivirus.4.dna": {
+            "genome_ids": "2587560.3.con.0001",
+            "genome_name": "Phaeoacremonium minimum ourmia-like virus 1 CREA-VE-28SY2"
+         },
+         "Penoulivirus.5.dna": {
+            "genome_ids": "2735959.3.con.0001",
+            "genome_name": "Botrytis cinerea ourmia-like virus 9 BCI10_DN8574"
+         },
+         "Penoulivirus.6.dna": {
+            "genome_ids": "3036369.3.con.0001",
+            "genome_name": "Botrytis cinerea botourmiavirus 1 Kst14A"
+         },
+         "Penoulivirus.7.dna": {
+            "genome_ids": "2587563.3.con.0001",
+            "genome_name": "Neofusicoccum parvum ourmia-like virus 1 CREA-VE-26SY1"
+         },
+         "Penoulivirus.8.dna": {
+            "genome_ids": "2808997.354.con.0001",
+            "genome_name": "Botourmiaviridae sp. TIGMIC_31"
+         },
+         "Penoulivirus.9.dna": {
+            "genome_ids": "2971957.3.con.0001",
+            "genome_name": "Magnaporthe oryzae botourmiavirus 5-A RLB18"
+         }
+      },
+      "features": {
+         "RNA_DEPENDENT_RNA_POLYMERA": {
+            "anno": "RNA-dependent RNA polymerase",
+            "bit_cutoff": 299,
+            "copy_num": 1,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "",
+            "kmers": 1,
+            "max_len": 1075,
+            "min_len": 477,
+            "segment": "Single RNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         },
+         "UNC1": {
+            "anno": "Uncharacterized lineage-specific protein",
+            "bit_cutoff": 180,
+            "coverage_cutoff": 0.65,
+            "downstream_ext": 1,
+            "feature_type": "CDS",
+            "gene_symbol": "",
+            "kmers": 1,
+            "max_len": 106,
+            "min_len": 94,
+            "segment": "Single RNA Segment",
+            "type": "CDS",
+            "upstream_ext": 1
+         }
+      },
+      "segments": {
+         "Single RNA Segment": {
+            "max_len": 5444,
+            "min_len": 1939,
+            "replicon_geometry": "linear"
+         }
+      }
+   }
+}
