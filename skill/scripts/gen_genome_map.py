@@ -47,13 +47,49 @@ import argparse
 import html
 
 
-def feature_key(fa, module):
-    """LOWVAN family assignment -> feature key in the module JSON."""
+def feature_key(fa, module, F=None):
+    """LOWVAN family assignment -> (feature key, status) in the module JSON.
+
+    Status is "ok", or the name of a defect the caller must not render:
+
+      "foreign:<Other>"  the call was made by ANOTHER module's profiles.
+          Stripping `module + "."` then fails to match, and the old
+          `tag.split(".")[0]` returned the first dotted component -- which for
+          `CitrusVeinEnationVirus.P0_PROTEIN.1` is the string
+          "CitrusVeinEnationVirus". That is not a gene, and it was drawn on
+          the figure as one: three arrows on the Sugarcane map were labelled
+          with the Citrus module's name. A genome that routes to a sibling is
+          a legitimate annotation, but it is never a legitimate exemplar for
+          THIS module's map, so say so instead of drawing it.
+
+      "unkeyed"  no profile named the feature at all. A `special:
+          transcript_edit` feature is called from nucleotide references and
+          carries no PSSM by design, so the annotator writes an empty pssm
+          column; `tag` is "" and the arrow came out with a blank label. In
+          this family that silently unlabelled arrow is the -1 ribosomal
+          frameshift fusion -- the single gene the whole module exists to
+          express. Recover it by its annotation string, which the table does
+          carry, and only report "unkeyed" if that fails too.
+    """
     tag = fa[0][1]
+    anno = fa[0][2] if len(fa[0]) > 2 else ""
     if tag.startswith(module + "."):
-        tag = tag[len(module) + 1:]
-    #  strip the profile index: CP_MAT.6_1 -> CP_MAT, RDRP.1_1 -> RDRP
-    return tag.split(".")[0]
+        #  strip the profile index: CP_MAT.6_1 -> CP_MAT, RDRP.1_1 -> RDRP
+        return tag[len(module) + 1:].split(".")[0], "ok"
+    if not tag:
+        #  No profile named it. Match the annotation back to a feature key.
+        for k, spec in (F or {}).items():
+            if (spec.get("anno") or "").strip().lower() == anno.strip().lower():
+                return k, "ok"
+        return "", "unkeyed"
+    head = tag.split(".")[0]
+    #  A dotted tag whose head is a key of THIS module is the bare-key shape
+    #  (`CP_NP`, or `CP_MAT.6_1` from a module whose name was already stripped
+    #  upstream). A dotted tag whose head is not a key of this module, but
+    #  looks like a module name, is a foreign call.
+    if F is not None and head not in F and "." in tag:
+        return head, "foreign:" + head
+    return head, "ok"
 
 
 def load_gto(path):
@@ -423,6 +459,9 @@ def main():
     ap.add_argument("--module", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--standalone", action="store_true")
+    ap.add_argument("--allow-defects", action="store_true",
+                    help="draw the map even if a label is a foreign module "
+                         "name or blank; for inspecting a known-bad genome")
     ap.add_argument("--caption", default="",
                     help="extra sentence appended to the figcaption")
     a = ap.parse_args()
@@ -447,11 +486,14 @@ def main():
 
     #  ---- collect features, grouped by contig -------------------------------
     per = {cid: [] for cid, _ in contigs}
+    defects = []
     for f in G.get("features", []):
         fa = f.get("family_assignments")
         if not fa:
             continue
-        key = feature_key(fa, a.module)
+        key, status = feature_key(fa, a.module, F)
+        if status != "ok":
+            defects.append((status, fa[0][1], fa[0][2] if len(fa[0]) > 2 else ""))
         spec = F.get(key, {})
         exons, cid = [], None
         for c, s, st, n in f["location"]:
@@ -466,6 +508,33 @@ def main():
             key=key, sym=spec.get("gene_symbol") or key, exons=sorted(exons),
             strand=f["location"][0][2], kind=kind, loc=f["location"],
             lo=min(x for x, _ in exons), hi=max(y for _, y in exons)))
+
+    #  ---- refuse to draw a figure whose labels are not gene names ------------
+    #  Both defects below rendered as a finished-looking picture: one with the
+    #  sibling module's NAME printed where a gene symbol belongs, one with a
+    #  blank arrow. Neither failed any gate, because every gate asked whether
+    #  the SVG was well formed, and both were. Jim found them by reading the
+    #  figure. So the check belongs here, where the label is chosen.
+    if defects and not a.allow_defects:
+        import sys
+        seen = {}
+        for status, tag, anno in defects:
+            seen.setdefault(status, []).append(anno or tag)
+        for status in sorted(seen):
+            ex = ", ".join(sorted(set(seen[status]))[:4])
+            if status.startswith("foreign:"):
+                print("REFUSED: %d feature(s) on this genome were called by "
+                      "%s, not %s -- it routes to a sibling module and is the "
+                      "wrong exemplar for this map (%s)"
+                      % (len(seen[status]), status.split(":", 1)[1], a.module, ex),
+                      file=sys.stderr)
+            else:
+                print("REFUSED: %d feature(s) carry no profile and no matching "
+                      "annotation in the module JSON, so they would be drawn "
+                      "unlabelled (%s)" % (len(seen[status]), ex), file=sys.stderr)
+        print("Pick an exemplar annotated by its own module, or pass "
+              "--allow-defects to draw it anyway.", file=sys.stderr)
+        raise SystemExit(2)
 
     #  ---- is this a single circular replicon? --------------------------------
     #  Only the one-contig case draws as a ring. A multi-segment circular family
