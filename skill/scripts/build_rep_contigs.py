@@ -329,6 +329,15 @@ if a.segment_level:
     if N - covered:
         print("   %d genome(s) share no segment cluster with any reference -- name "
               "this in the coverage audit" % (N - covered))
+elif a.by_routing:
+    #  The routing path never builds `clu` -- that name belongs to the
+    #  cluster-size branch -- so reporting leftover CLUSTERS here raised
+    #  NameError and killed the run AFTER every output had been written,
+    #  including close_genomes.json. The routing cover's own leftover unit is
+    #  the genome, not the cluster.
+    if N - covered:
+        print("   %d genome(s) are routed by no reference at bit > %g -- name this "
+              "in the coverage audit" % (N - covered, a.route_bit))
 elif len(clu) > a.budget:
     print("   %d cluster(s) left uncovered, holding %d genome(s) -- name this in "
           "the coverage audit" % (len(clu) - a.budget, N - covered))
