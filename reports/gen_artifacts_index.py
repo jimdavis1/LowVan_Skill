@@ -69,6 +69,14 @@ NOT_TAXA = {"BV-BRC", "Rubella", "Mammalian Orthoreovirus",
 #  before and ten modules vanished into a catch-all heading unnoticed.
 UNASSIGNED = "Family not assigned"
 FAMILY = {
+    'CitrusVeinEnationVirus':              'Solemoviridae',
+    'CucurbitAphidBorneYellowsVirus':      'Solemoviridae',
+    'CymbidiumChloroticMosaicVirus':       'Solemoviridae',
+    'MaizeYellowMosaicVirus':              'Solemoviridae',
+    'PeaEnationMosaicVirus':               'Solemoviridae',
+    'RiceYellowMottleVirus':               'Solemoviridae',
+    'SouthernBeanMosaicVirus':             'Solemoviridae',
+    'SugarcaneYellowLeafVirus':            'Solemoviridae',
     'AcipenseridHerpesvirus':              'Alloherpesviridae',
     'AnguillidHerpesvirus':                'Alloherpesviridae',
     'IctaluridHerpesvirus':                'Alloherpesviridae',
