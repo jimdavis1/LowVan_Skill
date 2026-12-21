@@ -1,0 +1,231 @@
+{
+  "SugarcaneYellowLeafVirus": {
+    "close_genomes": {
+      "SugarcaneYellowLeafVirus.1.dna": {
+        "genome_ids": "94290.79.con.0001",
+        "genome_name": "Sugarcane yellow leaf virus REU-YL2"
+      }
+    },
+    "features": {
+      "APHID_TRANSMISSION_FACTOR": {
+        "anno": "Aphid transmission factor",
+        "bit_cutoff": 686,
+        "copy_num": 1,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "internal_stop": 1,
+        "kmers": 1,
+        "max_len": 718,
+        "min_len": 632,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "COAT_PROTEIN": {
+        "anno": "Coat protein",
+        "bit_cutoff": 327,
+        "copy_num": 1,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 207,
+        "min_len": 184,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "MOVEMENT_PROTEIN": {
+        "anno": "Movement protein",
+        "bit_cutoff": 85,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 54,
+        "min_len": 41,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "MOVEMENT_PROTEIN_2": {
+        "anno": "Movement protein",
+        "bit_cutoff": 188,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 159,
+        "min_len": 135,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "MULTIFUNCTIONAL_PROTEIN": {
+        "anno": "Multifunctional protein",
+        "bit_cutoff": 247,
+        "copy_num": 1,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 744,
+        "min_len": 537,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "P0_PROTEIN": {
+        "anno": "P0 protein",
+        "bit_cutoff": 533,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 288,
+        "min_len": 255,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "P0_PROTEIN_2": {
+        "anno": "P0 protein",
+        "bit_cutoff": 467,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 261,
+        "min_len": 232,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "P3_COAT_PROTEIN": {
+        "anno": "P3 coat protein",
+        "bit_cutoff": 372,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 219,
+        "min_len": 194,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "P3_P5_FUSION_PROTEIN": {
+        "anno": "P3-P5 fusion protein",
+        "bit_cutoff": 1213,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "internal_stop": 1,
+        "kmers": 1,
+        "max_len": 709,
+        "min_len": 626,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "P3_P5_FUSION_PROTEIN_2": {
+        "anno": "P3-P5 fusion protein",
+        "bit_cutoff": 363,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "internal_stop": 1,
+        "kmers": 1,
+        "max_len": 711,
+        "min_len": 191,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "P4_MOVEMENT_PROTEIN": {
+        "anno": "P4 movement protein",
+        "bit_cutoff": 322,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 196,
+        "min_len": 173,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "RNA_DEPENDENT_RNA_POLYMERA": {
+        "anno": "P1-P2 fusion protein",
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "max_len": 1207,
+        "min_len": 972,
+        "segment": "Single RNA Segment",
+        "special": "transcript_edit",
+        "type": "CDS"
+      },
+      "RNA_SILENCING_SUPPRESSOR": {
+        "anno": "RNA silencing suppressor",
+        "bit_cutoff": 470,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 271,
+        "min_len": 240,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "UNC4": {
+        "anno": "Uncharacterized lineage-specific protein",
+        "bit_cutoff": 491,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 269,
+        "min_len": 238,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      },
+      "VPG_LINKED_PROTEIN": {
+        "anno": "Vpg linked protein",
+        "bit_cutoff": 273,
+        "coverage_cutoff": 0.65,
+        "downstream_ext": 1,
+        "feature_type": "CDS",
+        "gene_symbol": "",
+        "kmers": 1,
+        "max_len": 160,
+        "min_len": 141,
+        "segment": "Single RNA Segment",
+        "type": "CDS",
+        "upstream_ext": 1
+      }
+    },
+    "segments": {
+      "Single RNA Segment": {
+        "max_len": 6285,
+        "min_len": 5320,
+        "replicon_geometry": "linear"
+      }
+    }
+  }
+}

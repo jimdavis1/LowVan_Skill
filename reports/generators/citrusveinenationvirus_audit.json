@@ -1,0 +1,711 @@
+{
+ "title": "CitrusVeinEnationVirus Coverage Audit",
+ "eyebrow": "LowVan &middot; CitrusVeinEnationVirus module &middot; 21 December 2026",
+ "h1": "CitrusVeinEnationVirus",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "headline_tiles": [
+  [
+   "18",
+   "features"
+  ],
+  [
+   "25",
+   "PSSMs"
+  ],
+  [
+   "28/28",
+   "exemplars routed"
+  ],
+  [
+   "100.0%",
+   "scored genomes genuinely clean"
+  ],
+  [
+   "5.4\u00d7",
+   "string collapse"
+  ],
+  [
+   "4.2\u00d7",
+   "vocabulary collapse at equal proteins sampled"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "One positive-sense RNA genome of a few kilobases, read as overlapping ORFs rather than one open frame.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "The module covers <strong>CitrusVeinEnationVirus</strong> within <strong>Solemoviridae</strong>, built from <strong>330</strong> unique sequences cut into <strong>18</strong> feature collections and <strong>25</strong> profiles."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count"
+     ],
+     "rows": [
+      [
+       "genomes in the BV-BRC protein dump",
+       "6,849"
+      ],
+      [
+       "protein features",
+       "15,920"
+      ],
+      [
+       "unique sequences",
+       "9,970"
+      ],
+      [
+       "genomes with a contig \u2265 5 kb",
+       "92"
+      ],
+      [
+       "species",
+       "22"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The genome is declared as one segment, <code>Single RNA Segment</code>, with a length window of <strong>3,830</strong>&ndash;<strong>6,632</strong> nt. The window is what the quality step tests a contig against before any profile is run."
+    },
+    {
+     "type": "figure",
+     "from": "citrusveinenationvirus-genome-map.svg"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the genome where the strings disagree with it.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "collection",
+      "profiles",
+      "departures"
+     ],
+     "rows": [
+      [
+       "RNA_DEPENDENT_RNA_POLYMERA",
+       "P1-P2 fusion protein",
+       "",
+       "73",
+       "\u2014 (special)",
+       "\u2014"
+      ],
+      [
+       "P1_PROTEIN",
+       "P1 protein",
+       "",
+       "68",
+       "4",
+       "defaults"
+      ],
+      [
+       "APHID_TRANSMISSION_PROTEIN",
+       "Aphid transmission protein",
+       "",
+       "32",
+       "1",
+       "defaults"
+      ],
+      [
+       "39_KDA_PROTEIN",
+       "39 kDa protein",
+       "",
+       "23",
+       "1",
+       "defaults"
+      ],
+      [
+       "APHID_TRANSMISSION_ASSOCIA",
+       "Aphid transmission-associated fusion protein",
+       "",
+       "20",
+       "2",
+       "defaults"
+      ],
+      [
+       "COAT_PROTEIN_2",
+       "Coat protein",
+       "",
+       "17",
+       "1",
+       "defaults"
+      ],
+      [
+       "APHID_TRANSMISSION_PROTEIN_2",
+       "Aphid transmission protein",
+       "",
+       "5",
+       "1",
+       "-m 1"
+      ],
+      [
+       "COAT_PROTEIN",
+       "Coat protein",
+       "",
+       "10",
+       "1",
+       "-m 2"
+      ],
+      [
+       "CP_RTP_PROTEIN",
+       "CP-RTP protein",
+       "",
+       "12",
+       "1",
+       "defaults"
+      ],
+      [
+       "MAJOR_COAT_PROTEIN",
+       "Major coat protein",
+       "",
+       "17",
+       "1",
+       "defaults"
+      ],
+      [
+       "P0_PROTEIN",
+       "P0 protein",
+       "",
+       "4",
+       "1",
+       "-m 1"
+      ],
+      [
+       "P0_PROTEIN_2",
+       "P0 protein",
+       "",
+       "6",
+       "2",
+       "-m 2"
+      ],
+      [
+       "P0_PROTEIN_3",
+       "P0 protein",
+       "",
+       "12",
+       "1",
+       "defaults"
+      ],
+      [
+       "P0_PROTEIN_4",
+       "P0 protein",
+       "",
+       "4",
+       "4",
+       "-m 1"
+      ],
+      [
+       "P0_SUPPRESSOR_OF_RNA",
+       "P0 suppressor of RNA silencing",
+       "",
+       "10",
+       "1",
+       "-m 2"
+      ],
+      [
+       "P5_PROTEIN",
+       "P5 protein",
+       "",
+       "10",
+       "1",
+       "-m 2"
+      ],
+      [
+       "UNC14",
+       "Uncharacterized lineage-specific protein",
+       "",
+       "1",
+       "1",
+       "-m 1"
+      ],
+      [
+       "UNC5_SHORT",
+       "Uncharacterized lineage-specific protein",
+       "",
+       "6",
+       "1",
+       "-m 2"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The largest collections are <code>RNA_DEPENDENT_RNA_POLYMERA</code> <strong>73</strong>, <code>P1_PROTEIN</code> <strong>68</strong>, <code>APHID_TRANSMISSION_PROTEIN</code> <strong>32</strong>, <code>39_KDA_PROTEIN</code> <strong>23</strong>, <code>APHID_TRANSMISSION_ASSOCIA</code> <strong>20</strong>, <code>COAT_PROTEIN_2</code> <strong>17</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "Two audits gate the build and both now read <strong>Unresolved: 0</strong>. The length audit asks whether every member of a bin is the same length for the same reason; the bin audit asks whether every collection holds one protein and its own protein. <strong>4</strong> finding(s) are signed off here with the measurement that answers them, rather than waved through."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "Every profile carries a bit-score floor and a length window, both measured.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bit_cutoff",
+      "coverage_cutoff",
+      "min_len",
+      "max_len"
+     ],
+     "rows": [
+      [
+       "RNA_DEPENDENT_RNA_POLYMERA",
+       "\u2014",
+       "\u2014",
+       "876",
+       "1,406"
+      ],
+      [
+       "P1_PROTEIN",
+       "174",
+       "0.65",
+       "694",
+       "962"
+      ],
+      [
+       "APHID_TRANSMISSION_PROTEIN",
+       "279",
+       "0.65",
+       "423",
+       "523"
+      ],
+      [
+       "39_KDA_PROTEIN",
+       "685",
+       "0.65",
+       "332",
+       "375"
+      ],
+      [
+       "APHID_TRANSMISSION_ASSOCIA",
+       "359",
+       "0.65",
+       "438",
+       "578"
+      ],
+      [
+       "COAT_PROTEIN_2",
+       "61",
+       "0.65",
+       "179",
+       "314"
+      ],
+      [
+       "APHID_TRANSMISSION_PROTEIN_2",
+       "140",
+       "0.65",
+       "189",
+       "628"
+      ],
+      [
+       "COAT_PROTEIN",
+       "365",
+       "0.65",
+       "195",
+       "220"
+      ],
+      [
+       "CP_RTP_PROTEIN",
+       "336",
+       "0.65",
+       "463",
+       "532"
+      ],
+      [
+       "MAJOR_COAT_PROTEIN",
+       "122",
+       "0.65",
+       "182",
+       "221"
+      ],
+      [
+       "P0_PROTEIN",
+       "467",
+       "0.65",
+       "232",
+       "261"
+      ],
+      [
+       "P0_PROTEIN_2",
+       "471",
+       "0.65",
+       "294",
+       "332"
+      ],
+      [
+       "P0_PROTEIN_3",
+       "631",
+       "0.65",
+       "310",
+       "349"
+      ],
+      [
+       "P0_PROTEIN_4",
+       "620",
+       "0.65",
+       "311",
+       "364"
+      ],
+      [
+       "P0_SUPPRESSOR_OF_RNA",
+       "546",
+       "0.65",
+       "282",
+       "318"
+      ],
+      [
+       "P5_PROTEIN",
+       "1241",
+       "0.65",
+       "673",
+       "760"
+      ],
+      [
+       "UNC14",
+       "611",
+       "0.65",
+       "304",
+       "343"
+      ],
+      [
+       "UNC5_SHORT",
+       "89",
+       "0.65",
+       "181",
+       "204"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Floors run from <strong>61</strong> to <strong>1241</strong> bits. They are read from the annotator's own trace on real genomes, not inherited from a default."
+    },
+    {
+     "type": "prose",
+     "html": "No feature carries <code>copy_num</code>. Nothing in this module is both near-universal and free of a shared annotation string, and marking a feature essential on weaker evidence would flag good genomes."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>5</strong> feature(s) carry <code>internal_stop</code> &mdash; a stop codon read through in a fraction of translations, so the longer product is collinear with the genome and keeps an ordinary profile: <code>APHID_TRANSMISSION_ASSOCIA</code>, <code>APHID_TRANSMISSION_PROTEIN</code>, <code>APHID_TRANSMISSION_PROTEIN_2</code>, <code>CP_RTP_PROTEIN</code>, <code>P5_PROTEIN</code>."
+    },
+    {
+     "type": "verdict",
+     "kind": "ok",
+     "html": "Self-recall against each feature's own in-range collection: <b>256 of 257 (99.6%)</b> &mdash; P1_PROTEIN 68/68, APHID_TRANSMISSION_PROTEIN 32/32, 39_KDA_PROTEIN 23/23, APHID_TRANSMISSION_ASSOCIA 20/20, COAT_PROTEIN_2 16/17, APHID_TRANSMISSION_PROTEIN_2 5/5, COAT_PROTEIN 10/10, CP_RTP_PROTEIN 12/12, MAJOR_COAT_PROTEIN 17/17, P0_PROTEIN 4/4, P0_PROTEIN_2 6/6, P0_PROTEIN_3 12/12, P0_PROTEIN_4 4/4, P0_SUPPRESSOR_OF_RNA 10/10, P5_PROTEIN 10/10, UNC14 1/1, UNC5_SHORT 6/6. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "Routing is a BLASTn of the query against the reference contigs.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count",
+      "%"
+     ],
+     "rows": [
+      [
+       "genomes \u2265 5 kb, clustered at 95% nucleotide identity",
+       "28",
+       "\u2014"
+      ],
+      [
+       "routed to CitrusVeinEnationVirus",
+       "28",
+       "100.0%"
+      ],
+      [
+       "unrouted",
+       "0",
+       "0.0%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "6 rep contigs ship with the module; 6 of them are the best BLASTn hit for at least one exemplar. Routing was measured against the ten Picornaviridae modules only &mdash; nucleotide BLASTn cannot reach the routing threshold across virus families, and leaving the other 56 modules' 558 rep contigs out cut the run time four-fold."
+    },
+    {
+     "type": "prose",
+     "html": "The module ships <strong>6</strong> reference contig(s). On the coverage run <strong>28</strong> exemplar(s) were routed and <strong>0</strong> were left unrouted."
+    },
+    {
+     "type": "prose",
+     "html": "A reference covering a module's own genomes is not enough: the annotator keeps the best reference across the WHOLE repository, so a module can be 100% self-covered and still lose its genomes to a neighbour. That was measured in this family and it was real &mdash; 28 genomes of <em>Citrus vein enation virus</em> were won by a divergent <code>PeaEnationMosaicVirus</code> reference and annotated with the wrong module's profiles, getting zero features. A reference from the losing taxon fixed it. Across the family <strong>0</strong> exemplars are now unrouted."
+    },
+    {
+     "type": "prose",
+     "html": "Every exemplar of this module is annotated by this module."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "Calling is measured feature by feature on the exemplars.",
+   "blocks": [
+    {
+     "type": "bars",
+     "rows": [
+      [
+       "",
+       "71.4",
+       71.4,
+       "20 of 28 routed exemplars (RNA_DEPENDENT_RNA_POLYMERA and P1_PROTEIN and APHID_TRANSMISSION_PROTEIN and 39_KDA_PROTEIN and APHID_TRANSMISSION_ASSOCIA and COAT_PROTEIN_2 and APHID_TRANSMISSION_PROTEIN_2 and COAT_PROTEIN and CP_RTP_PROTEIN and MAJOR_COAT_PROTEIN and P0_PROTEIN and P0_PROTEIN_2 and P0_PROTEIN_3 and P0_PROTEIN_4 and P0_SUPPRESSOR_OF_RNA and P5_PROTEIN and UNC14 and UNC5_SHORT together; they share one annotation string)"
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "type": "prose",
+     "html": "<b>0 of 28 routed exemplars get every one of the 17 core features.</b> No core feature trails the best-called one by 20 points or more. Excluded from that count: RNA_DEPENDENT_RNA_POLYMERA &mdash; called by an external program and absent from this table, or a protein part of the genus does not encode."
+    },
+    {
+     "type": "prose",
+     "html": "The coverage run scores <strong>28</strong> exemplar(s): <strong>28</strong> good, <strong>0</strong> poor."
+    },
+    {
+     "type": "prose",
+     "html": "<code>RNA_DEPENDENT_RNA_POLYMERA</code> is <code>special: transcript_edit</code> and is emitted by <code>get_transcript_edited_features.pl</code>, not by a profile."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "The panel is scored on the annotator's own quality model.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "92",
+       "scored genomes"
+      ],
+      [
+       "92",
+       "no genome/contig flags"
+      ],
+      [
+       "92",
+       "genuinely clean"
+      ],
+      [
+       "0",
+       "flagged"
+      ],
+      [
+       "0",
+       "called nothing"
+      ],
+      [
+       "100.0%",
+       "clean"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The panel is 92 genomes drawn round-robin across species from this genus's own BV-BRC contigs, with every rep-contig reference genome excluded, built into GTOs with <code>rast-create-genome</code> and scored by <code>viral_genome_quality.pl</code>. <i>Genuinely clean</i> means no genome, contig or feature flag at all."
+    },
+    {
+     "type": "prose",
+     "html": "Across <strong>92</strong> scored genome(s) the model returns <strong>92</strong> clean (<strong>100.0%</strong>), and <strong>0</strong> with no features at all."
+    },
+    {
+     "type": "prose",
+     "html": "No genome raised a flag."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "The limits, each measured rather than supposed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "The module is built from what the source deposited. Where BV-BRC never annotated a protein for a genome, no collection holds it and no profile can call it; that ceiling is not something the build can lift."
+    },
+    {
+     "type": "prose",
+     "html": "Members that are complete ORFs but partial GENOMES were dropped: a sequence can start at a contig edge, run to a real stop, and still be only the C-terminal half of the protein. These were found by aligning every short member to its bin's longest form and reading the subject start, not by its length."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Use this module on <strong>complete, single-segment solemovirus genomes</strong>. It is measured on <strong>92</strong> genome(s), <strong>100.0%</strong> of which score clean, with <strong>0</strong> unrouted and <strong>0</strong> left without any feature."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "What the build turned up that was not expected.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "Every module in this family carries one <code>special: transcript_edit</code> feature. It is the &minus;1 ribosomal frameshift that fuses P1 to P2: the product is not collinear with the genome, so no PSSM can call it and <code>get_transcript_edited_features.pl</code> builds it from nucleotide references instead. The direction was measured, not assumed &mdash; a tblastn of each deposited fusion against its own contig gave <strong>768 members in a &minus;1 frame pair and not one in +1</strong>, across all eight modules."
+    },
+    {
+     "type": "prose",
+     "html": "A length class inside one bin can be a different gene. Maize <code>COAT_PROTEIN</code> held a 476&ndash;508 aa class that is not coat protein at all: it is 100% identical to residues 210&ndash;717 of the CP&ndash;readthrough fusion, i.e. the readthrough domain deposited on its own, and the bin's 125 aa members were that class's clipped tails. An uncharacterized bin, <code>UNC13</code>, was fourteen more copies of the same tail and would have shipped as a lineage-specific protein."
+    },
+    {
+     "type": "prose",
+     "html": "The coat protein looks like a fragment of the readthrough form and is not one. In every genome depositing both, the codon immediately after the coat protein's last residue IS a stop that the long form reads through. That is one locus with two real products, and it was settled by the genome rather than by sequence identity, which cannot tell a clipped call from a terminated one."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "What collapsing the vocabulary actually bought.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "citrusveinenationvirus-vocabulary-saturation.html"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation string",
+      "source strings absorbed"
+     ],
+     "rows": [
+      [
+       "RNA_DEPENDENT_RNA_POLYMERA",
+       "P1-P2 fusion protein",
+       "10"
+      ],
+      [
+       "P1_PROTEIN",
+       "P1 protein",
+       "9"
+      ],
+      [
+       "39_KDA_PROTEIN",
+       "39 kDa protein",
+       "6"
+      ],
+      [
+       "APHID_TRANSMISSION_ASSOCIA",
+       "Aphid transmission-associated fusion protein",
+       "6"
+      ],
+      [
+       "APHID_TRANSMISSION_PROTEIN",
+       "Aphid transmission protein",
+       "5"
+      ],
+      [
+       "COAT_PROTEIN_2",
+       "Coat protein",
+       "5"
+      ],
+      [
+       "APHID_TRANSMISSION_PROTEIN_2",
+       "Aphid transmission protein",
+       "4"
+      ],
+      [
+       "MAJOR_COAT_PROTEIN",
+       "Major coat protein",
+       "3"
+      ],
+      [
+       "P5_PROTEIN",
+       "P5 protein",
+       "3"
+      ],
+      [
+       "CP_RTP_PROTEIN",
+       "CP-RTP protein",
+       "2"
+      ],
+      [
+       "COAT_PROTEIN",
+       "Coat protein",
+       "2"
+      ],
+      [
+       "P0_PROTEIN_2",
+       "P0 protein",
+       "2"
+      ],
+      [
+       "UNC5_SHORT",
+       "Uncharacterized lineage-specific protein",
+       "2"
+      ],
+      [
+       "P0_PROTEIN",
+       "P0 protein",
+       "2"
+      ],
+      [
+       "P0_PROTEIN_3",
+       "P0 protein",
+       "1"
+      ],
+      [
+       "P0_SUPPRESSOR_OF_RNA",
+       "P0 suppressor of RNA silencing",
+       "1"
+      ],
+      [
+       "P0_PROTEIN_4",
+       "P0 protein",
+       "1"
+      ],
+      [
+       "UNC14",
+       "Uncharacterized lineage-specific protein",
+       "1"
+      ],
+      [
+       "<i>unbound</i>",
+       "\u2014",
+       "14"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Rarefaction over proteins: every annotated protein in the 92 genomes both sources annotate (465 source product records, 431 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>56</b> distinct strings, the module's <b>13</b>. At the depth both reach, 431 proteins, free text has used <b>54.5 strings against 13.0 &mdash; a 4.2-fold difference.</b> The source reaches 95% of its final size after 402 proteins, the module after 98."
+    },
+    {
+     "type": "prose",
+     "html": "The source names this module's proteins <strong>101</strong> different ways across <strong>465</strong> deposited feature(s); <strong>328</strong> of those features (<strong>70.5%</strong>) bind to a controlled string."
+    },
+    {
+     "type": "prose",
+     "html": "The unbound remainder is mostly deposits this build deliberately declined to bin &mdash; clipped calls, partial genomes and mature peptides mis-filed into CDS collections &mdash; not vocabulary the module failed to understand."
+    }
+   ]
+  }
+ ],
+ "source_note": "Generated from <code>citrusveinenationvirus_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Solemoviridae/work/CitrusVeinEnationVirus/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator."
+}

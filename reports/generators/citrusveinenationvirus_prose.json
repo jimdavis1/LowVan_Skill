@@ -1,0 +1,56 @@
+{
+ "date": "21 December 2026",
+ "h1": "CitrusVeinEnationVirus",
+ "feature_order": "RNA_DEPENDENT_RNA_POLYMERA,P1_PROTEIN,APHID_TRANSMISSION_PROTEIN,39_KDA_PROTEIN,APHID_TRANSMISSION_ASSOCIA,COAT_PROTEIN_2",
+ "panel_label": "scored genomes",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "lede01": "One positive-sense RNA genome of a few kilobases, read as overlapping ORFs rather than one open frame.",
+ "p01": [
+  "The module covers <strong>CitrusVeinEnationVirus</strong> within <strong>Solemoviridae</strong>, built from <strong>330</strong> unique sequences cut into <strong>18</strong> feature collections and <strong>25</strong> profiles.",
+  "The genome is declared as one segment, <code>Single RNA Segment</code>, with a length window of <strong>3,830</strong>&ndash;<strong>6,632</strong> nt. The window is what the quality step tests a contig against before any profile is run."
+ ],
+ "lede02": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the genome where the strings disagree with it.",
+ "p02": [
+  "The largest collections are <code>RNA_DEPENDENT_RNA_POLYMERA</code> <strong>73</strong>, <code>P1_PROTEIN</code> <strong>68</strong>, <code>APHID_TRANSMISSION_PROTEIN</code> <strong>32</strong>, <code>39_KDA_PROTEIN</code> <strong>23</strong>, <code>APHID_TRANSMISSION_ASSOCIA</code> <strong>20</strong>, <code>COAT_PROTEIN_2</code> <strong>17</strong>.",
+  "Two audits gate the build and both now read <strong>Unresolved: 0</strong>. The length audit asks whether every member of a bin is the same length for the same reason; the bin audit asks whether every collection holds one protein and its own protein. <strong>4</strong> finding(s) are signed off here with the measurement that answers them, rather than waved through."
+ ],
+ "lede03": "Every profile carries a bit-score floor and a length window, both measured.",
+ "p03": [
+  "Floors run from <strong>61</strong> to <strong>1241</strong> bits. They are read from the annotator's own trace on real genomes, not inherited from a default.",
+  "No feature carries <code>copy_num</code>. Nothing in this module is both near-universal and free of a shared annotation string, and marking a feature essential on weaker evidence would flag good genomes.",
+  "<strong>5</strong> feature(s) carry <code>internal_stop</code> &mdash; a stop codon read through in a fraction of translations, so the longer product is collinear with the genome and keeps an ordinary profile: <code>APHID_TRANSMISSION_ASSOCIA</code>, <code>APHID_TRANSMISSION_PROTEIN</code>, <code>APHID_TRANSMISSION_PROTEIN_2</code>, <code>CP_RTP_PROTEIN</code>, <code>P5_PROTEIN</code>."
+ ],
+ "lede04": "Routing is a BLASTn of the query against the reference contigs.",
+ "p04": [
+  "The module ships <strong>6</strong> reference contig(s). On the coverage run <strong>28</strong> exemplar(s) were routed and <strong>0</strong> were left unrouted.",
+  "A reference covering a module's own genomes is not enough: the annotator keeps the best reference across the WHOLE repository, so a module can be 100% self-covered and still lose its genomes to a neighbour. That was measured in this family and it was real &mdash; 28 genomes of <em>Citrus vein enation virus</em> were won by a divergent <code>PeaEnationMosaicVirus</code> reference and annotated with the wrong module's profiles, getting zero features. A reference from the losing taxon fixed it. Across the family <strong>0</strong> exemplars are now unrouted.",
+  "Every exemplar of this module is annotated by this module."
+ ],
+ "lede05": "Calling is measured feature by feature on the exemplars.",
+ "p05": [
+  "The coverage run scores <strong>28</strong> exemplar(s): <strong>28</strong> good, <strong>0</strong> poor.",
+  "<code>RNA_DEPENDENT_RNA_POLYMERA</code> is <code>special: transcript_edit</code> and is emitted by <code>get_transcript_edited_features.pl</code>, not by a profile."
+ ],
+ "lede06": "The panel is scored on the annotator's own quality model.",
+ "p06": [
+  "Across <strong>92</strong> scored genome(s) the model returns <strong>92</strong> clean (<strong>100.0%</strong>), and <strong>0</strong> with no features at all.",
+  "No genome raised a flag."
+ ],
+ "lede07": "The limits, each measured rather than supposed.",
+ "p07": [
+  "The module is built from what the source deposited. Where BV-BRC never annotated a protein for a genome, no collection holds it and no profile can call it; that ceiling is not something the build can lift.",
+  "Members that are complete ORFs but partial GENOMES were dropped: a sequence can start at a contig edge, run to a real stop, and still be only the C-terminal half of the protein. These were found by aligning every short member to its bin's longest form and reading the subject start, not by its length."
+ ],
+ "verdict07": "Use this module on <strong>complete, single-segment solemovirus genomes</strong>. It is measured on <strong>92</strong> genome(s), <strong>100.0%</strong> of which score clean, with <strong>0</strong> unrouted and <strong>0</strong> left without any feature.",
+ "lede08": "What the build turned up that was not expected.",
+ "p08": [
+  "Every module in this family carries one <code>special: transcript_edit</code> feature. It is the &minus;1 ribosomal frameshift that fuses P1 to P2: the product is not collinear with the genome, so no PSSM can call it and <code>get_transcript_edited_features.pl</code> builds it from nucleotide references instead. The direction was measured, not assumed &mdash; a tblastn of each deposited fusion against its own contig gave <strong>768 members in a &minus;1 frame pair and not one in +1</strong>, across all eight modules.",
+  "A length class inside one bin can be a different gene. Maize <code>COAT_PROTEIN</code> held a 476&ndash;508 aa class that is not coat protein at all: it is 100% identical to residues 210&ndash;717 of the CP&ndash;readthrough fusion, i.e. the readthrough domain deposited on its own, and the bin's 125 aa members were that class's clipped tails. An uncharacterized bin, <code>UNC13</code>, was fourteen more copies of the same tail and would have shipped as a lineage-specific protein.",
+  "The coat protein looks like a fragment of the readthrough form and is not one. In every genome depositing both, the codon immediately after the coat protein's last residue IS a stop that the long form reads through. That is one locus with two real products, and it was settled by the genome rather than by sequence identity, which cannot tell a clipped call from a terminated one."
+ ],
+ "lede09": "What collapsing the vocabulary actually bought.",
+ "p09": [
+  "The source names this module's proteins <strong>101</strong> different ways across <strong>465</strong> deposited feature(s); <strong>328</strong> of those features (<strong>70.5%</strong>) bind to a controlled string.",
+  "The unbound remainder is mostly deposits this build deliberately declined to bin &mdash; clipped calls, partial genomes and mature peptides mis-filed into CDS collections &mdash; not vocabulary the module failed to understand."
+ ]
+}
