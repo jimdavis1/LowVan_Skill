@@ -50,6 +50,8 @@ per-taxon tables below carry the dates and the source paths.
 | **Bocaparvovirus** | [live](https://claude.ai/artifact/VZJSrH8RoyZhd6DRXLvCSR) | [live](https://claude.ai/artifact/Gu41kvU6WiQRrQQGfQS2iq) | [live](https://claude.ai/artifact/RRhZe9QT2uziPZDKQSqcZP) | [live](https://claude.ai/artifact/JqUwPr1jeg2Qexh1iGZXEh) | [src only](reports/bocaparvovirus-genome-map.html) |
 | **Bornaviridae** | [live](https://claude.ai/artifact/Gvjg5z3wFpG2b2jFKhruta) | [live](https://claude.ai/artifact/HJf93TfAmd1HYKnYWypcgz) | [live](https://claude.ai/artifact/5AoHm7Ze1A253hZH6L7thc) | [live](https://claude.ai/artifact/Sk1doUT1soe48KJb3PDfme) | [live](https://claude.ai/artifact/PGcDVpmXmmqcJGcZDFN2SC) |
 | **Bossavirus** | [live](https://claude.ai/artifact/P4vsD5wLWSxFRjPoLx5Gme) | [live](https://claude.ai/artifact/SmJuYckqj26fdr2nt5951X) | [live](https://claude.ai/artifact/KsN45Pmc3PAWdZsrwwdt1i) | [live](https://claude.ai/artifact/P8y9hzkonnsQX3rheTHjZr) | [live](https://claude.ai/artifact/Rvtayf27y7h3YD28PV52f6) |
+| **Botoulivirus** | [live](https://claude.ai/artifact/TKUVDoFDsYU9tDshsqDX2Y) | [live](https://claude.ai/artifact/QJ8Lup9yZkCL2PhChyVqqM) | [live](https://claude.ai/artifact/C7x59qbxNRRNE34ensYws2) | [live](https://claude.ai/artifact/9fPax5YsKJca2Mz5s9azft) | [live](https://claude.ai/artifact/VMvEjSkZ7DqCPZtCiEVMC8) |
+| **Botourmiaviridae** | [live](https://claude.ai/artifact/WR5yxPvXFxeLNLVQqrLBKA) | [live](https://claude.ai/artifact/NkN7W3d1RaN9mT1zb9C9dj) | [live](https://claude.ai/artifact/FWtCU1aTgeohqdN7mtQKbg) | [live](https://claude.ai/artifact/7RbAwkDZGLxrfRdgsim62q) | [live](https://claude.ai/artifact/WaFjbPxfKLUti55x94vXBn) |
 | **Bromoviridae** | [live](https://claude.ai/artifact/1wZ4m4Ri6VarEWj6vGB8UT) | [live](https://claude.ai/artifact/VtS14XFKWG1BtzBiX1f193) | [live](https://claude.ai/artifact/LLVpuYZWg7GbRrFbcBMpiK) | [live](https://claude.ai/artifact/MLcThSnPEmReaR28vFsLN5) | — |
 | **Capillovirus** | [live](https://claude.ai/artifact/UxFYYiPSxUmVHpnfZvttL6) | [live](https://claude.ai/artifact/2MhyYGJDyaiuKpH8dT8DMP) | [live](https://claude.ai/artifact/KRCGhYahtrFrXhC66FMCDG) | [live](https://claude.ai/artifact/72Tkge2qkTd5sc5eumHUtP) | — |
 | **CapriGroup** | [live](https://claude.ai/artifact/GDFSBSxLFbMocandTmAUPg) | [live](https://claude.ai/artifact/6sAgxK2rCptWb2F8cDmVaS) | [live](https://claude.ai/artifact/8RrSSmbtxykWLZWnUip4UH) | [live](https://claude.ai/artifact/Kn8QK2zW9s53S7YBBxPMdq) | [src only](reports/caprigroup-genome-map.html) |
@@ -128,6 +130,7 @@ per-taxon tables below carry the dates and the source paths.
 | **Parapoxvirus** | [live](https://claude.ai/artifact/XUBd6THDmJA7vBbLrzh4Hq) | [live](https://claude.ai/artifact/4sg7rxhipEhsUiVUTFkAri) | [live](https://claude.ai/artifact/HBVkNQYarbAJ2zYcyFJLY6) | [live](https://claude.ai/artifact/V7XcwnYfn5g1RLvnsmNpGP) | [src only](reports/parapoxvirus-genome-map.html) |
 | **Parechovirus** | [live](https://claude.ai/artifact/EUx6FLSssTPNRWJ7FcDyL6) | [live](https://claude.ai/artifact/GYiXCX6ammFZUqqK7MbNWs) | [live](https://claude.ai/artifact/6xMJKTWE3i5FXH8yFXBUBf) | [live](https://claude.ai/artifact/V6xRs6ePghUPkaTX1SyuBL) | — |
 | **Pegivirus** | [live](https://claude.ai/artifact/K2iJfd8E9rtDErhCeDHWix) | [live](https://claude.ai/artifact/GhMTLt7Rd19Ek3mJL7JFWr) | [live](https://claude.ai/artifact/1KUB1A9tKmxJaEHKZbWzYM) | [live](https://claude.ai/artifact/Gy9STnMecUF9MaByUNmugx) | — |
+| **Penoulivirus** | [live](https://claude.ai/artifact/JyhybAor44bXapB2UzLVRr) | [live](https://claude.ai/artifact/8xmMhUW6WzhhLrHZiv4fsb) | [live](https://claude.ai/artifact/YDQiJBwMMhrawLfD35YuUJ) | [live](https://claude.ai/artifact/3GzsYkwGPLzgP38vYxUFcY) | [live](https://claude.ai/artifact/GW3ekmZV5KyYfq72EVzgSw) |
 | **Percavirus** | [live](https://claude.ai/artifact/8arjmBzXhJjd9rTCpeT6UR) | [live](https://claude.ai/artifact/HzcAa6xkpuyYYYp1MYAeLk) | [live](https://claude.ai/artifact/FYcJe44zvdaibicmdW34nn) | [live](https://claude.ai/artifact/EUPRmkjf8voX9qgsHtayg3) | [live](https://claude.ai/artifact/EzRefwuJp2EbzThyidiL3Q) |
 | **Pestiviridae** | [live](https://claude.ai/artifact/2wDv9SfmPrtHWSch4gek5c) | [live](https://claude.ai/artifact/9UrwQLi5mBSkVmB4UrtLJm) | [live](https://claude.ai/artifact/KcbRvV3YqDZWutCDNEWkxh) | [live](https://claude.ai/artifact/LEF7bVuNmTvA8vs94ptF26) | — |
 | **PICO_LDR_VP0** | [live](https://claude.ai/artifact/DsaQvYVYzTqnmZvFZ93BUc) | [live](https://claude.ai/artifact/D3DZs4rxzkWXYR8PgSi7Lf) | [live](https://claude.ai/artifact/X1n5W5t98hjUZTriS1tFdk) | [live](https://claude.ai/artifact/RYMzkjW5JdUu8pHae7eBUz) | — |
@@ -487,6 +490,38 @@ Not made: genome map.
 | Bornaviridae String Collapse | [open](https://claude.ai/artifact/Gvjg5z3wFpG2b2jFKhruta) | [source](reports/bornaviridae-string-collapse.html) | 2026-11-18 |
 | Bornaviridae Vocabulary Saturation | [open](https://claude.ai/artifact/5AoHm7Ze1A253hZH6L7thc) | [source](reports/bornaviridae-vocabulary-rarefaction.html) | 2026-11-18 |
 | Bornaviridae Genome Map | [open](https://claude.ai/artifact/PGcDVpmXmmqcJGcZDFN2SC) | [source](reports/bornaviridae-genome-map.html) | 2026-11-18 |
+
+### Botourmiaviridae
+
+#### Botoulivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Botoulivirus Coverage Audit | [open](https://claude.ai/artifact/9fPax5YsKJca2Mz5s9azft) | [source](reports/botoulivirus-coverage-audit.html) | 2026-12-21 |
+| Botoulivirus PSSM Registry | [open](https://claude.ai/artifact/QJ8Lup9yZkCL2PhChyVqqM) | [source](reports/botoulivirus-pssm-registry.html) | 2026-12-21 |
+| Botoulivirus String Collapse | [open](https://claude.ai/artifact/TKUVDoFDsYU9tDshsqDX2Y) | [source](reports/botoulivirus-string-collapse.html) | 2026-12-21 |
+| Botoulivirus Vocabulary Saturation | [open](https://claude.ai/artifact/C7x59qbxNRRNE34ensYws2) | [source](reports/botoulivirus-vocabulary-saturation.html) | 2026-12-21 |
+| Botoulivirus Genome Map | [open](https://claude.ai/artifact/VMvEjSkZ7DqCPZtCiEVMC8) | [source](reports/botoulivirus-genome-map.html) | 2026-12-21 |
+
+#### Botourmiaviridae
+
+| page | live | source | updated |
+|---|---|---|---|
+| Botourmiaviridae Coverage Audit | [open](https://claude.ai/artifact/7RbAwkDZGLxrfRdgsim62q) | [source](reports/botourmiaviridae-coverage-audit.html) | 2026-12-21 |
+| Botourmiaviridae PSSM Registry | [open](https://claude.ai/artifact/NkN7W3d1RaN9mT1zb9C9dj) | [source](reports/botourmiaviridae-pssm-registry.html) | 2026-12-21 |
+| Botourmiaviridae String Collapse | [open](https://claude.ai/artifact/WR5yxPvXFxeLNLVQqrLBKA) | [source](reports/botourmiaviridae-string-collapse.html) | 2026-12-21 |
+| Botourmiaviridae Vocabulary Saturation | [open](https://claude.ai/artifact/FWtCU1aTgeohqdN7mtQKbg) | [source](reports/botourmiaviridae-vocabulary-saturation.html) | 2026-12-21 |
+| Botourmiaviridae Genome Map | [open](https://claude.ai/artifact/WaFjbPxfKLUti55x94vXBn) | [source](reports/botourmiaviridae-genome-map.html) | 2026-12-21 |
+
+#### Penoulivirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Penoulivirus Coverage Audit | [open](https://claude.ai/artifact/3GzsYkwGPLzgP38vYxUFcY) | [source](reports/penoulivirus-coverage-audit.html) | 2026-12-21 |
+| Penoulivirus PSSM Registry | [open](https://claude.ai/artifact/8xmMhUW6WzhhLrHZiv4fsb) | [source](reports/penoulivirus-pssm-registry.html) | 2026-12-21 |
+| Penoulivirus String Collapse | [open](https://claude.ai/artifact/JyhybAor44bXapB2UzLVRr) | [source](reports/penoulivirus-string-collapse.html) | 2026-12-21 |
+| Penoulivirus Vocabulary Saturation | [open](https://claude.ai/artifact/YDQiJBwMMhrawLfD35YuUJ) | [source](reports/penoulivirus-vocabulary-saturation.html) | 2026-12-21 |
+| Penoulivirus Genome Map | [open](https://claude.ai/artifact/GW3ekmZV5KyYfq72EVzgSw) | [source](reports/penoulivirus-genome-map.html) | 2026-12-21 |
 
 ### Bromoviridae
 
