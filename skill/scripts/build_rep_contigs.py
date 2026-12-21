@@ -30,6 +30,15 @@ ap.add_argument("--budget", type=int, default=25)
 ap.add_argument("--mi", type=float, default=0.7)
 ap.add_argument("--min-len", type=int, default=0)
 ap.add_argument("--threads", type=int, default=6)
+ap.add_argument("--by-routing", action="store_true",
+                help="HYPERDIVERSE unsegmented taxa: choose references by a greedy cover "
+                     "over the annotator's OWN routing test (blastn -reward 2 -penalty -3 "
+                     "-word_size 11, best bit score > --route-bit) instead of by cluster "
+                     "size. See the note below.")
+ap.add_argument("--route-bit", type=float, default=150.0,
+                help="the annotator's routing floor; a reference routes a genome when their "
+                     "blastn bit score exceeds it (default 150, matching "
+                     "annotate_by_viral_pssm.pl)")
 ap.add_argument("--segment-level", action="store_true",
                 help="SEGMENTED, REASSORTING taxa: cluster individual segments and choose "
                      "genomes by how many uncovered segment clusters each one adds, instead "
@@ -159,7 +168,87 @@ r = subprocess.run(["mmseqs", "easy-cluster", fa, pre, os.path.join(tmp, "t"),
 if not os.path.exists(pre + "_cluster.tsv"):
     sys.exit("mmseqs produced no clustering:\n" + r.stderr[-2000:])
 
-if a.segment_level:
+#  --------------------------------------------------------------------------
+#  CLUSTER SIZE IS A PROXY FOR ROUTING, AND ON A DIVERSE TAXON IT IS A BAD ONE.
+#
+#  The default rule below takes the --budget largest clusters and reports the
+#  sum of their membership as the reach. That model assumes a genome routes to
+#  a reference when the two cluster together at --mi. Routing does not ask
+#  that. The annotator keeps the reference whose blastn bit score exceeds 150,
+#  with -reward 2 -penalty -3 -word_size 11, which reaches very much further
+#  down than an mmseqs cluster at 70% identity and 50% coverage.
+#
+#  Where almost every cluster is a singleton the two come apart completely.
+#  Measured on Botourmiaviridae, 20 Dec 2026, over the full 761x761 matrix:
+#
+#      the 25 largest clusters        373 / 761 routed  49.0%
+#      25 by greedy routing cover     489 / 761 routed  64.3%
+#      for 95%                        130 references
+#
+#  The genomes the first set missed are not distant from the module -- their
+#  best hit among all 761 contigs has a MEDIAN bit score of 3,929, against a
+#  maximum of 122 among the 25 that shipped. They were distant only from the
+#  particular 25 that cluster size happened to choose. Nothing reported this:
+#  the printed reach is computed from the same cluster model that made the
+#  choice, so it agreed with itself and read as a hopeless taxon.
+#
+#  --by-routing measures the real thing and covers it greedily. It costs one
+#  all-vs-all blastn (about a minute for 761 genomes) and it cannot be worse
+#  than cluster size, because cluster size is not optimising this at all.
+#  It does NOT raise the budget: that is a separate decision, and for a family
+#  this diverse the honest answer may be to split the module instead.
+#  --------------------------------------------------------------------------
+if a.by_routing and not a.segment_level:
+    ids = sorted(gseq)
+    qf = os.path.join(tmp, "all.fna")
+    with open(qf, "w") as fh:
+        for g in ids:
+            fh.write(">%s\n%s\n" % (g, gseq[g]))
+    db = os.path.join(tmp, "alldb")
+    subprocess.run(["makeblastdb", "-in", qf, "-dbtype", "nucl", "-out", db],
+                   capture_output=True, text=True)
+    bo = os.path.join(tmp, "ava.tsv")
+    #  the annotator's parameters, not blastn's defaults: a bare blastn runs
+    #  megablast, which on this data found 2 of 40 hits that word_size 11 finds
+    rr = subprocess.run(["blastn", "-query", qf, "-db", db, "-evalue", "0.5",
+                         "-reward", "2", "-penalty", "-3", "-word_size", "11",
+                         "-soft_masking", "false", "-num_threads", str(a.threads),
+                         "-outfmt", "6 qseqid sseqid bitscore", "-out", bo],
+                        capture_output=True, text=True)
+    if not os.path.exists(bo):
+        sys.exit("routing blastn produced nothing:\n" + rr.stderr[-2000:])
+    reach = collections.defaultdict(set)
+    for line in open(bo):
+        q, sj, b = line.rstrip("\n").split("\t")
+        if q != sj and float(b) > a.route_bit:
+            reach[sj].add(q)
+    #  a reference always routes itself
+    for g in ids:
+        reach[g].add(g)
+    covered, chosen_g = set(), []
+    while len(chosen_g) < a.budget:
+        best = max(reach, key=lambda k: (len(reach[k] - covered), k), default=None)
+        if best is None or not (reach[best] - covered):
+            break
+        covered |= reach[best]; chosen_g.append(best); reach.pop(best)
+    #  membership, for the printout and close_genomes: first chosen reference
+    #  that routes it wins, so the counts sum to the cover without double count
+    byref = collections.defaultdict(set)
+    for line in open(bo):
+        q, sj, b = line.rstrip("\n").split("\t")
+        if float(b) > a.route_bit:
+            byref[sj].add(q)
+    for g in chosen_g:
+        byref[g].add(g)
+    claimed, chosen = set(), []
+    for g in chosen_g:
+        mem = sorted(byref[g] - claimed)
+        claimed |= set(mem)
+        chosen.append((g, mem))
+    routed = len(claimed)
+    print("%-28s %d genomes, chosen by greedy ROUTING cover at bit > %g"
+          % (a.module, len(gseq), a.route_bit))
+elif a.segment_level:
     seg2clu = {}
     for l in open(pre + "_cluster.tsv"):
         rep, mem = l.rstrip("\n").split("\t")[:2]
