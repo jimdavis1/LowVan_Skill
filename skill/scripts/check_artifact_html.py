@@ -74,6 +74,12 @@ TAGS_OK = {
     "ol","p","path","polygon","polyline","pre","rect","script","section","small",
     "span","stop","strong","style","sub","summary","sup","svg","table","tbody","td",
     "text","textpath","tspan","th","thead","time","title","tr","ul","use",
+    #  <meta> added 21 Dec 2026. The artifact server asks every page for a
+    #  <meta name="claude:search"> after its <title>, and for charset and
+    #  viewport; add_page_head.py puts them in. Without this entry the checker
+    #  called all five of a module's pages "unknown tag: meta" and told the
+    #  operator not to publish a page that was in fact more correct than before.
+    "meta",
 }
 
 

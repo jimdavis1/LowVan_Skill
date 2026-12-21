@@ -226,8 +226,23 @@ sym = {k: feats[k].get("gene_symbol", k) for k in keys}
 seen = collections.Counter()
 for r in rows:
     for k in set(r["calls"]): seen[k] += 1
-pres = {k: max(seen.get(k, 0), seen.get(sym[k], 0)) for k in keys}
-unknown = sorted(set(seen) - set(keys) - set(sym.values()))
+#  AND THE CALL NAME IS CASE-FOLDED WHEN THE FEATURE HAS NO gene_symbol.
+#  evaluate_coverage.py takes the gene symbol from the GTO's alias_pairs when
+#  there is one, and otherwise falls back to `rest.lower()` -- the profile name
+#  with the module and the numeric id stripped, LOWERCASED. So a module whose
+#  features declare no gene_symbol reports its calls as 'rdrp', 'cp', 'orf3'
+#  while the JSON declares 'RDRP', 'CP', 'ORF3', and an exact match returns 0
+#  for every feature.
+#
+#  Measured on Orthocurvulavirus, 21 Dec 2026: 20/21, 19/21 and 6/21 would all
+#  have been published as 0, and full_set with them. The only symptom was the
+#  NOTE below, which is printed to stderr and does not stop the run.
+seenl = {str(k).lower(): v for k, v in seen.items()}
+pres = {k: max(seen.get(k, 0), seen.get(sym[k], 0),
+               seenl.get(str(k).lower(), 0),
+               seenl.get(str(sym[k]).lower(), 0)) for k in keys}
+_known = {str(x).lower() for x in list(keys) + list(sym.values())}
+unknown = sorted(x for x in seen if str(x).lower() not in _known)
 if unknown: print("  NOTE: calls with no declared feature: %s" % unknown, file=sys.stderr)
 #  Two classes of feature must not count toward "every feature":
 #   - special: called by an external program and absent from the flat table
@@ -454,4 +469,21 @@ print(json.dumps({"genus": G, "features": len(keys), "pssms": n_pssm, "dump_geno
                    "src": rar["source_total"], "mod": rar["module_total"], "common": rar["common_n"],
                    "src_knee": rar["source_knee"], "mod_knee": rar["module_knee"],
                    "fold": round(fold, 1)}), "departures": {k: departures(k) for k in keys},
-  "collections": {k: (reg[k]["n"] if k in reg else 0) for k in keys}}, indent=1))
+  #  THE COLLECTION SIZE IS THE IN-RANGE COUNT, NOT THE POOL.
+  #
+  #  collect_registry.py records two numbers per feature and its own docstring
+  #  says to report both: "n" folds the <FEAT>.outliers.fasta split into the
+  #  denominator, "n_inrange" is the collection the profiles were actually
+  #  built from. Reporting "n" as "built from N sequences" counts material the
+  #  build deliberately excluded.
+  #
+  #  It is right to fold the outliers in only where they are a length-split of
+  #  full-length proteins. Where they are partial single-gene submissions it is
+  #  badly misleading -- the case collect_registry cites for Hepeviridae, and
+  #  the case here: Orthocurvulavirus, 21 Dec 2026, would have published
+  #  "built from 165 sequences" for a build that used 102, because RDRP carries
+  #  36 outliers and CP 27.
+  "collections": {k: (reg[k].get("n_inrange", reg[k]["n"]) if k in reg else 0)
+                  for k in keys},
+  "collections_pool": {k: (reg[k]["n"] if k in reg else 0) for k in keys}},
+  indent=1))

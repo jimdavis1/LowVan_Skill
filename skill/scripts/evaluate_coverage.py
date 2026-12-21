@@ -847,7 +847,28 @@ def main():
         for m, b in j.items():
             segs = b.get("segments") or {}
             if segs:
-                floors[m] = min(v["min_len"] for v in segs.values())
+                #  THE FLOOR MUST BE THE SUM, BECAUSE THAT IS WHAT THE
+                #  ANNOTATOR USES.
+                #
+                #  New-annotate-viral-taxon.pl derives its own admission window
+                #  by SUMMING min_len and max_len over every declared segment,
+                #  and writes anything outside it to <taxon>.rejected WITHOUT
+                #  ANNOTATING IT. Taking min() here admits genomes the
+                #  annotator will refuse, and this script then scores them as
+                #  UNROUTED -- a coverage failure invented by the audit itself.
+                #
+                #  Measured on Orthocurvulavirus, 21 Dec 2026. The module is
+                #  bipartite: RdRp segment 1750-2500, capsid segment 1520-2150,
+                #  so min() gives 1520 and the sum gives 3270. Nine of the 30
+                #  exemplars were single-segment deposits 1089-3120 nt. All
+                #  nine passed this floor, all nine were rejected unannotated,
+                #  and the report read "9 UNROUTED (30.0%)" for a module with
+                #  ZERO routing failures. Two of the nine were the module's own
+                #  rep contigs, which is how the figure was caught.
+                #
+                #  For a single-segment module min() == sum(), so this was
+                #  invisible until a multipartite taxon was audited.
+                floors[m] = sum(v["min_len"] for v in segs.values())
             sp = sorted(k for k, e in (b.get("features") or {}).items()
                         if e.get("special"))
             if sp:
