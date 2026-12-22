@@ -81,6 +81,7 @@ Treat them as leads, not references.
 | **DensovirinaeAmbi** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaeambi-genome-map.html) |
 | **DensovirinaeMono** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/densovirinaemono-genome-map.html) |
 | **Dependoparvovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dependoparvovirus-genome-map.html) |
+| **Dianthovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-genome-map.html) |
 | **Dyoiotapapillomavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dyoiotapapillomavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dyoiotapapillomavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dyoiotapapillomavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/dyoiotapapillomavirus-coverage-audit.html) | — |
 | **EIAV** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/eiav-genome-map.html) |
 | **Enterovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/enterovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/enterovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/enterovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/enterovirus-coverage-audit.html) | — |
@@ -2069,6 +2070,16 @@ Not made: genome map.
 Not made: genome map.
 
 ### Family not assigned
+
+#### Dianthovirus
+
+| page | live | source | updated |
+|---|---|---|---|
+| Dianthovirus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-coverage-audit.html) | 2026-12-22 |
+| Dianthovirus PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-pssm-registry.html) | 2026-12-22 |
+| Dianthovirus String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-string-collapse.html) | 2026-12-22 |
+| Dianthovirus Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-vocabulary-saturation.html) | 2026-12-22 |
+| Dianthovirus Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dianthovirus-genome-map.html) | 2026-12-22 |
 
 #### Orthocurvulavirus
 

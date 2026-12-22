@@ -1,0 +1,13 @@
+{
+  "comment": "P27 is the 5' portion of P88 BY CONSTRUCTION: P88 is the -1 ribosomal frameshift fusion that begins with P27's full 236 residues. The bin audit sees 100% identity over 31% of P88 and correctly reports FRAGMENT on identity alone; the pair is protected on independent, structural evidence, not waived.",
+  "evidence": [
+    "P88 begins with P27 as an EXACT 236-residue prefix in every genome depositing both (22 genomes, 3 species). Not an alignment -- a byte-identical prefix.",
+    "Mapped to nucleotides in RCNMV 12267.20: P27 = nt 124-831 frame 0; P88 residue 237 begins at nt 831, the LAST BASE of P27's final codon, frame offset +2 = -1. The ribosome slips back exactly one nucleotide at the P27 stop.",
+    "Slippery heptamer GGATTTT in 21 of 22 genomes, across RCNMV, CRSV and SCNMV, with P88 residue 237 = Leu throughout. The one outlier deposits a 766 aa P88 rather than 767, shifting the codon arithmetic by one.",
+    "Length classes are disjoint and invariant: P27 is 236 aa in every one of its 11 members; P88 is 766-770. A misfiled P88 would be a 766+ aa member of a bin whose largest is 236, which is detectable, so protection hides nothing.",
+    "Precedent in this kit: Alphacoronavirus ORF1a / ORF1ab are the same arrangement -- ORF1a an ordinary feature with copy_num 1, ORF1ab special:transcript_edit with no copy_num -- and both are called at the one locus. Orthorubulavirus P / I likewise."
+  ],
+  "pairs": [
+    ["P27", "P88"]
+  ]
+}

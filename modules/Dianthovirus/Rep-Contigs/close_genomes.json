@@ -1,0 +1,18 @@
+{
+ "Dianthovirus.1.dna": {
+  "genome_ids": "12267.13.con.0001",
+  "genome_name": "Red clover necrotic mosaic virus"
+ },
+ "Dianthovirus.2.dna": {
+  "genome_ids": "12268.16.con.0001",
+  "genome_name": "Carnation ringspot virus DSMZ PV-0097"
+ },
+ "Dianthovirus.3.dna": {
+  "genome_ids": "12267.24.con.0001",
+  "genome_name": "Red clover necrotic mosaic virus PARC-1"
+ },
+ "Dianthovirus.4.dna": {
+  "genome_ids": "106518.3.con.0001",
+  "genome_name": "Rice virus X"
+ }
+}

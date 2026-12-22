@@ -1,0 +1,117 @@
+{
+ "Dianthovirus": {
+  "close_genomes": {
+   "Dianthovirus.1.dna": {
+    "genome_ids": "12267.13.con.0001",
+    "genome_name": "Red clover necrotic mosaic virus"
+   },
+   "Dianthovirus.2.dna": {
+    "genome_ids": "12268.16.con.0001",
+    "genome_name": "Carnation ringspot virus DSMZ PV-0097"
+   },
+   "Dianthovirus.3.dna": {
+    "genome_ids": "12267.24.con.0001",
+    "genome_name": "Red clover necrotic mosaic virus PARC-1"
+   },
+   "Dianthovirus.4.dna": {
+    "genome_ids": "106518.3.con.0001",
+    "genome_name": "Rice virus X"
+   }
+  },
+  "features": {
+   "CP": {
+    "_cutoff": "derive_cutoffs.py: weakest genuine member 513.0, best foreign 17.7, cutoff = 0.9 x genuine",
+    "anno": "Coat protein",
+    "bit_cutoff": 461,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "",
+    "kmers": 1,
+    "max_len": 365,
+    "min_len": 317,
+    "require_met_start": 1,
+    "segment": "RNA-dependent RNA Polymerase Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP": {
+    "_cutoff": "derive_cutoffs.py: weakest genuine member 573.0, best foreign 337.0, cutoff = 0.9 x genuine",
+    "anno": "Movement protein",
+    "bit_cutoff": 515,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "",
+    "kmers": 1,
+    "max_len": 345,
+    "min_len": 285,
+    "require_met_start": 1,
+    "segment": "Movement Protein Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P11": {
+    "_cutoff": "derive_cutoffs.py: weakest genuine member 209.0, best foreign 209.0, cutoff = 0.9 x genuine",
+    "anno": "P11 protein",
+    "bit_cutoff": 188,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "",
+    "kmers": 1,
+    "max_len": 106,
+    "min_len": 94,
+    "require_met_start": 1,
+    "segment": "RNA-dependent RNA Polymerase Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P27": {
+    "_cutoff": "derive_cutoffs.py: weakest genuine member 487.0, best foreign 333.0, cutoff = 0.9 x genuine",
+    "anno": "Replicase-associated protein",
+    "bit_cutoff": 438,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "",
+    "kmers": 1,
+    "max_len": 250,
+    "min_len": 221,
+    "require_met_start": 1,
+    "segment": "RNA-dependent RNA Polymerase Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P88": {
+    "_note": "-1 ribosomal frameshift fusion beginning with P27's full 236 residues. Slip site measured at the last base of P27's final codon; slippery heptamer GGATTTT in 21 of 22 genomes across RCNMV, CRSV and SCNMV. 13 references in Transcript-Editing/.",
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 60,
+    "coverage_cutoff": 0.65,
+    "feature_type": "CDS",
+    "gene_symbol": "",
+    "kmers": 1,
+    "max_len": 816,
+    "min_len": 720,
+    "segment": "RNA-dependent RNA Polymerase Segment",
+    "special": "transcript_edit",
+    "type": "CDS"
+   }
+  },
+  "segments": {
+   "Movement Protein Segment": {
+    "max_len": 1600,
+    "min_len": 1250,
+    "replicon_geometry": "linear"
+   },
+   "RNA-dependent RNA Polymerase Segment": {
+    "max_len": 4600,
+    "min_len": 3700,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}
