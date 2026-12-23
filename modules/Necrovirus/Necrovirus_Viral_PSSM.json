@@ -1,0 +1,214 @@
+{
+ "Necrovirus": {
+  "close_genomes": {
+   "Necrovirus.1.dna": {
+    "genome_ids": "295090.100.con.0001",
+    "genome_name": "Olive mild mosaic virus Val8"
+   },
+   "Necrovirus.2.dna": {
+    "genome_ids": "196375.19.con.0001",
+    "genome_name": "Beet black scorch virus Xinjiang"
+   },
+   "Necrovirus.3.dna": {
+    "genome_ids": "12056.4.con.0001",
+    "genome_name": "Tobacco necrosis virus D"
+   },
+   "Necrovirus.4.dna": {
+    "genome_ids": "45224.4.con.0001",
+    "genome_name": "Leek white stripe virus"
+   }
+  },
+  "features": {
+   "CP": {
+    "PMID_claude_generated": [
+     "1856691"
+    ],
+    "_note": "110 distinct sequences, 225-290 aa. The two genera really do differ in capsid length -- 232 aa in Beet black scorch virus, 251 in Leek white stripe, 267-276 in the Alphanecroviruses -- so the window is wide on purpose; a median-relative window would cut one genus to keep the other. Olive latent virus 1 needed its own reference: against the other five its aligned start codon reads ACA, and all 8 OLV-1 genomes failed extraction until a 270 aa OLV-1 coat protein was added. CUTOFF measured: 40 calls, lowest observed 451.1 bits; half-lowest = 225 (was 80).",
+    "anno": "Coat protein",
+    "bit_cutoff": 225,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "CP",
+    "kmers": 1,
+    "max_len": 293,
+    "min_len": 218,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP1": {
+    "PMID_claude_generated": [
+     "16963767"
+    ],
+    "_note": "25 distinct sequences, 63-100 aa. One slot, two genus-level orthogroups that do not meet at 35% identity but sit at the same offset from the coat protein: Alphanecrovirus 72-74 aa (offset -417) and Betanecrovirus 63 aa in Beet black scorch, 65 in Tobacco necrosis, 100 in Leek white stripe (offset -419). Binned by homology, not by string -- `7K protein` names three different genes in this genus and `p71` labels a 62 aa protein. Every one of the 71 contig extractions reproduced a sequence already in the bin, which is the check on the binning. CUTOFF measured: 40 calls, lowest observed 122.5 bits; half-lowest = 61 (was 25). T25: BBSV P7a. PMID 16963767 shows P7a, P7b and P5' are each required for cell-to-cell movement. PMID 22626884 adds that the P7a R-rich motif drives nuclear/nucleolar localisation.",
+    "anno": "Movement protein 1",
+    "bit_cutoff": 61,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "MP1",
+    "kmers": 1,
+    "max_len": 106,
+    "min_len": 59,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP2": {
+    "PMID_claude_generated": [
+     "16963767"
+    ],
+    "_note": "22 distinct sequences, 56-66 aa. The last ORF before the coat protein in both genera: Alphanecrovirus 56 aa (offset -195), Betanecrovirus 65-66 aa in Beet black scorch and Tobacco necrosis, 56 in Leek white stripe (offset -226). Same homology binning and the same check as MP1: all 71 extractions reproduced bin members. CUTOFF measured: 40 calls, lowest observed 118.2 bits; half-lowest = 59 (was 25). T25: BBSV P7b, required for cell-to-cell movement (PMID 16963767).",
+    "anno": "Movement protein 2",
+    "bit_cutoff": 59,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "MP2",
+    "kmers": 1,
+    "max_len": 69,
+    "min_len": 52,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "ORF2": {
+    "_note": "6 distinct sequences, 62 aa, Tobacco necrosis virus and Tobacco necrosis virus D only (taxid 12056). An extra small ORF upstream of MP1 and OVERLAPPING it out of frame -- in 12056.4 ORF2 runs nt 2213-2398 in frame +2 while MP1 runs 2251-2445 in frame +1. Its own orthogroup at 35% identity; no Betanecrovirus outside taxid 12056 and no Alphanecrovirus carries it. Lineage-specific accessory: no copy_num. CUTOFF measured: 6 calls, lowest observed 129.8 bits; half-lowest = 64 (was 25). T25 RENAMED from the bare tag 'ORF2 protein'. No literature found. 6 members, 62 aa. Left uncharacterized deliberately.",
+    "anno": "Uncharacterized lineage-specific protein ORF2",
+    "bit_cutoff": 64,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF2",
+    "kmers": 1,
+    "max_len": 65,
+    "min_len": 58,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P23": {
+    "PMID_claude_generated": [
+     "1856691"
+    ],
+    "_note": "44 distinct sequences, 201-206 aa. The pre-readthrough replicase-associated protein, an exact prefix of P82 in every genome measured: 203 aa in Beet black scorch virus, 202 in Tobacco necrosis virus A/D and the Alphanecroviruses, 206 in Leek white stripe virus. CUTOFF measured: 40 calls, lowest observed 380.9 bits; half-lowest = 190 (was 30).",
+    "anno": "Replicase-associated protein",
+    "bit_cutoff": 190,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p23",
+    "kmers": 1,
+    "max_len": 218,
+    "min_len": 188,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P5A": {
+    "PMID_claude_generated": [
+     "16963767"
+    ],
+    "_note": "14 distinct sequences, 47 aa, Beet black scorch virus only (taxid 196375). Nested inside MP2 OUT OF FRAME -- in 196375.21 P5A runs nt 2434-2574 in frame +1 while MP2 runs 2421-2615 in frame +3 -- so it is a separate gene, not a fragment of MP2. Lineage-specific accessory: no copy_num. CUTOFF measured: 14 calls, lowest observed 96.3 bits; half-lowest = 48 (was 25). T25 RENAMED FROM 'P5a protein'. This is the Beet black scorch virus P5' protein, the third movement protein. PMID 16963767 (Yuan et al. 2006, J Gen Virol 87:3077, doi 10.1099/vir.0.81928-0) shows P7a, P7b and P5' are each required for localized movement and that sgRNA2 initiates at G2526 'within the nested p7b/p5' ORF'. OUR MEASUREMENT reproduces that architecture exactly: in BBSV genome 196375.21, MP2/P7b runs 2395-2589 in frame +1 and P5A runs 2408-2548 in frame +2 -- nested inside P7b in a different frame, with G2526 falling inside it. 47 aa in all 14 members, consistent with a ~5 kDa P5'.",
+    "anno": "Movement protein 3",
+    "bit_cutoff": 48,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p5a",
+    "kmers": 1,
+    "max_len": 49,
+    "min_len": 44,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P5B": {
+    "_note": "8 distinct sequences, 45 aa, Beet black scorch virus only. The 3'-most ORF, downstream of the coat protein (nt 3410-3544 in 196375.43, coat protein ending at 3342). Lineage-specific accessory: no copy_num. CUTOFF measured: 14 calls, lowest observed 82.0 bits; half-lowest = 41 (was 25). T25 RENAMED from the bare tag 'P5b protein'. No literature found. MEASURED position: in BBSV genome 196375.21, P5B lies at 3384-3518 (frame +3), DOWNSTREAM of the coat protein (2621-3316) near the 3' end -- so it is NOT the cryptic 'P5' ORF of PMID 16963767, which that paper places at the C terminus of the P82 ORF (around nt 2100-2200) and found dispensable. P5B is a distinct 3'-proximal small ORF. 45 aa in all 8 members, all Beet black scorch virus. Left uncharacterized deliberately.",
+    "anno": "Uncharacterized lineage-specific protein p5b",
+    "bit_cutoff": 41,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p5b",
+    "kmers": 1,
+    "max_len": 47,
+    "min_len": 42,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P6": {
+    "_note": "3 distinct sequences, 59 aa, Tobacco necrosis virus A only (taxid 12055). The 3'-most ORF, downstream of the coat protein (nt 3467-3643 in 12055.29). Built at m=1 (a cluster of two) because m=2 demands three. Lineage-specific accessory: no copy_num. CUTOFF left at the 25-bit floor, NOT lowered: the lowest observed hit for this feature is 25 bits, i.e. the floor is what is filtering it, so half-lowest would be 12 and would admit noise. Half-lowest is a rule for raising a cutoff off a floor safely, never for lowering one below it. T25 RENAMED from the bare tag 'P6 protein'. No literature found for a necrovirus p6. Only 3 members, 59 aa. Left uncharacterized deliberately.",
+    "anno": "Uncharacterized lineage-specific protein p6",
+    "bit_cutoff": 25,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p6",
+    "kmers": 1,
+    "max_len": 62,
+    "min_len": 55,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P82": {
+    "PMID_claude_generated": [
+     "1856691"
+    ],
+    "_note": "57 distinct sequences from 68 contig translations, 723-727 aa. The readthrough product of P23's amber stop, same start and same frame; the stop is TAG in all 68 genomes of both genera, and in Machlomovirus and every Panicovirus pair too, so amber readthrough is a family-level arrangement. Built from contig translations ONLY, not from deposits: 43 of 52 P82-length deposits write X at the readthrough codon, and the 9 that do not are one residue SHORT (723 aa where the genome reads 724), having dropped the residue rather than named it -- training on those would put a gap at the one column this feature turns on. The inserted residue is W, from the one deposit in each genus that commits to a residue (295090.9, Olive mild mosaic virus, 724 aa, reads AFRAK-W-GCLE where 25 others read AFRAK-X-GCLE). Declared internal_stop; no copy_num, so it and P23 both call at the one locus. CUTOFF measured: 40 calls, lowest observed 1429.8 bits; half-lowest = 714 (was 60). T25: PMID 1856691 (Coutts et al. 1991, J Gen Virol 72:1521, doi 10.1099/0022-1317-72-7-1521) is the TNV-D complete sequence: a 22K protein terminating in an amber codon read through to p82, two out-of-frame 7K proteins p7a and p7b, and a 29K coat protein. Confirms the amber readthrough we measured. Model-found via the PubMed connector, not curator-read.",
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 714,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p82",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 770,
+    "min_len": 679,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P9": {
+    "_note": "8 distinct sequences, 78-94 aa, Beet black scorch virus only. Nested INSIDE the coat protein out of frame -- nt 2693-2926 in frame +2 where the coat protein runs 2647-3342 in frame +1 -- so, like P5A, a separate gene and not a fragment. Lineage-specific accessory: no copy_num. CUTOFF left at the 25-bit floor, NOT lowered: the lowest observed hit for this feature is 25 bits, i.e. the floor is what is filtering it, so half-lowest would be 12 and would admit noise. Half-lowest is a rule for raising a cutoff off a floor safely, never for lowering one below it. T25 RENAMED from the bare tag 'P9 protein'. No literature found. 8 members, 78-94 aa. Note PMID 1856691 records that TNV-A carries an ORF downstream of the CP gene that TNV-D lacks, and PMID 18071890 records that the p7K ORF present in TNV-A is absent in TNV-A C; this feature may be one of those lineage-specific 3' ORFs, but nothing published assigns it a function. Left uncharacterized deliberately.",
+    "anno": "Uncharacterized lineage-specific protein p9",
+    "bit_cutoff": 25,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p9",
+    "kmers": 1,
+    "max_len": 99,
+    "min_len": 73,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 4050,
+    "min_len": 3200,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

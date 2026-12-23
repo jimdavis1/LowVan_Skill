@@ -1,0 +1,13 @@
+{
+ "_why": "P33 is an exact prefix of P92 (amber readthrough, same start, same frame, TAG in 96 of 100 genomes) and P19 sits inside MP's span in a different frame. Both are genome architecture measured on nucleotides.",
+ "pairs": [
+  [
+   "P33",
+   "P92"
+  ],
+  [
+   "P19",
+   "MP"
+  ]
+ ]
+}

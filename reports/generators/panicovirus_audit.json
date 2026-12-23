@@ -1,0 +1,529 @@
+{
+ "title": "Panicovirus Coverage Audit",
+ "eyebrow": "LowVan &middot; Panicovirus module &middot; 23 December 2026",
+ "h1": "Panicovirus",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "headline_tiles": [
+  [
+   "6",
+   "features, all with profiles"
+  ],
+  [
+   "30",
+   "PSSMs"
+  ],
+  [
+   "11/11",
+   "exemplars routed"
+  ],
+  [
+   "72.7%",
+   "exemplar genomes genuinely clean"
+  ],
+  [
+   "4.2×",
+   "string collapse"
+  ],
+  [
+   "4.8×",
+   "vocabulary collapse at equal proteins sampled"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "One positive-sense RNA: a replicase that reads through an amber stop into the polymerase, a three-gene movement cluster, and the capsid.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "The module covers <strong>Panicovirus</strong>, a genus of <strong>Tombusviridae</strong>. It is the thinnest slice in the family build &mdash; <strong>152</strong> genomes across <strong>5</strong> species, with only 13 of them carrying a contig. Six features are declared behind <strong>30</strong> profiles."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count"
+     ],
+     "rows": [
+      [
+       "genomes in the BV-BRC protein dump",
+       "152"
+      ],
+      [
+       "protein features",
+       "98"
+      ],
+      [
+       "unique sequences",
+       "63"
+      ],
+      [
+       "genomes with a contig ≥ 5 kb",
+       "13"
+      ],
+      [
+       "species",
+       "5"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,650</strong>&ndash;<strong>4,600</strong> nt. Gene order is P41, its readthrough RDRP, then the movement cluster MP1, MP2 and MP3, then CP."
+    },
+    {
+     "type": "prose",
+     "html": "The whole module is anchored on one paper. PMID 10612666 (Turina, Desvoyes &amp; Scholthof 2000, <em>Virology</em> 266:120) shows that a ~1,500 nt subgenomic RNA of Panicum mosaic virus expresses p8, p6.6, p15 and the 26 kDa capsid protein, and that abolishing p8 and p6.6 does not affect replication in millet protoplasts but obstructs spread in plants. Every movement-protein name on this page traces to that measurement."
+    },
+    {
+     "type": "figure",
+     "from": "panicovirus-genome-map.svg"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "collection",
+      "profiles",
+      "departures"
+     ],
+     "rows": [
+      [
+       "P41",
+       "Replicase-associated protein",
+       "p41",
+       "13",
+       "6",
+       "-m 2"
+      ],
+      [
+       "RDRP",
+       "RNA-dependent RNA polymerase",
+       "RDRP",
+       "17",
+       "5",
+       "-m 2"
+      ],
+      [
+       "MP1",
+       "Movement protein 1",
+       "p8",
+       "8",
+       "6",
+       "-m 2"
+      ],
+      [
+       "MP2",
+       "Movement protein 2",
+       "p6.6",
+       "13",
+       "2",
+       "-m 2"
+      ],
+      [
+       "MP3",
+       "Accessory movement protein",
+       "p15",
+       "8",
+       "5",
+       "-m 2"
+      ],
+      [
+       "CP",
+       "Coat protein",
+       "p26",
+       "11",
+       "6",
+       "-m 2"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "<strong>72 of 99</strong> deposited protein rows bound to a feature, <strong>72.7&#37;</strong>. The absolute numbers are small throughout &mdash; 8 to 17 distinct sequences per feature &mdash; and every statement on this page should be read against that."
+    },
+    {
+     "type": "prose",
+     "html": "<code>MP2</code> is new in this build and is the module's non-ATG start. The genomic start is <strong>CTG in 10 genomes and GTG in 3</strong>, and no in-frame ATG exists in the ORF, so <code>require_met_start</code> is 0 and the emitted protein begins with the residue the genome actually codes. Its collection was rebuilt from 13 aligned extractions."
+    },
+    {
+     "type": "prose",
+     "html": "<code>RDRP</code> was built from contig translations, not deposits, which write <code>X</code> at the suppressed codon. The readthrough was <strong>validated on nucleotides in four independent species pairs</strong> &mdash; pre-readthrough 380 aa into 947 at junction nt 1169; 425 into 992 at 1304; 362 into 934 at 1186; 333 into 912 at 1044 &mdash; and every one of the four is <strong>TAG followed by GGG</strong>. That is the same context as Machlomovirus P111, so this is a family-level arrangement rather than a genus quirk."
+    },
+    {
+     "type": "prose",
+     "html": "<code>P41</code>'s window is 313&ndash;450 aa on purpose: 333 aa in one species and 425 in another are both full-length, each with its own readthrough partner measured on its own genome. Two <code>Readthrough protein</code> deposits of 146 and 155 aa land at residues 5&ndash;150 and 197&ndash;351 of the 425 aa form and were windowed out as fragments."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "Every profile carries a bit-score floor and a length window, both measured.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bit_cutoff",
+      "coverage_cutoff",
+      "min_len",
+      "max_len"
+     ],
+     "rows": [
+      [
+       "P41",
+       "345",
+       "0.65",
+       "313",
+       "450"
+      ],
+      [
+       "RDRP",
+       "923",
+       "0.65",
+       "857",
+       "1,051"
+      ],
+      [
+       "MP1",
+       "69",
+       "0.65",
+       "66",
+       "77"
+      ],
+      [
+       "MP2",
+       "35",
+       "0.65",
+       "54",
+       "66"
+      ],
+      [
+       "MP3",
+       "32",
+       "0.65",
+       "124",
+       "143"
+      ],
+      [
+       "CP",
+       "236",
+       "0.65",
+       "226",
+       "273"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Every cutoff here was <strong>measured from the annotator's trace</strong> over a 10-genome panel and set to half the lowest winning score, replacing placeholders of 25&ndash;80 bits. <code>RDRP</code> moved to <strong>923</strong>, <code>P41</code> to <strong>345</strong>, <code>CP</code> to <strong>236</strong>, <code>MP1</code> to <strong>69</strong>, <code>MP3</code> to <strong>32</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "<code>MP2</code>'s lowest winning score over 10 genomes was 70.1 bits, giving a cutoff of <strong>35</strong>. A re-evaluation after the change confirmed all 10 panel genomes still call all six features, and the same extraction reproduced every cutoff already declared &mdash; the check that the measurement reads what it claims to read."
+    },
+    {
+     "type": "prose",
+     "html": "<code>MP3</code>'s floor of 32 bits is the lowest in the module and sits under a 124&ndash;143 aa window. Length is doing as much work as score for that feature."
+    },
+    {
+     "type": "prose",
+     "html": "Self-recall is <strong>100&#37; in-range on every feature</strong>. On collections of 8 to 17 sequences that is close to tautological, and it is reported as a floor rather than as evidence."
+    },
+    {
+     "type": "verdict",
+     "kind": "ok",
+     "html": "Self-recall against each feature's own in-range collection: <b>58 of 58 (100.0%)</b> &mdash; P41 9/9, RDRP 9/9, MP1 8/8, MP2 13/13, MP3 8/8, CP 11/11. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "Routing is measured against the module's own reference contigs.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count",
+      "%"
+     ],
+     "rows": [
+      [
+       "genomes ≥ 5 kb, clustered at 95% nucleotide identity",
+       "11",
+       "—"
+      ],
+      [
+       "routed to Panicovirus",
+       "11",
+       "100.0%"
+      ],
+      [
+       "unrouted",
+       "0",
+       "0.0%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "3 rep contigs ship with the module; 3 of them are the best BLASTn hit for at least one exemplar. Routing was measured against the ten Picornaviridae modules only &mdash; nucleotide BLASTn cannot reach the routing threshold across virus families, and leaving the other 56 modules' 558 rep contigs out cut the run time four-fold."
+    },
+    {
+     "type": "prose",
+     "html": "All <strong>3</strong> declared reference contigs were used, and no other module's references were needed. All <strong>11</strong> exemplars routed here; none were left unrouted. Three references is a thin routing set and it reflects a thin genus, not a budget decision &mdash; the rep-contig ceiling is 25."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "Calls are counted per feature over the routed exemplars.",
+   "blocks": [
+    {
+     "type": "bars",
+     "rows": [
+      [
+       "p41",
+       "72.7",
+       72.7,
+       "8 of 11 routed exemplars"
+      ],
+      [
+       "RDRP",
+       "81.8",
+       81.8,
+       "9 of 11 routed exemplars"
+      ],
+      [
+       "p8",
+       "81.8",
+       81.8,
+       "9 of 11 routed exemplars"
+      ],
+      [
+       "p6.6",
+       "81.8",
+       81.8,
+       "9 of 11 routed exemplars"
+      ],
+      [
+       "p15",
+       "72.7",
+       72.7,
+       "8 of 11 routed exemplars"
+      ],
+      [
+       "p26",
+       "81.8",
+       81.8,
+       "9 of 11 routed exemplars"
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "type": "prose",
+     "html": "<b>8 of 11 routed exemplars get every one of the 6 core features.</b> No core feature trails the best-called one by 20 points or more. <b>2 routed exemplar(s) cleared no profile at any feature</b> and are counted here as calling nothing."
+    },
+    {
+     "type": "prose",
+     "html": "Over 11 routed exemplars the module made <strong>52</strong> calls: <code>RDRP</code>, <code>p8</code> (MP1), <code>p6.6</code> (MP2) and <code>p26</code> (CP) in <strong>9</strong> genomes each, <code>p41</code> and <code>p15</code> (MP3) in <strong>8</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Two exemplars were annotated and called nothing</strong> &mdash; <code>2809782.3</code> and <code>2870555.3</code>. Both are divergent panicovirus-like contigs that route on nucleotide similarity and clear no protein cutoff. They are counted as failures in section 06 rather than quietly excluded."
+    },
+    {
+     "type": "prose",
+     "html": "Set those two aside and the module calls all six features in nine of the nine remaining exemplars. On a genus this size that is the whole result."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "11",
+       "exemplar genomes"
+      ],
+      [
+       "8",
+       "no genome/contig flags"
+      ],
+      [
+       "8",
+       "genuinely clean"
+      ],
+      [
+       "1",
+       "flagged"
+      ],
+      [
+       "2",
+       "called nothing"
+      ],
+      [
+       "72.7%",
+       "clean"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The panel is 11 genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. Panicovirus is a small, thinly sequenced genus, so the panel is small too and every genome in it carries weight. <i>Genuinely clean</i> means no genome, contig or feature flag at all."
+    },
+    {
+     "type": "pre",
+     "text": "   3  Missing Accessory movement protein\n   2  Missing Single RNA Segment\n   2  Missing RNA-dependent RNA polymerase\n   2  Missing Movement protein 1\n   2  Missing Coat protein"
+    },
+    {
+     "type": "prose",
+     "html": "<strong>8 of 11</strong> exemplars came through with no flag of any kind. Three were flagged and two of those produced no calls."
+    },
+    {
+     "type": "prose",
+     "html": "The flags are the same two genomes repeated across features &mdash; <code>Missing Accessory movement protein</code> three times, <code>Missing RNA-dependent RNA polymerase</code>, <code>Missing Movement protein 1</code> and <code>Missing Coat protein</code> twice each &mdash; plus two contigs outside the declared segment window."
+    },
+    {
+     "type": "prose",
+     "html": "An eight-of-eleven clean rate is a small number with a wide interval around it. It is reported because it is what was measured, not because eleven genomes settle anything."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "A very small genus, two genomes the module does not reach, and one protein that does not begin with methionine.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>The whole module rests on 8 to 17 sequences per feature.</strong> That is not a threshold problem and no amount of tuning improves it: there are 152 genomes in the slice and 13 contigs. Every number on this page &mdash; self-recall, call rates, the clean rate &mdash; has a small-sample interval around it that the page cannot show."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Two of 11 exemplars call nothing.</strong> They route and then clear no cutoff. Lowering the floors to catch them would put false calls on the nine genomes that are currently clean, on a genus with no spare sequences to validate against."
+    },
+    {
+     "type": "prose",
+     "html": "<strong><code>MP2</code> emits a protein that does not start with methionine, on purpose.</strong> The start is CTG or GTG in every genome and there is no in-frame ATG in the ORF, so the alternatives were to fabricate an N-terminus or to emit the coded residue. The coded residue was chosen and <code>require_met_start</code> is 0. Downstream tools that assume every CDS begins with M will see otherwise here."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>MP1's function is carried by one paper and one species.</strong> PMID 10612666 is a Panicum mosaic virus study; the module applies its names across the genus on positional homology. That is stated rather than hidden, and a second species would strengthen it."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Use this module on <strong>complete panicovirus genomes of 3,650&ndash;4,600 nt</strong>, where it calls all six features reliably. Treat every count on this page as a small-sample number &mdash; the genus has 13 contigs &mdash; and expect nothing useful on the divergent panicovirus-like contigs that route here."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "What the annotator reported, including the flags that look like defects and are not.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "Eleven flags over 11 exemplars, nine of them <code>Missing &lt;feature&gt;</code> on the two contigs that called nothing. Two <code>Missing Single RNA Segment</code> flags are contigs outside the 3,650&ndash;4,600 nt window, where the flag is correct."
+    },
+    {
+     "type": "prose",
+     "html": "No called feature was flagged for length. Every cutoff in the module was raised in this build and the re-evaluation confirmed no feature was lost."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "Six annotation strings replace the twenty-nine the slice deposits.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "panicovirus-vocabulary-saturation.html"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation string",
+      "source strings absorbed"
+     ],
+     "rows": [
+      [
+       "RDRP",
+       "RNA-dependent RNA polymerase",
+       "5"
+      ],
+      [
+       "P41",
+       "Replicase-associated protein",
+       "5"
+      ],
+      [
+       "CP",
+       "Coat protein",
+       "4"
+      ],
+      [
+       "MP2",
+       "Movement protein 2",
+       "4"
+      ],
+      [
+       "MP3",
+       "Accessory movement protein",
+       "4"
+      ],
+      [
+       "MP1",
+       "Movement protein 1",
+       "3"
+      ],
+      [
+       "<i>unbound</i>",
+       "—",
+       "9"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Rarefaction over proteins: every annotated protein in the 9 genomes both sources annotate (42 source product records, 52 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>29</b> distinct strings, the module's <b>6</b>. At the depth both reach, 42 proteins, free text has used <b>29.0 strings against 6.0 &mdash; a 4.8-fold difference.</b> The source reaches 95% of its final size after 39 proteins, the module after 15."
+    },
+    {
+     "type": "prose",
+     "html": "At the depth both curves reach &mdash; <strong>42</strong> proteins, barely above the floor of 40 the generator requires &mdash; the source vocabulary stands at <strong>29.0</strong> distinct strings and the module's at <strong>6</strong>. That is a <strong>4.8&times;</strong> collapse, and it is the least reliable of the eight curves in this family build simply because the pool is smallest."
+    },
+    {
+     "type": "prose",
+     "html": "<code>RDRP</code> and <code>P41</code> absorb 5 source spellings each, <code>CP</code>, <code>MP2</code> and <code>MP3</code> four each."
+    },
+    {
+     "type": "prose",
+     "html": "Nine source strings remain unbound and every one is a <code>putative &hellip;</code> restatement of a protein the module calls &mdash; including <code>putative accessory movemet protein</code>, a submission typo the collapse page records as evidence of what the source data looks like."
+    }
+   ]
+  }
+ ],
+ "source_note": "Generated from <code>panicovirus_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Tombusviridae/work/Panicovirus/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator."
+}

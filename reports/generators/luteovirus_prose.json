@@ -1,0 +1,62 @@
+{
+ "date": "23 December 2026",
+ "h1": "Luteovirus",
+ "feature_order": "P1,RDRP,CP,CPRT,MP,P3a,P6,P7",
+ "panel_label": "exemplar genomes",
+ "panel_note": "The panel is %d genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. It is not held out in the strict sense &mdash; the module's own reference contigs are among the 570 &mdash; but it is weighted away from the densely deposited barley yellow dwarf isolates and towards the divergent relatives that route here.",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "lede01": "One positive-sense RNA with two of the three expression tricks in the family: a &minus;1 frameshift into the polymerase and an amber readthrough off the capsid.",
+ "p01": [
+  "The module covers <strong>Luteovirus</strong>, a genus of <strong>Tombusviridae</strong>. It is the largest slice in the family build &mdash; <strong>2,769</strong> genomes across <strong>44</strong> species, most of them barley yellow dwarf virus isolates. Eight features are declared behind <strong>76</strong> profiles.",
+  "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>4,900</strong>&ndash;<strong>6,500</strong> nt.",
+  "Two of the eight features are not ordinary coding sequences. <code>RDRP</code> is a <strong>&minus;1 ribosomal frameshift fusion</strong> of ORF1 and ORF2, declared <code>special: transcript_edit</code> with a nucleotide reference set and no PSSM. <code>CPRT</code> is the <strong>amber readthrough</strong> of the coat protein. Both were measured on nucleotides before being declared, not inferred from the deposits."
+ ],
+ "lede02": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+ "p02": [
+  "<strong>3,485 of 5,320</strong> deposited protein rows bound to a feature, <strong>65.5&#37;</strong>. Every large unbound block names a protein the module calls: <code>CP readthrough protein</code> (292 rows), a second spelling of <code>RNA-dependent RNA polymerase</code> (195), <code>P5</code> (144), <code>aphid transmission protein</code> (89), <code>CP-RTD</code> (85) and <code>P1-RdRp fusion protein</code> (81).",
+  "Several collections were <strong>deepened from the contigs</strong> rather than left as the strings gave them: <code>CP</code> from 553 deposits, <code>MP</code> from 379, <code>P1</code> from 197. The deposits seed the bin and the genome fills it.",
+  "<code>CPRT</code> was built by <code>extract_readthrough.py</code> from the deepened <code>CP</code> references, because the deposits write <code>X</code> at the suppressed codon. Taking every genome with a CP deposit and a readthrough deposit that begins with it, the codon at the readthrough column is <strong>TAG in 271 of 271</strong>.",
+  "<code>P6</code> and <code>P7</code> were separated from a pooled small-ORF collection by <strong>position measured against each genome's own CP start</strong>: P6 begins at &Delta;1,790&ndash;2,030 nt (median 1,910) and P7 at &Delta;2,300&ndash;2,500 (median 2,374). Thirty-six members outside the P6 window are parked in an outliers file; a third small ORF at &Delta;2,060&ndash;2,290 is visible there in two species and has not been declared.",
+  "<code>P3a</code> was split out of the same pool by gene order &mdash; the small ORFs 5&prime; of the coat protein. It is the one feature in this module with <code>require_met_start</code> off: measured over the collection it has no in-frame ATG, so the emitted protein begins with the residue the genome actually codes."
+ ],
+ "lede03": "Every profile carries a bit-score floor and a length window, both measured.",
+ "p03": [
+  "Cutoffs are the <strong>half-lowest-winning-score</strong> rule. Floors run from <strong>25</strong> bits on <code>P3a</code> and <code>P6</code> &mdash; proteins of 42&ndash;56 and 23&ndash;82 aa, where 25 is the kit's own floor rather than a measured half-lowest &mdash; to <strong>211</strong> on <code>CPRT</code> and <strong>174</strong> on <code>CP</code>.",
+  "<code>RDRP</code> carries no bit cutoff at all. It is called by the transcript-editing program against a nucleotide reference set, and its 840&ndash;910 aa window is the only length constraint on it.",
+  "<code>CP</code>'s upper bound was widened to 224 aa on measured evidence: Rose spring dwarf-associated virus deposits a 220 aa coat protein in both of its complete genomes, and two such members were restored rather than clipped.",
+  "Self-recall is <strong>100&#37; in-range</strong> on the profile-backed features. That is a floor, not a validation."
+ ],
+ "lede04": "Routing is measured against the module's own reference contigs.",
+ "p04": [
+  "Sixteen of the <strong>18</strong> declared reference contigs were used, and no other module's references were needed. All <strong>83</strong> exemplars routed here; none were left unrouted."
+ ],
+ "lede05": "Calls are counted per feature over the routed exemplars.",
+ "p05": [
+  "Over 83 routed exemplars the module made <strong>425</strong> PSSM calls and <strong>57</strong> transcript-edited calls: <code>CP-RTD</code> in <strong>79</strong> genomes, <code>CP</code> in <strong>78</strong>, <code>P1</code> in <strong>74</strong>, <code>P3a</code> and <code>P4</code> (MP) in <strong>72</strong>, <code>P1-P2</code> (the frameshift fusion) in <strong>57</strong>, <code>P6</code> in <strong>40</strong> and <code>P7</code> in <strong>10</strong>.",
+  "<strong>P3a's 72 calls are the repair this build made.</strong> It called nothing in two consecutive audits because <code>require_met_start</code> had been left at 1 in the module JSON while the feature has no in-frame ATG anywhere: the annotator searched for a start it could never find. With the switch off the feature calls 72 of 83.",
+  "<code>P6</code> and <code>P7</code> are lineage-specific accessories with no <code>copy_num</code>. Forty and ten calls are what their distribution supports, and no genome is penalised for lacking them."
+ ],
+ "lede06": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+ "p06": [
+  "<strong>71 of 83</strong> exemplars came through with no flag of any kind &mdash; the highest absolute count of any module in this family build. Twelve were flagged and two of those called nothing.",
+  "The flags are narrow: <code>Missing Movement protein</code> eleven times, <code>Missing Coat protein</code> five, two contigs outside the segment window and one contig too short. No feature was flagged for length."
+ ],
+ "lede07": "One undeclared gene, two uncited features, and a frameshift that is not called in every genome.",
+ "p07": [
+  "<strong>A third small ORF is visible and is not declared.</strong> Thirty-six members whose start fell outside the P6 position window are parked in <code>P6.outliers.position.faa</code>, and in two species they resolve to a distinct ORF at &Delta;2,060&ndash;2,290 nt from the CP start. It is real enough to see and too thin to build: two species is not a homology group. It is named here rather than left in a file nobody opens.",
+  "<strong><code>P7</code> carries no citation.</strong> The literature search for a luteovirus protein at that position returned nothing usable, so the annotation says <code>Uncharacterized lineage-specific protein p7</code> and makes no functional claim. Within the collection the 31 aa and 69 aa members of taxon 224578 share a start (&Delta;2,373 and 2,374) and differ only in where they stop, so they are one gene clipped, not two genes. <code>P3a</code>'s name is deliberately positional for the same reason: <code>P3a</code> is a coordinate, not a function.",
+  "<strong>The frameshift fusion is called in 57 of 83 exemplars.</strong> It is called by nucleotide reference, so a genome whose junction region is divergent is missed rather than mis-called. The shift itself is measured and not assumed: the fusion does not continue its P1 prefix past the junction, it <em>diverges</em>, at residue 339 in 131 pairs and 340 in 65."
+ ],
+ "verdict07": "Use this module on <strong>complete luteovirus genomes of 4,900&ndash;6,500 nt</strong>. Expect the frameshift fusion on about two thirds of a divergent panel and the two small accessories only where the lineage carries them. <code>P7</code> and <code>P3a</code> are positional names with no functional claim behind them; treat them as placeholders until the literature is done.",
+ "lede08": "What the annotator reported, including the flags that look like defects and are not.",
+ "p08": [
+  "Nineteen flags over 83 exemplars. Eleven are <code>Missing Movement protein</code>: MP is nested in frame inside CP and declared separately because the deposits declare it separately and the length windows separate them, so a genome whose MP start is divergent loses the inner call while keeping the outer one.",
+  "The two <code>Missing Single RNA Segment</code> flags and the one <code>Contig is too short</code> are incomplete contigs. The flag is correct in all three cases."
+ ],
+ "lede09": "Eight annotation strings replace the eighty-eight the slice deposits.",
+ "p09": [
+  "At the depth both curves reach &mdash; <strong>471</strong> proteins &mdash; the source vocabulary stands at <strong>87.0</strong> distinct strings and the module's at <strong>8</strong>. That is a <strong>10.9&times;</strong> collapse measured at equal depth.",
+  "<code>MP</code> absorbs 13 source spellings, <code>CP</code> 11, the pooled small-ORF key 11 and <code>P1</code> 8. The source curve has no knee below 425 proteins; the module's is flat from 46.",
+  "<strong>111 source strings remain unbound</strong> &mdash; more than any other module here, and the honest cost of a genus this large. They are listed in full on the string-collapse page, and the largest of them name the readthrough and the fusion, both of which the module calls."
+ ]
+}

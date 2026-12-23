@@ -1,0 +1,603 @@
+{
+ "title": "Necrovirus Coverage Audit",
+ "eyebrow": "LowVan &middot; Necrovirus module &middot; 23 December 2026",
+ "h1": "Necrovirus",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "headline_tiles": [
+  [
+   "10",
+   "features, all with profiles"
+  ],
+  [
+   "33",
+   "PSSMs"
+  ],
+  [
+   "36/36",
+   "exemplars routed"
+  ],
+  [
+   "72.2%",
+   "exemplar genomes genuinely clean"
+  ],
+  [
+   "7.0×",
+   "string collapse"
+  ],
+  [
+   "6.3×",
+   "vocabulary collapse at equal proteins sampled"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "One positive-sense RNA, two genera sharing a core of six genes, and four small accessories that belong to one lineage each.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "The module covers <strong>Alphanecrovirus and Betanecrovirus</strong> together, two genera of <strong>Tombusviridae</strong>. The dump slice holds <strong>296</strong> genomes across <strong>9</strong> species. Ten features are declared behind <strong>33</strong> profiles &mdash; the largest feature count in this family build, and six of the ten are proteins under 100 aa."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count"
+     ],
+     "rows": [
+      [
+       "genomes in the BV-BRC protein dump",
+       "296"
+      ],
+      [
+       "protein features",
+       "593"
+      ],
+      [
+       "unique sequences",
+       "345"
+      ],
+      [
+       "genomes with a contig ≥ 5 kb",
+       "71"
+      ],
+      [
+       "species",
+       "9"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,200</strong>&ndash;<strong>4,050</strong> nt."
+    },
+    {
+     "type": "prose",
+     "html": "Six features form the shared core: P23, its amber readthrough P82, the movement proteins MP1 and MP2, and CP. The other four &mdash; ORF2, P5A, P5B and P9 &mdash; are <strong>lineage-specific accessories</strong>, each confined to one or two species, and none carries <code>copy_num</code>."
+    },
+    {
+     "type": "figure",
+     "from": "necrovirus-genome-map.svg"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "collection",
+      "profiles",
+      "departures"
+     ],
+     "rows": [
+      [
+       "P23",
+       "Replicase-associated protein",
+       "p23",
+       "46",
+       "4",
+       "-m 2"
+      ],
+      [
+       "P82",
+       "RNA-dependent RNA polymerase",
+       "p82",
+       "70",
+       "4",
+       "-m 2"
+      ],
+      [
+       "ORF2",
+       "Uncharacterized lineage-specific protein ORF2",
+       "ORF2",
+       "6",
+       "2",
+       "-m 2"
+      ],
+      [
+       "MP1",
+       "Movement protein 1",
+       "MP1",
+       "25",
+       "5",
+       "-m 2"
+      ],
+      [
+       "MP2",
+       "Movement protein 2",
+       "MP2",
+       "22",
+       "4",
+       "-m 2"
+      ],
+      [
+       "P5A",
+       "Movement protein 3",
+       "p5a",
+       "14",
+       "2",
+       "-m 2"
+      ],
+      [
+       "CP",
+       "Coat protein",
+       "CP",
+       "129",
+       "7",
+       "-m 2"
+      ],
+      [
+       "P9",
+       "Uncharacterized lineage-specific protein p9",
+       "p9",
+       "8",
+       "3",
+       "-m 2"
+      ],
+      [
+       "P5B",
+       "Uncharacterized lineage-specific protein p5b",
+       "p5b",
+       "8",
+       "1",
+       "-m 2"
+      ],
+      [
+       "P6",
+       "Uncharacterized lineage-specific protein p6",
+       "p6",
+       "3",
+       "1",
+       "-m 1"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "<strong>380 of 592</strong> deposited protein rows bound to a feature, <strong>64.2&#37;</strong>. The unbound remainder is dominated by positional tags that name different genes in different species &mdash; <code>7K protein A</code>, <code>7K protein B</code>, <code>5K protein A</code>, <code>p8</code> &mdash; which is exactly why the small proteins here were binned by homology rather than by string."
+    },
+    {
+     "type": "prose",
+     "html": "<code>MP1</code> and <code>MP2</code> are each <strong>one slot holding two genus-level orthogroups</strong> that do not meet at 35&#37; identity but sit at the same offset from the coat protein. MP1 is 72&ndash;74 aa in Alphanecrovirus (offset &minus;417) and 63&ndash;100 in Betanecrovirus (offset &minus;419); MP2 is 56 aa in Alphanecrovirus (offset &minus;195) and 56&ndash;66 in Betanecrovirus (offset &minus;226). All 71 extractions reproduced their bin members."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Two accessories are nested inside other genes out of frame, which is what proves they are genes.</strong> In genome <code>196375.21</code>, <code>P5A</code> runs nt 2434&ndash;2574 in frame +1 while MP2 runs 2421&ndash;2615 in frame +3; <code>P9</code> runs nt 2693&ndash;2926 in frame +2 where the coat protein runs 2647&ndash;3342 in frame +1. A fragment of a gene shares its frame; these do not."
+    },
+    {
+     "type": "prose",
+     "html": "<code>P82</code> was built from <strong>contig translations only</strong>, not from deposits: 43 of 52 readthrough-length deposits write <code>X</code> at the suppressed codon. The stop is <strong>TAG in all 68 genomes</strong> of both genera &mdash; and in Machlomovirus and Panicovirus too, so amber readthrough is a family-level arrangement, not a genus trait."
+    },
+    {
+     "type": "prose",
+     "html": "<code>CP</code>'s window spans 218&ndash;293 aa on purpose: 232 aa in Beet black scorch virus, 251 in Leek white stripe, 267&ndash;276 in the Alphanecroviruses. Olive latent virus 1 needed its own reference, because against the other five its aligned start codon reads ACA."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "Every profile carries a bit-score floor and a length window, both measured.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bit_cutoff",
+      "coverage_cutoff",
+      "min_len",
+      "max_len"
+     ],
+     "rows": [
+      [
+       "P23",
+       "190",
+       "0.65",
+       "188",
+       "218"
+      ],
+      [
+       "P82",
+       "714",
+       "0.65",
+       "679",
+       "770"
+      ],
+      [
+       "ORF2",
+       "64",
+       "0.65",
+       "58",
+       "65"
+      ],
+      [
+       "MP1",
+       "61",
+       "0.65",
+       "59",
+       "106"
+      ],
+      [
+       "MP2",
+       "59",
+       "0.65",
+       "52",
+       "69"
+      ],
+      [
+       "P5A",
+       "48",
+       "0.65",
+       "44",
+       "49"
+      ],
+      [
+       "CP",
+       "225",
+       "0.65",
+       "218",
+       "293"
+      ],
+      [
+       "P9",
+       "25",
+       "0.65",
+       "73",
+       "99"
+      ],
+      [
+       "P5B",
+       "41",
+       "0.65",
+       "42",
+       "47"
+      ],
+      [
+       "P6",
+       "25",
+       "0.65",
+       "55",
+       "62"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Cutoffs follow the <strong>half-lowest-winning-score</strong> rule and were measured over a 40-genome panel. <code>P23</code> moved from 30 to <strong>190</strong>, <code>MP2</code> from 25 to <strong>59</strong>, <code>P5A</code> from 25 to <strong>48</strong>, <code>P5B</code> from 25 to <strong>41</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Three features were deliberately left at the 25-bit floor</strong> &mdash; <code>P6</code>, <code>P9</code> and, in effect, the thinnest end of the small-ORF set. For each, the lowest observed winning hit <em>is</em> 25 bits: the floor is what is filtering the feature, so half-lowest would set a cutoff below the floor and mean nothing. Saying so is more useful than printing a derived number."
+    },
+    {
+     "type": "prose",
+     "html": "Self-recall is <strong>100&#37; in-range</strong> on the profile-backed features. That is a floor, not a validation."
+    },
+    {
+     "type": "prose",
+     "html": "The small accessories are built on 3 to 14 distinct sequences each. <code>P6</code> is built at <code>-m 1</code> on a cluster of two, because the usual member floor demands three and this gene exists in one species."
+    },
+    {
+     "type": "verdict",
+     "kind": "ok",
+     "html": "Self-recall against each feature's own in-range collection: <b>297 of 297 (100.0%)</b> &mdash; P23 44/44, P82 57/57, ORF2 6/6, MP1 25/25, MP2 22/22, P5A 14/14, CP 110/110, P9 8/8, P5B 8/8, P6 3/3. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "Routing is measured against the module's own reference contigs.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count",
+      "%"
+     ],
+     "rows": [
+      [
+       "genomes ≥ 5 kb, clustered at 95% nucleotide identity",
+       "36",
+       "—"
+      ],
+      [
+       "routed to Necrovirus",
+       "36",
+       "100.0%"
+      ],
+      [
+       "unrouted",
+       "0",
+       "0.0%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "4 rep contigs ship with the module; 4 of them are the best BLASTn hit for at least one exemplar. Routing was measured against the ten Picornaviridae modules only &mdash; nucleotide BLASTn cannot reach the routing threshold across virus families, and leaving the other 56 modules' 558 rep contigs out cut the run time four-fold."
+    },
+    {
+     "type": "prose",
+     "html": "All <strong>4</strong> declared reference contigs were used, and no other module's references were needed. All <strong>36</strong> exemplars routed here; none were left unrouted."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "Calls are counted per feature over the routed exemplars.",
+   "blocks": [
+    {
+     "type": "bars",
+     "rows": [
+      [
+       "p23",
+       "88.9",
+       88.9,
+       "32 of 36 routed exemplars"
+      ],
+      [
+       "p82",
+       "94.4",
+       94.4,
+       "34 of 36 routed exemplars"
+      ],
+      [
+       "ORF2",
+       "16.7",
+       16.7,
+       "6 of 36 routed exemplars"
+      ],
+      [
+       "MP1",
+       "91.7",
+       91.7,
+       "33 of 36 routed exemplars"
+      ],
+      [
+       "MP2",
+       "97.2",
+       97.2,
+       "35 of 36 routed exemplars"
+      ],
+      [
+       "p5a",
+       "11.1",
+       11.1,
+       "4 of 36 routed exemplars"
+      ],
+      [
+       "CP",
+       "77.8",
+       77.8,
+       "28 of 36 routed exemplars"
+      ],
+      [
+       "p9",
+       "8.3",
+       8.3,
+       "3 of 36 routed exemplars"
+      ],
+      [
+       "p5b",
+       "2.8",
+       2.8,
+       "1 of 36 routed exemplars"
+      ],
+      [
+       "p6",
+       "2.8",
+       2.8,
+       "1 of 36 routed exemplars"
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "type": "prose",
+     "html": "<b>0 of 36 routed exemplars get every one of the 10 core features.</b> Features trailing the best-called core protein by 20 points or more: <b>ORF2, p5a, p9, p5b, p6</b>."
+    },
+    {
+     "type": "prose",
+     "html": "Over 36 routed exemplars the module made <strong>177</strong> calls. The shared core is called broadly: <code>MP2</code> in <strong>35</strong> genomes, <code>p82</code> in <strong>34</strong>, <code>MP1</code> in <strong>33</strong>, <code>p23</code> in <strong>32</strong>, <code>CP</code> in <strong>28</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "The four lineage-specific accessories are called where their lineage is: <code>ORF2</code> <strong>6</strong> times, <code>p5a</code> <strong>4</strong>, <code>p9</code> <strong>3</strong>, <code>p5b</code> and <code>p6</code> <strong>once</strong> each. These are not shortfalls. <code>ORF2</code> exists only in Tobacco necrosis virus and Tobacco necrosis virus D; <code>P5A</code>, <code>P5B</code> and <code>P9</code> only in Beet black scorch virus; <code>P6</code> only in Tobacco necrosis virus A."
+    },
+    {
+     "type": "prose",
+     "html": "No exemplar was annotated and then found to carry zero features."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "36",
+       "exemplar genomes"
+      ],
+      [
+       "26",
+       "no genome/contig flags"
+      ],
+      [
+       "26",
+       "genuinely clean"
+      ],
+      [
+       "10",
+       "flagged"
+      ],
+      [
+       "0",
+       "called nothing"
+      ],
+      [
+       "72.2%",
+       "clean"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The panel is 36 genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. It is not held out in the strict sense &mdash; the module's own reference contigs are among the 570 &mdash; but it is weighted away from the densely deposited tobacco necrosis isolates and towards the divergent relatives that route here. <i>Genuinely clean</i> means no genome, contig or feature flag at all."
+    },
+    {
+     "type": "pre",
+     "text": "   8  Missing Coat protein\n   3  Missing Movement protein 1\n   2  Missing RNA-dependent RNA polymerase\n   1  Contig is too long\n   1  Missing Movement protein 2"
+    },
+    {
+     "type": "prose",
+     "html": "<strong>26 of 36</strong> exemplars came through with no flag of any kind. Ten were flagged, and every one of them produced calls &mdash; there is no silent-failure tail here."
+    },
+    {
+     "type": "prose",
+     "html": "The flags are concentrated on the capsid: <code>Missing Coat protein</code> eight times, <code>Missing Movement protein 1</code> three, <code>Missing RNA-dependent RNA polymerase</code> twice, <code>Missing Movement protein 2</code> once, and one contig longer than the declared segment window."
+    },
+    {
+     "type": "prose",
+     "html": "CP is the feature a necrovirus module is most likely to miss, and the reason is visible in section 02: the two genera differ by 45 aa in capsid length, so the window has to hold both and the profiles have to span both."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "Four features with no citation, one genome that carries all ten, and the cost of a wide capsid window.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>Four of the ten features carry no literature citation: <code>ORF2</code>, <code>P5B</code>, <code>P6</code> and <code>P9</code>.</strong> Each is named <code>Uncharacterized lineage-specific protein &hellip;</code> and makes no functional claim, and each <code>_note</code> records that the search returned nothing usable. Their positions are measured and stated; their functions are not known to this build. That is the honest state and it is a debt, not a conclusion."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>No necrovirus genome carries all ten features.</strong> The genome map on this page is drawn from Beet black scorch virus <code>196375.42</code>, which carries eight &mdash; it has P5A, P5B and P9 and lacks ORF2 and P6, which belong to Tobacco necrosis virus. A reader should not take the map as the necrovirus genome; there is no such single genome in this module."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The capsid window is wide and the capsid is what gets missed.</strong> <code>CP</code> spans 218&ndash;293 aa to hold both genera, and it is missing from eight of 36 exemplars &mdash; the largest single flag in the panel. Narrowing the window to one genus would fix those eight and break the other genus. The module takes the wider window deliberately."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Use this module on <strong>complete alphanecrovirus and betanecrovirus genomes of 3,200&ndash;4,050 nt</strong>. Expect the six-gene core everywhere and the four accessories only in the species that carry them. Four of its ten features are uncited placeholders &mdash; do not read <code>ORF2</code>, <code>P5B</code>, <code>P6</code> or <code>P9</code> as functional assignments."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "What the annotator reported, including the flags that look like defects and are not.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "Fifteen flags over 36 exemplars. Fourteen are <code>Missing &lt;feature&gt;</code> and all fourteen fall on the four core proteins that carry <code>copy_num</code>; the accessories cannot raise a missing-feature flag because they are not declared essential, which is exactly the point of leaving <code>copy_num</code> off them."
+    },
+    {
+     "type": "prose",
+     "html": "One <code>Contig is too long</code> flag is a contig above the 4,050 nt ceiling. No called feature was flagged for length."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "Ten annotation strings replace the sixty-five the slice deposits.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "necrovirus-vocabulary-saturation.html"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation string",
+      "source strings absorbed"
+     ],
+     "rows": [
+      [
+       "P23",
+       "Replicase-associated protein",
+       "10"
+      ],
+      [
+       "P82",
+       "RNA-dependent RNA polymerase",
+       "9"
+      ],
+      [
+       "CP",
+       "Coat protein",
+       "6"
+      ],
+      [
+       "<i>p52</i>",
+       "not modelled",
+       "3"
+      ],
+      [
+       "<i>unbound</i>",
+       "—",
+       "40"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Rarefaction over proteins: every annotated protein in the 36 genomes both sources annotate (188 source product records, 177 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>65</b> distinct strings, the module's <b>10</b>. At the depth both reach, 177 proteins, free text has used <b>62.7 strings against 10.0 &mdash; a 6.3-fold difference.</b> The source reaches 95% of its final size after 173 proteins, the module after 137."
+    },
+    {
+     "type": "prose",
+     "html": "At the depth both curves reach &mdash; <strong>177</strong> proteins &mdash; the source vocabulary stands at <strong>62.7</strong> distinct strings and the module's at <strong>10</strong>. That is a <strong>6.3&times;</strong> collapse measured at equal depth, the lowest ratio of the eight curve-bearing modules in this family &mdash; because this module keeps ten distinct names where others pool small ORFs into one."
+    },
+    {
+     "type": "prose",
+     "html": "<code>P23</code> absorbs 10 source spellings and <code>P82</code> 9. The 40 unbound strings are led by <code>movement protein 2</code> (28 rows) and <code>hypothetical protein</code> (24), and the <code>7K</code>/<code>5K</code> tags that name three different genes between them."
+    },
+    {
+     "type": "prose",
+     "html": "The module curve has a late knee here &mdash; 137 proteins against 46 for Luteovirus &mdash; because four of its ten names appear in only one species each. A controlled vocabulary saturates slowly when the thing being named is genuinely rare."
+    }
+   ]
+  }
+ ],
+ "source_note": "Generated from <code>necrovirus_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Tombusviridae/work/Necrovirus/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator."
+}

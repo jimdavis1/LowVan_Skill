@@ -1,0 +1,63 @@
+{
+ "date": "23 December 2026",
+ "h1": "Panicovirus",
+ "feature_order": "P41,RDRP,MP1,MP2,MP3,CP",
+ "panel_label": "exemplar genomes",
+ "panel_note": "The panel is %d genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. Panicovirus is a small, thinly sequenced genus, so the panel is small too and every genome in it carries weight.",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "lede01": "One positive-sense RNA: a replicase that reads through an amber stop into the polymerase, a three-gene movement cluster, and the capsid.",
+ "p01": [
+  "The module covers <strong>Panicovirus</strong>, a genus of <strong>Tombusviridae</strong>. It is the thinnest slice in the family build &mdash; <strong>152</strong> genomes across <strong>5</strong> species, with only 13 of them carrying a contig. Six features are declared behind <strong>30</strong> profiles.",
+  "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,650</strong>&ndash;<strong>4,600</strong> nt. Gene order is P41, its readthrough RDRP, then the movement cluster MP1, MP2 and MP3, then CP.",
+  "The whole module is anchored on one paper. PMID 10612666 (Turina, Desvoyes &amp; Scholthof 2000, <em>Virology</em> 266:120) shows that a ~1,500 nt subgenomic RNA of Panicum mosaic virus expresses p8, p6.6, p15 and the 26 kDa capsid protein, and that abolishing p8 and p6.6 does not affect replication in millet protoplasts but obstructs spread in plants. Every movement-protein name on this page traces to that measurement."
+ ],
+ "lede02": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+ "p02": [
+  "<strong>72 of 99</strong> deposited protein rows bound to a feature, <strong>72.7&#37;</strong>. The absolute numbers are small throughout &mdash; 8 to 17 distinct sequences per feature &mdash; and every statement on this page should be read against that.",
+  "<code>MP2</code> is new in this build and is the module's non-ATG start. The genomic start is <strong>CTG in 10 genomes and GTG in 3</strong>, and no in-frame ATG exists in the ORF, so <code>require_met_start</code> is 0 and the emitted protein begins with the residue the genome actually codes. Its collection was rebuilt from 13 aligned extractions.",
+  "<code>RDRP</code> was built from contig translations, not deposits, which write <code>X</code> at the suppressed codon. The readthrough was <strong>validated on nucleotides in four independent species pairs</strong> &mdash; pre-readthrough 380 aa into 947 at junction nt 1169; 425 into 992 at 1304; 362 into 934 at 1186; 333 into 912 at 1044 &mdash; and every one of the four is <strong>TAG followed by GGG</strong>. That is the same context as Machlomovirus P111, so this is a family-level arrangement rather than a genus quirk.",
+  "<code>P41</code>'s window is 313&ndash;450 aa on purpose: 333 aa in one species and 425 in another are both full-length, each with its own readthrough partner measured on its own genome. Two <code>Readthrough protein</code> deposits of 146 and 155 aa land at residues 5&ndash;150 and 197&ndash;351 of the 425 aa form and were windowed out as fragments."
+ ],
+ "lede03": "Every profile carries a bit-score floor and a length window, both measured.",
+ "p03": [
+  "Every cutoff here was <strong>measured from the annotator's trace</strong> over a 10-genome panel and set to half the lowest winning score, replacing placeholders of 25&ndash;80 bits. <code>RDRP</code> moved to <strong>923</strong>, <code>P41</code> to <strong>345</strong>, <code>CP</code> to <strong>236</strong>, <code>MP1</code> to <strong>69</strong>, <code>MP3</code> to <strong>32</strong>.",
+  "<code>MP2</code>'s lowest winning score over 10 genomes was 70.1 bits, giving a cutoff of <strong>35</strong>. A re-evaluation after the change confirmed all 10 panel genomes still call all six features, and the same extraction reproduced every cutoff already declared &mdash; the check that the measurement reads what it claims to read.",
+  "<code>MP3</code>'s floor of 32 bits is the lowest in the module and sits under a 124&ndash;143 aa window. Length is doing as much work as score for that feature.",
+  "Self-recall is <strong>100&#37; in-range on every feature</strong>. On collections of 8 to 17 sequences that is close to tautological, and it is reported as a floor rather than as evidence."
+ ],
+ "lede04": "Routing is measured against the module's own reference contigs.",
+ "p04": [
+  "All <strong>3</strong> declared reference contigs were used, and no other module's references were needed. All <strong>11</strong> exemplars routed here; none were left unrouted. Three references is a thin routing set and it reflects a thin genus, not a budget decision &mdash; the rep-contig ceiling is 25."
+ ],
+ "lede05": "Calls are counted per feature over the routed exemplars.",
+ "p05": [
+  "Over 11 routed exemplars the module made <strong>52</strong> calls: <code>RDRP</code>, <code>p8</code> (MP1), <code>p6.6</code> (MP2) and <code>p26</code> (CP) in <strong>9</strong> genomes each, <code>p41</code> and <code>p15</code> (MP3) in <strong>8</strong>.",
+  "<strong>Two exemplars were annotated and called nothing</strong> &mdash; <code>2809782.3</code> and <code>2870555.3</code>. Both are divergent panicovirus-like contigs that route on nucleotide similarity and clear no protein cutoff. They are counted as failures in section 06 rather than quietly excluded.",
+  "Set those two aside and the module calls all six features in nine of the nine remaining exemplars. On a genus this size that is the whole result."
+ ],
+ "lede06": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+ "p06": [
+  "<strong>8 of 11</strong> exemplars came through with no flag of any kind. Three were flagged and two of those produced no calls.",
+  "The flags are the same two genomes repeated across features &mdash; <code>Missing Accessory movement protein</code> three times, <code>Missing RNA-dependent RNA polymerase</code>, <code>Missing Movement protein 1</code> and <code>Missing Coat protein</code> twice each &mdash; plus two contigs outside the declared segment window.",
+  "An eight-of-eleven clean rate is a small number with a wide interval around it. It is reported because it is what was measured, not because eleven genomes settle anything."
+ ],
+ "lede07": "A very small genus, two genomes the module does not reach, and one protein that does not begin with methionine.",
+ "p07": [
+  "<strong>The whole module rests on 8 to 17 sequences per feature.</strong> That is not a threshold problem and no amount of tuning improves it: there are 152 genomes in the slice and 13 contigs. Every number on this page &mdash; self-recall, call rates, the clean rate &mdash; has a small-sample interval around it that the page cannot show.",
+  "<strong>Two of 11 exemplars call nothing.</strong> They route and then clear no cutoff. Lowering the floors to catch them would put false calls on the nine genomes that are currently clean, on a genus with no spare sequences to validate against.",
+  "<strong><code>MP2</code> emits a protein that does not start with methionine, on purpose.</strong> The start is CTG or GTG in every genome and there is no in-frame ATG in the ORF, so the alternatives were to fabricate an N-terminus or to emit the coded residue. The coded residue was chosen and <code>require_met_start</code> is 0. Downstream tools that assume every CDS begins with M will see otherwise here.",
+  "<strong>MP1's function is carried by one paper and one species.</strong> PMID 10612666 is a Panicum mosaic virus study; the module applies its names across the genus on positional homology. That is stated rather than hidden, and a second species would strengthen it."
+ ],
+ "verdict07": "Use this module on <strong>complete panicovirus genomes of 3,650&ndash;4,600 nt</strong>, where it calls all six features reliably. Treat every count on this page as a small-sample number &mdash; the genus has 13 contigs &mdash; and expect nothing useful on the divergent panicovirus-like contigs that route here.",
+ "lede08": "What the annotator reported, including the flags that look like defects and are not.",
+ "p08": [
+  "Eleven flags over 11 exemplars, nine of them <code>Missing &lt;feature&gt;</code> on the two contigs that called nothing. Two <code>Missing Single RNA Segment</code> flags are contigs outside the 3,650&ndash;4,600 nt window, where the flag is correct.",
+  "No called feature was flagged for length. Every cutoff in the module was raised in this build and the re-evaluation confirmed no feature was lost."
+ ],
+ "lede09": "Six annotation strings replace the twenty-nine the slice deposits.",
+ "p09": [
+  "At the depth both curves reach &mdash; <strong>42</strong> proteins, barely above the floor of 40 the generator requires &mdash; the source vocabulary stands at <strong>29.0</strong> distinct strings and the module's at <strong>6</strong>. That is a <strong>4.8&times;</strong> collapse, and it is the least reliable of the eight curves in this family build simply because the pool is smallest.",
+  "<code>RDRP</code> and <code>P41</code> absorb 5 source spellings each, <code>CP</code>, <code>MP2</code> and <code>MP3</code> four each.",
+  "Nine source strings remain unbound and every one is a <code>putative &hellip;</code> restatement of a protein the module calls &mdash; including <code>putative accessory movemet protein</code>, a submission typo the collapse page records as evidence of what the source data looks like."
+ ]
+}

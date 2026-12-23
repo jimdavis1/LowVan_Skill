@@ -1,0 +1,74 @@
+{
+ "Umbravirus.1.dna": {
+  "genome_ids": "193120.41.con.0001",
+  "genome_name": "Pea enation mosaic virus 2 DSMZ PV-0088"
+ },
+ "Umbravirus.10.dna": {
+  "genome_ids": "473784.6.con.0001",
+  "genome_name": "Opium poppy mosaic virus PHEL5235"
+ },
+ "Umbravirus.11.dna": {
+  "genome_ids": "1817526.3.con.0001",
+  "genome_name": "Ixeridium yellow mottle virus 2 Bonghwa"
+ },
+ "Umbravirus.12.dna": {
+  "genome_ids": "2518104.3.con.0001",
+  "genome_name": "Patrinia mild mottle virus Uiseong"
+ },
+ "Umbravirus.13.dna": {
+  "genome_ids": "2950848.4.con.0001",
+  "genome_name": "Pastinaca umbravirus 1 POR19SW"
+ },
+ "Umbravirus.14.dna": {
+  "genome_ids": "1862686.3.con.0001",
+  "genome_name": "Wild carrot mottle virus RL1-Um"
+ },
+ "Umbravirus.15.dna": {
+  "genome_ids": "2301725.6.con.0001",
+  "genome_name": "Red clover umbravirus RCUV-HZ2_A"
+ },
+ "Umbravirus.16.dna": {
+  "genome_ids": "2976322.3.con.0001",
+  "genome_name": "Paederia scandens chlorosis yellow umbravirus Beijing"
+ },
+ "Umbravirus.17.dna": {
+  "genome_ids": "3003342.3.con.0001",
+  "genome_name": "White snakeroot virus A WSVA-GSMNP"
+ },
+ "Umbravirus.18.dna": {
+  "genome_ids": "3051700.3.con.0001",
+  "genome_name": "Carrot umbravirus 2 CUV2/FR19-16"
+ },
+ "Umbravirus.2.dna": {
+  "genome_ids": "184020.12.con.0001",
+  "genome_name": "Tobacco bushy top virus YMDu1"
+ },
+ "Umbravirus.3.dna": {
+  "genome_ids": "68033.23.con.0001",
+  "genome_name": "Carrot mottle virus DSMZ PV-0967"
+ },
+ "Umbravirus.4.dna": {
+  "genome_ids": "47740.64.con.0001",
+  "genome_name": "Groundnut rosette virus SRF57"
+ },
+ "Umbravirus.5.dna": {
+  "genome_ids": "47736.6.con.0001",
+  "genome_name": "Carrot mottle mimic virus NGSTPS18"
+ },
+ "Umbravirus.6.dna": {
+  "genome_ids": "1538549.5.con.0001",
+  "genome_name": "Ethiopian tobacco bushy top virus CP414-1"
+ },
+ "Umbravirus.7.dna": {
+  "genome_ids": "2301725.5.con.0001",
+  "genome_name": "Red clover umbravirus RCUV-HZ1"
+ },
+ "Umbravirus.8.dna": {
+  "genome_ids": "2804712.4.con.0001",
+  "genome_name": "Papaya virus Q cent2"
+ },
+ "Umbravirus.9.dna": {
+  "genome_ids": "2950853.3.con.0001",
+  "genome_name": "Picris umbravirus 1 BOL20SW"
+ }
+}

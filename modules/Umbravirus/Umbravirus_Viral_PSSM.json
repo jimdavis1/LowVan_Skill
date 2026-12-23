@@ -1,0 +1,161 @@
+{
+ "Umbravirus": {
+  "close_genomes": {
+   "Umbravirus.1.dna": {
+    "genome_ids": "193120.41.con.0001",
+    "genome_name": "Pea enation mosaic virus 2 DSMZ PV-0088"
+   },
+   "Umbravirus.10.dna": {
+    "genome_ids": "473784.6.con.0001",
+    "genome_name": "Opium poppy mosaic virus PHEL5235"
+   },
+   "Umbravirus.11.dna": {
+    "genome_ids": "1817526.3.con.0001",
+    "genome_name": "Ixeridium yellow mottle virus 2 Bonghwa"
+   },
+   "Umbravirus.12.dna": {
+    "genome_ids": "2518104.3.con.0001",
+    "genome_name": "Patrinia mild mottle virus Uiseong"
+   },
+   "Umbravirus.13.dna": {
+    "genome_ids": "2950848.4.con.0001",
+    "genome_name": "Pastinaca umbravirus 1 POR19SW"
+   },
+   "Umbravirus.14.dna": {
+    "genome_ids": "1862686.3.con.0001",
+    "genome_name": "Wild carrot mottle virus RL1-Um"
+   },
+   "Umbravirus.15.dna": {
+    "genome_ids": "2301725.6.con.0001",
+    "genome_name": "Red clover umbravirus RCUV-HZ2_A"
+   },
+   "Umbravirus.16.dna": {
+    "genome_ids": "2976322.3.con.0001",
+    "genome_name": "Paederia scandens chlorosis yellow umbravirus Beijing"
+   },
+   "Umbravirus.17.dna": {
+    "genome_ids": "3003342.3.con.0001",
+    "genome_name": "White snakeroot virus A WSVA-GSMNP"
+   },
+   "Umbravirus.18.dna": {
+    "genome_ids": "3051700.3.con.0001",
+    "genome_name": "Carrot umbravirus 2 CUV2/FR19-16"
+   },
+   "Umbravirus.2.dna": {
+    "genome_ids": "184020.12.con.0001",
+    "genome_name": "Tobacco bushy top virus YMDu1"
+   },
+   "Umbravirus.3.dna": {
+    "genome_ids": "68033.23.con.0001",
+    "genome_name": "Carrot mottle virus DSMZ PV-0967"
+   },
+   "Umbravirus.4.dna": {
+    "genome_ids": "47740.64.con.0001",
+    "genome_name": "Groundnut rosette virus SRF57"
+   },
+   "Umbravirus.5.dna": {
+    "genome_ids": "47736.6.con.0001",
+    "genome_name": "Carrot mottle mimic virus NGSTPS18"
+   },
+   "Umbravirus.6.dna": {
+    "genome_ids": "1538549.5.con.0001",
+    "genome_name": "Ethiopian tobacco bushy top virus CP414-1"
+   },
+   "Umbravirus.7.dna": {
+    "genome_ids": "2301725.5.con.0001",
+    "genome_name": "Red clover umbravirus RCUV-HZ1"
+   },
+   "Umbravirus.8.dna": {
+    "genome_ids": "2804712.4.con.0001",
+    "genome_name": "Papaya virus Q cent2"
+   },
+   "Umbravirus.9.dna": {
+    "genome_ids": "2950853.3.con.0001",
+    "genome_name": "Picris umbravirus 1 BOL20SW"
+   }
+  },
+  "features": {
+   "ORF1": {
+    "PMID_claude_generated": [
+     "8811035"
+    ],
+    "_note": "93 distinct sequences, 282-345 aa. The 5'-proximal ORF and the collinear pre-shift part of RDRP: RDRP begins at ORF1's own start in every genome mapped. Groundnut rosette virus needed its own reference -- against the other species its aligned start sat 6 codons off in 4 of 7 genomes, and adding a 282 aa Groundnut rosette ORF1 moved every genome to offset +0 (97 of 101 extractions).",
+    "anno": "Replication-associated protein",
+    "bit_cutoff": 232,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF1",
+    "kmers": 1,
+    "max_len": 365,
+    "min_len": 263,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "ORF3": {
+    "PMID_claude_generated": [
+     "12584328"
+    ],
+    "_note": "116 distinct sequences, 230-276 aa. Begins 16-136 nt before ORF4 and in a different frame. Length cannot separate it from ORF4 (230-276 against 235-279), so the collection is seeded from the strings, which are specific where present, and deepened from the contigs by reference, where position does separate them. T25: PMID 12584328 (Taliansky et al. 2003, J Virol 77:3031, doi 10.1128/jvi.77.5.3031-3040.2003) shows the GRV ORF3 protein binds viral RNA and forms protective ribonucleoprotein particles that substitute for a capsid in long-distance movement.",
+    "anno": "Long-distance movement protein",
+    "bit_cutoff": 127,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF3",
+    "kmers": 1,
+    "max_len": 295,
+    "min_len": 216,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "ORF4": {
+    "PMID_claude_generated": [
+     "11562550"
+    ],
+    "_note": "92 distinct sequences, 235-279 aa. Starts inside ORF3, out of frame, in every genome mapped -- a separate gene, not a fragment. All 115 contig extractions came back at met offset +0, the cleanest of the three. T25: PMID 11562550 (Nurkiyanova et al. 2001, J Gen Virol 82:2579, doi 10.1099/0022-1317-82-10-2579) characterises the GRV ORF4 cell-to-cell movement protein: it induces tubules on the protoplast surface and binds ssRNA non-cooperatively. PMID 9514976 shows ORF4-GFP localises to cell walls near plasmodesmata while ORF3-GFP goes to cytoplasmic inclusions and nucleoli.",
+    "anno": "Cell-to-cell movement protein",
+    "bit_cutoff": 225,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF4",
+    "kmers": 1,
+    "max_len": 295,
+    "min_len": 220,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "RDRP": {
+    "PMID_claude_generated": [
+     "8811035"
+    ],
+    "_note": "The -1 ribosomal frameshift fusion of ORF1 and ORF2, declared `special: transcript_edit` with a nucleotide reference set and NO PSSM, exactly as the sister genus Dianthovirus declares P88. The shift was measured, not assumed: each deposited fusion protein was walked codon by codon against its own contig from ORF1's start, and 96 of the 125 genomes carrying a fusion deposit are reconstructed EXACTLY, to the last residue, by a single -1 shift. The slippery heptamer is one family -- GGATTTT x70, AAATTTT x10, GGGTTTT x4, GAATTTT x2 -- which is the canonical G_GAU_UUU / A_AAU_UUU form, followed in every case by a G-rich stretch. Dianthovirus P88 independently reports GGATTTT in 21 of 22 genomes, so the slip site is shared across the family. All four variants were passed to the reference builder and all four were used (GGATTTT x69, AAATTTT x6, GGGTTTT x3, GAATTTT x1): constraining to the commonest alone would have cost 10 references and two species. 79 references across 14 species. T25: PMID 8811035 (Taliansky, Robinson & Murant 1996, J Gen Virol 77:2335, doi 10.1099/0022-1317-77-9-2335) is the GRV complete sequence: 4019 nt, four ORFs, ORF2 carrying the RdRp motifs and 'probably expressed by a -1 frameshift mechanism as a fusion protein with the product of the 5'-most ORF' -- which is exactly how this feature is built. The paper also states the other two ORFs are almost completely overlapping in different reading frames, and that none of the products is a structural protein (umbraviruses have no coat protein of their own). Model-found via the PubMed connector, not curator-read.",
+    "anno": "RNA-dependent RNA polymerase",
+    "feature_type": "CDS",
+    "gene_symbol": "RDRP",
+    "max_len": 910,
+    "min_len": 800,
+    "segment": "Single RNA Segment",
+    "special": "transcript_edit",
+    "type": "CDS"
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 4900,
+    "min_len": 3600,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

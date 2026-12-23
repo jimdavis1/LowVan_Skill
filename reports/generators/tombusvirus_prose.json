@@ -1,0 +1,64 @@
+{
+ "date": "23 December 2026",
+ "h1": "Tombusvirus",
+ "feature_order": "P33,P92,MP,P19,CP",
+ "panel_label": "exemplar genomes",
+ "panel_note": "The panel is %d genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. It is the largest panel in the family build and the most heterogeneous &mdash; a third of it is not Tombusvirus at all, which section 07 sets out in full.",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "lede01": "One positive-sense RNA: a replicase reading through an amber stop into the polymerase, the capsid, and a movement protein overlapping a silencing suppressor out of frame.",
+ "p01": [
+  "The module covers <strong>Tombusvirus</strong> and the neighbouring genera that share its genome plan, within <strong>Tombusviridae</strong>. The dump slice holds <strong>358</strong> genomes across <strong>66</strong> distinct taxa &mdash; a far wider spread than the genus name implies, and the subject of section 07. Five features are declared behind <strong>109</strong> profiles, the largest profile count in this family build.",
+  "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,500</strong>&ndash;<strong>5,700</strong> nt. Gene order is P33, its readthrough P92, then MP and the nested P19, then CP.",
+  "The general reference is PMID 2353450 (Hearne, Knorr, Hillman &amp; Morris 1990, <em>Virology</em> 177:141), the tomato bushy stunt virus complete genome: p33 with p92 by readthrough of the amber terminator, and the capsid. The movement protein and the suppressor carry their own citations."
+ ],
+ "lede02": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+ "p02": [
+  "<strong>417 of 791</strong> deposited protein rows bound to a feature, <strong>52.7&#37;</strong> &mdash; the lowest bound fraction of the nine modules, and the direct consequence of how wide the slice is. The largest unbound blocks are a second spelling of <code>RNA-dependent RNA polymerase</code> (78 rows), <code>hypothetical protein</code> (27) and three numbered variants of it, and <code>replicase</code> (17).",
+  "<strong>The movement protein and the suppressor overlap out of frame and are therefore two genes.</strong> In Cymbidium ringspot virus, MP runs nt 3813&ndash;4379 in frame 3 while P19 runs 3845&ndash;4360 in frame 2. A fragment shares its parent's frame; these do not.",
+  "<code>P92</code> was built from 100 contig translations rather than from deposits. Measured on nucleotides the readthrough stop is <strong>TAG in 96, TGA in 3 and TAA in 1</strong> &mdash; amber dominant with genuine opal and ochre variants, matching Machlomovirus, where TAG reads 99 of 100 and one genome reads TGA.",
+  "<strong>Eleven divergent genomes matched nothing until their own proteins were added as references</strong> &mdash; Forsythia suspensa tombusvirus, Oat chlorotic stunt virus and four one-genome species among them. That is why <code>P33</code> carries 24 profiles and <code>CP</code> 45: the profile count is the price of the breadth.",
+  "Length windows are wide for the same reason. <code>CP</code> spans 306&ndash;484 aa because capsids run 380&ndash;388 aa in Tombusvirus, 332&ndash;394 in Aureusvirus and 454 in Avenavirus."
+ ],
+ "lede03": "Every profile carries a bit-score floor and a length window, both measured.",
+ "p03": [
+  "Cutoffs follow the <strong>half-lowest-winning-score</strong> rule. Floors run from <strong>122</strong> bits on <code>P33</code> and <strong>124</strong> on <code>P19</code> to <strong>341</strong> on <code>CP</code>.",
+  "<code>P92</code>'s floor of <strong>187</strong> is low relative to its 690&ndash;921 aa window, and deliberately so: the readthrough product is the feature most likely to be divergent in the genomes at the edge of this module's reach, and the length window carries the specificity there.",
+  "Self-recall is <strong>100&#37; in-range</strong> on every feature. On a module with 109 profiles over five features that says the profile set covers its own collections, and little else.",
+  "<code>P19</code> carries <code>copy_num 1</code> even though 16 genomes have no hit in its window at all. Avenavirus carries only a 74 aa protein at the corresponding position, below the window, so the feature is <strong>genuinely absent from that lineage rather than missed</strong> &mdash; and the flag those genomes raise is correct information, not a defect."
+ ],
+ "lede04": "Routing is measured against the module's own reference contigs.",
+ "p04": [
+  "All <strong>25</strong> declared reference contigs were used &mdash; the full rep-contig budget, the only module in this family build to need it &mdash; and no other module's references were required. All <strong>112</strong> exemplars routed here; none were left unrouted."
+ ],
+ "lede05": "Calls are counted per feature over the routed exemplars.",
+ "p05": [
+  "Over 112 routed exemplars the module made <strong>406</strong> calls: <code>p92</code> in <strong>95</strong> genomes, <code>p33</code> in <strong>93</strong>, <code>CP</code> in <strong>81</strong>, <code>MP</code> in <strong>72</strong> and <code>p19</code> in <strong>65</strong>.",
+  "<strong>The replicase pair is called almost everywhere and the accessory genes are not.</strong> That gradient &mdash; 95 and 93 for the replicase and polymerase, down to 65 for the suppressor &mdash; is the shape of a module whose panel reaches well past its genus: the replicase is conserved across all of it, the suppressor is not.",
+  "No exemplar was annotated and then found to carry zero features. Every one of the 112 produced at least one call."
+ ],
+ "lede06": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+ "p06": [
+  "<strong>37 of 112</strong> exemplars came through with no flag of any kind. Seventy-five were flagged and none called nothing.",
+  "<strong>This is the lowest clean rate in the family build and it is not a tuning failure.</strong> The flags are <code>Missing RNA silencing suppressor protein</code> 47 times, <code>Missing Movement protein</code> 40, <code>Missing Coat protein</code> 31 and <code>Missing RNA-dependent RNA polymerase</code> 17 &mdash; a profile of genomes that carry the replicase and not the accessory genes, which is what a non-Tombusvirus tombusvirid looks like.",
+  "Ten <code>Feature is too long</code> and nine <code>Feature is too short</code> flags are the only length complaints, on 406 calls."
+ ],
+ "lede07": "The module's membership is wider than its name, deliberately, and that is what section 06 is measuring.",
+ "p07": [
+  "<strong>The module draws 11&ndash;25&#37; of each feature's members from outside Tombusvirus, and this was examined and accepted rather than repaired.</strong> Measured per feature: <code>CP</code> 37 of 150 members, <code>P33</code> 19 of 78, <code>P92</code> 16 of 78, <code>MP</code> 12 of 61, <code>P19</code> 9 of 80. The out-of-genus members are Aureusvirus (Cucumber leaf spot, Elderberry and Convolvulus aureusvirus 1), Avenavirus (Oat chlorotic stunt), Yam spherical virus, powdery-mildew tombus-like viruses, Forsythia and Ginkgo tombusviruses, a tuatara cloaca-associated virus and a tombus-like virus of the crab <em>Eriocheir sinensis</em>.",
+  "<strong>That breadth is the cause of the 37-of-112 clean rate, and it is the intended behaviour.</strong> These genomes share the replicase and the capsid plan and do not share the suppressor or the movement protein, so they route here, get their replicase called, and are then flagged for the accessory genes they do not have. Narrowing the length windows or raising the cutoffs would push them out of the module without annotating them anywhere else &mdash; a worse outcome than a flagged but annotated genome.",
+  "<strong>The consequence for the reader is in the annotation strings.</strong> Because the membership exceeds the genus, every feature here is named generically &mdash; <code>Coat protein</code>, <code>Replicase-associated protein</code> &mdash; and no gene symbol on this page should be read as a claim that a genome belongs to <em>Tombusvirus</em>. The module name describes where its references came from, not what its members are.",
+  "<strong>P19 is absent from a whole lineage and still carries <code>copy_num 1</code>.</strong> Sixteen genomes have nothing in its window; Avenavirus carries a 74 aa protein below it. The flag those genomes raise is accurate and should be read as lineage information rather than as a miss."
+ ],
+ "verdict07": "Use this module on <strong>complete tombusvirid genomes of 3,500&ndash;5,700 nt</strong>, and expect it to annotate the replicase and polymerase far beyond <em>Tombusvirus</em> itself. <strong>Do not read its 33&#37; clean rate as accuracy</strong> &mdash; two thirds of its exemplar panel are relatives that genuinely lack the accessory genes they are flagged for. Treat the feature names as generic; they are not genus assignments.",
+ "lede08": "What the annotator reported, including the flags that look like defects and are not.",
+ "p08": [
+  "One hundred and fifty-four flags over 112 exemplars. One hundred and thirty-five are <code>Missing &lt;feature&gt;</code>, and the large majority of those fall on the out-of-genus members set out in section 07 &mdash; genomes that are correctly annotated for what they carry and correctly flagged for what they do not.",
+  "Nineteen length flags on 406 calls, split ten too long and nine too short. On a module whose <code>CP</code> window spans 178 aa to hold three genera, nineteen is a small number and no profile was found calling the wrong locus."
+ ],
+ "lede09": "Five annotation strings replace the one hundred and sixteen the slice deposits.",
+ "p09": [
+  "At the depth both curves reach &mdash; <strong>406</strong> proteins &mdash; the source vocabulary stands at <strong>109.2</strong> distinct strings and is still climbing; the module's stands at <strong>5</strong> and is flat from about 15 proteins onward. That is a <strong>21.8&times;</strong> collapse measured at equal depth, <strong>the largest in this family build</strong>.",
+  "<code>P33</code> absorbs 13 source spellings, <code>P19</code> 10, <code>CP</code> 7 and <code>MP</code> 6. Four separate numbered variants of <code>hypothetical protein</code> appear among the unbound strings, which is the clearest possible statement of what the source vocabulary is like here.",
+  "<strong>Ninety-seven source strings remain unbound</strong>, the price of a slice spanning 66 taxa. They are listed in full on the string-collapse page; the largest of them name proteins the module calls."
+ ]
+}

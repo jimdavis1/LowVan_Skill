@@ -1,0 +1,202 @@
+{
+ "Alphacarmovirus": {
+  "close_genomes": {
+   "Alphacarmovirus.1.dna": {
+    "genome_ids": "11986.6.con.0001",
+    "genome_name": "Carnation mottle virus Indian"
+   },
+   "Alphacarmovirus.10.dna": {
+    "genome_ids": "352882.9.con.0001",
+    "genome_name": "Angelonia flower break virus DSMZ PV-0858"
+   },
+   "Alphacarmovirus.11.dna": {
+    "genome_ids": "167021.4.con.0001",
+    "genome_name": "Pelargonium chlorotic ring pattern virus GR57"
+   },
+   "Alphacarmovirus.12.dna": {
+    "genome_ids": "1883104.3.con.0001",
+    "genome_name": "Adonis mosaic virus HSP-2"
+   },
+   "Alphacarmovirus.13.dna": {
+    "genome_ids": "1884832.3.con.0001",
+    "genome_name": "Gompholobium virus A Monadnocks"
+   },
+   "Alphacarmovirus.14.dna": {
+    "genome_ids": "283876.5.con.0001",
+    "genome_name": "Nootka lupine vein clearing virus Alaska"
+   },
+   "Alphacarmovirus.15.dna": {
+    "genome_ids": "2950838.3.con.0001",
+    "genome_name": "Calystegia pelarspovirus 1 KOR20SW"
+   },
+   "Alphacarmovirus.16.dna": {
+    "genome_ids": "52274.10.con.0001",
+    "genome_name": "Saguaro cactus virus"
+   },
+   "Alphacarmovirus.17.dna": {
+    "genome_ids": "535898.4.con.0001",
+    "genome_name": "Rosa rugosa leaf distortion virus MN-3"
+   },
+   "Alphacarmovirus.18.dna": {
+    "genome_ids": "60714.4.con.0001",
+    "genome_name": "Galinsoga mosaic virus"
+   },
+   "Alphacarmovirus.19.dna": {
+    "genome_ids": "676234.3.con.0001",
+    "genome_name": "Furcraea necrotic streak virus Cauca"
+   },
+   "Alphacarmovirus.2.dna": {
+    "genome_ids": "1960887.9.con.0001",
+    "genome_name": "Jasmine virus H Jilin"
+   },
+   "Alphacarmovirus.20.dna": {
+    "genome_ids": "943272.4.con.0001",
+    "genome_name": "Honeysuckle ringspot virus California"
+   },
+   "Alphacarmovirus.21.dna": {
+    "genome_ids": "944580.10.con.0001",
+    "genome_name": "Trailing lespedeza virus 1 06TGP01091"
+   },
+   "Alphacarmovirus.22.dna": {
+    "genome_ids": "52274.9.con.0001",
+    "genome_name": "Saguaro cactus virus Gm"
+   },
+   "Alphacarmovirus.3.dna": {
+    "genome_ids": "167019.25.con.0001",
+    "genome_name": "Pelargonium line pattern virus DSMZ PV-0193"
+   },
+   "Alphacarmovirus.4.dna": {
+    "genome_ids": "204928.11.con.0001",
+    "genome_name": "Calibrachoa mottle virus DSMZ PV-0613"
+   },
+   "Alphacarmovirus.5.dna": {
+    "genome_ids": "35291.49.con.0001",
+    "genome_name": "Pelargonium flower break virus DSMZ PV-0201"
+   },
+   "Alphacarmovirus.6.dna": {
+    "genome_ids": "167018.3.con.0001",
+    "genome_name": "Elderberry latent virus ELV"
+   },
+   "Alphacarmovirus.7.dna": {
+    "genome_ids": "2293881.3.con.0001",
+    "genome_name": "Jasmine mosaic-associated virus 2 DC"
+   },
+   "Alphacarmovirus.8.dna": {
+    "genome_ids": "1950126.12.con.0001",
+    "genome_name": "Clematis chlorotic mottle virus"
+   },
+   "Alphacarmovirus.9.dna": {
+    "genome_ids": "2950839.3.con.0001",
+    "genome_name": "Cichorium alphacarmovirus 1 BOL19SW"
+   }
+  },
+  "features": {
+   "CP": {
+    "PMID_claude_generated": [
+     "3840587"
+    ],
+    "_note": "193 sequences, 330-400 aa. 341-351 aa in Alphacarmovirus, 337-339 in Pelarspovirus.",
+    "anno": "Coat protein",
+    "bit_cutoff": 305,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p38",
+    "kmers": 1,
+    "max_len": 372,
+    "min_len": 313,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP1": {
+    "PMID_claude_generated": [
+     "3840587"
+    ],
+    "_note": "111 sequences, 53-115 aa. The 5'-proximal protein of the double gene block; starts 28-322 nt before MP2 in all 30 genomes carrying coordinates for both. Split from MP2 by gene order, because the commonest deposit string of all -- plain 'movement protein', 34 deposits -- spans 55-106 aa and so names both proteins.",
+    "anno": "Movement protein 1",
+    "bit_cutoff": 31,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p7",
+    "kmers": 1,
+    "max_len": 112,
+    "min_len": 51,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP2": {
+    "PMID_claude_generated": [
+     "3840587"
+    ],
+    "_note": "87 sequences, 56-114 aa. The 3' member of the double gene block.",
+    "anno": "Movement protein 2",
+    "bit_cutoff": 65,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p9",
+    "kmers": 1,
+    "max_len": 120,
+    "min_len": 52,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "PRERT": {
+    "PMID_claude_generated": [
+     "3840587"
+    ],
+    "_note": "91 sequences, 209-285 aa. The pre-readthrough replication protein: p27 in Alphacarmovirus and Pelarspovirus, 209-257 across the three small genera. min_len widened from 219 to 205 after the first evaluation: Galinsoga mosaic virus 60714.6 is a 3803 nt genome whose PRERT is 209 aa, with all five features called in the right order (PRERT 43-672, RDRP 43-2232, MP1 2219-2428, MP2 2428-2604, CP 2546-3568). The old window was calibrated on Alphacarmovirus proper and excluded a genus member, not a defect.",
+    "anno": "Replicase-associated protein",
+    "bit_cutoff": 65,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p27",
+    "kmers": 1,
+    "max_len": 272,
+    "min_len": 205,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "RDRP": {
+    "PMID_claude_generated": [
+     "3840587"
+    ],
+    "_note": "85 sequences, 715-905 aa, built by extract_readthrough.py from the PRERT references. The stop is AMBER (TAG) in 85 of 85, followed by a G-rich codon. Of 95 pre/readthrough deposit pairs 79 write X; of those that commit, 11 'O' are one submitter batch of one species (pyrrolysine, a translation-table artefact for TAG) and 1 'G' is a deposit one residue SHORT. The real evidence is Y twice and Q twice -- Y taken, see DECISIONS_FOR_JIM.md T10. T25: PMID 3840587 (Guilley et al. 1985, Nucleic Acids Res 13:6663, doi 10.1093/nar/13.18.6663) is the CarMV complete sequence and genome organisation paper: 4003 nt, two long ORFs, and the RdRp arising by suppression of an amber termination codon. Cited for every feature of this module as the genome-organisation reference. Model-found via the PubMed connector, not curator-read.",
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 300,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p87",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 823,
+    "min_len": 710,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 4400,
+    "min_len": 3500,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

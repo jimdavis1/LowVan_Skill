@@ -1,0 +1,179 @@
+{
+ "Carmovirus_II": {
+  "close_genomes": {
+   "Carmovirus_II.1.dna": {
+    "genome_ids": "11987.126.con.0001",
+    "genome_name": "Melon necrotic spot virus VRS-086"
+   },
+   "Carmovirus_II.10.dna": {
+    "genome_ids": "3022883.3.con.0001",
+    "genome_name": "Cucurbit carmovirus Hyd"
+   },
+   "Carmovirus_II.11.dna": {
+    "genome_ids": "3023607.3.con.0001",
+    "genome_name": "Hibiscus betacarmovirus Oahu"
+   },
+   "Carmovirus_II.2.dna": {
+    "genome_ids": "578361.123.con.0001",
+    "genome_name": "Soybean yellow mottle mosaic virus"
+   },
+   "Carmovirus_II.3.dna": {
+    "genome_ids": "53181.52.con.0001",
+    "genome_name": "Hibiscus chlorotic ringspot virus MD"
+   },
+   "Carmovirus_II.4.dna": {
+    "genome_ids": "11988.57.con.0001",
+    "genome_name": "Turnip crinkle virus Helmstedt EPV_18_002"
+   },
+   "Carmovirus_II.5.dna": {
+    "genome_ids": "77344.5.con.0001",
+    "genome_name": "Japanese iris necrotic ring virus Marijiniup10"
+   },
+   "Carmovirus_II.6.dna": {
+    "genome_ids": "12627.11.con.0001",
+    "genome_name": "Cowpea mottle virus DSMZ PV-0263"
+   },
+   "Carmovirus_II.7.dna": {
+    "genome_ids": "199361.4.con.0001",
+    "genome_name": "Pea stem necrosis virus"
+   },
+   "Carmovirus_II.8.dna": {
+    "genome_ids": "31711.4.con.0001",
+    "genome_name": "Cardamine chlorotic fleck virus CCFV-CL"
+   },
+   "Carmovirus_II.9.dna": {
+    "genome_ids": "11988.9.con.0001",
+    "genome_name": "Turnip crinkle virus"
+   }
+  },
+  "features": {
+   "CP": {
+    "PMID_claude_generated": [
+     "1727594"
+    ],
+    "_note": "168 sequences, 330-400 aa. 351-391 aa in Gammacarmovirus, 345-355 in Betacarmovirus.",
+    "anno": "Coat protein",
+    "bit_cutoff": 329,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p38",
+    "kmers": 1,
+    "max_len": 414,
+    "min_len": 324,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP1": {
+    "PMID_claude_generated": [
+     "1727594"
+    ],
+    "_note": "99 sequences, 57-76 aa. The 5'-proximal protein of the double gene block. CANNOT be separated from MP2 by length -- in Gammacarmovirus both sit at 61-66 aa -- nor by string, which is a free-for-all (p7A, p7B, 7A protein, protein 7B, p8, P7, p9, P10). Split by GENE ORDER over every small ORF in the dump: order and homology clustering agree on 99% of members. T25: TCV p8. PMID 10915598 (Cohen et al. 2000, Virology 273:276) additionally shows p8 is nuclear-localised via two NLSs.",
+    "anno": "Movement protein 1",
+    "bit_cutoff": 56,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p7A",
+    "kmers": 1,
+    "max_len": 80,
+    "min_len": 59,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP2": {
+    "PMID_claude_generated": [
+     "17610929"
+    ],
+    "_note": "104 sequences, 57-110 aa. The 3' member of the double gene block, immediately downstream of MP1: MP2 starts 82-204 nt after MP1 in all 44 genomes carrying coordinates for both. T25: MNSV p7B is an integral membrane protein of the cell-to-cell movement pair, PMID 17610929 (Martinez-Gil et al. 2007, Virology 367:348, doi 10.1016/j.virol.2007.06.006).",
+    "anno": "Movement protein 2",
+    "bit_cutoff": 64,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p7B",
+    "kmers": 1,
+    "max_len": 116,
+    "min_len": 53,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P14": {
+    "PMID_claude_generated": [
+     "17610929"
+    ],
+    "_note": "12 distinct sequences, 128-130 aa, from 12 deposits of a single species (Melon necrotic spot virus, taxid 11987). READTHROUGH protein: every deposit writes X at codon 66 (128-aa forms) or 67 (130-aa forms); the underlying codon is TAG in 10 of 12 and TGA in 2, measured on the contigs. The earlier build kept only one sequence because AMB_MAX=0 drops X-bearing members. X replaced by Y, the residue chosen for this module's RDRP readthrough (DECISIONS_FOR_JIM.md T10, T13). P14 is the MP1 readthrough product: in 11987.102 p7A (66 aa) + suppressed codon + one residue + p7B (62 aa) = 130 aa in one frame, and that genome deposits all three. MP1 is the pre-readthrough feature; MP2 is a separate Met-started ORF nested in frame inside P14. Cutoff MUST be measured. No copy_num -- lineage-variable. T25 MEASURED AND CITED. PMID 17610929 states that MNSV cell-to-cell movement is controlled by p7A (RNA-binding) and p7B (integral membrane) 'separated by an amber stop codon', and reports the topology of 'a putative p14 movement protein' established by replacing that stop codon. That putative p14 is this feature. OUR OWN MEASUREMENT agrees: all 12 members are Melon necrotic spot virus (taxid 11987); in genome 11987.102 MP1 (66 aa), MP2 (62 aa) and P14 (130 aa) are ALL in frame +3, P14 begins at MP1's own start (nt 2442) and runs through MP1's stop into MP2's Met, so P14 = MP1 + 2 residues + MP2. Stop-codon census over the 10 members whose MP1 could be located: TAG (amber) 8, TGA (opal) 2 -- the paper's 'amber' is right for the majority, with two isolates carrying opal. Species-specific to MNSV, so NO copy_num.",
+    "anno": "Movement protein 1-movement protein 2 readthrough fusion protein",
+    "bit_cutoff": 112,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p14",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 137,
+    "min_len": 122,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "PRERT": {
+    "PMID_claude_generated": [
+     "1727594"
+    ],
+    "_note": "122 sequences, 209-275 aa. The pre-readthrough replication protein: p29 in Gammacarmovirus, p23-p28 in Betacarmovirus. Its commonest deposit string in this module is 'hypothetical protein' (26 of 119), so the bin is carried by the length window, not the string.",
+    "anno": "Replicase-associated protein",
+    "bit_cutoff": 232,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p29",
+    "kmers": 1,
+    "max_len": 291,
+    "min_len": 196,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "RDRP": {
+    "PMID_claude_generated": [
+     "1727594"
+    ],
+    "_note": "89 sequences, 715-905 aa, built by extract_readthrough.py from the PRERT references rather than cut from deposits: all 74 pre/readthrough deposit pairs in this module write X at the suppressed codon and AMB_MAX=0 drops them. The stop is AMBER (TAG) followed by a G-rich codon in 40 of 40 genomes measured on nucleotides; one genome reads TAA. Inserted residue Y, see DECISIONS_FOR_JIM.md T10. T25: PMID 1727594 (Hacker et al. 1992, Virology 186:1, doi 10.1016/0042-6822(92)90055-t) identifies the five TCV products p88, p38, p28, p9 and p8, and shows p8, p9 and CP are required for movement while p28 and p88 are required for RNA synthesis. Every length gate passes against our collections. Model-found via the PubMed connector, not curator-read.",
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 726,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p89",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 845,
+    "min_len": 690,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 4700,
+    "min_len": 3500,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

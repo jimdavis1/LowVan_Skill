@@ -1,0 +1,63 @@
+{
+ "date": "23 December 2026",
+ "h1": "Umbravirus",
+ "feature_order": "ORF1,RDRP,ORF3,ORF4",
+ "panel_label": "exemplar genomes",
+ "panel_note": "The panel is %d genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. It is not held out in the strict sense &mdash; the module's own reference contigs are among the 570 &mdash; but it is weighted away from the densely deposited isolates and towards the divergent relatives that route here.",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "lede01": "One positive-sense RNA and no capsid: umbraviruses borrow a coat protein from a helper virus, so the module declares four features and none of them is a capsid.",
+ "p01": [
+  "The module covers <strong>Umbravirus</strong>, a genus of <strong>Tombusviridae</strong>. The dump slice holds <strong>342</strong> genomes across <strong>55</strong> distinct taxa. Four features are declared behind <strong>51</strong> profiles.",
+  "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,600</strong>&ndash;<strong>4,900</strong> nt. Gene order is ORF1, the frameshift fusion RDRP that begins at ORF1's own start, then ORF3 and ORF4 overlapping each other out of frame.",
+  "<code>RDRP</code> is not an ordinary coding sequence. It is the <strong>&minus;1 ribosomal frameshift fusion</strong> of ORF1 and ORF2, declared <code>special: transcript_edit</code> with a nucleotide reference set and no PSSM &mdash; exactly as the sister genus Dianthovirus declares P88. The shift was measured and not assumed: each deposited fusion protein was walked codon by codon against its own contig from ORF1's start, and <strong>96 of the 125</strong> genomes carrying a fusion deposit are reconstructed exactly."
+ ],
+ "lede02": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+ "p02": [
+  "<strong>340 of 816</strong> deposited protein rows bound to a feature, <strong>41.7&#37;</strong> &mdash; the lowest in the family build after Tombusvirus, and for a specific reason: the two largest unbound blocks are a second spelling of <code>RNA-dependent RNA polymerase</code> (169 rows) and <code>hypothetical protein</code> (145). The polymerase here is a frameshift fusion called by nucleotide reference, so its deposits have no profile-backed bin to fall into.",
+  "<strong><code>ORF3</code> and <code>ORF4</code> cannot be separated by length.</strong> ORF3 runs 230&ndash;276 aa and ORF4 235&ndash;279 &mdash; they overlap almost completely. The collections were seeded from the strings, which are specific where present, and then deepened from the contigs by reference, where <em>position</em> does separate them: ORF3 begins 16&ndash;136 nt before ORF4 and in a different frame.",
+  "<strong>ORF4 starts inside ORF3, out of frame, in every genome mapped</strong> &mdash; a separate gene, not a fragment. All 115 contig extractions for ORF4 came back at methionine offset +0, the cleanest of the three profile-backed features.",
+  "<code>ORF1</code> needed a Groundnut rosette virus reference of its own: against the other species its aligned start sat six codons off in 4 of 7 genomes, and adding a 282 aa Groundnut rosette ORF1 moved every genome to offset +0 in 97 of 101 extractions. That is the difference between a correct N-terminus and six fabricated residues."
+ ],
+ "lede03": "Every profile carries a bit-score floor and a length window, both measured.",
+ "p03": [
+  "Cutoffs follow the <strong>half-lowest-winning-score</strong> rule: <strong>232</strong> bits on <code>ORF1</code>, <strong>225</strong> on <code>ORF4</code> and <strong>127</strong> on <code>ORF3</code>.",
+  "<code>RDRP</code> carries no bit cutoff at all. It is called by the transcript-editing program against a nucleotide reference set, and its 800&ndash;910 aa window is the only length constraint on it.",
+  "<code>ORF3</code>'s lower floor is deliberate. It is the feature whose window overlaps ORF4's almost entirely, so score is the only thing separating them and the floor is set where the measurement puts it rather than where symmetry would.",
+  "Self-recall is <strong>100&#37; in-range</strong> on the three profile-backed features. That is a floor, not a validation."
+ ],
+ "lede04": "Routing is measured against the module's own reference contigs.",
+ "p04": [
+  "Seventeen of the <strong>18</strong> declared reference contigs were used, and no other module's references were needed. All <strong>40</strong> exemplars routed here; none were left unrouted."
+ ],
+ "lede05": "Calls are counted per feature over the routed exemplars.",
+ "p05": [
+  "Over 40 routed exemplars the module made <strong>108</strong> PSSM calls and <strong>31</strong> transcript-edited calls: <code>ORF4</code> in <strong>37</strong> genomes, <code>ORF1</code> in <strong>36</strong>, <code>ORF3</code> in <strong>35</strong> and the frameshift fusion <code>RDRP</code> in <strong>31</strong>.",
+  "<strong>The fusion is called in 31 of 40.</strong> It is called by nucleotide reference, so a genome whose junction region is divergent is missed rather than mis-called &mdash; the failure mode is silence, which is the right one for a feature whose whole point is a precise frame change.",
+  "<strong>Three exemplars were annotated and called nothing</strong> &mdash; <code>2804712.4</code>, <code>2804712.5</code> and <code>2908239.3</code>. They are counted as failures in section 06 rather than quietly excluded."
+ ],
+ "lede06": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+ "p06": [
+  "<strong>33 of 40</strong> exemplars came through with no flag of any kind. Seven were flagged and three of those called nothing.",
+  "The flags are few and spread thin: <code>Missing Long-distance movement protein</code> five times, <code>Missing Replication-associated protein</code> four, <code>Missing Cell-to-cell movement protein</code> three, three contigs outside the declared segment window, and one feature too short.",
+  "There is no concentration on any one feature, which is what a module looks like when its failures are whole divergent genomes rather than one weak profile."
+ ],
+ "lede07": "No capsid to call, a fusion that is silent when divergent, and two genes that only position can tell apart.",
+ "p07": [
+  "<strong>The module cannot call a coat protein, because umbraviruses do not encode one.</strong> They are dependent on a helper luteovirid for encapsidation. A reader comparing this module's four features with the five or six of its sister genera should not read the difference as missing coverage &mdash; there is no capsid gene in the genome to find.",
+  "<strong>The frameshift fusion is called in 31 of 40 exemplars and fails silently.</strong> Because it is called against nucleotide references rather than a profile, a genome whose junction is divergent produces no fusion call at all rather than a wrong one. The nine genomes without it are a reach limit of the reference set, and the fix is more references, not a lower threshold &mdash; there is no threshold to lower.",
+  "<strong><code>ORF3</code> and <code>ORF4</code> are separated by position, not by sequence length, and that dependency is load-bearing.</strong> Their windows overlap at 230&ndash;276 against 235&ndash;279 aa. If a genome's gene order is rearranged or its contig is partial at that point, the two can only be told apart by score, and the module gives no guarantee it will do so correctly on such a genome.",
+  "<strong>Three of 40 exemplars call nothing.</strong> They route and then clear no cutoff; the module's reach stops short of them."
+ ],
+ "verdict07": "Use this module on <strong>complete umbravirus genomes of 3,600&ndash;4,900 nt</strong>, where it calls its three proteins in 35&ndash;37 of 40 and the frameshift fusion in 31. It will never report a coat protein, because the genome does not carry one. Where a contig is partial across the <code>ORF3</code>/<code>ORF4</code> overlap, treat the assignment between those two as unverified.",
+ "lede08": "What the annotator reported, including the flags that look like defects and are not.",
+ "p08": [
+  "Sixteen flags over 40 exemplars, twelve of them <code>Missing &lt;feature&gt;</code> concentrated on the three genomes that called nothing. Three <code>Missing Single RNA Segment</code> flags are contigs outside the 3,600&ndash;4,900 nt window, where the flag is correct.",
+  "One <code>Feature is too short</code> flag is the only length complaint on 139 calls."
+ ],
+ "lede09": "Four annotation strings replace the thirty-nine the slice deposits.",
+ "p09": [
+  "At the depth both curves reach &mdash; <strong>135</strong> proteins &mdash; the source vocabulary stands at <strong>37.8</strong> distinct strings and the module's at <strong>4</strong>. That is a <strong>9.5&times;</strong> collapse measured at equal depth; the module's curve is flat from about 11 proteins and the source's has no knee below 130.",
+  "<code>ORF1</code> absorbs 9 source spellings, <code>ORF3</code> and <code>ORF4</code> 7 each.",
+  "<strong>Fifty-two source strings remain unbound</strong>, and 314 of the 476 unbound rows are two strings: <code>RNA-dependent RNA polymerase</code> and <code>hypothetical protein</code>. The first is the frameshift fusion, which the module calls by a different route and which therefore has no profile-backed bin to bind to &mdash; the low bound fraction here is an artefact of how that feature is declared, not a gap in what is annotated."
+ ]
+}

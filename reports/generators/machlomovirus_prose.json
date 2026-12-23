@@ -1,0 +1,61 @@
+{
+ "date": "23 December 2026",
+ "h1": "Machlomovirus",
+ "feature_order": "P32,P50,P111,P7A,P31,P7B,CP",
+ "panel_label": "exemplar genomes",
+ "panel_note": "The panel is %d genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. Machlomovirus is one densely sequenced species plus a handful of divergent relatives, so clustering collapses the species to a single exemplar and leaves the relatives standing &mdash; the panel is four parts tail to one part genus, and section 06 must be read with that in mind.",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "lede01": "One positive-sense RNA with <em>two</em> readthroughs, off two different stop codons, measured independently.",
+ "p01": [
+  "The module covers <strong>Machlomovirus</strong>, a genus of <strong>Tombusviridae</strong> dominated by maize chlorotic mottle virus. The dump slice holds <strong>199</strong> genomes across <strong>2</strong> species. Seven features are declared, each behind a single profile.",
+  "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,850</strong>&ndash;<strong>4,700</strong> nt. Gene order is P32, P50, its readthrough P111, P7A, its readthrough P31, P7B, then CP.",
+  "<strong>Two readthroughs, two different stop codons.</strong> P50 reads through an <strong>amber (TAG)</strong> stop at nt 1454 into P111 in the same frame; P7A reads through an <strong>opal (TGA)</strong> stop at nt 3202 into P31. Both were measured on nucleotides over the whole genome set, not taken from the deposits &mdash; TAG in 99 of 100 for P111 and TGA in 98 of 98 for P31."
+ ],
+ "lede02": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+ "p02": [
+  "<strong>889 of 898</strong> deposited protein rows bound to a feature, <strong>99.0&#37;</strong> &mdash; by far the highest bound fraction of the nine modules, because the genus is small, well curated and consistently named. Only nine rows are unbound and they are listed in full on the string-collapse page.",
+  "<strong>Both readthrough collections were rebuilt from the genome.</strong> 62 of 63 P111 deposits and 31 of 32 P31 deposits write <code>X</code> at the readthrough position, so the deposits alone would have trained one sequence each. The collections are built instead by translating clean contigs through the stop &mdash; 100 genomes for P111, 98 for P31 &mdash; with the inserted residue taken from the single deposit that commits to one.",
+  "<code>P7B</code> is new in this build and is the module's one non-ATG start. The genomic start is <strong>CTG in every genome</strong> and there is no in-frame ATG anywhere in the ORF &mdash; measured, 0 of 2 upstream and 0 of 2 downstream before the stop &mdash; so <code>require_met_start</code> is 0 and the emitted protein begins with the leucine the genome actually codes. The collection was rebuilt from 116 aligned extractions, up from 2 deposits.",
+  "<code>P7A</code> is built at <code>-m 1</code> on a cluster of two. The protein is invariant: 109 clean contig extractions collapse to two forms differing at a single residue, so the usual member floor would have refused a gene that is in every genome."
+ ],
+ "lede03": "Every profile carries a bit-score floor and a length window, both measured.",
+ "p03": [
+  "Every cutoff in this module was <strong>measured from the annotator's own trace</strong> over a 40-genome panel and set to half the lowest winning score. The provisional values they replaced were placeholders of 25&ndash;80 bits and were in some cases an order of magnitude too low: <code>P111</code> moved from 60 to <strong>976</strong>, <code>P50</code> from 60 to <strong>452</strong>, <code>P32</code> from 60 to <strong>296</strong>, <code>CP</code> from 80 to <strong>232</strong>.",
+  "The two new or rebuilt small proteins were measured the same way: <code>P7B</code>'s lowest winning score over 39 genomes was 134.0 bits, giving a cutoff of <strong>67</strong>, and <code>P7A</code>'s gives <strong>66</strong>.",
+  "<strong>Raising the cutoffs silenced nothing.</strong> A re-evaluation after the change confirmed all 39 panel genomes still call all seven features. The same extraction also reproduced every cutoff already declared, which is the check that the measurement is reading what it claims to read.",
+  "Length windows are tight here because the genus is uniform: <code>P7A</code> 63&ndash;72 aa, <code>P7B</code> 59&ndash;72, <code>CP</code> 221&ndash;250."
+ ],
+ "lede04": "Routing is measured against the module's own reference contigs.",
+ "p04": [
+  "Both of the <strong>2</strong> declared reference contigs were used, and no other module's references were needed. All <strong>5</strong> exemplars routed here. Two references is the smallest set in the family and it is enough: the genus is two tight clusters."
+ ],
+ "lede05": "Calls are counted per feature over the routed exemplars.",
+ "p05": [
+  "<strong>Read this section against the panel, not against the genus.</strong> Over 5 routed exemplars the module made 10 calls: the single maize chlorotic mottle virus exemplar, <code>12138.132</code>, calls <strong>all seven features</strong>; <code>p7b</code> is called in four of five; every other feature is called once.",
+  "The other four exemplars are <em>Ginger chlorotic fleck-associated tombusvirus</em>, two <em>Mute swan feces associated tombus-like virus 2</em> contigs and <em>Poaceae Liege machlomovirus</em>. They route on nucleotide similarity and then clear one protein cutoff at most. One of them, <code>2739640.3</code>, calls nothing.",
+  "The module's behaviour on its own genus is measured elsewhere and is not ambiguous: over a 39-genome maize chlorotic mottle panel, <strong>39 of 39 genomes call all seven features</strong>. The exemplar panel measures reach into the relatives; the 39-genome panel measures the genus."
+ ],
+ "lede06": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+ "p06": [
+  "<strong>1 of 5</strong> exemplars came through clean, and that one is the genus type species with all seven features called. One exemplar produced nothing. The remaining three each call a single protein and are flagged for the four they do not.",
+  "A one-in-five clean rate on five genomes is not a rate worth quoting, and nothing on this page should be read as though it were. The number that carries information is the 39 of 39 on the genus panel; this section measures the four relatives the clustering promoted into the sample."
+ ],
+ "lede07": "A tiny panel, a genus with a long tail, and one protein that does not begin with methionine.",
+ "p07": [
+  "<strong>The exemplar panel is too small to measure this module.</strong> Five genomes, four of them divergent relatives. A 95&#37;-identity clustering is the right design for a family-wide audit and the wrong instrument for a genus that is one heavily resequenced species: it collapses 199 genomes to one exemplar and then gives equal weight to four outliers. No tuning changes this; it is a property of the sample.",
+  "<strong>The module does not reach the tombus-like relatives that route to it.</strong> Ginger chlorotic fleck-associated tombusvirus, the mute swan feces viruses and Poaceae Liege machlomovirus each call at most one protein. Lowering cutoffs to catch them would put false calls on the genus, which is the thing the module exists to annotate correctly.",
+  "<strong><code>P7B</code> emits a protein that does not start with methionine, on purpose.</strong> There is no in-frame ATG in the ORF in any genome measured, so the alternatives were to fabricate an N-terminus or to emit the coded residue. The coded residue was chosen and <code>require_met_start</code> is 0. Downstream tools that assume every CDS begins with M will see an L here."
+ ],
+ "verdict07": "Use this module on <strong>maize chlorotic mottle virus and close machlomoviruses of 3,850&ndash;4,700 nt</strong>, where it calls all seven features in 39 of 39 genomes. Do not use its exemplar-panel numbers as a quality estimate &mdash; that panel is four parts divergent relative to one part genus &mdash; and expect nothing useful on the tombus-like viruses that route here.",
+ "lede08": "What the annotator reported, including the flags that look like defects and are not.",
+ "p08": [
+  "Seventeen flags over five exemplars, sixteen of them <code>Missing &lt;feature&gt;</code> on the four non-genus contigs and one <code>Missing Single RNA Segment</code> on a contig outside the length window. The type-species exemplar raised none.",
+  "No length flag was raised on any called feature. Every cutoff in the module was raised sharply in this build and the re-evaluation confirmed no feature was lost, so the flags here are reach, not thresholds."
+ ],
+ "lede09": "Seven annotation strings replace the thirteen the slice deposits.",
+ "p09": [
+  "The rarefaction curve <strong>declined to draw</strong>: the module and the deposited table share only 10 proteins over the four exemplars with both, against a floor of 40. The generator records the raw collapse instead of a curve, which is the right output &mdash; a curve fitted to 10 points would be decoration.",
+  "The raw collapse is still worth stating: <strong>28 source strings become 7 annotations</strong>, a 4.0&times; collapse, with <code>P111</code> absorbing 9 spellings, <code>P50</code> 6 and <code>P31</code> 5.",
+  "Only <strong>9 of 898</strong> deposited rows are unbound. This is the one module in the family where the source vocabulary was already nearly controlled, and it shows: the collapse ratio is the lowest of the nine because there was less to collapse."
+ ]
+}

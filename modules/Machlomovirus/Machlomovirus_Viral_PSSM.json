@@ -1,0 +1,162 @@
+{
+ "Machlomovirus": {
+  "close_genomes": {
+   "Machlomovirus.1.dna": {
+    "genome_ids": "12138.132.con.0001",
+    "genome_name": "Maize chlorotic mottle virus MCMVNYA"
+   },
+   "Machlomovirus.2.dna": {
+    "genome_ids": "3022814.3.con.0001",
+    "genome_name": "Poaceae Liege machlomovirus Heron"
+   }
+  },
+  "features": {
+   "CP": {
+    "PMID_claude_generated": [
+     "2726455"
+    ],
+    "_note": "18 clean sequences, 236 aa. Coat protein, nt 3387-4094 frame 3. Nine partial deposits at 46-221 aa were windowed out; each is an exact substring of the 236 aa form. CUTOFF measured: 40 calls, lowest observed 464.2 bits; half-lowest = 232 (was 80). T25: PMID 2726455 (Nutter, Scheets, Panganiban & Lommel 1989, Nucleic Acids Res 17:3163, doi 10.1093/nar/17.8.3163) is the MCMV complete genome: 4437 nt, four ORFs of 31.6, 50, 8.9 and 25.1 kDa, and 'if the termination codons for the polypeptides encoded by the 50 and 8.9 kd ORFs are suppressed, readthrough products of 111 and 32.7 kd result'. The 25.1 kDa ORF is the capsid protein; our 18 members are 236 aa (~25.8 kDa). Model-found via the PubMed connector, not curator-read.",
+    "anno": "Coat protein",
+    "bit_cutoff": 232,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "CP",
+    "kmers": 1,
+    "max_len": 250,
+    "min_len": 221,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P111": {
+    "PMID_claude_generated": [
+     "2726455"
+    ],
+    "_note": "54 clean sequences, 965 aa. The readthrough product of P50's amber (TAG) stop at nt 1454, same frame, one tblastn HSP from nt 140 to 3034. 62 of 63 deposits write X at the readthrough position itself, so the deposits alone train ONE sequence; the collection is rebuilt by translating clean contigs through the stop (100 genomes, TAG in 99 and TGA in 12138.122). The inserted residue is Y, taken from the single deposit that commits to one. Declared internal_stop; no copy_num, so it and P50 both call at the one locus. CUTOFF measured: 40 calls, lowest observed 1953.3 bits; half-lowest = 976 (was 60). T25 READTHROUGH CONFIRMED BY MEASUREMENT. The 111 kDa readthrough product of the 50 kDa ORF (PMID 2726455). P111 shares P50's exact start (nt 137) and frame (+2) in genome 12138.8 and runs to 3031, 965 aa. Stop-codon census across all 36 genomes carrying both features: AMBER TAG in 36/36.",
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 976,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p111",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 1022,
+    "min_len": 907,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P31": {
+    "PMID_claude_generated": [
+     "2726455"
+    ],
+    "_note": "31 clean sequences, 279 aa. The readthrough product of P7A's opal (TGA) stop at nt 3202, same frame, one HSP from nt 2998 to 3834; runs past CP's start in a different frame. Like P111 the deposits write X at the readthrough position (31 of 32), so the collection is rebuilt from 98 clean contig translations, TGA in all 98, inserted residue Y from the one committing deposit. Declared internal_stop; no copy_num. CUTOFF measured: 40 calls, lowest observed 548.5 bits; half-lowest = 274 (was 60). T25 RENAMED from the bare tag 'P31 readthrough protein', and the mechanism settled by measurement. This is the ~32.7 kDa readthrough product of the 8.9 kDa ORF described in PMID 2726455. The 8.9 kDa ORF is our P7A (Movement protein 1, PMID 27242072). MEASURED in genome 12138.8: P7A runs nt 2995-3198 (frame +1, 68 aa) and P31 runs nt 2995-3831 (frame +1, 279 aa) -- SAME START, SAME FRAME, so P31 is the readthrough extension of P7A, not an independent gene. Stop-codon census across all 31 genomes carrying P31: OPAL TGA in 31/31. Note this module therefore has TWO readthroughs using TWO DIFFERENT stop codons: P50->P111 is amber (36/36) and P7A->P31 is opal (31/31). Both are collinear, so both are modelled as ordinary CDS features separated by length window and bit cutoff, with no 'special' declaration.",
+    "anno": "Movement protein 1 readthrough protein",
+    "bit_cutoff": 274,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p31",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 295,
+    "min_len": 262,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P32": {
+    "PMID_claude_generated": [
+     "2726455"
+    ],
+    "_note": "50 clean sequences, 289 aa. The 5'-most ORF, nt 121-987 frame 1, overlapping P50's start (nt 140) in a different frame. Function not assigned: the literature could not be consulted during this build, so the annotation carries the source's own designation and no functional claim. CUTOFF measured: 40 calls, lowest observed 592.0 bits; half-lowest = 296 (was 60). T25 RENAMED from the bare tag 'P32 protein'. Despite the key name, this is the 31.6 kDa 5'-PROXIMAL ORF of PMID 2726455, not a readthrough: MEASURED in genome 12138.8 at nt 118-984, frame +1, 289 aa, beginning upstream of P50 (nt 137) and overlapping it for nearly its whole length, exactly as that paper describes ('The 31.6 and 50 kd ORFs overlap for nearly the entire length of the 31.6 kd ORF'). The key names P31 and P32 are historical labels and do NOT track the kDa values. No biochemical activity has been published for this protein, so it stays uncharacterized.",
+    "anno": "Uncharacterized protein p32",
+    "bit_cutoff": 296,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p32",
+    "kmers": 1,
+    "max_len": 306,
+    "min_len": 271,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P50": {
+    "PMID_claude_generated": [
+     "2726455"
+    ],
+    "_note": "40 clean sequences, 438 aa. Pre-readthrough replicase-associated protein, nt 140-1453 frame 2, an exact prefix of P111. CUTOFF measured: 40 calls, lowest observed 905.6 bits; half-lowest = 452 (was 60). T25: the 50 kDa ORF of PMID 2726455. Measured in genome 12138.8 at nt 137-1450, frame +2, 438 aa.",
+    "anno": "Replicase-associated protein",
+    "bit_cutoff": 452,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p50",
+    "kmers": 1,
+    "max_len": 464,
+    "min_len": 411,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P7A": {
+    "PMID_claude_generated": [
+     "27242072"
+    ],
+    "_note": "2 distinct sequences across 109 genomes -- the genus is two clusters and this protein is invariant, so 109 clean contig extractions collapse to two forms differing at one residue. Built at m=1 (a cluster of two) because m=2 demands three. nt 2998-3201 frame 1; an exact prefix of P31. The 80 aa upstream-ATG deposits were windowed out: both ATGs are in frame and share the TGA stop in all three genomes checked, and the 279 aa readthrough begins at the downstream one. CUTOFF measured: 40 calls, lowest observed 132.1 bits; half-lowest = 66 (was 25).",
+    "anno": "Movement protein 1",
+    "bit_cutoff": 66,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p7a",
+    "kmers": 1,
+    "max_len": 72,
+    "min_len": 63,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P7B": {
+    "PMID_claude_generated": [
+     "27242072"
+    ],
+    "_note": "T23/T25 NEW FEATURE. Built with --start-mode aligned. The genomic start is CTG in every genome and there is NO in-frame ATG anywhere in the ORF (measured: 0/2 upstream, 0/2 downstream before the stop), so require_met_start is 0 and the emitted protein begins L..., which is the actual coded residue. Collection rebuilt from 116 aligned extractions (was 2 deposits); 64-66 aa. CUTOFF MEASURED (T28): 39 calls over 39 panel genomes, 100% in-window, 1.00 disjoint in-window loci/genome; lowest winning score 134.035 bits; half-lowest = 67 (was a provisional 25). The same extraction over the same 39 traces reproduced every cutoff already declared in this module -- P7A 132.109 -> 66, P31 548.510 -> 274, CP 464.151 -> 232, P50 905.590 -> 452, P111 1953.330 -> 976, P32 592.038 -> 296 -- so the method is validated against known-correct values, not just applied.",
+    "anno": "Movement protein 2",
+    "bit_cutoff": 67,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p7b",
+    "kmers": 1,
+    "max_len": 72,
+    "min_len": 59,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 4700,
+    "min_len": 3850,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

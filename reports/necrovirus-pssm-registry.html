@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Necrovirus PSSM Registry</title>
+<meta name="claude:search" content="The profile registry for the Necrovirus LowVan viral annotation module: every PSSM it ships, the feature it calls, its bit-score cutoff and length window, and how many of the feature's collection sequences fall inside that window. A reference table for auditing which profiles exist and what each one is allowed to call.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:1120px; margin:0 auto; padding:40px 22px 72px; display:flex; flex-direction:column; gap:30px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  .stand { max-width:70ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .stand b { color:var(--ink); font-weight:600; }
+
+  .figs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border-top:1px solid var(--base); border-bottom:1px solid var(--grid); }
+  .fig { padding:13px 16px 13px 0; }
+  .fig+.fig { padding-left:16px; border-left:1px solid var(--grid); }
+  .fig .n { font-family:var(--mono); font-variant-numeric:tabular-nums; font-size:23px; font-weight:500; display:block; letter-spacing:-.02em; }
+  .fig .k { font-size:12px; color:var(--ink2); }
+
+  .bar { display:flex; height:10px; border-radius:2px; overflow:hidden; gap:2px; background:transparent; }
+  .bar i,.bar b { display:block; height:10px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--ink2); align-items:center; }
+  .legend span { display:inline-flex; gap:6px; align-items:center; }
+  .sw { width:10px; height:10px; border-radius:2px; }
+
+  .ctrl { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+  .ctrl button { font-family:var(--sans); font-size:12.5px; padding:5px 11px; border-radius:3px;
+    border:1px solid var(--hair); background:var(--surface); color:var(--ink2); cursor:pointer; }
+  .ctrl button[aria-pressed="true"] { background:var(--ink); color:var(--plane); border-color:var(--ink); }
+  .ctrl button:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+
+  .tax { display:flex; flex-direction:column; gap:9px; }
+  .taxhd { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; border-bottom:1px solid var(--base); padding-bottom:7px; }
+  .taxhd h2 { font-family:var(--serif); font-weight:600; font-size:20px; margin:0; }
+  .taxmeta { display:flex; gap:14px; font-family:var(--mono); font-size:11.5px; color:var(--muted); flex-wrap:wrap; }
+  .taxmeta b { color:var(--ink2); font-weight:500; }
+  .taxnote { margin:0; font-size:13.5px; color:var(--ink2); max-width:82ch; }
+
+  .tw { overflow-x:auto; border:1px solid var(--hair); border-radius:4px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th,td { padding:7px 11px; text-align:left; border-bottom:1px solid var(--grid); vertical-align:top; }
+  thead th { font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted);
+    font-weight:500; white-space:nowrap; position:sticky; top:0; background:var(--surface); }
+  tbody tr:last-child td { border-bottom:0; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.anno { min-width:19ch; }
+  td.anno .why { display:block; margin-top:3px; font-size:12.5px;
+                 line-height:1.45; color:var(--muted); max-width:62ch; }
+  td.m { font-family:var(--mono); color:var(--ink2); white-space:nowrap; }
+  td.ty { font-size:11.5px; color:var(--muted); }
+  .num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  td.pss code { font-family:var(--mono); font-size:11px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .dash { color:var(--muted); }
+  .nd { color:var(--missed); font-size:13px; }
+
+  .covcell { white-space:nowrap; min-width:110px; }
+  .cov { display:inline-flex; width:74px; height:9px; border-radius:2px; overflow:hidden; gap:2px; vertical-align:middle; }
+  .cov i { background:var(--built); } .cov b { background:var(--missed); }
+  .covn { font-family:var(--mono); font-size:11px; color:var(--ink2); margin-left:7px; font-variant-numeric:tabular-nums; }
+
+  .chip { font-family:var(--mono); font-size:10.5px; padding:2px 7px; border-radius:9px; white-space:nowrap;
+    border:1px solid var(--hair); color:var(--ink2); }
+  .chip.s-built { border-color:var(--built); color:var(--built); }
+  .chip.s-derived { border-color:var(--base); color:var(--ink2); }
+  .chip.s-too-few { border-color:var(--missed); color:var(--missed); }
+  .chip.s-no-collection { color:var(--muted); }
+
+  .gap { border-left:2px solid var(--missed); padding:3px 0 3px 15px; max-width:84ch; }
+  .gap h2 { font-family:var(--serif); font-size:19px; margin:0 0 5px; }
+  .gap p { margin:0 0 10px; font-size:14px; color:var(--ink2); }
+  .gap p:last-of-type { margin-bottom:14px; }
+  .keys code { font-family:var(--mono); font-size:10.5px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .src { font-size:12px; color:var(--muted); border-top:1px solid var(--grid); padding-top:13px; }
+  .src code { font-family:var(--mono); }
+  @media (max-width:760px) { .figs { grid-template-columns:repeat(2,1fr); } h1 { font-size:25px; } }
+</style>
+<div class="wrap">
+ <header>
+  <div class="eyebrow">LowVan &middot; Necrovirus module &middot; 23 Dec 2026</div>
+  <h1>Necrovirus</h1>
+  <h2 style="margin:8px 0 0;font-weight:500;font-size:20px;color:var(--ink2)">Annotation strings and the PSSMs that call them</h2>
+  <p class="stand">Every feature declared in <code>Necrovirus_Viral_PSSM.json</code>, the annotation string it emits, and the profiles built for it. <b>10 of 10 declared features have a profile</b>, giving <b>33 PSSMs</b> over 297 sequences &mdash; of which <b>100% are callable</b> by their own module. The remaining 0 cannot be satisfied from this BV-BRC dump.</p>
+ </header>
+ <div class="figs">
+  <div class="fig"><span class="n">33</span><span class="k">PSSMs built</span></div>
+  <div class="fig"><span class="n">10/10</span><span class="k">features with a profile</span></div>
+  <div class="fig"><span class="n">10</span><span class="k">of 10 annotation strings reachable</span></div>
+  <div class="fig"><span class="n">100%</span><span class="k">median per-feature call rate</span></div>
+  <div class="fig"><span class="n">0</span><span class="k">features unsatisfiable</span></div>
+ </div>
+ <div class="legend">
+  <span><i class="sw" style="background:var(--built)"></i> callable by its own module</span>
+  <span><i class="sw" style="background:var(--missed)"></i> in the collection but not called</span>
+  <span><i class="nd">&#9702;</i> non-default build parameters (10)</span>
+ </div>
+ <div class="ctrl"><span class="eyebrow" style="margin-right:4px">show</span>
+  <button aria-pressed="true" data-f="all">all 10</button>
+  <button aria-pressed="false" data-f="built">built (10)</button>
+  <button aria-pressed="false" data-f="gap">gaps (0)</button>
+  <button aria-pressed="false" data-f="derived">derived (0)</button>
+ </div>
+<section class="tax">
+ <div class="taxhd"><h2>Necrovirus</h2><span class="taxmeta">10 of 10 features built &middot; 33 PSSMs &middot; 91% callable</span></div>
+ <div class="tw"><table><thead><tr><th>Key</th><th>Annotation string</th><th>Gene</th><th>Type</th><th class="num">Bit</th><th class="num">Length</th><th class="num">Seqs</th><th>PSSMs</th><th>Callable</th><th>Status</th></tr></thead>
+ <tbody><tr data-status="built"><td class="k">CP <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Coat protein<span class="why">110 distinct sequences, 225-290 aa. The two genera really do differ in capsid length -- 232 aa in Beet black scorch virus, 251 in Leek white stripe, 267-276 in the Alphanecroviruses -- so the window is wide on purpose; a median-relative window would cut one genus to keep the other. Olive latent virus 1 needed its own reference: against the other five its aligned start codon reads ACA, and all 8 OLV-1 genomes failed extraction until a 270 aa OLV-1 coat protein was added. CUTOFF measured: 40 calls, lowest observed 451.1 bits; half-lowest = 225 (was 80).</span></td><td class="m">CP</td><td class="m ty">CDS</td><td class="m num">225</td><td class="m num">218&ndash;293</td><td class="m num">129</td><td class="pss"><code>1</code> <code>2</code> <code>3</code> <code>4</code> <code>5</code> <code>6</code> <code>7</code></td><td class="covcell"><div class="cov" title="110 of 110 in-range sequences callable; 112 of 129 including length-outliers"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">MP1 <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Movement protein 1<span class="why">25 distinct sequences, 63-100 aa. One slot, two genus-level orthogroups that do not meet at 35% identity but sit at the same offset from the coat protein: Alphanecrovirus 72-74 aa (offset -417) and Betanecrovirus 63 aa in Beet black scorch, 65 in Tobacco necrosis, 100 in Leek white stripe (offset -419). Binned by homology, not by string -- `7K protein` names three different genes in this genus and `p71` labels a 62 aa protein. Every one of the 71 contig extractions reproduced a sequence already in the bin, which is the check on the binning. CUTOFF measured: 40 calls, lowest observed 122.5 bits; half-lowest = 61 (was 25). T25: BBSV P7a. PMID 16963767 shows P7a, P7b and P5' are each required for cell-to-cell movement. PMID 22626884 adds that the P7a R-rich motif drives nuclear/nucleolar localisation.</span></td><td class="m">MP1</td><td class="m ty">CDS</td><td class="m num">61</td><td class="m num">59&ndash;106</td><td class="m num">25</td><td class="pss"><code>1</code> <code>2</code> <code>3</code> <code>4</code> <code>5</code></td><td class="covcell"><div class="cov" title="25 of 25 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">MP2 <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Movement protein 2<span class="why">22 distinct sequences, 56-66 aa. The last ORF before the coat protein in both genera: Alphanecrovirus 56 aa (offset -195), Betanecrovirus 65-66 aa in Beet black scorch and Tobacco necrosis, 56 in Leek white stripe (offset -226). Same homology binning and the same check as MP1: all 71 extractions reproduced bin members. CUTOFF measured: 40 calls, lowest observed 118.2 bits; half-lowest = 59 (was 25). T25: BBSV P7b, required for cell-to-cell movement (PMID 16963767).</span></td><td class="m">MP2</td><td class="m ty">CDS</td><td class="m num">59</td><td class="m num">52&ndash;69</td><td class="m num">22</td><td class="pss"><code>1</code> <code>2</code> <code>3_1</code> <code>4</code></td><td class="covcell"><div class="cov" title="22 of 22 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">ORF2 <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Uncharacterized lineage-specific protein ORF2<span class="why">6 distinct sequences, 62 aa, Tobacco necrosis virus and Tobacco necrosis virus D only (taxid 12056). An extra small ORF upstream of MP1 and OVERLAPPING it out of frame -- in 12056.4 ORF2 runs nt 2213-2398 in frame +2 while MP1 runs 2251-2445 in frame +1. Its own orthogroup at 35% identity; no Betanecrovirus outside taxid 12056 and no Alphanecrovirus carries it. Lineage-specific accessory: no copy_num. CUTOFF measured: 6 calls, lowest observed 129.8 bits; half-lowest = 64 (was 25). T25 RENAMED from the bare tag 'ORF2 protein'. No literature found. 6 members, 62 aa. Left uncharacterized deliberately.</span></td><td class="m">ORF2</td><td class="m ty">CDS</td><td class="m num">64</td><td class="m num">58&ndash;65</td><td class="m num">6</td><td class="pss"><code>1</code> <code>2</code></td><td class="covcell"><div class="cov" title="6 of 6 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">P23 <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Replicase-associated protein<span class="why">44 distinct sequences, 201-206 aa. The pre-readthrough replicase-associated protein, an exact prefix of P82 in every genome measured: 203 aa in Beet black scorch virus, 202 in Tobacco necrosis virus A/D and the Alphanecroviruses, 206 in Leek white stripe virus. CUTOFF measured: 40 calls, lowest observed 380.9 bits; half-lowest = 190 (was 30).</span></td><td class="m">p23</td><td class="m ty">CDS</td><td class="m num">190</td><td class="m num">188&ndash;218</td><td class="m num">46</td><td class="pss"><code>1</code> <code>2</code> <code>3</code> <code>4</code></td><td class="covcell"><div class="cov" title="44 of 44 in-range sequences callable; 44 of 46 including length-outliers"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">P5A <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Movement protein 3<span class="why">14 distinct sequences, 47 aa, Beet black scorch virus only (taxid 196375). Nested inside MP2 OUT OF FRAME -- in 196375.21 P5A runs nt 2434-2574 in frame +1 while MP2 runs 2421-2615 in frame +3 -- so it is a separate gene, not a fragment of MP2. Lineage-specific accessory: no copy_num. CUTOFF measured: 14 calls, lowest observed 96.3 bits; half-lowest = 48 (was 25). T25 RENAMED FROM 'P5a protein'. This is the Beet black scorch virus P5' protein, the third movement protein. PMID 16963767 (Yuan et al. 2006, J Gen Virol 87:3077, doi 10.1099/vir.0.81928-0) shows P7a, P7b and P5' are each required for localized movement and that sgRNA2 initiates at G2526 'within the nested p7b/p5' ORF'. OUR MEASUREMENT reproduces that architecture exactly: in BBSV genome 196375.21, MP2/P7b runs 2395-2589 in frame +1 and P5A runs 2408-2548 in frame +2 -- nested inside P7b in a different frame, with G2526 falling inside it. 47 aa in all 14 members, consistent with a ~5 kDa P5'.</span></td><td class="m">p5a</td><td class="m ty">CDS</td><td class="m num">48</td><td class="m num">44&ndash;49</td><td class="m num">14</td><td class="pss"><code>1</code> <code>2_1</code></td><td class="covcell"><div class="cov" title="14 of 14 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">P5B <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Uncharacterized lineage-specific protein p5b<span class="why">8 distinct sequences, 45 aa, Beet black scorch virus only. The 3'-most ORF, downstream of the coat protein (nt 3410-3544 in 196375.43, coat protein ending at 3342). Lineage-specific accessory: no copy_num. CUTOFF measured: 14 calls, lowest observed 82.0 bits; half-lowest = 41 (was 25). T25 RENAMED from the bare tag 'P5b protein'. No literature found. MEASURED position: in BBSV genome 196375.21, P5B lies at 3384-3518 (frame +3), DOWNSTREAM of the coat protein (2621-3316) near the 3' end -- so it is NOT the cryptic 'P5' ORF of PMID 16963767, which that paper places at the C terminus of the P82 ORF (around nt 2100-2200) and found dispensable. P5B is a distinct 3'-proximal small ORF. 45 aa in all 8 members, all Beet black scorch virus. Left uncharacterized deliberately.</span></td><td class="m">p5b</td><td class="m ty">CDS</td><td class="m num">41</td><td class="m num">42&ndash;47</td><td class="m num">8</td><td class="pss"><code>1</code></td><td class="covcell"><div class="cov" title="8 of 8 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">P6 <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Uncharacterized lineage-specific protein p6<span class="why">3 distinct sequences, 59 aa, Tobacco necrosis virus A only (taxid 12055). The 3'-most ORF, downstream of the coat protein (nt 3467-3643 in 12055.29). Built at m=1 (a cluster of two) because m=2 demands three. Lineage-specific accessory: no copy_num. CUTOFF left at the 25-bit floor, NOT lowered: the lowest observed hit for this feature is 25 bits, i.e. the floor is what is filtering it, so half-lowest would be 12 and would admit noise. Half-lowest is a rule for raising a cutoff off a floor safely, never for lowering one below it. T25 RENAMED from the bare tag 'P6 protein'. No literature found for a necrovirus p6. Only 3 members, 59 aa. Left uncharacterized deliberately.</span></td><td class="m">p6</td><td class="m ty">CDS</td><td class="m num">25</td><td class="m num">55&ndash;62</td><td class="m num">3</td><td class="pss"><code>1</code></td><td class="covcell"><div class="cov" title="3 of 3 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">P82 <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">RNA-dependent RNA polymerase<span class="why">57 distinct sequences from 68 contig translations, 723-727 aa. The readthrough product of P23's amber stop, same start and same frame; the stop is TAG in all 68 genomes of both genera, and in Machlomovirus and every Panicovirus pair too, so amber readthrough is a family-level arrangement. Built from contig translations ONLY, not from deposits: 43 of 52 P82-length deposits write X at the readthrough codon, and the 9 that do not are one residue SHORT (723 aa where the genome reads 724), having dropped the residue rather than named it -- training on those would put a gap at the one column this feature turns on. The inserted residue is W, from the one deposit in each genus that commits to a residue (295090.9, Olive mild mosaic virus, 724 aa, reads AFRAK-W-GCLE where 25 others read AFRAK-X-GCLE). Declared internal_stop; no copy_num, so it and P23 both call at the one locus. CUTOFF measured: 40 calls, lowest observed 1429.8 bits; half-lowest = 714 (was 60). T25: PMID 1856691 (Coutts et al. 1991, J Gen Virol 72:1521, doi 10.1099/0022-1317-72-7-1521) is the TNV-D complete sequence: a 22K protein terminating in an amber codon read through to p82, two out-of-frame 7K proteins p7a and p7b, and a 29K coat protein. Confirms the amber readthrough we measured. Model-found via the PubMed connector, not curator-read.</span></td><td class="m">p82</td><td class="m ty">CDS</td><td class="m num">714</td><td class="m num">679&ndash;770</td><td class="m num">70</td><td class="pss"><code>1</code> <code>2</code> <code>3</code> <code>4</code></td><td class="covcell"><div class="cov" title="57 of 57 in-range sequences callable; 60 of 70 including length-outliers"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">P9 <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Uncharacterized lineage-specific protein p9<span class="why">8 distinct sequences, 78-94 aa, Beet black scorch virus only. Nested INSIDE the coat protein out of frame -- nt 2693-2926 in frame +2 where the coat protein runs 2647-3342 in frame +1 -- so, like P5A, a separate gene and not a fragment. Lineage-specific accessory: no copy_num. CUTOFF left at the 25-bit floor, NOT lowered: the lowest observed hit for this feature is 25 bits, i.e. the floor is what is filtering it, so half-lowest would be 12 and would admit noise. Half-lowest is a rule for raising a cutoff off a floor safely, never for lowering one below it. T25 RENAMED from the bare tag 'P9 protein'. No literature found. 8 members, 78-94 aa. Note PMID 1856691 records that TNV-A carries an ORF downstream of the CP gene that TNV-D lacks, and PMID 18071890 records that the p7K ORF present in TNV-A is absent in TNV-A C; this feature may be one of those lineage-specific 3' ORFs, but nothing published assigns it a function. Left uncharacterized deliberately.</span></td><td class="m">p9</td><td class="m ty">CDS</td><td class="m num">25</td><td class="m num">73&ndash;99</td><td class="m num">8</td><td class="pss"><code>1</code> <code>2</code> <code>3</code></td><td class="covcell"><div class="cov" title="8 of 8 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr></tbody></table></div>
+</section>
+ <section class="gap">
+  <h2>What was missed, and why</h2>
+  <p><b>0 features have no collection at all</b> &mdash; the protein does not appear in BV-BRC under any product string the binning rules match, so there is nothing to align.</p>
+  <div class="tw"><table><thead><tr><th>Module</th><th class="num">Features</th><th>Keys with no collection</th></tr></thead>
+  <tbody><tr><td colspan="3" class="dash">none</td></tr></tbody></table></div>
+  <p style="margin-top:14px"><b>0 features have a collection too small to profile.</b></p>
+  <div class="tw"><table><thead><tr><th>Module</th><th>Feature</th><th class="num">Seqs</th><th>Why not buildable</th></tr></thead>
+  <tbody><tr><td colspan="4" class="dash">none</td></tr></tbody></table></div>
+  
+ </section>
+ <div class="src">Generated from <code>Necrovirus_Viral_PSSM.json</code> and the built
+ <code>Alignments/&lt;Module&gt;/&lt;Feature&gt;/pssms/</code> trees by <code>collect_registry.py</code> and
+ <code>gen_registry.py</code>. Callable measured by running each feature&rsquo;s own PSSMs back against its own
+ collection with <code>psiblast -in_pssm</code> and testing every sequence against that feature&rsquo;s
+ <code>bit_cutoff</code> &mdash; self-recall, a floor rather than a validation. PSSM labels are cluster ids;
+ files are <code>&lt;Module&gt;.&lt;Feature&gt;.&lt;cluster&gt;.pssm</code>.</div>
+</div>
+<script>
+ var btns=[].slice.call(document.querySelectorAll('.ctrl button'));
+ btns.forEach(function(b){
+   b.addEventListener('click',function(){
+     btns.forEach(function(x){x.setAttribute('aria-pressed', x===b ? 'true':'false');});
+     var f=b.getAttribute('data-f');
+     document.querySelectorAll('tbody tr').forEach(function(tr){
+       var s=tr.getAttribute('data-status'), show;
+       if(f==='all') show=true;
+       else if(f==='gap') show=(s==='no-collection'||s==='too-few');
+       else show=(s===f);
+       tr.hidden=!show;
+     });
+     document.querySelectorAll('section.tax').forEach(function(sec){
+       var any=[].slice.call(sec.querySelectorAll('tbody tr')).some(function(t){return !t.hidden;});
+       sec.hidden=!any;
+     });
+   });
+ });
+</script>

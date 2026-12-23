@@ -1,0 +1,146 @@
+{
+ "Panicovirus": {
+  "close_genomes": {
+   "Panicovirus.1.dna": {
+    "genome_ids": "40279.11.con.0001",
+    "genome_name": "Panicum mosaic virus Kansas"
+   },
+   "Panicovirus.2.dna": {
+    "genome_ids": "479060.7.con.0001",
+    "genome_name": "Cocksfoot mild mosaic virus Heron"
+   },
+   "Panicovirus.3.dna": {
+    "genome_ids": "1930269.5.con.0001",
+    "genome_name": "Bermuda grass latent virus 5657"
+   }
+  },
+  "features": {
+   "CP": {
+    "PMID_claude_generated": [
+     "10612666"
+    ],
+    "_note": "11 distinct sequences, 241-258 aa. Source designations p26, `26 kDa capsid protein`. CUTOFF measured: 10 calls, lowest observed 472.2 bits; half-lowest = 236 (was 80). T25: PMID 10612666 (Turina, Desvoyes & Scholthof 2000, Virology 266:120, doi 10.1006/viro.1999.0069) shows a ~1500 nt subgenomic RNA of Panicum mosaic virus expresses the p8, p6.6, p15 and 26-kDa capsid protein genes, and that all four are needed for systemic infection in millet. The 26 kDa CP is this feature.",
+    "anno": "Coat protein",
+    "bit_cutoff": 236,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p26",
+    "kmers": 1,
+    "max_len": 273,
+    "min_len": 226,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP1": {
+    "PMID_claude_generated": [
+     "10612666"
+    ],
+    "_note": "8 distinct sequences, 71-73 aa. Source designation p8, `movement protein 1`. Function not independently verified: the literature could not be consulted during this build (DECISIONS_FOR_JIM.md T0), so the annotation carries the source's designation and makes no claim beyond it. CUTOFF measured: 10 calls, lowest observed 138.3 bits; half-lowest = 69 (was 25). T25: PMV p8. PMID 10612666 shows p8 localises to the cell wall fraction of infected millet, 'as predicted for a typical cell-to-cell movement protein', and that abolishing p8 blocks spread in plants without affecting replication in protoplasts.",
+    "anno": "Movement protein 1",
+    "bit_cutoff": 69,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p8",
+    "kmers": 1,
+    "max_len": 77,
+    "min_len": 66,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP2": {
+    "PMID_claude_generated": [
+     "10612666"
+    ],
+    "_note": "T23/T25 NEW FEATURE. PMV p6.6, the second 5'-proximal gene of the movement cluster of PMID 10612666: abolishing p8 and p6.6 does not affect replication in millet protoplasts but obstructs spread in plants. Built with --start-mode aligned: the start is CTG (10) or GTG (3) and no in-frame ATG exists in the ORF, so require_met_start is 0 and the emitted protein begins with the coded residue. Collection rebuilt from 13 aligned extractions (was 4 deposits); 59-60 aa, which is 13/13 of the module's real genomes -- the 139 'no_contig' records are 17-982 nt fragment deposits correctly excluded by the fetch floor. CUTOFF MEASURED (T28): 10 calls over 10 panel genomes, 100% in-window, 1.00 disjoint in-window loci/genome; lowest winning score 70.092 bits; half-lowest = 35 (was a provisional 25). The same extraction over the same 10 traces reproduced every cutoff already declared in this module -- CP 472.241 -> 236, MP1 138.272 -> 69, MP3 65.470 -> 32, P41 690.649 -> 345, RDRP 1847.400 -> 923 -- so the method is validated against known-correct values.",
+    "anno": "Movement protein 2",
+    "bit_cutoff": 35,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p6.6",
+    "kmers": 1,
+    "max_len": 66,
+    "min_len": 54,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP3": {
+    "PMID_claude_generated": [
+     "10612666"
+    ],
+    "_note": "8 distinct sequences, 132-138 aa. Source designation p15, `accessory movement protein`. CUTOFF measured: 10 calls, lowest observed 65.5 bits; half-lowest = 32 (was 30). T25: PMV p15. PMID 10612666 places p15 in the same movement gene cluster: premature stop codons downstream of its start abolish infectivity in planta but not replication in protoplasts. This supports 'Accessory movement protein'. The paper also reports a suboptimal start-codon context and possible leaky scanning to a second in-frame AUG.",
+    "anno": "Accessory movement protein",
+    "bit_cutoff": 32,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p15",
+    "kmers": 1,
+    "max_len": 143,
+    "min_len": 124,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P41": {
+    "PMID_claude_generated": [
+     "10612666"
+    ],
+    "_note": "9 distinct sequences, 333-425 aa. Pre-readthrough replicase-associated protein, an exact prefix of RDRP in every pair measured. The window is wide on purpose: 333 aa in one species and 425 in another are both full-length, each with its own readthrough partner measured on its own genome. The 146 and 155 aa `Readthrough protein` deposits land at 5-150 and 197-351 of the 425 aa form and are windowed out as fragments. CUTOFF measured: 10 calls, lowest observed 690.6 bits; half-lowest = 345 (was 60).",
+    "anno": "Replicase-associated protein",
+    "bit_cutoff": 345,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p41",
+    "kmers": 1,
+    "max_len": 450,
+    "min_len": 313,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "RDRP": {
+    "PMID_claude_generated": [
+     "10612666"
+    ],
+    "_note": "9 distinct sequences, 912-992 aa. The readthrough product of P41's amber (TAG) stop, validated on nucleotides in four independent species/pairs (pre 380->rt 947 at junction nt 1169; 425->992 at 1304; 362->934 at 1186; 333->912 at 1044), every one TAG followed by GGG -- the same context as Machlomovirus P111, so this is a family-level arrangement. Deposits write X at the suppressed codon, so the collection is rebuilt by translating clean contigs through the stop with the inserted residue Y carried from the Machlomovirus deposit that commits to one; no Panicovirus deposit does. Declared internal_stop; no copy_num, so it and P41 both call at the one locus. The 17 ~100-107 aa `RNA-dependent RNA polymerase`/`polyprotein` deposits are internal fragments (blastp places every one at subject 570-678 of the 912 aa form at 100% id, from their own residue 1) and are windowed out. CUTOFF measured: 10 calls, lowest observed 1847.4 bits; half-lowest = 923 (was 300). T25: cited to the PMV movement gene-cluster paper as the genome reference for this module. NOTE: the PMV replicase readthrough and the gene symbol p48 (not p41, which belongs to CMMV) are recorded in the build notes; 'p41' as a symbol is a known cross-species import to re-check before shipping.",
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 923,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "RDRP",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 1051,
+    "min_len": 857,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 4600,
+    "min_len": 3650,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

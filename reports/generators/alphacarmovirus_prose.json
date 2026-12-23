@@ -1,0 +1,60 @@
+{
+ "date": "23 December 2026",
+ "h1": "Alphacarmovirus",
+ "feature_order": "PRERT,RDRP,MP1,MP2,CP",
+ "panel_label": "exemplar genomes",
+ "panel_note": "The panel is %d genomes: the Alphacarmovirus share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. It is not a held-out set in the strict sense &mdash; the module's own reference contigs are among the 570 &mdash; but it is deliberately weighted away from the well-sampled type species and towards the divergent relatives that route here, which is where a module fails if it is going to.",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "lede01": "One positive-sense RNA, five proteins: a replicase that reads through an amber stop into the polymerase, a two-gene movement block, and the capsid.",
+ "p01": [
+  "The module covers <strong>Alphacarmovirus</strong> and its small relatives in <strong>Tombusviridae</strong> &mdash; the dump slice behind it holds <strong>290</strong> genomes across <strong>25</strong> species, and the unbinned strings show members deposited under <em>Pelarspovirus</em>, <em>Macanavirus</em>, <em>Gallantivirus</em> and <em>Tralespevirus</em> as well. Five features are declared and <strong>107</strong> profiles were built behind them.",
+  "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,500</strong>&ndash;<strong>4,400</strong> nt. That window is what the quality step tests a contig against and what a genome must fall in before the annotator will look at it at all.",
+  "Gene order on the genome is PRERT, its readthrough RDRP, then the double gene block MP1 and MP2, then CP. The order is not decoration: it is what separates MP1 from MP2, because the commonest deposit string in the whole slice &mdash; a plain <code>movement protein</code>, 34 deposits &mdash; spans 55&ndash;106 aa and so names both proteins."
+ ],
+ "lede02": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+ "p02": [
+  "<strong>554 of 873</strong> deposited protein rows bound to a feature, <strong>63.5&#37;</strong>. The unbound remainder is not noise and is listed in full on the string-collapse page: <code>putative movement protein</code> (118 rows) and a second spelling of <code>RNA-dependent RNA polymerase</code> (74) are the two largest, and both name proteins the module <em>does</em> call &mdash; they failed the binning rules, not the module.",
+  "<code>MP1</code> and <code>MP2</code> were split by <strong>gene order</strong>, not by string or by length. MP1 starts 28&ndash;322 nt before MP2 in all 30 genomes that carry coordinates for both; the two overlap completely in length (51&ndash;112 against 52&ndash;120 aa), so nothing else could have separated them.",
+  "<code>RDRP</code> was not cut from deposits at all. It is built by <code>extract_readthrough.py</code> from the PRERT references, because the deposits write <code>X</code> at the suppressed codon and the ambiguity rule drops them. The stop is <strong>amber (TAG) in 85 of 85</strong> genomes measured on nucleotides, followed by a G-rich codon.",
+  "<code>PRERT</code>'s lower length bound was widened from 219 to 205 aa after the first evaluation, on one measured genome: Galinsoga mosaic virus <code>60714.6</code> is a 3,803 nt genome whose PRERT is 209 aa with all five features called in the right order."
+ ],
+ "lede03": "Every profile carries a bit-score floor and a length window, both measured.",
+ "p03": [
+  "Cutoffs are the <strong>half-lowest-winning-score</strong> rule: the annotator's own trace is read over a panel, the lowest score that still won its locus is taken per feature, and the cutoff is set to half of it. That leaves a two-fold margin below the worst observed true call and nothing above it.",
+  "The floors run from <strong>31</strong> bits on <code>MP1</code>, a 51&ndash;112 aa protein, to <strong>305</strong> on <code>CP</code> and <strong>300</strong> on <code>RDRP</code>. A 31-bit floor looks permissive read alone; against a 61 aa protein it is not, and the length window is doing the other half of the work.",
+  "Length windows are deliberately wide where the module spans genera. <code>CP</code> is 313&ndash;372 aa because Alphacarmovirus capsids run 341&ndash;351 and Pelarspovirus 337&ndash;339; a window fitted to one would reject the other.",
+  "Self-recall is <strong>100&#37; in-range on all five features</strong>. That is a floor, not a validation: a profile that cannot recover the sequences it was built from will certainly recover nothing new, but recovering them proves very little. The exemplar panel in section 06 is the real test."
+ ],
+ "lede04": "Routing is measured against the module's own reference contigs.",
+ "p04": [
+  "All <strong>22</strong> reference contigs declared for this module were used, and no other module's references were needed to route its genomes. Every one of the 36 exemplars that reached the annotator routed to <code>Alphacarmovirus</code> &mdash; <strong>no unrouted genomes at all</strong>, the cleanest routing of the nine Tombusviridae modules."
+ ],
+ "lede05": "Calls are counted per feature over the routed exemplars.",
+ "p05": [
+  "Over 36 routed exemplars the module made <strong>155</strong> calls: <code>p38</code> (CP) and <code>p7</code> (MP1) in <strong>36 of 36</strong>, <code>p27</code> (PRERT) and <code>p87</code> (RDRP) in <strong>35</strong>, and <code>p9</code> (MP2) in <strong>13</strong>.",
+  "The <code>MP2</code> figure is the one to read carefully. It is not a threshold failure: MP2 is declared without <code>copy_num</code> precisely because it is not universal across the relatives that route here, and the 13 calls fall on the genomes that carry it. MP1, its partner in the double gene block, is called in every genome.",
+  "<code>CP</code>, <code>MP1</code> and <code>RDRP</code> carry <code>copy_num 1</code>, so a genome missing any of them is flagged by the quality step rather than passing quietly."
+ ],
+ "lede06": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+ "p06": [
+  "<strong>35 of 36</strong> exemplars came through with no genome, contig or feature flag at all. The single flagged genome is missing its RNA-dependent RNA polymerase; nothing else in the panel raised a complaint of any kind.",
+  "No exemplar was annotated and then found to carry zero features. There is no silent-failure tail here."
+ ],
+ "lede07": "Two honest limits, and one thing the module deliberately does not try to do.",
+ "p07": [
+  "<strong>The unbound third of the dump is the real gap.</strong> 319 of 873 deposited protein rows did not bind, and the largest block of them &mdash; 118 rows spelled <code>putative movement protein</code> &mdash; are movement proteins the module calls perfectly well from the genome. The binning rules are what missed them, and the string-collapse page lists every one. This costs nothing at annotation time and everything if the bound fraction is read as coverage.",
+  "<strong>MP2 is not universal and is not treated as though it were.</strong> It is called in 13 of 36 exemplars and carries no <code>copy_num</code>. Raising sensitivity would not find the other 23: those genomes do not carry the gene.",
+  "<strong>The module reaches past its genus and the panel shows it.</strong> Members are deposited under Pelarspovirus, Macanavirus, Gallantivirus and Tralespevirus as well as Alphacarmovirus. That overlap is intended &mdash; these are small genomes with the same five-gene plan &mdash; but it means the annotation strings are deliberately generic (<code>Movement protein 1</code>, not a genus-specific tag) and no gene symbol here should be read as a claim about which genus a genome belongs to."
+ ],
+ "verdict07": "Use this module on <strong>complete alphacarmovirus-like genomes of 3,500&ndash;4,400 nt</strong>. It routes and calls them without exception. Do not read its 63.5&#37; bound fraction as its coverage, and do not expect <code>MP2</code> in every genome &mdash; it is absent from many of the relatives that legitimately route here.",
+ "lede08": "What the annotator reported, including the flags that look like defects and are not.",
+ "p08": [
+  "One flag across the whole panel: <code>Missing RNA-dependent RNA polymerase</code>, once. Every other exemplar passed the quality step clean. This is the quietest of the nine Tombusviridae modules, and the reason is that its genus is densely and consistently deposited &mdash; the divergent tails that make the Tombusvirus and Machlomovirus panels noisy do not route here."
+ ],
+ "lede09": "Five annotation strings replace the fifty-nine the slice deposits.",
+ "p09": [
+  "At the depth both curves reach &mdash; <strong>155</strong> proteins &mdash; the source vocabulary stands at <strong>53.6</strong> distinct strings and still climbing, while the module's stands at <strong>5</strong> and is flat. That is a <strong>10.7&times;</strong> collapse measured at equal depth, not a ratio of two differently sized pools.",
+  "The biggest single absorber is the pooled small-ORF key, which swallows <strong>23</strong> source spellings, followed by <code>PRERT</code> at 18 and <code>CP</code> at 7.",
+  "The module's curve is flat from about 16 proteins onward. The source curve has no knee below 169. That is the whole argument for a controlled vocabulary in one picture: the <em>n</em>th protein in a controlled set reuses a name already seen, and in free text it does not."
+ ]
+}

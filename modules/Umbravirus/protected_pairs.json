@@ -1,0 +1,13 @@
+{
+ "_why": "ORF1 is the collinear pre-shift part of RDRP and therefore an exact prefix of it; ORF4 begins inside ORF3 but in a different frame. Both are genome architecture measured on nucleotides, not binning errors.",
+ "pairs": [
+  [
+   "ORF1",
+   "RDRP"
+  ],
+  [
+   "ORF4",
+   "ORF3"
+  ]
+ ]
+}

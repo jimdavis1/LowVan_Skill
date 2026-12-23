@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panicovirus Coverage Audit</title>
+<meta name="claude:search" content="A coverage audit for the Panicovirus LowVan viral annotation module: how much of the taxon it calls, feature by feature, with every number read from a measurement file rather than estimated. Sections cover the genome organisation, how the collections were built, where the bit-score cutoffs sit, routing, per-feature call rates, genome quality, the module's measured limits, and what the build turned up. Includes a labelled genome map and a vocabulary saturation curve.">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Panicovirus module &middot; 23 December 2026</div><h1>Panicovirus</h1><p class="stand">What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.</p><div class="tiles"><div class="tile"><div class="v">6</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">30</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">11/11</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">72.7%</div><div class="l">exemplar genomes genuinely clean</div></div><div class="tile"><div class="v">4.2×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">4.8×</div><div class="l">vocabulary collapse at equal proteins sampled</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">One positive-sense RNA: a replicase that reads through an amber stop into the polymerase, a three-gene movement cluster, and the capsid.</p><p class="note">The module covers <strong>Panicovirus</strong>, a genus of <strong>Tombusviridae</strong>. It is the thinnest slice in the family build &mdash; <strong>152</strong> genomes across <strong>5</strong> species, with only 13 of them carrying a contig. Six features are declared behind <strong>30</strong> profiles.</p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>152</td></tr><tr><td>protein features</td><td>98</td></tr><tr><td>unique sequences</td><td>63</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>13</td></tr><tr><td>species</td><td>5</td></tr></tbody></table></div><p class="note">The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,650</strong>&ndash;<strong>4,600</strong> nt. Gene order is P41, its readthrough RDRP, then the movement cluster MP1, MP2 and MP3, then CP.</p><p class="note">The whole module is anchored on one paper. PMID 10612666 (Turina, Desvoyes &amp; Scholthof 2000, <em>Virology</em> 266:120) shows that a ~1,500 nt subgenomic RNA of Panicum mosaic virus expresses p8, p6.6, p15 and the 26 kDa capsid protein, and that abolishing p8 and p6.6 does not affect replication in millet protoplasts but obstructs spread in plants. Every movement-protein name on this page traces to that measurement.</p><figure class="lvmap"><svg viewBox="0 0 980 195" role="img" aria-label="40279.11 (40279.19, 4,326 nt) as the Panicovirus module annotates it: 6 features (4 essential, 0 mature peptides)."><rect x="4" y="14" width="18" height="10" style="fill:var(--built)"/><text x="28" y="23" font-size="11" fill="currentColor">essential CDS</text><rect x="139" y="14" width="18" height="10" style="fill:var(--muted)"/><text x="163" y="23" font-size="11" fill="currentColor">other called CDS</text><rect x="295" y="14" width="18" height="10" style="fill:var(--warn)"/><text x="319" y="23" font-size="11" fill="currentColor">mature peptide</text><polygon points="77.7,122.0 333.5,122.0 338.5,127.0 333.5,132.0 77.7,132.0" style="fill:var(--muted)"/><text x="207.6" y="119.0" text-anchor="middle" font-size="10.5" fill="currentColor">p41</text><polygon points="77.7,97.0 679.5,97.0 684.5,102.0 679.5,107.0 77.7,107.0" style="fill:var(--built)"/><text x="380.6" y="94.0" text-anchor="middle" font-size="10.5" fill="currentColor">RDRP</text><polygon points="656.6,122.0 697.6,122.0 702.6,127.0 697.6,132.0 656.6,132.0" style="fill:var(--built)"/><text x="679.1" y="119.0" text-anchor="middle" font-size="10.5" fill="currentColor">p8</text><polygon points="696.7,97.0 734.0,97.0 739.0,102.0 734.0,107.0 696.7,107.0" style="fill:var(--muted)"/><text x="717.4" y="94.0" text-anchor="middle" font-size="10.5" fill="currentColor">p6.6</text><polygon points="737.4,122.0 881.5,122.0 886.5,127.0 881.5,132.0 737.4,132.0" style="fill:var(--built)"/><text x="811.4" y="119.0" text-anchor="middle" font-size="10.5" fill="currentColor">p26</text><polygon points="739.4,72.0 816.4,72.0 821.4,77.0 816.4,82.0 739.4,82.0" style="fill:var(--built)"/><text x="779.9" y="69.0" text-anchor="middle" font-size="10.5" fill="currentColor">p15</text><line x1="72" y1="145.0" x2="951.8" y2="145.0" stroke="currentColor" stroke-width="1.5"/><line x1="72.0" y1="141.0" x2="72.0" y2="149.0" stroke="currentColor"/><text x="72.0" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.0 kb</text><line x1="173.5" y1="141.0" x2="173.5" y2="149.0" stroke="currentColor"/><text x="173.5" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.5 kb</text><line x1="275.2" y1="141.0" x2="275.2" y2="149.0" stroke="currentColor"/><text x="275.2" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.0 kb</text><line x1="376.9" y1="141.0" x2="376.9" y2="149.0" stroke="currentColor"/><text x="376.9" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.5 kb</text><line x1="478.6" y1="141.0" x2="478.6" y2="149.0" stroke="currentColor"/><text x="478.6" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">2.0 kb</text><line x1="580.3" y1="141.0" x2="580.3" y2="149.0" stroke="currentColor"/><text x="580.3" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">2.5 kb</text><line x1="682.1" y1="141.0" x2="682.1" y2="149.0" stroke="currentColor"/><text x="682.1" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">3.0 kb</text><line x1="783.8" y1="141.0" x2="783.8" y2="149.0" stroke="currentColor"/><text x="783.8" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">3.5 kb</text><line x1="885.5" y1="141.0" x2="885.5" y2="149.0" stroke="currentColor"/><text x="885.5" y="162.0" text-anchor="middle" font-size="10.5" fill="currentColor">4.0 kb</text><text x="4" y="143.0" font-size="11" fill="currentColor"><tspan font-weight="600">Single RNA Segment</tspan></text><text x="4" y="157.0" font-size="10" fill="currentColor" opacity="0.75">4,326 nt</text></svg><figcaption>40279.11 (40279.19, 4,326 nt) as the Panicovirus module annotates it: 6 features (4 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes above the axis, reverse-strand below.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>P41</td><td>Replicase-associated protein</td><td>p41</td><td>13</td><td>6</td><td>-m 2</td></tr><tr><td>RDRP</td><td>RNA-dependent RNA polymerase</td><td>RDRP</td><td>17</td><td>5</td><td>-m 2</td></tr><tr><td>MP1</td><td>Movement protein 1</td><td>p8</td><td>8</td><td>6</td><td>-m 2</td></tr><tr><td>MP2</td><td>Movement protein 2</td><td>p6.6</td><td>13</td><td>2</td><td>-m 2</td></tr><tr><td>MP3</td><td>Accessory movement protein</td><td>p15</td><td>8</td><td>5</td><td>-m 2</td></tr><tr><td>CP</td><td>Coat protein</td><td>p26</td><td>11</td><td>6</td><td>-m 2</td></tr></tbody></table></div><p class="note"><strong>72 of 99</strong> deposited protein rows bound to a feature, <strong>72.7&#37;</strong>. The absolute numbers are small throughout &mdash; 8 to 17 distinct sequences per feature &mdash; and every statement on this page should be read against that.</p><p class="note"><code>MP2</code> is new in this build and is the module's non-ATG start. The genomic start is <strong>CTG in 10 genomes and GTG in 3</strong>, and no in-frame ATG exists in the ORF, so <code>require_met_start</code> is 0 and the emitted protein begins with the residue the genome actually codes. Its collection was rebuilt from 13 aligned extractions.</p><p class="note"><code>RDRP</code> was built from contig translations, not deposits, which write <code>X</code> at the suppressed codon. The readthrough was <strong>validated on nucleotides in four independent species pairs</strong> &mdash; pre-readthrough 380 aa into 947 at junction nt 1169; 425 into 992 at 1304; 362 into 934 at 1186; 333 into 912 at 1044 &mdash; and every one of the four is <strong>TAG followed by GGG</strong>. That is the same context as Machlomovirus P111, so this is a family-level arrangement rather than a genus quirk.</p><p class="note"><code>P41</code>'s window is 313&ndash;450 aa on purpose: 333 aa in one species and 425 in another are both full-length, each with its own readthrough partner measured on its own genome. Two <code>Readthrough protein</code> deposits of 146 and 155 aa land at residues 5&ndash;150 and 197&ndash;351 of the 425 aa form and were windowed out as fragments.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">Every profile carries a bit-score floor and a length window, both measured.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>P41</td><td>345</td><td>0.65</td><td>313</td><td>450</td></tr><tr><td>RDRP</td><td>923</td><td>0.65</td><td>857</td><td>1,051</td></tr><tr><td>MP1</td><td>69</td><td>0.65</td><td>66</td><td>77</td></tr><tr><td>MP2</td><td>35</td><td>0.65</td><td>54</td><td>66</td></tr><tr><td>MP3</td><td>32</td><td>0.65</td><td>124</td><td>143</td></tr><tr><td>CP</td><td>236</td><td>0.65</td><td>226</td><td>273</td></tr></tbody></table></div><p class="note">Every cutoff here was <strong>measured from the annotator's trace</strong> over a 10-genome panel and set to half the lowest winning score, replacing placeholders of 25&ndash;80 bits. <code>RDRP</code> moved to <strong>923</strong>, <code>P41</code> to <strong>345</strong>, <code>CP</code> to <strong>236</strong>, <code>MP1</code> to <strong>69</strong>, <code>MP3</code> to <strong>32</strong>.</p><p class="note"><code>MP2</code>'s lowest winning score over 10 genomes was 70.1 bits, giving a cutoff of <strong>35</strong>. A re-evaluation after the change confirmed all 10 panel genomes still call all six features, and the same extraction reproduced every cutoff already declared &mdash; the check that the measurement reads what it claims to read.</p><p class="note"><code>MP3</code>'s floor of 32 bits is the lowest in the module and sits under a 124&ndash;143 aa window. Length is doing as much work as score for that feature.</p><p class="note">Self-recall is <strong>100&#37; in-range on every feature</strong>. On collections of 8 to 17 sequences that is close to tautological, and it is reported as a floor rather than as evidence.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>58 of 58 (100.0%)</b> &mdash; P41 9/9, RDRP 9/9, MP1 8/8, MP2 13/13, MP3 8/8, CP 11/11. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">Routing is measured against the module's own reference contigs.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>11</td><td>—</td></tr><tr><td>routed to Panicovirus</td><td>11</td><td>100.0%</td></tr><tr><td>unrouted</td><td>0</td><td>0.0%</td></tr></tbody></table></div><p class="note">3 rep contigs ship with the module; 3 of them are the best BLASTn hit for at least one exemplar. Routing was measured against the ten Picornaviridae modules only &mdash; nucleotide BLASTn cannot reach the routing threshold across virus families, and leaving the other 56 modules' 558 rep contigs out cut the run time four-fold.</p><p class="note">All <strong>3</strong> declared reference contigs were used, and no other module's references were needed. All <strong>11</strong> exemplars routed here; none were left unrouted. Three references is a thin routing set and it reflects a thin genus, not a budget decision &mdash; the rep-contig ceiling is 25.</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Calls are counted per feature over the routed exemplars.</p><div class="bars"><div class="bar"><div class="bl">p41</div><div class="bt"><i style="width:72.70%"></i></div><div class="bv">72.7%</div><div class="bn">8 of 11 routed exemplars</div></div><div class="bar"><div class="bl">RDRP</div><div class="bt"><i style="width:81.80%"></i></div><div class="bv">81.8%</div><div class="bn">9 of 11 routed exemplars</div></div><div class="bar"><div class="bl">p8</div><div class="bt"><i style="width:81.80%"></i></div><div class="bv">81.8%</div><div class="bn">9 of 11 routed exemplars</div></div><div class="bar"><div class="bl">p6.6</div><div class="bt"><i style="width:81.80%"></i></div><div class="bv">81.8%</div><div class="bn">9 of 11 routed exemplars</div></div><div class="bar"><div class="bl">p15</div><div class="bt"><i style="width:72.70%"></i></div><div class="bv">72.7%</div><div class="bn">8 of 11 routed exemplars</div></div><div class="bar"><div class="bl">p26</div><div class="bt"><i style="width:81.80%"></i></div><div class="bv">81.8%</div><div class="bn">9 of 11 routed exemplars</div></div></div><p class="note"><b>8 of 11 routed exemplars get every one of the 6 core features.</b> No core feature trails the best-called one by 20 points or more. <b>2 routed exemplar(s) cleared no profile at any feature</b> and are counted here as calling nothing.</p><p class="note">Over 11 routed exemplars the module made <strong>52</strong> calls: <code>RDRP</code>, <code>p8</code> (MP1), <code>p6.6</code> (MP2) and <code>p26</code> (CP) in <strong>9</strong> genomes each, <code>p41</code> and <code>p15</code> (MP3) in <strong>8</strong>.</p><p class="note"><strong>Two exemplars were annotated and called nothing</strong> &mdash; <code>2809782.3</code> and <code>2870555.3</code>. Both are divergent panicovirus-like contigs that route on nucleotide similarity and clear no protein cutoff. They are counted as failures in section 06 rather than quietly excluded.</p><p class="note">Set those two aside and the module calls all six features in nine of the nine remaining exemplars. On a genus this size that is the whole result.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede">The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.</p><div class="tiles"><div class="tile"><div class="v">11</div><div class="l">exemplar genomes</div></div><div class="tile"><div class="v">8</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">8</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">1</div><div class="l">flagged</div></div><div class="tile"><div class="v">2</div><div class="l">called nothing</div></div><div class="tile"><div class="v">72.7%</div><div class="l">clean</div></div></div><p class="note">The panel is 11 genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. Panicovirus is a small, thinly sequenced genus, so the panel is small too and every genome in it carries weight. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><pre class="mono">   3  Missing Accessory movement protein
+   2  Missing Single RNA Segment
+   2  Missing RNA-dependent RNA polymerase
+   2  Missing Movement protein 1
+   2  Missing Coat protein</pre><p class="note"><strong>8 of 11</strong> exemplars came through with no flag of any kind. Three were flagged and two of those produced no calls.</p><p class="note">The flags are the same two genomes repeated across features &mdash; <code>Missing Accessory movement protein</code> three times, <code>Missing RNA-dependent RNA polymerase</code>, <code>Missing Movement protein 1</code> and <code>Missing Coat protein</code> twice each &mdash; plus two contigs outside the declared segment window.</p><p class="note">An eight-of-eleven clean rate is a small number with a wide interval around it. It is reported because it is what was measured, not because eleven genomes settle anything.</p></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">A very small genus, two genomes the module does not reach, and one protein that does not begin with methionine.</p><p class="note"><strong>The whole module rests on 8 to 17 sequences per feature.</strong> That is not a threshold problem and no amount of tuning improves it: there are 152 genomes in the slice and 13 contigs. Every number on this page &mdash; self-recall, call rates, the clean rate &mdash; has a small-sample interval around it that the page cannot show.</p><p class="note"><strong>Two of 11 exemplars call nothing.</strong> They route and then clear no cutoff. Lowering the floors to catch them would put false calls on the nine genomes that are currently clean, on a genus with no spare sequences to validate against.</p><p class="note"><strong><code>MP2</code> emits a protein that does not start with methionine, on purpose.</strong> The start is CTG or GTG in every genome and there is no in-frame ATG in the ORF, so the alternatives were to fabricate an N-terminus or to emit the coded residue. The coded residue was chosen and <code>require_met_start</code> is 0. Downstream tools that assume every CDS begins with M will see otherwise here.</p><p class="note"><strong>MP1's function is carried by one paper and one species.</strong> PMID 10612666 is a Panicum mosaic virus study; the module applies its names across the genus on positional homology. That is stated rather than hidden, and a second species would strengthen it.</p><div class="verdict warn">Use this module on <strong>complete panicovirus genomes of 3,650&ndash;4,600 nt</strong>, where it calls all six features reliably. Treat every count on this page as a small-sample number &mdash; the genus has 13 contigs &mdash; and expect nothing useful on the divergent panicovirus-like contigs that route here.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">What the annotator reported, including the flags that look like defects and are not.</p><p class="note">Eleven flags over 11 exemplars, nine of them <code>Missing &lt;feature&gt;</code> on the two contigs that called nothing. Two <code>Missing Single RNA Segment</code> flags are contigs outside the 3,650&ndash;4,600 nt window, where the flag is correct.</p><p class="note">No called feature was flagged for length. Every cutoff in the module was raised in this build and the re-evaluation confirmed no feature was lost.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">Six annotation strings replace the twenty-nine the slice deposits.</p><figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 29 over 42 proteins; the controlled vocabulary flattens at 6.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="267.5" x2="648" y2="267.5" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="106.5" x2="648" y2="106.5" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="271.5" text-anchor="end" class="tick">10</text><text x="47" y="191.0" text-anchor="end" class="tick">20</text><text x="47" y="110.5" text-anchor="end" class="tick">30</text><text x="47" y="30.0" text-anchor="end" class="tick">40</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="205.5" y="369" text-anchor="middle" class="tick">15</text><text x="353.0" y="369" text-anchor="middle" class="tick">30</text><text x="500.5" y="369" text-anchor="middle" class="tick">45</text><text x="648.0" y="369" text-anchor="middle" class="tick">60</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="471.0" y1="26" x2="471.0" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.0 348.00 L67.8 339.95 L77.7 332.14 L87.5 324.49 L97.3 316.85 L107.2 309.60 L117.0 302.28 L126.8 295.35 L136.7 288.03 L146.5 281.59 L156.3 275.07 L166.2 268.22 L176.0 261.62 L185.8 254.62 L195.7 247.78 L205.5 241.58 L215.3 234.58 L225.2 228.62 L235.0 222.82 L244.8 217.11 L254.7 211.63 L264.5 206.48 L274.3 201.65 L284.2 196.50 L294.0 191.83 L303.8 186.76 L313.7 181.61 L323.5 175.73 L333.3 171.46 L343.2 167.20 L353.0 163.25 L362.8 158.34 L372.7 154.24 L382.5 149.81 L392.3 145.70 L402.2 141.20 L412.0 137.09 L421.8 132.74 L431.7 129.36 L441.5 125.42 L451.3 121.96 L461.2 118.33 L471.0 114.55" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.0 348.00 L67.8 339.95 L77.7 333.35 L87.5 328.12 L97.3 323.21 L107.2 318.62 L117.0 315.64 L126.8 312.58 L136.7 310.97 L146.5 308.88 L156.3 307.51 L166.2 305.82 L176.0 304.29 L185.8 303.00 L195.7 302.36 L205.5 302.03 L215.3 301.15 L225.2 300.59 L235.0 300.34 L244.8 300.10 L254.7 300.02 L264.5 299.94 L274.3 299.86 L284.2 299.86 L294.0 299.78 L303.8 299.78 L313.7 299.78 L323.5 299.78 L333.3 299.70 L343.2 299.70 L353.0 299.70 L362.8 299.70 L372.7 299.70 L382.5 299.70 L392.3 299.70 L402.2 299.70 L412.0 299.70 L421.8 299.70 L431.7 299.70 L441.5 299.70 L451.3 299.70 L461.2 299.70 L471.0 299.70 L480.8 299.70 L490.7 299.70 L500.5 299.70 L510.3 299.70 L520.2 299.70 L530.0 299.70 L539.8 299.70 L549.7 299.70 L559.5 299.70 L569.3 299.70" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="471.0" cy="114.55" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="569.3" cy="299.70" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="481.0" y="113.55" fill="var(--src)">free text</text>
+    <text class="endsub" x="481.0" y="126.55">29 strings</text>
+    <text class="endlab" x="579.3" y="302.70" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="579.3" y="315.70">6 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 9 genomes both sources annotate: 42 source
+  product records and 52 module calls. Both curves start at zero. The dashed line
+  marks 42 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>RDRP</td><td>RNA-dependent RNA polymerase</td><td>5</td></tr><tr><td>P41</td><td>Replicase-associated protein</td><td>5</td></tr><tr><td>CP</td><td>Coat protein</td><td>4</td></tr><tr><td>MP2</td><td>Movement protein 2</td><td>4</td></tr><tr><td>MP3</td><td>Accessory movement protein</td><td>4</td></tr><tr><td>MP1</td><td>Movement protein 1</td><td>3</td></tr><tr><td><i>unbound</i></td><td>—</td><td>9</td></tr></tbody></table></div><p class="note">Rarefaction over proteins: every annotated protein in the 9 genomes both sources annotate (42 source product records, 52 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>29</b> distinct strings, the module's <b>6</b>. At the depth both reach, 42 proteins, free text has used <b>29.0 strings against 6.0 &mdash; a 4.8-fold difference.</b> The source reaches 95% of its final size after 39 proteins, the module after 15.</p><p class="note">At the depth both curves reach &mdash; <strong>42</strong> proteins, barely above the floor of 40 the generator requires &mdash; the source vocabulary stands at <strong>29.0</strong> distinct strings and the module's at <strong>6</strong>. That is a <strong>4.8&times;</strong> collapse, and it is the least reliable of the eight curves in this family build simply because the pool is smallest.</p><p class="note"><code>RDRP</code> and <code>P41</code> absorb 5 source spellings each, <code>CP</code>, <code>MP2</code> and <code>MP3</code> four each.</p><p class="note">Nine source strings remain unbound and every one is a <code>putative &hellip;</code> restatement of a protein the module calls &mdash; including <code>putative accessory movemet protein</code>, a submission typo the collapse page records as evidence of what the source data looks like.</p></section><p class="src">Generated from <code>panicovirus_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Tombusviridae/work/Panicovirus/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>

@@ -1,0 +1,11 @@
+{
+  "_why": "Both pairs are same-frame stop-codon readthrough products, measured on the nucleotides of genome 12138.100 and therefore nested by construction: the short form is an exact prefix of the long one and no identity test can separate them. Evidence is independent of this audit.",
+  "pairs": [
+    ["P50", "P111"],
+    ["P7A", "P31"]
+  ],
+  "_evidence": {
+    "P50/P111": "P50 is an exact 438-residue prefix of P111 in every genome depositing both. tblastn of each against its own genome gives ONE HSP each, both starting nt 140, both frame 2. Junction codon nt 1454-1456 = TAG (amber), followed by sense codons GGG TGT. Lengths are disjoint: 438 vs 965.",
+    "P7A/P31": "P7A is an exact 68-residue prefix of P31; both HSPs begin at nt 2998 in frame 1. Junction codon nt 3202-3204 = TGA (opal), followed by sense codons GCT GGA. Lengths are disjoint: 68 vs 279."
+  }
+}

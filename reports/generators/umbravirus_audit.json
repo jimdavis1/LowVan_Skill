@@ -1,0 +1,472 @@
+{
+ "title": "Umbravirus Coverage Audit",
+ "eyebrow": "LowVan &middot; Umbravirus module &middot; 23 December 2026",
+ "h1": "Umbravirus",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "headline_tiles": [
+  [
+   "4",
+   "features"
+  ],
+  [
+   "51",
+   "PSSMs"
+  ],
+  [
+   "40/40",
+   "exemplars routed"
+  ],
+  [
+   "82.5%",
+   "exemplar genomes genuinely clean"
+  ],
+  [
+   "7.7×",
+   "string collapse"
+  ],
+  [
+   "9.4×",
+   "vocabulary collapse at equal proteins sampled"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "One positive-sense RNA and no capsid: umbraviruses borrow a coat protein from a helper virus, so the module declares four features and none of them is a capsid.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "The module covers <strong>Umbravirus</strong>, a genus of <strong>Tombusviridae</strong>. The dump slice holds <strong>342</strong> genomes across <strong>55</strong> distinct taxa. Four features are declared behind <strong>51</strong> profiles."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count"
+     ],
+     "rows": [
+      [
+       "genomes in the BV-BRC protein dump",
+       "342"
+      ],
+      [
+       "protein features",
+       "816"
+      ],
+      [
+       "unique sequences",
+       "675"
+      ],
+      [
+       "genomes with a contig ≥ 5 kb",
+       "156"
+      ],
+      [
+       "species",
+       "55"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,600</strong>&ndash;<strong>4,900</strong> nt. Gene order is ORF1, the frameshift fusion RDRP that begins at ORF1's own start, then ORF3 and ORF4 overlapping each other out of frame."
+    },
+    {
+     "type": "prose",
+     "html": "<code>RDRP</code> is not an ordinary coding sequence. It is the <strong>&minus;1 ribosomal frameshift fusion</strong> of ORF1 and ORF2, declared <code>special: transcript_edit</code> with a nucleotide reference set and no PSSM &mdash; exactly as the sister genus Dianthovirus declares P88. The shift was measured and not assumed: each deposited fusion protein was walked codon by codon against its own contig from ORF1's start, and <strong>96 of the 125</strong> genomes carrying a fusion deposit are reconstructed exactly."
+    },
+    {
+     "type": "figure",
+     "from": "umbravirus-genome-map.svg"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "collection",
+      "profiles",
+      "departures"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       "Replication-associated protein",
+       "ORF1",
+       "111",
+       "21",
+       "-m 2"
+      ],
+      [
+       "RDRP",
+       "RNA-dependent RNA polymerase",
+       "RDRP",
+       "0",
+       "— (special)",
+       "—"
+      ],
+      [
+       "ORF3",
+       "Long-distance movement protein",
+       "ORF3",
+       "120",
+       "16",
+       "-m 2"
+      ],
+      [
+       "ORF4",
+       "Cell-to-cell movement protein",
+       "ORF4",
+       "98",
+       "14",
+       "-m 2"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "<strong>340 of 816</strong> deposited protein rows bound to a feature, <strong>41.7&#37;</strong> &mdash; the lowest in the family build after Tombusvirus, and for a specific reason: the two largest unbound blocks are a second spelling of <code>RNA-dependent RNA polymerase</code> (169 rows) and <code>hypothetical protein</code> (145). The polymerase here is a frameshift fusion called by nucleotide reference, so its deposits have no profile-backed bin to fall into."
+    },
+    {
+     "type": "prose",
+     "html": "<strong><code>ORF3</code> and <code>ORF4</code> cannot be separated by length.</strong> ORF3 runs 230&ndash;276 aa and ORF4 235&ndash;279 &mdash; they overlap almost completely. The collections were seeded from the strings, which are specific where present, and then deepened from the contigs by reference, where <em>position</em> does separate them: ORF3 begins 16&ndash;136 nt before ORF4 and in a different frame."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>ORF4 starts inside ORF3, out of frame, in every genome mapped</strong> &mdash; a separate gene, not a fragment. All 115 contig extractions for ORF4 came back at methionine offset +0, the cleanest of the three profile-backed features."
+    },
+    {
+     "type": "prose",
+     "html": "<code>ORF1</code> needed a Groundnut rosette virus reference of its own: against the other species its aligned start sat six codons off in 4 of 7 genomes, and adding a 282 aa Groundnut rosette ORF1 moved every genome to offset +0 in 97 of 101 extractions. That is the difference between a correct N-terminus and six fabricated residues."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "Every profile carries a bit-score floor and a length window, both measured.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bit_cutoff",
+      "coverage_cutoff",
+      "min_len",
+      "max_len"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       "232",
+       "0.65",
+       "263",
+       "365"
+      ],
+      [
+       "RDRP",
+       "—",
+       "—",
+       "800",
+       "910"
+      ],
+      [
+       "ORF3",
+       "127",
+       "0.65",
+       "216",
+       "295"
+      ],
+      [
+       "ORF4",
+       "225",
+       "0.65",
+       "220",
+       "295"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Cutoffs follow the <strong>half-lowest-winning-score</strong> rule: <strong>232</strong> bits on <code>ORF1</code>, <strong>225</strong> on <code>ORF4</code> and <strong>127</strong> on <code>ORF3</code>."
+    },
+    {
+     "type": "prose",
+     "html": "<code>RDRP</code> carries no bit cutoff at all. It is called by the transcript-editing program against a nucleotide reference set, and its 800&ndash;910 aa window is the only length constraint on it."
+    },
+    {
+     "type": "prose",
+     "html": "<code>ORF3</code>'s lower floor is deliberate. It is the feature whose window overlaps ORF4's almost entirely, so score is the only thing separating them and the floor is set where the measurement puts it rather than where symmetry would."
+    },
+    {
+     "type": "prose",
+     "html": "Self-recall is <strong>100&#37; in-range</strong> on the three profile-backed features. That is a floor, not a validation."
+    },
+    {
+     "type": "verdict",
+     "kind": "ok",
+     "html": "Self-recall against each feature's own in-range collection: <b>297 of 297 (100.0%)</b> &mdash; ORF1 93/93, ORF3 112/112, ORF4 92/92. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "Routing is measured against the module's own reference contigs.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count",
+      "%"
+     ],
+     "rows": [
+      [
+       "genomes ≥ 5 kb, clustered at 95% nucleotide identity",
+       "40",
+       "—"
+      ],
+      [
+       "routed to Umbravirus",
+       "40",
+       "100.0%"
+      ],
+      [
+       "unrouted",
+       "0",
+       "0.0%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "18 rep contigs ship with the module; 17 of them are the best BLASTn hit for at least one exemplar. Routing was measured against the ten Picornaviridae modules only &mdash; nucleotide BLASTn cannot reach the routing threshold across virus families, and leaving the other 56 modules' 558 rep contigs out cut the run time four-fold."
+    },
+    {
+     "type": "prose",
+     "html": "Seventeen of the <strong>18</strong> declared reference contigs were used, and no other module's references were needed. All <strong>40</strong> exemplars routed here; none were left unrouted."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "Calls are counted per feature over the routed exemplars.",
+   "blocks": [
+    {
+     "type": "bars",
+     "rows": [
+      [
+       "ORF1",
+       "90.0",
+       90.0,
+       "36 of 40 routed exemplars"
+      ],
+      [
+       "RDRP",
+       "77.5",
+       77.5,
+       "31 of 40 routed exemplars"
+      ],
+      [
+       "ORF3",
+       "87.5",
+       87.5,
+       "35 of 40 routed exemplars"
+      ],
+      [
+       "ORF4",
+       "92.5",
+       92.5,
+       "37 of 40 routed exemplars"
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "type": "prose",
+     "html": "<b>34 of 40 routed exemplars get every one of the 3 core features.</b> No core feature trails the best-called one by 20 points or more. <b>3 routed exemplar(s) cleared no profile at any feature</b> and are counted here as calling nothing. Excluded from that count: RDRP &mdash; called by an external program and absent from this table, or a protein part of the genus does not encode."
+    },
+    {
+     "type": "prose",
+     "html": "Over 40 routed exemplars the module made <strong>108</strong> PSSM calls and <strong>31</strong> transcript-edited calls: <code>ORF4</code> in <strong>37</strong> genomes, <code>ORF1</code> in <strong>36</strong>, <code>ORF3</code> in <strong>35</strong> and the frameshift fusion <code>RDRP</code> in <strong>31</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The fusion is called in 31 of 40.</strong> It is called by nucleotide reference, so a genome whose junction region is divergent is missed rather than mis-called &mdash; the failure mode is silence, which is the right one for a feature whose whole point is a precise frame change."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Three exemplars were annotated and called nothing</strong> &mdash; <code>2804712.4</code>, <code>2804712.5</code> and <code>2908239.3</code>. They are counted as failures in section 06 rather than quietly excluded."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "40",
+       "exemplar genomes"
+      ],
+      [
+       "33",
+       "no genome/contig flags"
+      ],
+      [
+       "33",
+       "genuinely clean"
+      ],
+      [
+       "4",
+       "flagged"
+      ],
+      [
+       "3",
+       "called nothing"
+      ],
+      [
+       "82.5%",
+       "clean"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The panel is 40 genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. It is not held out in the strict sense &mdash; the module's own reference contigs are among the 570 &mdash; but it is weighted away from the densely deposited isolates and towards the divergent relatives that route here. <i>Genuinely clean</i> means no genome, contig or feature flag at all."
+    },
+    {
+     "type": "pre",
+     "text": "   5  Missing Long-distance movement protein\n   4  Missing Replication-associated protein\n   3  Missing Single RNA Segment\n   3  Missing Cell-to-cell movement protein\n   1  Feature is too short"
+    },
+    {
+     "type": "prose",
+     "html": "<strong>33 of 40</strong> exemplars came through with no flag of any kind. Seven were flagged and three of those called nothing."
+    },
+    {
+     "type": "prose",
+     "html": "The flags are few and spread thin: <code>Missing Long-distance movement protein</code> five times, <code>Missing Replication-associated protein</code> four, <code>Missing Cell-to-cell movement protein</code> three, three contigs outside the declared segment window, and one feature too short."
+    },
+    {
+     "type": "prose",
+     "html": "There is no concentration on any one feature, which is what a module looks like when its failures are whole divergent genomes rather than one weak profile."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "No capsid to call, a fusion that is silent when divergent, and two genes that only position can tell apart.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>The module cannot call a coat protein, because umbraviruses do not encode one.</strong> They are dependent on a helper luteovirid for encapsidation. A reader comparing this module's four features with the five or six of its sister genera should not read the difference as missing coverage &mdash; there is no capsid gene in the genome to find."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The frameshift fusion is called in 31 of 40 exemplars and fails silently.</strong> Because it is called against nucleotide references rather than a profile, a genome whose junction is divergent produces no fusion call at all rather than a wrong one. The nine genomes without it are a reach limit of the reference set, and the fix is more references, not a lower threshold &mdash; there is no threshold to lower."
+    },
+    {
+     "type": "prose",
+     "html": "<strong><code>ORF3</code> and <code>ORF4</code> are separated by position, not by sequence length, and that dependency is load-bearing.</strong> Their windows overlap at 230&ndash;276 against 235&ndash;279 aa. If a genome's gene order is rearranged or its contig is partial at that point, the two can only be told apart by score, and the module gives no guarantee it will do so correctly on such a genome."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Three of 40 exemplars call nothing.</strong> They route and then clear no cutoff; the module's reach stops short of them."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Use this module on <strong>complete umbravirus genomes of 3,600&ndash;4,900 nt</strong>, where it calls its three proteins in 35&ndash;37 of 40 and the frameshift fusion in 31. It will never report a coat protein, because the genome does not carry one. Where a contig is partial across the <code>ORF3</code>/<code>ORF4</code> overlap, treat the assignment between those two as unverified."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "What the annotator reported, including the flags that look like defects and are not.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "Sixteen flags over 40 exemplars, twelve of them <code>Missing &lt;feature&gt;</code> concentrated on the three genomes that called nothing. Three <code>Missing Single RNA Segment</code> flags are contigs outside the 3,600&ndash;4,900 nt window, where the flag is correct."
+    },
+    {
+     "type": "prose",
+     "html": "One <code>Feature is too short</code> flag is the only length complaint on 139 calls."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "Four annotation strings replace the thirty-nine the slice deposits.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "umbravirus-vocabulary-saturation.html"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation string",
+      "source strings absorbed"
+     ],
+     "rows": [
+      [
+       "ORF1",
+       "Replication-associated protein",
+       "9"
+      ],
+      [
+       "ORF3",
+       "Long-distance movement protein",
+       "7"
+      ],
+      [
+       "ORF4",
+       "Cell-to-cell movement protein",
+       "7"
+      ],
+      [
+       "<i>unbound</i>",
+       "—",
+       "52"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Rarefaction over proteins: every annotated protein in the 36 genomes both sources annotate (142 source product records, 135 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>39</b> distinct strings, the module's <b>4</b>. At the depth both reach, 135 proteins, free text has used <b>37.8 strings against 4.0 &mdash; a 9.4-fold difference.</b> The source reaches 95% of its final size after 130 proteins, the module after 11."
+    },
+    {
+     "type": "prose",
+     "html": "At the depth both curves reach &mdash; <strong>135</strong> proteins &mdash; the source vocabulary stands at <strong>37.8</strong> distinct strings and the module's at <strong>4</strong>. That is a <strong>9.5&times;</strong> collapse measured at equal depth; the module's curve is flat from about 11 proteins and the source's has no knee below 130."
+    },
+    {
+     "type": "prose",
+     "html": "<code>ORF1</code> absorbs 9 source spellings, <code>ORF3</code> and <code>ORF4</code> 7 each."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Fifty-two source strings remain unbound</strong>, and 314 of the 476 unbound rows are two strings: <code>RNA-dependent RNA polymerase</code> and <code>hypothetical protein</code>. The first is the frameshift fusion, which the module calls by a different route and which therefore has no profile-backed bin to bind to &mdash; the low bound fraction here is an artefact of how that feature is declared, not a gap in what is annotated."
+    }
+   ]
+  }
+ ],
+ "source_note": "Generated from <code>umbravirus_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Tombusviridae/work/Umbravirus/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator."
+}

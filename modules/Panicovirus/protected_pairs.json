@@ -1,0 +1,9 @@
+{
+  "_why": "P41 is an exact prefix of RDRP: the amber TAG that ends P41 is read through to give RDRP, validated on nucleotides in four species/pairs (380->947, 425->992, 362->934, 333->912), each one tblastn HSP from the same start in the same frame with a stop codon exactly at the short form's end. The bin audit must not merge them.",
+  "pairs": [
+    [
+      "P41",
+      "RDRP"
+    ]
+  ]
+}

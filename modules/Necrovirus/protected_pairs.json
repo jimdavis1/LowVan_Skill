@@ -1,0 +1,9 @@
+{
+ "_why": "P23 is an exact prefix of P82 (amber readthrough, same start, same frame, TAG in all 68 genomes). That nesting is measured on nucleotides and is genome architecture; the bin audit must not merge them. The former P52:P82 pair was removed when P52 was dropped (see features.json history and DECISIONS_FOR_JIM T24).",
+ "pairs": [
+  [
+   "P23",
+   "P82"
+  ]
+ ]
+}

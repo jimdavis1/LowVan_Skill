@@ -1,0 +1,234 @@
+{
+ "Luteovirus": {
+  "close_genomes": {
+   "Luteovirus.1.dna": {
+    "genome_ids": "2169986.120.con.0001",
+    "genome_name": "Barley yellow dwarf virus-PAV 06JN2"
+   },
+   "Luteovirus.10.dna": {
+    "genome_ids": "2734354.3.con.0001",
+    "genome_name": "red clover-associated luteovirus HZ8"
+   },
+   "Luteovirus.11.dna": {
+    "genome_ids": "2974072.6.con.0001",
+    "genome_name": "Mume associated luteovirus XJYX-S5"
+   },
+   "Luteovirus.12.dna": {
+    "genome_ids": "474454.25.con.0001",
+    "genome_name": "Rose spring dwarf-associated virus YJ5"
+   },
+   "Luteovirus.13.dna": {
+    "genome_ids": "2054409.3.con.0001",
+    "genome_name": "Luteovirus sociomali A68"
+   },
+   "Luteovirus.14.dna": {
+    "genome_ids": "2169988.7.con.0001",
+    "genome_name": "Barley yellow dwarf virus-kerIII K460"
+   },
+   "Luteovirus.15.dna": {
+    "genome_ids": "12037.159.con.0001",
+    "genome_name": "Barley yellow dwarf virus 19QXW1"
+   },
+   "Luteovirus.16.dna": {
+    "genome_ids": "2738459.3.con.0001",
+    "genome_name": "Almond luteovirus 1 Tk1"
+   },
+   "Luteovirus.17.dna": {
+    "genome_ids": "2738912.3.con.0001",
+    "genome_name": "Kummerowia striata luteovirus pt119-phy-10"
+   },
+   "Luteovirus.18.dna": {
+    "genome_ids": "2940821.3.con.0001",
+    "genome_name": "Flumine luteovirus 3 CMF1_DN41860_c2_g1_i1"
+   },
+   "Luteovirus.2.dna": {
+    "genome_ids": "12049.206.con.0001",
+    "genome_name": "Soybean dwarf virus MD6-Y"
+   },
+   "Luteovirus.3.dna": {
+    "genome_ids": "2169985.207.con.0001",
+    "genome_name": "Barley yellow dwarf virus-PAS BYDV-PAS-OH2"
+   },
+   "Luteovirus.4.dna": {
+    "genome_ids": "2006498.42.con.0001",
+    "genome_name": "Peach associated luteovirus XJ04"
+   },
+   "Luteovirus.5.dna": {
+    "genome_ids": "2170544.47.con.0001",
+    "genome_name": "Apple luteovirus 1 BC85"
+   },
+   "Luteovirus.6.dna": {
+    "genome_ids": "12041.70.con.0001",
+    "genome_name": "Bean leafroll virus ZM1_NX3"
+   },
+   "Luteovirus.7.dna": {
+    "genome_ids": "2560614.46.con.0001",
+    "genome_name": "Nectarine stem pitting associated virus CZ"
+   },
+   "Luteovirus.8.dna": {
+    "genome_ids": "3034127.3.con.0001",
+    "genome_name": "Blueberry virus L J1"
+   },
+   "Luteovirus.9.dna": {
+    "genome_ids": "2169987.24.con.0001",
+    "genome_name": "Barley yellow dwarf virus-kerII K465"
+   }
+  },
+  "features": {
+   "CP": {
+    "PMID_claude_generated": [
+     "3399386"
+    ],
+    "_note": "553 deposits cut from strings, deepened from the contigs. The most completely deposited feature of the genus. It is the amber-readthrough partner of CPRT and the outer gene of the CP/MP nested pair, so copy_num is decided on CP rather than MP. max_len widened to 224 and two 220 aa members restored: Rose spring dwarf-associated virus deposits 'coat protein P3' at 220 aa in both of its complete genomes (474454.4, 474454.25), and the collection window of 180-215 had dropped them. The 125 aa deposits of that species are partial.",
+    "anno": "Coat protein",
+    "bit_cutoff": 174,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "CP",
+    "kmers": 1,
+    "max_len": 233,
+    "min_len": 172,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "CPRT": {
+    "PMID_claude_generated": [
+     "3399386"
+    ],
+    "_note": "AMBER READTHROUGH of CP, built by extract_readthrough.py from the deepened CP references rather than cut from deposits, because the deposits write X at the suppressed codon and AMB_MAX=0 drops them. Measured on the contigs: taking every genome with a CP deposit and a CP-readthrough deposit that begins with it and writes X at the junction, the codon at the readthrough column is TAG in 271 of 271, followed by GTAGAC (223) or GTAGAG (36). Of 327 such pairs 326 write X and the single committing deposit says M, which no amber suppressor inserts, so the residue is NOT measurable here; Y is carried from Carmovirus (DECISIONS_FOR_JIM.md T10, T11). REBUILT 22 Dec with --min 500 --max 760: the first extraction used 600-740 and so held NOT ONE member from Nectarine stem pitting associated virus or Blueberry virus L, whose CP-RTD is deposited at 526-527 and 531 aa against the genus's 606-725. The annotator was calling them anyway, at 284 and 336 bits, which is how they were found -- as out-of-window calls when the cutoffs were measured. 250 -> 271 references. The suppressed codon is TAG in 258 and TGA in 13, and the 13 are not scattered: they are Nectarine stem pitting (12) and Rose spring dwarf-associated virus (3, one of them the 220 aa CP genome). So the genus reads through an amber stop and those two species read through an opal one -- one readthrough event with a species-level codon difference, not two events. T25 READTHROUGH: the 50K ORF 'translated by in-frame readthrough of the coat protein stop codon' (PMID 3399386). Collinear with CP, so modelled as an ordinary CDS feature.",
+    "anno": "Coat protein readthrough protein",
+    "bit_cutoff": 211,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "CP-RTD",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 768,
+    "min_len": 494,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP": {
+    "PMID_claude_generated": [
+     "3399386"
+    ],
+    "_note": "379 deposits cut from strings, deepened from the contigs. Nested in frame inside CP; declared separately because the deposits declare it separately and the length windows separate them (CP 180-215, MP 130-195). No copy_num -- it is the nested member of the pair. T25: the overlapping 17K ORF of PMID 3399386, expressed from a subgenomic mRNA.",
+    "anno": "Movement protein",
+    "bit_cutoff": 99,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "P4",
+    "kmers": 1,
+    "max_len": 200,
+    "min_len": 125,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P1": {
+    "PMID_claude_generated": [
+     "3399386"
+    ],
+    "_note": "197 deposits cut from strings, deepened from the 360 contigs. The 5'-proximal ORF1 product; it is the frameshift partner of RDRP, which begins with it and then diverges at residue 339-340. No literature citation: the PubMed connector is unauthenticated this session (T0), so the annotation says only what the position and the deposits support. T25: PMID 3399386 (Miller, Waterhouse & Gerlach 1988, Nucleic Acids Res 16:6097, doi 10.1093/nar/16.13.6097) is the BYDV-PAV genome: 5677 nt, five large ORFs, with the coat protein and the RdRp identified, a translational frameshift proposed for the polymerase, a 50K ORF translated by in-frame readthrough of the coat protein stop codon, and an overlapping 17K ORF plus a 3' 6.7K ORF expressed from subgenomic mRNAs. This is the genome-organisation reference for the whole module. Model-found via the PubMed connector, not curator-read.",
+    "anno": "Replication-associated protein",
+    "bit_cutoff": 92,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "P1",
+    "kmers": 1,
+    "max_len": 385,
+    "min_len": 308,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P3a": {
+    "PMID_claude_generated": [
+     "25946037"
+    ],
+    "_note": "24 members, split out of the pooled SMALL collection by GENE ORDER: these are the small ORFs that sit 5' of the coat protein. 45-53 aa. Named `Uncharacterized` on purpose: the deposits call it P3a / P3a protein / protein 3a, which is a position, not a function, and the PubMed connector is unauthenticated this session (T0) so no function can be cited. One PubMed-checked paper would change the anno and the gene_symbol note; nothing else. TESTED AND REVERTED: with require_met_start 0 + start_to_met 1 + upstream_ext 0 the call rate went 0% -> 95%, and annotating the 22 genomes that carry a P3a deposit showed 12 of 22 exact and 10 of 22 WRONG, every one of them in the same way -- the call begins one codon late, losing the true initiator, and start_to_met writes M onto the AAT that encodes the deposit's second residue (call MINYQILAGFGIGFIV vs deposit MNINYQILAGFGIGFI). Reverted to require_met_start 1. See T14. SECOND ATTEMPT, module-level not kit-level: the one-codon offset happened because the profile's first column was a Met the GENOME does not carry, so BLAST trimmed it. Rebuilt the collection with extract_by_ref --start-mode aligned, which takes the aligned start position itself rather than hunting a Met: 24 deposits -> 310 extractions, first residue T x187 (ACG), I x86 (ATA/ATT), V x31 (GTT), L x3, and one each P, F, S. Column 1 now matches the genome, so the alignment should anchor there and start_to_met should write M onto the TRUE start codon. The M-started deposits are kept in P3a.deposits_met.faa and are the validation set. RESULT: 12 of 22 -> 17 of 22 exact, and of the 5 remaining one is a deposit that is itself a fragment (2169986.745, whose deposit lacks the first three residues and which our call supplies). So 18 of 22 correct, 1 starting one codon early (2169987.25, ACA) and 3 one codon late (3048322.10/.12/.15, GCA). The residual cause is the same edge effect one level up: extract_by_ref aligns an M-started reference against a genome that has no M there, so for those clades the EXTRACTION also began one codon late and the profile's column 1 inherited it -- alignment 2.fa has A at column 1 for 4 members. Shipped with require_met_start 1 (0% calls) because 4 fabricated N-termini in 22 is still a fabricated N-terminus; the 310-member aligned collection and its profiles are installed and ready, so three JSON keys turn it on. | T23: require_met_start 0. Start is ACG (187), ATA (53), ATT (33) or GTT (31); NO in-frame ATG anywhere in the ORF in 310/310. Emitted protein begins T/I/V, the coded residue; RefSeq emits M via transl_except and we deliberately do not. Collection rebuilt from 304 aligned extractions after dropping 6 members whose starts (CCC/TTT/CTA/TCG/TTA) are not plausible initiators. T25 FIX: require_met_start was still 1 in this module JSON after the T23 rebuild, which silenced the feature completely -- 0 calls in the 22 Dec and 23 Dec family coverage audits despite 304 members and 7 profiles. P3a has NO in-frame ATG anywhere in the ORF (measured 310/310 non-AUG starts: ACG 187, ATA 53, ATT 33, GTT 31, plus singles), so a Met requirement can never be satisfied. Set to 0 per Jim 23 Dec: emit the actual coded residue.",
+    "anno": "Long-distance movement protein P3a",
+    "bit_cutoff": 25,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "P3a",
+    "kmers": 1,
+    "max_len": 56,
+    "min_len": 42,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P6": {
+    "PMID_claude_generated": [
+     "3399386"
+    ],
+    "_note": "156 members, median 41 aa. The small ORFs 3' of the readthrough were first pooled and then separated by POSITION measured against each genome's own CP start: P6 begins at delta 1790-2030 nt (median 1910) and P7 at 2300-2500 (median 2374). 36 members whose start fell outside the P6 window are parked in P6.outliers.position.faa -- a third small ORF at delta ~2060-2290 is visible there in two species, below the member floor and not declared. Two members with no contig, 68 and 83 aa against a bin median of 41, are in P6.outliers.nocontig.faa: unpositionable, so there is no evidence either way. Within-species length classes that share a start and stop early are clipped deposits of one gene, signed off in accept_lengths_Luteovirus.tsv. Uncharacterized on purpose: the deposits name it by position, and the PubMed connector is unauthenticated (T0). T25: the 3'-proximal 6.7K ORF of PMID 3399386. FUNCTION NOT ASSIGNED DELIBERATELY: PMID 22592264 (Liu et al. 2012, J Gen Virol 93:1825, doi 10.1099/vir.0.042135-0) reports RNA-silencing-suppressor activity for the P6 protein of BYDV-GAV and calls it 'the first report of RSS activity of the P6 protein in a member of the genus Luteovirus' -- but that is ONE species, while this bin holds 75 members spanning 26-74 aa across many species. One species' function is not a genus claim, so the annotation stays uncharacterized and the finding is recorded here instead.",
+    "anno": "Uncharacterized lineage-specific protein p6",
+    "bit_cutoff": 25,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "P6",
+    "kmers": 1,
+    "max_len": 82,
+    "min_len": 23,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P7": {
+    "_note": "24 members, median 69 aa, split out of the pooled small-ORF collection by POSITION: it begins at delta 2300-2500 nt from the CP start, about 460 nt downstream of P6. In 224578 the 31-aa and 69-aa members share a start (delta 2373 and 2374) and differ only in where they stop, so they are one gene clipped, not two. Uncharacterized for the same reason as P6 and P3a. T25: NO LITERATURE FOUND for a luteovirus P7. Calls on only 10 of 83 routed genomes. Left uncharacterized deliberately; it is not universal and carries no copy_num.",
+    "anno": "Uncharacterized lineage-specific protein p7",
+    "bit_cutoff": 59,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "P7",
+    "kmers": 1,
+    "max_len": 83,
+    "min_len": 29,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "RDRP": {
+    "PMID_claude_generated": [
+     "3399386"
+    ],
+    "_note": "The -1 ribosomal frameshift fusion of ORF1 and ORF2, declared special: transcript_edit with a nucleotide reference set and NO PSSM, as Umbravirus and Dianthovirus declare theirs. Measured, not assumed: the fusion does not continue its P1 prefix past the junction, it DIVERGES, at residue 339 in 131 pairs and 340 in 65. Of 60 fusion deposits mapped to their own contigs, all 46 that resolved to two HSPs shift by 2 mod 3, i.e. -1. Walking each fusion codon by codon, 47 of 90 genomes reconstruct exactly from one -1 shift at a canonical slippery heptamer: GGTTTTT x23, GGGTTTT x13. See DECISIONS_FOR_JIM.md T11. REFERENCES: the heptamer builder's search picks the longest valid construct and disagreed with the deposited fusion in 49 of 194 comparable genomes -- 47 of them at the same total length, so 'longest' cannot choose between junctions. The references shipped were instead SOLVED against the deposits: for each of 229 fusion deposits with a contig, every -1 shift position between codon 250 and 450 was tried and the one reproducing the deposited protein EXACTLY was kept. 208 of 229 solved (18 no -1 shift, 3 P1 not found on the contig), clustered at 97% id to 94 references across 21 species, each carrying exactly one uppercase duplicated base. Frame-aligned, the slippery site reads GGGTTTT in about two thirds and GGTTTTT in the rest -- the earlier GGTTTTT-only census was the builder's choice, not the genomes'. The mechanism is unanimous: of 229 fusion deposits with a contig, 208 are reproduced EXACTLY by a single -1 shift, 18 more by a -1 shift to within 1-6 residues (point differences between the deposit and the BV-BRC contig, not a different mechanism), 3 have no P1 on the contig, and NOT ONE is reproduced by a +1 shift or by reading straight through. T25: the polymerase, expressed by translational frameshift (PMID 3399386).",
+    "anno": "RNA-dependent RNA polymerase",
+    "feature_type": "CDS",
+    "gene_symbol": "P1-P2",
+    "max_len": 910,
+    "min_len": 840,
+    "segment": "Single RNA Segment",
+    "special": "transcript_edit",
+    "type": "CDS"
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 6500,
+    "min_len": 4900,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

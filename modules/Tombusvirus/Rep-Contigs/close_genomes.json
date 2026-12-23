@@ -1,0 +1,102 @@
+{
+ "Tombusvirus.1.dna": {
+  "genome_ids": "12142.10.con.0001",
+  "genome_name": "Artichoke mottled crinkle virus AMCV-Bari Dr.Gallitelli isolate"
+ },
+ "Tombusvirus.10.dna": {
+  "genome_ids": "2754864.3.con.0001",
+  "genome_name": "Leveillula taurica associated tombus-like virus 1 PM-A_DN30152"
+ },
+ "Tombusvirus.11.dna": {
+  "genome_ids": "445227.4.con.0001",
+  "genome_name": "Maize white line mosaic virus"
+ },
+ "Tombusvirus.12.dna": {
+  "genome_ids": "2739248.8.con.0001",
+  "genome_name": "Ginkgo biloba tombusvirus pt112-tom-18"
+ },
+ "Tombusvirus.13.dna": {
+  "genome_ids": "2739377.3.con.0001",
+  "genome_name": "Hydrocotyle vulgaris tombusvirus pt175-tom-27"
+ },
+ "Tombusvirus.14.dna": {
+  "genome_ids": "2739378.3.con.0001",
+  "genome_name": "Kummerowia striata tombusvirus pt119-tom-23"
+ },
+ "Tombusvirus.15.dna": {
+  "genome_ids": "2740140.3.con.0001",
+  "genome_name": "Forsythia suspensa tombusvirus pt110-tom-9"
+ },
+ "Tombusvirus.16.dna": {
+  "genome_ids": "2740140.4.con.0001",
+  "genome_name": "Forsythia suspensa tombusvirus pt110-tom-8"
+ },
+ "Tombusvirus.17.dna": {
+  "genome_ids": "2740140.7.con.0001",
+  "genome_name": "Forsythia suspensa tombusvirus pt110-tom-5"
+ },
+ "Tombusvirus.18.dna": {
+  "genome_ids": "2740140.8.con.0001",
+  "genome_name": "Forsythia suspensa tombusvirus pt110-tom-6"
+ },
+ "Tombusvirus.19.dna": {
+  "genome_ids": "2740140.9.con.0001",
+  "genome_name": "Forsythia suspensa tombusvirus pt110-tom-7"
+ },
+ "Tombusvirus.2.dna": {
+  "genome_ids": "35280.12.con.0001",
+  "genome_name": "Pelargonium leaf curl virus T46"
+ },
+ "Tombusvirus.20.dna": {
+  "genome_ids": "2744814.3.con.0001",
+  "genome_name": "Erysiphe necator associated tombus-like virus 10 PMS7_DN2104"
+ },
+ "Tombusvirus.21.dna": {
+  "genome_ids": "2754852.3.con.0001",
+  "genome_name": "Erysiphales associated tombus-like virus 1 PM-A_DN31248"
+ },
+ "Tombusvirus.22.dna": {
+  "genome_ids": "2768088.3.con.0001",
+  "genome_name": "Trichosanthes kirilowii tombusvirus pt111-tom-13"
+ },
+ "Tombusvirus.23.dna": {
+  "genome_ids": "2933171.3.con.0001",
+  "genome_name": "Ihi tombusvirus"
+ },
+ "Tombusvirus.24.dna": {
+  "genome_ids": "3022092.3.con.0001",
+  "genome_name": "Eriocheir sinensis tombusvirus 1 Tangshan, Hebei"
+ },
+ "Tombusvirus.25.dna": {
+  "genome_ids": "3022093.3.con.0001",
+  "genome_name": "Eriocheir sinensis tombusvirus 2 Dongying, Shandong"
+ },
+ "Tombusvirus.3.dna": {
+  "genome_ids": "1421055.3.con.0001",
+  "genome_name": "Yam spherical virus"
+ },
+ "Tombusvirus.4.dna": {
+  "genome_ids": "44562.4.con.0001",
+  "genome_name": "Pothos latent virus lisianthus"
+ },
+ "Tombusvirus.5.dna": {
+  "genome_ids": "2560401.5.con.0001",
+  "genome_name": "Cucumber Bulgarian latent virus TW"
+ },
+ "Tombusvirus.6.dna": {
+  "genome_ids": "229149.5.con.0001",
+  "genome_name": "Johnsongrass chlorotic stripe mosaic virus DSMZ PV-0605"
+ },
+ "Tombusvirus.7.dna": {
+  "genome_ids": "2304214.3.con.0001",
+  "genome_name": "Elderberry aureusvirus 1 B15"
+ },
+ "Tombusvirus.8.dna": {
+  "genome_ids": "137556.4.con.0001",
+  "genome_name": "Maize necrotic streak virus Arizona"
+ },
+ "Tombusvirus.9.dna": {
+  "genome_ids": "146762.4.con.0001",
+  "genome_name": "Oat chlorotic stunt virus"
+ }
+}

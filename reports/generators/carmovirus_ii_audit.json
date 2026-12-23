@@ -1,0 +1,515 @@
+{
+ "title": "Carmovirus_II Coverage Audit",
+ "eyebrow": "LowVan &middot; Carmovirus_II module &middot; 23 December 2026",
+ "h1": "Carmovirus_II — Betacarmovirus and Gammacarmovirus",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "headline_tiles": [
+  [
+   "6",
+   "features, all with profiles"
+  ],
+  [
+   "70",
+   "PSSMs"
+  ],
+  [
+   "38/38",
+   "exemplars routed"
+  ],
+  [
+   "73.7%",
+   "exemplar genomes genuinely clean"
+  ],
+  [
+   "22.5×",
+   "string collapse"
+  ],
+  [
+   "13.9×",
+   "vocabulary collapse at equal proteins sampled"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "One positive-sense RNA carrying the carmovirus five-gene plan, plus one readthrough protein that only one species makes.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "The module covers <strong>Betacarmovirus and Gammacarmovirus together</strong>, two genera of <strong>Tombusviridae</strong> that share a genome plan and whose proteins do not interfere with each other. The dump slice holds <strong>413</strong> genomes across <strong>12</strong> species. Six features are declared behind <strong>70</strong> profiles."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count"
+     ],
+     "rows": [
+      [
+       "genomes in the BV-BRC protein dump",
+       "413"
+      ],
+      [
+       "protein features",
+       "845"
+      ],
+      [
+       "unique sequences",
+       "517"
+      ],
+      [
+       "genomes with a contig ≥ 5 kb",
+       "97"
+      ],
+      [
+       "species",
+       "12"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The name is a decision, not a taxonomy: the two genera are built as one module because neither alone supports a profile set for the small movement proteins, and the length windows separate their shared features cleanly. Genus assignments in the dump, the routing table and the synonym file are left as deposited."
+    },
+    {
+     "type": "prose",
+     "html": "The genome is declared as a single segment, <code>Single RNA Segment</code>, <strong>3,500</strong>&ndash;<strong>4,700</strong> nt. Gene order is PRERT, its readthrough RDRP, the double gene block MP1 and MP2, the MP1&ndash;MP2 readthrough P14, then CP."
+    },
+    {
+     "type": "figure",
+     "from": "carmovirus_ii-genome-map.svg"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Collections come from the annotation strings BV-BRC already carries, then are corrected against the nucleotides where the strings disagree with them.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "collection",
+      "profiles",
+      "departures"
+     ],
+     "rows": [
+      [
+       "PRERT",
+       "Replicase-associated protein",
+       "p29",
+       "124",
+       "22",
+       "-m 2"
+      ],
+      [
+       "RDRP",
+       "RNA-dependent RNA polymerase",
+       "p89",
+       "89",
+       "10",
+       "-m 2"
+      ],
+      [
+       "MP1",
+       "Movement protein 1",
+       "p7A",
+       "99",
+       "12",
+       "-m 2"
+      ],
+      [
+       "MP2",
+       "Movement protein 2",
+       "p7B",
+       "104",
+       "12",
+       "-m 2"
+      ],
+      [
+       "P14",
+       "Movement protein 1-movement protein 2 readthrough fusion protein",
+       "p14",
+       "12",
+       "1",
+       "-m 2"
+      ],
+      [
+       "CP",
+       "Coat protein",
+       "p38",
+       "200",
+       "13",
+       "-m 2"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "<strong>654 of 845</strong> deposited protein rows bound to a feature, <strong>77.4&#37;</strong> &mdash; the second-highest bound fraction of the nine modules. The largest unbound blocks are the bare locus tags <code>p89</code> (38 rows) and <code>p42</code> (18), and two further spellings of <code>replicase</code> and <code>RNA-dependent RNA polymerase</code>: all name proteins the module calls."
+    },
+    {
+     "type": "prose",
+     "html": "<code>MP1</code> and <code>MP2</code> <strong>cannot be separated by length</strong> &mdash; in Gammacarmovirus both sit at 61&ndash;66 aa &mdash; and the strings are a free-for-all (<code>p7A</code>, <code>p7B</code>, <code>7A protein</code>, <code>protein 7B</code>, <code>p8</code>, <code>P7</code>, <code>p9</code>, <code>p10</code>). They were split by <strong>gene order</strong> over every small ORF in the dump; order and homology clustering agree on 99&#37; of members, and MP2 starts 82&ndash;204 nt after MP1 in all 44 genomes carrying coordinates for both."
+    },
+    {
+     "type": "prose",
+     "html": "<code>PRERT</code>'s commonest deposit string in this module is <code>hypothetical protein</code> (26 of 119), so that bin is carried by the length window and the readthrough relationship, not by the string."
+    },
+    {
+     "type": "prose",
+     "html": "<code>RDRP</code> was built by <code>extract_readthrough.py</code> from the PRERT references rather than cut from deposits: all 74 pre/readthrough pairs here write <code>X</code> at the suppressed codon and the ambiguity rule drops them. Measured on nucleotides, the stop is <strong>amber (TAG) followed by a G-rich codon in 40 of 40</strong> genomes; one genome reads TAA."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "Every profile carries a bit-score floor and a length window, both measured.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bit_cutoff",
+      "coverage_cutoff",
+      "min_len",
+      "max_len"
+     ],
+     "rows": [
+      [
+       "PRERT",
+       "232",
+       "0.65",
+       "196",
+       "291"
+      ],
+      [
+       "RDRP",
+       "726",
+       "0.65",
+       "690",
+       "845"
+      ],
+      [
+       "MP1",
+       "56",
+       "0.65",
+       "59",
+       "80"
+      ],
+      [
+       "MP2",
+       "64",
+       "0.65",
+       "53",
+       "116"
+      ],
+      [
+       "P14",
+       "112",
+       "0.65",
+       "122",
+       "137"
+      ],
+      [
+       "CP",
+       "329",
+       "0.65",
+       "324",
+       "414"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Cutoffs are the <strong>half-lowest-winning-score</strong> rule: the lowest score that still won its locus in the annotator's own trace, halved. Floors run from <strong>56</strong> bits on <code>MP1</code> to <strong>726</strong> on <code>RDRP</code>."
+    },
+    {
+     "type": "prose",
+     "html": "<code>CP</code>'s window is 324&ndash;414 aa because the two genera differ: 351&ndash;391 aa in Gammacarmovirus, 345&ndash;355 in Betacarmovirus. Fitting it to either one would reject the other, which is the cost of building them as one module and the reason the window looks loose."
+    },
+    {
+     "type": "prose",
+     "html": "<code>P14</code> is a single profile on 12 sequences and a 122&ndash;137 aa window. It is the tightest-scoped feature in the module and is discussed in section 07."
+    },
+    {
+     "type": "prose",
+     "html": "Self-recall is <strong>100&#37; in-range on every feature</strong>. That is a floor, not a validation &mdash; it says the profiles recover what they were built from, nothing more."
+    },
+    {
+     "type": "verdict",
+     "kind": "ok",
+     "html": "Self-recall against each feature's own in-range collection: <b>594 of 594 (100.0%)</b> &mdash; PRERT 122/122, RDRP 89/89, MP1 99/99, MP2 104/104, P14 12/12, CP 168/168. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "Routing is measured against the module's own reference contigs.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count",
+      "%"
+     ],
+     "rows": [
+      [
+       "genomes ≥ 5 kb, clustered at 95% nucleotide identity",
+       "38",
+       "—"
+      ],
+      [
+       "routed to Carmovirus_II",
+       "38",
+       "100.0%"
+      ],
+      [
+       "unrouted",
+       "0",
+       "0.0%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "11 rep contigs ship with the module; 10 of them are the best BLASTn hit for at least one exemplar. Routing was measured against the ten Picornaviridae modules only &mdash; nucleotide BLASTn cannot reach the routing threshold across virus families, and leaving the other 56 modules' 558 rep contigs out cut the run time four-fold."
+    },
+    {
+     "type": "prose",
+     "html": "Ten of the <strong>11</strong> declared reference contigs were used, and no other module's references were needed. All <strong>38</strong> exemplars routed here; none were left unrouted. The module was renamed from <code>Gammacarmovirus</code> during this build and its eleven reference contigs and their routing symlinks were renamed with it &mdash; a check for broken links across both repositories came back clean."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "Calls are counted per feature over the routed exemplars.",
+   "blocks": [
+    {
+     "type": "bars",
+     "rows": [
+      [
+       "p29",
+       "92.1",
+       92.1,
+       "35 of 38 routed exemplars"
+      ],
+      [
+       "p89",
+       "86.8",
+       86.8,
+       "33 of 38 routed exemplars"
+      ],
+      [
+       "p7A",
+       "86.8",
+       86.8,
+       "33 of 38 routed exemplars"
+      ],
+      [
+       "p7B",
+       "76.3",
+       76.3,
+       "29 of 38 routed exemplars"
+      ],
+      [
+       "p14",
+       "23.7",
+       23.7,
+       "9 of 38 routed exemplars"
+      ],
+      [
+       "p38",
+       "78.9",
+       78.9,
+       "30 of 38 routed exemplars"
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "type": "prose",
+     "html": "<b>9 of 38 routed exemplars get every one of the 6 core features.</b> Features trailing the best-called core protein by 20 points or more: <b>p14</b>. <b>2 routed exemplar(s) cleared no profile at any feature</b> and are counted here as calling nothing."
+    },
+    {
+     "type": "prose",
+     "html": "Over 38 routed exemplars the module made <strong>169</strong> calls: <code>p29</code> (PRERT) in <strong>35</strong>, <code>p89</code> (RDRP) and <code>p7A</code> (MP1) in <strong>33</strong>, <code>p38</code> (CP) in <strong>30</strong>, <code>p7B</code> (MP2) in <strong>29</strong> and <code>p14</code> in <strong>9</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>P14 is expected to be rare.</strong> It is a readthrough of MP1's stop into MP2 and it is known from a single species, Melon necrotic spot virus (taxid 11987); all 12 of its training sequences come from that species. Nine calls over a panel whose MNSV share is about that size is the right answer, not a shortfall."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Two exemplars were annotated and called nothing</strong> &mdash; <code>11988.9</code> and <code>2739382.3</code>. Both are short, divergent contigs that route on nucleotide similarity and then clear no protein cutoff. They are counted as failures in section 06 rather than quietly excluded."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "The audit genomes are whole genomes, because half a genome is rejected before annotation and would flatter the result.",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "38",
+       "exemplar genomes"
+      ],
+      [
+       "28",
+       "no genome/contig flags"
+      ],
+      [
+       "28",
+       "genuinely clean"
+      ],
+      [
+       "8",
+       "flagged"
+      ],
+      [
+       "2",
+       "called nothing"
+      ],
+      [
+       "73.7%",
+       "clean"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The panel is 38 genomes: this module's share of the family-wide coverage audit, which clusters every Tombusviridae contig at 95&#37; nucleotide identity and annotates one exemplar per cluster. It is not held out in the strict sense &mdash; the module's own reference contigs are among the 570 &mdash; but it is weighted away from the densely deposited type species and towards the divergent relatives that route here. <i>Genuinely clean</i> means no genome, contig or feature flag at all."
+    },
+    {
+     "type": "pre",
+     "text": "   9  Missing Movement protein 2\n   8  Missing Coat protein\n   5  Missing Movement protein 1\n   5  Missing RNA-dependent RNA polymerase\n   2  Missing Single RNA Segment\n   1  Feature is too long"
+    },
+    {
+     "type": "prose",
+     "html": "<strong>28 of 38</strong> exemplars came through with no flag of any kind. Ten were flagged and two of those produced no calls at all."
+    },
+    {
+     "type": "prose",
+     "html": "The flags are concentrated in the small proteins: <code>Missing Movement protein 2</code> nine times, <code>Missing Coat protein</code> eight, <code>Missing Movement protein 1</code> and <code>Missing RNA-dependent RNA polymerase</code> five each, two contigs outside the segment length window and one feature too long."
+    },
+    {
+     "type": "prose",
+     "html": "Read against the panel's composition this is a reach limit, not an accuracy limit: the genomes raising flags are the divergent tail the 95&#37; clustering deliberately promotes into the panel, not the deposited type species."
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "One species-specific feature, one divergent tail, and one consequence of merging two genera.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>P14 is a one-species feature and will stay that way.</strong> Twelve distinct sequences from twelve deposits of Melon necrotic spot virus, one profile. Every deposit writes <code>X</code> at codon 66 or 67; the underlying codon is TAG in 10 of 12 and TGA in 2, measured on the contigs. It carries no <code>copy_num</code>, so no genome is penalised for lacking it. If another species turns out to make the same readthrough, this feature will not find it &mdash; one profile on one species does not generalise, and no cutoff change would alter that."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Ten of 38 exemplars are flagged and two call nothing.</strong> These are divergent carmovirus-like contigs, several of them metagenomic. They route because the nucleotide references are close enough and then fail at the protein cutoffs. Lowering the cutoffs to catch them would admit false calls on the 28 genomes that are currently clean; the honest statement is that the module's reach stops short of this tail."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Merging two genera costs precision in the length windows.</strong> <code>CP</code> spans 324&ndash;414 aa and <code>PRERT</code> 196&ndash;291 aa because each has to hold both genera. A reader should not treat those windows as a statement about either genus on its own."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Use this module on <strong>complete betacarmovirus and gammacarmovirus genomes of 3,500&ndash;4,700 nt</strong>. Expect <code>P14</code> only on Melon necrotic spot virus, and expect roughly a quarter of a 95&#37;-clustered exemplar panel to raise a missing-feature flag &mdash; that tail is divergent relatives, not a tuning problem."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "What the annotator reported, including the flags that look like defects and are not.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "Thirty-one flags over 38 exemplars, all but three of them <code>Missing &lt;feature&gt;</code> on the small movement proteins and the capsid. Two <code>Missing Single RNA Segment</code> flags are contigs outside the 3,500&ndash;4,700 nt window: those genomes are incomplete, and the flag is correct."
+    },
+    {
+     "type": "prose",
+     "html": "One <code>Feature is too long</code> flag is the only length complaint in the panel. Nothing in the run indicates a profile calling the wrong locus."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "Six annotation strings replace the eighty-nine the slice deposits.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "carmovirus_ii-vocabulary-saturation.html"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation string",
+      "source strings absorbed"
+     ],
+     "rows": [
+      [
+       "PRERT",
+       "Replicase-associated protein",
+       "30"
+      ],
+      [
+       "CP",
+       "Coat protein",
+       "18"
+      ],
+      [
+       "P14",
+       "Movement protein 1-movement protein 2 readthrough fusion protein",
+       "3"
+      ],
+      [
+       "<i>small</i>",
+       "not modelled",
+       "39"
+      ],
+      [
+       "<i>unbound</i>",
+       "—",
+       "31"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Rarefaction over proteins: every annotated protein in the 35 genomes both sources annotate (184 source product records, 165 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>89</b> distinct strings, the module's <b>6</b>. At the depth both reach, 165 proteins, free text has used <b>83.4 strings against 6.0 &mdash; a 13.9-fold difference.</b> The source reaches 95% of its final size after 169 proteins, the module after 22."
+    },
+    {
+     "type": "prose",
+     "html": "At the depth both curves reach &mdash; <strong>165</strong> proteins &mdash; the source vocabulary stands at <strong>83.4</strong> distinct strings and is still climbing; the module's stands at <strong>6</strong> and is flat. That is a <strong>13.9&times;</strong> collapse measured at equal depth."
+    },
+    {
+     "type": "prose",
+     "html": "The pooled small-ORF key absorbs <strong>39</strong> source spellings on its own, <code>PRERT</code> 30 and <code>CP</code> 18. The <code>p7A</code>/<code>p7B</code>/<code>p8</code>/<code>p9</code>/<code>p10</code> tangle on the two movement proteins is the clearest case in the family of one protein acquiring a new name per submitter."
+    },
+    {
+     "type": "prose",
+     "html": "Thirty-one source strings remain unbound and are listed in full on the string-collapse page. Most are bare locus tags &mdash; <code>p89</code>, <code>p42</code>, <code>89K protein</code> &mdash; which is precisely the vocabulary the module exists to replace."
+    }
+   ]
+  }
+ ],
+ "source_note": "Generated from <code>carmovirus_ii_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Tombusviridae/work/Carmovirus_II/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator."
+}

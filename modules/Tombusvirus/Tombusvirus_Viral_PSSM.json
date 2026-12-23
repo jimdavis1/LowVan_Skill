@@ -1,0 +1,215 @@
+{
+ "Tombusvirus": {
+  "close_genomes": {
+   "Tombusvirus.1.dna": {
+    "genome_ids": "12142.10.con.0001",
+    "genome_name": "Artichoke mottled crinkle virus AMCV-Bari Dr.Gallitelli isolate"
+   },
+   "Tombusvirus.10.dna": {
+    "genome_ids": "2754864.3.con.0001",
+    "genome_name": "Leveillula taurica associated tombus-like virus 1 PM-A_DN30152"
+   },
+   "Tombusvirus.11.dna": {
+    "genome_ids": "445227.4.con.0001",
+    "genome_name": "Maize white line mosaic virus"
+   },
+   "Tombusvirus.12.dna": {
+    "genome_ids": "2739248.8.con.0001",
+    "genome_name": "Ginkgo biloba tombusvirus pt112-tom-18"
+   },
+   "Tombusvirus.13.dna": {
+    "genome_ids": "2739377.3.con.0001",
+    "genome_name": "Hydrocotyle vulgaris tombusvirus pt175-tom-27"
+   },
+   "Tombusvirus.14.dna": {
+    "genome_ids": "2739378.3.con.0001",
+    "genome_name": "Kummerowia striata tombusvirus pt119-tom-23"
+   },
+   "Tombusvirus.15.dna": {
+    "genome_ids": "2740140.3.con.0001",
+    "genome_name": "Forsythia suspensa tombusvirus pt110-tom-9"
+   },
+   "Tombusvirus.16.dna": {
+    "genome_ids": "2740140.4.con.0001",
+    "genome_name": "Forsythia suspensa tombusvirus pt110-tom-8"
+   },
+   "Tombusvirus.17.dna": {
+    "genome_ids": "2740140.7.con.0001",
+    "genome_name": "Forsythia suspensa tombusvirus pt110-tom-5"
+   },
+   "Tombusvirus.18.dna": {
+    "genome_ids": "2740140.8.con.0001",
+    "genome_name": "Forsythia suspensa tombusvirus pt110-tom-6"
+   },
+   "Tombusvirus.19.dna": {
+    "genome_ids": "2740140.9.con.0001",
+    "genome_name": "Forsythia suspensa tombusvirus pt110-tom-7"
+   },
+   "Tombusvirus.2.dna": {
+    "genome_ids": "35280.12.con.0001",
+    "genome_name": "Pelargonium leaf curl virus T46"
+   },
+   "Tombusvirus.20.dna": {
+    "genome_ids": "2744814.3.con.0001",
+    "genome_name": "Erysiphe necator associated tombus-like virus 10 PMS7_DN2104"
+   },
+   "Tombusvirus.21.dna": {
+    "genome_ids": "2754852.3.con.0001",
+    "genome_name": "Erysiphales associated tombus-like virus 1 PM-A_DN31248"
+   },
+   "Tombusvirus.22.dna": {
+    "genome_ids": "2768088.3.con.0001",
+    "genome_name": "Trichosanthes kirilowii tombusvirus pt111-tom-13"
+   },
+   "Tombusvirus.23.dna": {
+    "genome_ids": "2933171.3.con.0001",
+    "genome_name": "Ihi tombusvirus"
+   },
+   "Tombusvirus.24.dna": {
+    "genome_ids": "3022092.3.con.0001",
+    "genome_name": "Eriocheir sinensis tombusvirus 1 Tangshan, Hebei"
+   },
+   "Tombusvirus.25.dna": {
+    "genome_ids": "3022093.3.con.0001",
+    "genome_name": "Eriocheir sinensis tombusvirus 2 Dongying, Shandong"
+   },
+   "Tombusvirus.3.dna": {
+    "genome_ids": "1421055.3.con.0001",
+    "genome_name": "Yam spherical virus"
+   },
+   "Tombusvirus.4.dna": {
+    "genome_ids": "44562.4.con.0001",
+    "genome_name": "Pothos latent virus lisianthus"
+   },
+   "Tombusvirus.5.dna": {
+    "genome_ids": "2560401.5.con.0001",
+    "genome_name": "Cucumber Bulgarian latent virus TW"
+   },
+   "Tombusvirus.6.dna": {
+    "genome_ids": "229149.5.con.0001",
+    "genome_name": "Johnsongrass chlorotic stripe mosaic virus DSMZ PV-0605"
+   },
+   "Tombusvirus.7.dna": {
+    "genome_ids": "2304214.3.con.0001",
+    "genome_name": "Elderberry aureusvirus 1 B15"
+   },
+   "Tombusvirus.8.dna": {
+    "genome_ids": "137556.4.con.0001",
+    "genome_name": "Maize necrotic streak virus Arizona"
+   },
+   "Tombusvirus.9.dna": {
+    "genome_ids": "146762.4.con.0001",
+    "genome_name": "Oat chlorotic stunt virus"
+   }
+  },
+  "features": {
+   "CP": {
+    "PMID_claude_generated": [
+     "2353450"
+    ],
+    "_note": "153 distinct sequences, 325-465 aa. The genera differ substantially in capsid length -- 380-388 aa in Tombusvirus, 332-394 in Aureusvirus, 454 in Avenavirus -- so the window is wide on purpose. T25: PMID 2353450 (Hearne, Knorr, Hillman & Morris 1990, Virology 177:141) is the TBSV complete genome and the general reference for this module: p33 with p92 by readthrough of the amber terminator, the capsid gene internal, and the 19 and 22 kDa ORFs at the 3' terminus expressed from two subgenomic RNAs. CP structure/sequence: PMID 6481803 (Hopper, Harrison & Sauer 1984, J Mol Biol 177:701) chemically sequenced the TBSV coat protein (387 residues modelled, PDB 2TBV) and defines the R/S/P domain architecture -- these are DOMAINS, not cleaved mat peptides. Particle structure PMID 19711552 (Harrison et al. 1978, Nature 276:368, 2.9 A). Published CP lengths for ICTV plant tombusviruses: TBSV 388, CNV 380, CymRSV 380, range 376-391. T27 MEMBERSHIP IS BROADER THAN THE ICTV GENUS, BY DESIGN (Jim's ruling, 23 Dec 2026: 'do not rebuild the module, its name is fine. Some of these modules will naturally overlap.'). MEASURED: 37 of 150 members of this feature (25%) come from viruses NCBI files under txid12141 that are NOT in ICTV genus Tombusvirus -- Aureusvirus (Cucumber leaf spot, Elderberry aureusvirus 1, Convolvulus aureusvirus 1), Avenavirus (Oat chlorotic stunt virus), Yam spherical virus, fungal tombus-like viruses of powdery mildews (Erysiphe necator, Erysiphales, Leveillula taurica), Forsythia suspensa and Ginkgo biloba tombusviruses, Tuatara cloaca-associated tombusvirus, and Eriocheir sinensis tombusvirus 1/2 (a mitten crab virus). THIS IS NOT A DEFECT AND MUST NOT BE 'FIXED': do not exclude these members, do not re-route them, do not rebuild the module. CONSEQUENCE FOR THE LENGTH WINDOW: our range is wider than the published ICTV plant-tombusvirus range of 376-391 aa precisely because of that membership. The published range is recorded here as a per-species REFERENCE, not as a bound -- tightening the window to it would reject real members. CONSEQUENCE FOR THE ANNOTATION: the generic function name is load-bearing, not merely tidy; a TBSV-specific name would be wrong for a large minority of the bin.",
+    "anno": "Coat protein",
+    "bit_cutoff": 341,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "CP",
+    "kmers": 1,
+    "max_len": 484,
+    "min_len": 306,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "MP": {
+    "PMID_claude_generated": [
+     "8503183"
+    ],
+    "_note": "65 distinct sequences, 175-250 aa. 183-190 aa in Tombusvirus, 217-243 in Aureusvirus; absent from Avenavirus. Overlaps the silencing suppressor OUT OF FRAME -- in Cymbidium ringspot it runs nt 3813-4379 in frame 3 where the suppressor runs 3845-4360 in frame 2 -- so the two are separate genes, not one gene and a fragment. T25: PMID 8503183 (Dalmay, Rubino, Burgyan, Kollar & Russo 1993, Virology 194:697) proves function in Cymbidium ringspot virus: mutants not expressing the 22-kDa protein replicate and encapsidate normally in protoplasts but produce no virus in inoculated or upper leaves, so it is a transport protein. PMID 7549478 shows PVX-expressed p22 trans-complements TBSV movement-defective mutants. Fold: PMID 38522515 places p22 in the 30K movement-protein superfamily. Published MP lengths 183-210. NOTE the per-species symbols: CNV's movement protein is p21 and GALV's is 24K/210 aa, so the module symbol MP is deliberately generic. T27 MEMBERSHIP IS BROADER THAN THE ICTV GENUS, BY DESIGN (Jim's ruling, 23 Dec 2026: 'do not rebuild the module, its name is fine. Some of these modules will naturally overlap.'). MEASURED: 12 of 61 members of this feature (20%) come from viruses NCBI files under txid12141 that are NOT in ICTV genus Tombusvirus -- Aureusvirus (Cucumber leaf spot, Elderberry aureusvirus 1, Convolvulus aureusvirus 1), Avenavirus (Oat chlorotic stunt virus), Yam spherical virus, fungal tombus-like viruses of powdery mildews (Erysiphe necator, Erysiphales, Leveillula taurica), Forsythia suspensa and Ginkgo biloba tombusviruses, Tuatara cloaca-associated tombusvirus, and Eriocheir sinensis tombusvirus 1/2 (a mitten crab virus). THIS IS NOT A DEFECT AND MUST NOT BE 'FIXED': do not exclude these members, do not re-route them, do not rebuild the module. CONSEQUENCE FOR THE LENGTH WINDOW: our range is wider than the published ICTV plant-tombusvirus range of 183-210 aa precisely because of that membership. The published range is recorded here as a per-species REFERENCE, not as a bound -- tightening the window to it would reject real members. CONSEQUENCE FOR THE ANNOTATION: the generic function name is load-bearing, not merely tidy; a TBSV-specific name would be wrong for a large minority of the bin.",
+    "anno": "Movement protein",
+    "bit_cutoff": 140,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "MP",
+    "kmers": 1,
+    "max_len": 261,
+    "min_len": 172,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P19": {
+    "PMID_claude_generated": [
+     "12065420"
+    ],
+    "_note": "80 distinct sequences, 120-180 aa. 168-173 aa in Tombusvirus (p19), 128-152 in Aureusvirus (p14). Nested inside the movement protein's span in a different frame. 16 genomes have no hit in this window at all: Avenavirus carries only a 74 aa protein at the corresponding position, below the window, so the feature is genuinely absent from that lineage rather than missed. Lineage-variable: no copy_num. T25: PMID 12065420 (Silhavy, Molnar, Lucioli, Szittya, Hornyik, Tavazza & Burgyan 2002, EMBO J 21:3070) established the mechanism: p19 binds silencing-generated 21-25 nt dsRNAs with 2-nt 3' overhangs and barely interacts with ssRNA, long dsRNA or blunt 21-nt dsRNA. Structures: PMID 14697199 (Vargason et al. 2003, Cell 115:799, CIRV p19 + 21-nt siRNA at 2.5 A, PDB 1RPU, 172 aa -- the 'molecular caliper') and PMID 14661029 (Ye, Malinina & Patel 2003, Nature 426:874, TBSV p19, PDB 1R9F). Published p19 lengths 168-173. NESTED: p19 lies wholly inside the MP ORF in the +2 frame (TBSV NC_001554.1 p22 3856..4425, p19 3888..4406; 3888-3856=32, 32 mod 3 = 2) and the two are genuinely different proteins -- PMID 38522515 shows p19 is a RAGNYA fold and p22 a single jelly-roll -- so two separate features is correct. CAUTION: Cucumber necrosis virus calls its suppressor p20 (173 aa, PMID 21144871), not p19; the module symbol is the TBSV type-species designation. T27 MEMBERSHIP IS BROADER THAN THE ICTV GENUS, BY DESIGN (Jim's ruling, 23 Dec 2026: 'do not rebuild the module, its name is fine. Some of these modules will naturally overlap.'). MEASURED: 9 of 80 members of this feature (11%) come from viruses NCBI files under txid12141 that are NOT in ICTV genus Tombusvirus -- Aureusvirus (Cucumber leaf spot, Elderberry aureusvirus 1, Convolvulus aureusvirus 1), Avenavirus (Oat chlorotic stunt virus), Yam spherical virus, fungal tombus-like viruses of powdery mildews (Erysiphe necator, Erysiphales, Leveillula taurica), Forsythia suspensa and Ginkgo biloba tombusviruses, Tuatara cloaca-associated tombusvirus, and Eriocheir sinensis tombusvirus 1/2 (a mitten crab virus). THIS IS NOT A DEFECT AND MUST NOT BE 'FIXED': do not exclude these members, do not re-route them, do not rebuild the module. CONSEQUENCE FOR THE LENGTH WINDOW: our range is wider than the published ICTV plant-tombusvirus range of 168-173 aa precisely because of that membership. The published range is recorded here as a per-species REFERENCE, not as a bound -- tightening the window to it would reject real members. CONSEQUENCE FOR THE ANNOTATION: the generic function name is load-bearing, not merely tidy; a TBSV-specific name would be wrong for a large minority of the bin.",
+    "anno": "RNA silencing suppressor protein",
+    "bit_cutoff": 124,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p19",
+    "kmers": 1,
+    "max_len": 183,
+    "min_len": 117,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P33": {
+    "PMID_claude_generated": [
+     "2353450"
+    ],
+    "_note": "82 distinct sequences, 200-340 aa. The pre-readthrough replicase-associated protein and an exact prefix of P92 in every genome mapped: 296 aa in most Tombusviruses, 222-274 in Aureusvirus, 212 in Avenavirus. Eleven divergent genomes (Forsythia suspensa tombusvirus, Oat chlorotic stunt virus and four one-genome species) matched nothing until their own proteins were added as references, which took extraction from 90 to 106 of 115. T25: the 5'-proximal replicase subunit. PMID 2353450 (TBSV) and PMID 2705296 (Rochon & Tremaine 1989, Virology 169:251, CNV: ORF1 terminates at an amber codon, 33 kDa, readthrough yielding 92 kDa). MEASURED AGAINST THE DEPOSIT: ENA M21958 annotates CDS 166..1056 'p33 protein', so the terminator occupies nt 1054-1056 and p33 is an exact 296-aa N-terminal prefix of the 818-aa p92 -- which is what we measured. UniProt P15962 states readthrough of the UAG occurs at position 297 and stores that residue as X, i.e. the inserted amino acid has never been published. WARNING: UniProt renders this as '[Cleaved into: Protein p33]'. That is a UniProt modelling artefact -- p33 is NOT a cleavage product and must never be annotated as one. Published lengths 268 (Cucumber Bulgarian latent) to 330 (Carnation Italian ringspot, Pelargonium leaf curl and Pelargonium necrotic spot, where it is called p36 and carries a mitochondrial targeting signal, PMID 18811953). 'Replicase-associated protein' is kept deliberately because it is accurate for both the 296-aa p33 and the 330-aa p36 forms. T27 MEMBERSHIP IS BROADER THAN THE ICTV GENUS, BY DESIGN (Jim's ruling, 23 Dec 2026: 'do not rebuild the module, its name is fine. Some of these modules will naturally overlap.'). MEASURED: 19 of 78 members of this feature (24%) come from viruses NCBI files under txid12141 that are NOT in ICTV genus Tombusvirus -- Aureusvirus (Cucumber leaf spot, Elderberry aureusvirus 1, Convolvulus aureusvirus 1), Avenavirus (Oat chlorotic stunt virus), Yam spherical virus, fungal tombus-like viruses of powdery mildews (Erysiphe necator, Erysiphales, Leveillula taurica), Forsythia suspensa and Ginkgo biloba tombusviruses, Tuatara cloaca-associated tombusvirus, and Eriocheir sinensis tombusvirus 1/2 (a mitten crab virus). THIS IS NOT A DEFECT AND MUST NOT BE 'FIXED': do not exclude these members, do not re-route them, do not rebuild the module. CONSEQUENCE FOR THE LENGTH WINDOW: our range is wider than the published ICTV plant-tombusvirus range of 268-330 aa precisely because of that membership. The published range is recorded here as a per-species REFERENCE, not as a bound -- tightening the window to it would reject real members. CONSEQUENCE FOR THE ANNOTATION: the generic function name is load-bearing, not merely tidy; a TBSV-specific name would be wrong for a large minority of the bin.",
+    "anno": "Replicase-associated protein",
+    "bit_cutoff": 122,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p33",
+    "kmers": 1,
+    "max_len": 355,
+    "min_len": 199,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "P92": {
+    "PMID_claude_generated": [
+     "2353450"
+    ],
+    "_note": "78 distinct sequences from 100 contig translations, 720-880 aa. The readthrough product of P33's amber stop, same start and same frame. Measured on nucleotides: TAG in 96 of the 100 extractions, TGA in 3 and TAA in 1 -- amber dominant with genuine opal and ochre variants, exactly as Machlomovirus reads TAG in 99 genomes and TGA in one. Across Machlomovirus, Panicovirus, Necrovirus and this group, amber followed by a G-rich codon is the arrangement in FIVE Tombusvirid genera. Built from contig translations ONLY: of the Tombusvirus readthrough deposits that carry no X, one names a residue (12145.74, 818 aa, SDESLGVK-W-GGLVRLP), one writes the ambiguity code Z, and SIX are 817 aa -- one residue short, dropping the residue rather than naming it. AMB_MAX cannot catch those; they carry a deletion at the one column this feature turns on. The inserted residue is W, as in Necrovirus. Declared internal_stop; no copy_num, so it and P33 both call at the one locus. T25: the amber-readthrough RdRp. PMID 2353450 (TBSV) and 2705296 (CNV). Mechanism: PMID 22174683 (Cimino, Nicholson, Wu, Xu & White 2011, PLoS Pathog 7:e1002423) shows readthrough requires a long-range RNA-RNA interaction between a stem-loop 3' of the stop codon and element RIV -- i.e. the readthrough is genuine and regulated. PMID 11831721 shows p33 is ~20-fold more abundant than p92 and that forcing p92-only expression is not viable. Collinear with P33, so modelled as an ordinary CDS feature with NO special declaration -- the earlier 'P92 is missing a special declaration' claim was refuted by measurement (p92 calls on 95/112, the best-called feature in the module) and stays refuted. Published lengths 790-852. ANNOTATION-CONVENTION TRAP: some records (Moroccan pepper virus NC_020073.2, Lettuce necrotic stunt, Lisianthus necrosis) write the product as join(167..1054,1058..2623), SKIPPING the stop codon, giving 817 aa instead of 818. The 817-vs-818 split in the literature is that convention, not biology. Our feature includes the readthrough residue; do not 'fix' this off-by-one. T27 MEMBERSHIP IS BROADER THAN THE ICTV GENUS, BY DESIGN (Jim's ruling, 23 Dec 2026: 'do not rebuild the module, its name is fine. Some of these modules will naturally overlap.'). MEASURED: 16 of 78 members of this feature (21%) come from viruses NCBI files under txid12141 that are NOT in ICTV genus Tombusvirus -- Aureusvirus (Cucumber leaf spot, Elderberry aureusvirus 1, Convolvulus aureusvirus 1), Avenavirus (Oat chlorotic stunt virus), Yam spherical virus, fungal tombus-like viruses of powdery mildews (Erysiphe necator, Erysiphales, Leveillula taurica), Forsythia suspensa and Ginkgo biloba tombusviruses, Tuatara cloaca-associated tombusvirus, and Eriocheir sinensis tombusvirus 1/2 (a mitten crab virus). THIS IS NOT A DEFECT AND MUST NOT BE 'FIXED': do not exclude these members, do not re-route them, do not rebuild the module. CONSEQUENCE FOR THE LENGTH WINDOW: our range is wider than the published ICTV plant-tombusvirus range of 790-852 aa precisely because of that membership. The published range is recorded here as a per-species REFERENCE, not as a bound -- tightening the window to it would reject real members. CONSEQUENCE FOR THE ANNOTATION: the generic function name is load-bearing, not merely tidy; a TBSV-specific name would be wrong for a large minority of the bin.",
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 187,
+    "copy_num": 1,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "p92",
+    "internal_stop": 1,
+    "kmers": 1,
+    "max_len": 921,
+    "min_len": 690,
+    "require_met_start": 1,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 5700,
+    "min_len": 3500,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}
