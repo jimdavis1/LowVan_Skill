@@ -26,14 +26,41 @@ mechanism first:
                   usually it does not, because a longer hit covers more of the
                   profile and therefore scores higher.
 
-usage: measure_cutoff_from_trace.py <audit_dir> <Module> [FEATURE ...]
+usage: measure_cutoff_from_trace.py [--json <Viral_PSSM.json>] <audit_dir> <Module> [FEATURE ...]
+
+The module JSON comes from --json, else $LOWVAN_DATA_DIR/Viral_PSSM.json.
+There is no built-in default: one that names a family silently measures the
+wrong organism.
 """
 import os, re, sys, glob, json, statistics, collections
 
 HDR = re.compile(r"^\t(\w+)\t(\S+)\t.*\tbit\t(\S+)\t")
 HIT = re.compile(r"^\t(\S+)\t.*\t(\d+)\t(\d+)\t(-?\d)\t([0-9.]+)\s*$")
 
-JSON_PATH = os.path.expanduser("~/lowvan_scratch/VA_herpes/Viral_PSSM.json")
+#  This was once a hardcoded path to a herpes checkout, which meant that run
+#  from any other family the script read the WRONG module JSON -- and because
+#  an absent module key only ever produced an empty feature list, it reported
+#  nothing at all rather than failing. A default that names one family is worse
+#  than no default: resolve it explicitly, and refuse to guess.
+def resolve_json(explicit=None):
+    """--json, else $LOWVAN_DATA_DIR/Viral_PSSM.json. Never a built-in family."""
+    if explicit:
+        src = "--json"
+        path = os.path.expanduser(explicit)
+    else:
+        data_dir = os.environ.get("LOWVAN_DATA_DIR")
+        if not data_dir:
+            sys.exit("measure_cutoff_from_trace: no module JSON. Pass --json "
+                     "<Viral_PSSM.json>, or set LOWVAN_DATA_DIR to the "
+                     "Viral_Annotation checkout being measured.")
+        src = "$LOWVAN_DATA_DIR"
+        path = os.path.join(os.path.expanduser(data_dir), "Viral_PSSM.json")
+    if not os.path.exists(path):
+        sys.exit("measure_cutoff_from_trace: module JSON not found via %s: %s"
+                 % (src, path))
+    return path
+
+
 MIN_GENOMES = 10     # below this a "recommendation" is one genome's opinion
 MIN_RETAIN  = 0.95   # a cutoff may not silence more than 5% of genomes
 MIN_PURITY  = 0.90   # and must leave >=90% of surviving calls in-window
@@ -147,9 +174,26 @@ def measure(aud, mod, feat, blk):
 
 
 def main():
-    aud, mod = sys.argv[1], sys.argv[2]
-    J = json.load(open(JSON_PATH))
-    feats = sys.argv[3:] or sorted(J[mod]["features"])
+    argv = sys.argv[1:]
+    explicit = None
+    if "--json" in argv:
+        i = argv.index("--json")
+        try:
+            explicit = argv[i + 1]
+        except IndexError:
+            sys.exit("--json needs a path")
+        del argv[i:i + 2]
+    if len(argv) < 2:
+        sys.exit("usage: measure_cutoff_from_trace.py [--json <Viral_PSSM.json>] "
+                 "<audit_dir> <Module> [FEATURE ...]")
+    aud, mod = argv[0], argv[1]
+    json_path = resolve_json(explicit)
+    J = json.load(open(json_path))
+    if mod not in J:
+        sys.exit("measure_cutoff_from_trace: module %r is not in %s. It holds: %s"
+                 % (mod, json_path, ", ".join(sorted(J))[:300]))
+    sys.stderr.write("module JSON: %s\n" % json_path)
+    feats = argv[2:] or sorted(J[mod]["features"])
     for f in feats:
         blk = J[mod]["features"].get(f)
         if not blk:

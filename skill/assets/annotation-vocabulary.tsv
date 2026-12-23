@@ -784,3 +784,59 @@ Smacoviridae	Uncharacterized lineage-specific protein	UNC4	CDS	Single DNA Segmen
 Felismacovirus	Capsid protein	Cap	CDS	Single DNA Segment	1	
 Felismacovirus	Replication initiator protein Rep (HUH endonuclease and SF3 helicase)	Rep	CDS	Single DNA Segment	1	
 Felismacovirus	Uncharacterized lineage-specific protein	UNC1	CDS	Single DNA Segment	0	
+Alphacarmovirus	Coat protein	p38	CDS	Single RNA Segment	1	3840587
+Alphacarmovirus	Movement protein 1	p7	CDS	Single RNA Segment	1	3840587
+Alphacarmovirus	Movement protein 2	p9	CDS	Single RNA Segment	0	3840587
+Alphacarmovirus	Replicase-associated protein	p27	CDS	Single RNA Segment	0	3840587
+Alphacarmovirus	RNA-dependent RNA polymerase	p87	CDS	Single RNA Segment	1	3840587
+Carmovirus_II	Coat protein	p38	CDS	Single RNA Segment	1	1727594
+Carmovirus_II	Movement protein 1	p7A	CDS	Single RNA Segment	1	1727594
+Carmovirus_II	Movement protein 2	p7B	CDS	Single RNA Segment	1	17610929
+Carmovirus_II	Movement protein 1-movement protein 2 readthrough fusion protein	p14	CDS	Single RNA Segment	0	17610929
+Carmovirus_II	Replicase-associated protein	p29	CDS	Single RNA Segment	0	1727594
+Carmovirus_II	RNA-dependent RNA polymerase	p89	CDS	Single RNA Segment	1	1727594
+Dianthovirus	Coat protein		CDS	RNA-dependent RNA Polymerase Segment	1	2763465
+Dianthovirus	Movement protein		CDS	Movement Protein Segment	1	3047682
+Dianthovirus	Uncharacterized protein p11		CDS	RNA-dependent RNA Polymerase Segment	0	8113736
+Dianthovirus	Replicase-associated protein		CDS	RNA-dependent RNA Polymerase Segment	1	2763465
+Dianthovirus	RNA-dependent RNA polymerase		CDS	RNA-dependent RNA Polymerase Segment	0	8178444
+Luteovirus	Coat protein	CP	CDS	Single RNA Segment	1	3399386
+Luteovirus	Coat protein readthrough protein	CP-RTD	CDS	Single RNA Segment	0	3399386
+Luteovirus	Movement protein	P4	CDS	Single RNA Segment	1	3399386
+Luteovirus	Replication-associated protein	P1	CDS	Single RNA Segment	0	3399386
+Luteovirus	Long-distance movement protein P3a	P3a	CDS	Single RNA Segment	0	25946037
+Luteovirus	Uncharacterized lineage-specific protein p6	P6	CDS	Single RNA Segment	0	3399386
+Luteovirus	Uncharacterized lineage-specific protein p7	P7	CDS	Single RNA Segment	0	
+Luteovirus	RNA-dependent RNA polymerase	P1-P2	CDS	Single RNA Segment	0	3399386
+Machlomovirus	Coat protein	CP	CDS	Single RNA Segment	1	2726455
+Machlomovirus	RNA-dependent RNA polymerase	p111	CDS	Single RNA Segment	1	2726455
+Machlomovirus	Movement protein 1 readthrough protein	p31	CDS	Single RNA Segment	1	2726455
+Machlomovirus	Uncharacterized protein p32	p32	CDS	Single RNA Segment	1	2726455
+Machlomovirus	Replicase-associated protein	p50	CDS	Single RNA Segment	0	2726455
+Machlomovirus	Movement protein 1	p7a	CDS	Single RNA Segment	0	27242072
+Machlomovirus	Movement protein 2	p7b	CDS	Single RNA Segment	0	27242072
+Necrovirus	Coat protein	CP	CDS	Single RNA Segment	1	1856691
+Necrovirus	Movement protein 1	MP1	CDS	Single RNA Segment	1	16963767
+Necrovirus	Movement protein 2	MP2	CDS	Single RNA Segment	1	16963767
+Necrovirus	Uncharacterized lineage-specific protein ORF2	ORF2	CDS	Single RNA Segment	0	
+Necrovirus	Replicase-associated protein	p23	CDS	Single RNA Segment	0	1856691
+Necrovirus	Movement protein 3	p5a	CDS	Single RNA Segment	0	16963767
+Necrovirus	Uncharacterized lineage-specific protein p5b	p5b	CDS	Single RNA Segment	0	
+Necrovirus	Uncharacterized lineage-specific protein p6	p6	CDS	Single RNA Segment	0	
+Necrovirus	RNA-dependent RNA polymerase	p82	CDS	Single RNA Segment	1	1856691
+Necrovirus	Uncharacterized lineage-specific protein p9	p9	CDS	Single RNA Segment	0	
+Panicovirus	Coat protein	p26	CDS	Single RNA Segment	1	10612666
+Panicovirus	Movement protein 1	p8	CDS	Single RNA Segment	1	10612666
+Panicovirus	Movement protein 2	p6.6	CDS	Single RNA Segment	0	10612666
+Panicovirus	Accessory movement protein	p15	CDS	Single RNA Segment	1	10612666
+Panicovirus	Replicase-associated protein	p41	CDS	Single RNA Segment	0	10612666
+Panicovirus	RNA-dependent RNA polymerase	RDRP	CDS	Single RNA Segment	1	10612666
+Tombusvirus	Coat protein	CP	CDS	Single RNA Segment	1	2353450
+Tombusvirus	Movement protein	MP	CDS	Single RNA Segment	1	8503183
+Tombusvirus	RNA silencing suppressor protein	p19	CDS	Single RNA Segment	1	12065420
+Tombusvirus	Replicase-associated protein	p33	CDS	Single RNA Segment	0	2353450
+Tombusvirus	RNA-dependent RNA polymerase	p92	CDS	Single RNA Segment	1	2353450
+Umbravirus	Replication-associated protein	ORF1	CDS	Single RNA Segment	1	8811035
+Umbravirus	Long-distance movement protein	ORF3	CDS	Single RNA Segment	1	12584328
+Umbravirus	Cell-to-cell movement protein	ORF4	CDS	Single RNA Segment	1	11562550
+Umbravirus	RNA-dependent RNA polymerase	RDRP	CDS	Single RNA Segment	0	8811035
