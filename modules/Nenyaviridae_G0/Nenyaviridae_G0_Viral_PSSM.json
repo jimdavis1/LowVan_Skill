@@ -1,0 +1,156 @@
+{
+    "Nenyaviridae_G0": {
+        "close_genomes": {
+            "Nenyaviridae_G0.1.dna": {
+                "genome_ids": "1954248.427.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L12_4"
+            },
+            "Nenyaviridae_G0.10.dna": {
+                "genome_ids": "1954248.2217.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L17_653"
+            },
+            "Nenyaviridae_G0.11.dna": {
+                "genome_ids": "1954248.2885.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L19_1264"
+            },
+            "Nenyaviridae_G0.12.dna": {
+                "genome_ids": "1954248.2613.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L19_977"
+            },
+            "Nenyaviridae_G0.13.dna": {
+                "genome_ids": "1954248.2243.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L17_353"
+            },
+            "Nenyaviridae_G0.14.dna": {
+                "genome_ids": "1954248.2143.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L17_298"
+            },
+            "Nenyaviridae_G0.15.dna": {
+                "genome_ids": "1954248.805.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L15_2391"
+            },
+            "Nenyaviridae_G0.16.dna": {
+                "genome_ids": "1954248.519.con.0001",
+                "genome_name": "Circoviridae sp. CN13_L02_57"
+            },
+            "Nenyaviridae_G0.17.dna": {
+                "genome_ids": "1954248.378.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L11_47"
+            },
+            "Nenyaviridae_G0.18.dna": {
+                "genome_ids": "1954248.2317.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L17_1011"
+            },
+            "Nenyaviridae_G0.19.dna": {
+                "genome_ids": "1954248.2152.con.0001",
+                "genome_name": "Circoviridae sp. CN13_L17_1282"
+            },
+            "Nenyaviridae_G0.2.dna": {
+                "genome_ids": "1954248.964.con.0001",
+                "genome_name": "Circoviridae sp. CN13_L15_1948"
+            },
+            "Nenyaviridae_G0.20.dna": {
+                "genome_ids": "1954248.1465.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L16_1637"
+            },
+            "Nenyaviridae_G0.21.dna": {
+                "genome_ids": "1954248.3089.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L20_202"
+            },
+            "Nenyaviridae_G0.22.dna": {
+                "genome_ids": "1954248.2961.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L19_1053"
+            },
+            "Nenyaviridae_G0.23.dna": {
+                "genome_ids": "1954248.574.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L03_238"
+            },
+            "Nenyaviridae_G0.24.dna": {
+                "genome_ids": "1954248.421.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L11_88"
+            },
+            "Nenyaviridae_G0.25.dna": {
+                "genome_ids": "1954248.3074.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L20_185"
+            },
+            "Nenyaviridae_G0.3.dna": {
+                "genome_ids": "1954248.612.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L15_2268"
+            },
+            "Nenyaviridae_G0.4.dna": {
+                "genome_ids": "1954248.2982.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L19_1064"
+            },
+            "Nenyaviridae_G0.5.dna": {
+                "genome_ids": "1954248.2893.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L19_1349"
+            },
+            "Nenyaviridae_G0.6.dna": {
+                "genome_ids": "1954248.346.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L06_36"
+            },
+            "Nenyaviridae_G0.7.dna": {
+                "genome_ids": "1954248.2979.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L19_991"
+            },
+            "Nenyaviridae_G0.8.dna": {
+                "genome_ids": "1954248.2572.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L18_332"
+            },
+            "Nenyaviridae_G0.9.dna": {
+                "genome_ids": "1954248.456.con.0001",
+                "genome_name": "Circoviridae sp. CN23_L11_69"
+            }
+        },
+        "features": {
+            "CP": {
+                "PMID_claude_generated": [
+                    "36098801",
+                    "39671105"
+                ],
+                "_note": "219 proteins, one per genome, median 414 aa, 197 profiles. REBUILT: the first CP bin was a sense-nested alternate-frame shadow of the rep locus -- 149 of the 159 genomes that called both put the two calls at the same locus in different frames, and the bin had no arginine-rich N-terminus (median R+K over the first 40 aa = 0.10). The real capsid was found by 6-frame calling every contig (circularity handled by doubling), discarding every ORF overlapping the REP call by >50%, and ranking each genome's remaining ORFs by cross-genome blastp support, keeping non-overlapping loci greedily. 256 of 282 genomes carry such a primary locus; all-vs-all blastp at bit>=50 links them into one component of 185 plus two of 71 and 30, and the representatives begin with a textbook ARM. Dropped on the way: 10 outside 200-600 aa, 11 of a short 214-240 aa class that blastp does not link to the long capsids, 13 identical to a REP member, 3 with residual REP homology. bit_cutoff 37 is half the lowest in-window winning score (75.1) from the annotator's trace; coverage_cutoff 0.50 because cap is hypervariable where rep is conserved.",
+                "anno": "Capsid protein",
+                "bit_cutoff": 37,
+                "copy_num": 1,
+                "coverage_cutoff": 0.5,
+                "downstream_ext": 1,
+                "feature_type": "CDS",
+                "gene_symbol": "Cap",
+                "kmers": 1,
+                "max_len": 613,
+                "min_len": 237,
+                "segment": "Single DNA Segment",
+                "type": "CDS",
+                "upstream_ext": 1
+            },
+            "REP": {
+                "PMID_claude_generated": [
+                    "36098801",
+                    "39671105",
+                    "32934242"
+                ],
+                "_note": "185 proteins, one per genome, median 274 aa, 78 profiles. Built from ORFs: this family deposits no proteins at all, so there is no annotation string to bin on and no deposit to anchor a start. Members come from two ORF clusters that never share a contig with each other -- the seed (224 of 270 exemplars) and one divergent form at 78 bits (35) -- which is the test that they are one gene and not two. The bin is genuine: its members carry the superfamily 3 helicase Walker A P-loop (WGRSATGKS) and the YCGHANVVIDEF motif. Starts are the genome's own ORF start, the first Met after the upstream in-frame stop, wherever the reference's N-terminus fell short: 23 of 209 recovered 6-46 residues that way. Members under 200 aa were dropped as contig-end truncations. bit_cutoff 108 is half the lowest in-window winning score (216.5) read from the annotator's own stderr trace over all 282 genomes.",
+                "anno": "Replication-associated protein",
+                "bit_cutoff": 108,
+                "copy_num": 1,
+                "coverage_cutoff": 0.65,
+                "downstream_ext": 1,
+                "feature_type": "CDS",
+                "gene_symbol": "Rep",
+                "kmers": 1,
+                "max_len": 356,
+                "min_len": 192,
+                "segment": "Single DNA Segment",
+                "type": "CDS",
+                "upstream_ext": 1
+            }
+        },
+        "segments": {
+            "Single DNA Segment": {
+                "max_len": 3793,
+                "min_len": 1146,
+                "replicon_geometry": "circular"
+            }
+        }
+    }
+}

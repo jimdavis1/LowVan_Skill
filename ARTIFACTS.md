@@ -130,6 +130,8 @@ per-taxon tables below carry the dates and the source paths.
 | **Muromegalovirus** | [live](https://claude.ai/artifact/GN3kDwqNt5hAAkKVsAr2Ax) | [live](https://claude.ai/artifact/Xhe8ku3RhdB6vJmMibo2zK) | [live](https://claude.ai/artifact/1RJyCn9SdH4iN2qAmi219c) | [live](https://claude.ai/artifact/FZzgiV3ZTA1xPJdUt2WZX8) | [live](https://claude.ai/artifact/K5DDtzjka7rzQkKa8XTzhi) |
 | **Nebovirus** | [live](https://claude.ai/artifact/UM2uLTVXGZJimoJhruyBsz) | [live](https://claude.ai/artifact/1bdXnM1rCLsXkbtxWZggJ5) | [live](https://claude.ai/artifact/FFj8ghLrhRcUrA6StNwJXA) | [live](https://claude.ai/artifact/DFYiHRbbnEhBn5ASPREF4Z) | — |
 | **Necrovirus** | [live](https://claude.ai/artifact/TCG1ax9EZzXT3qoNqXySPn) | [live](https://claude.ai/artifact/SWP8xvnk7KjxomtjuwXepP) | [live](https://claude.ai/artifact/HHx7yw2zSpbTS499QzXGyt) | [live](https://claude.ai/artifact/8R3PbaubxxP413kqpfNkVG) | [live](https://claude.ai/artifact/HDdL8F2FYe3JwiUf3K6Wvb) |
+| **Nenyaviridae G0** | [live](https://claude.ai/artifact/7tDJcDMpZwfG7xu412orGi) | [live](https://claude.ai/artifact/PGAA1wiBpJXJyUEsZQDwzt) | [live](https://claude.ai/artifact/FbFBLQB4ejQbhV57gVquS4) | — | [src only](reports/nenyaviridae_g0-genome-map.html) |
+| **Nenyaviridae_G0** | — | — | — | [live](https://claude.ai/artifact/N7MPfNxkFaxMhQpbc9BdXa) | [live](https://claude.ai/artifact/5o8f1dBRyfCXxqe1SbxepF) |
 | **Nimanivirus** | [live](https://claude.ai/artifact/YU11Sb1gMRB2HVYKZEdq3q) | [live](https://claude.ai/artifact/My8KGt3TRWj3bcaysQXDtz) | [live](https://claude.ai/artifact/X92kGPhWcnMyuTBPTRjS7A) | [live](https://claude.ai/artifact/1tXfu2bE7AKJYnDWjrRY72) | [src only](reports/nimanivirus-genome-map.html) |
 | **Norovirus** | [live](https://claude.ai/artifact/644emf4jt3fEr5S4zeSbjX) | [live](https://claude.ai/artifact/8JJCLLLQTgcKBBZLu1ebYT) | [live](https://claude.ai/artifact/RedVLm5rXTmTJ3aRyrnbJy) | [live](https://claude.ai/artifact/DE433uyrZxsw1yNkeyCE3H) | — |
 | **Okavirus** | [live](https://claude.ai/artifact/RKNvVrHuJyqtL63buXY65s) | [live](https://claude.ai/artifact/CfPZkmHrBQmpqDg8UgNKtr) | [live](https://claude.ai/artifact/HwqTaFW2dhYuVJcvGQXq1U) | [live](https://claude.ai/artifact/CUfo9HcbNriTFmtfymywyy) | [src only](reports/okavirus-genome-map.html) |
@@ -2134,6 +2136,26 @@ Not made: genome map.
 | Necrovirus String Collapse | [open](https://claude.ai/artifact/TCG1ax9EZzXT3qoNqXySPn) | [source](reports/necrovirus-string-collapse.html) | 2026-12-23 |
 | Necrovirus Vocabulary Saturation | [open](https://claude.ai/artifact/HHx7yw2zSpbTS499QzXGyt) | [source](reports/necrovirus-vocabulary-saturation.html) | 2026-12-23 |
 | Necrovirus Genome Map | [open](https://claude.ai/artifact/HDdL8F2FYe3JwiUf3K6Wvb) | [source](reports/necrovirus-genome-map.html) | 2026-12-23 |
+
+#### Nenyaviridae G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Nenyaviridae G0 PSSM Registry | [open](https://claude.ai/artifact/PGAA1wiBpJXJyUEsZQDwzt) | [source](reports/nenyaviridae_g0-pssm-registry.html) | 2026-12-23 |
+| Nenyaviridae G0 String Collapse | [open](https://claude.ai/artifact/7tDJcDMpZwfG7xu412orGi) | [source](reports/nenyaviridae_g0-string-collapse.html) | 2026-12-23 |
+| Nenyaviridae G0 Vocabulary Saturation | [open](https://claude.ai/artifact/FbFBLQB4ejQbhV57gVquS4) | [source](reports/nenyaviridae_g0-vocabulary-saturation.html) | 2026-12-23 |
+
+Built but never published, source is here: [genome map](reports/nenyaviridae_g0-genome-map.html).
+Not made: coverage audit.
+
+#### Nenyaviridae_G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Nenyaviridae_G0 Coverage Audit | [open](https://claude.ai/artifact/N7MPfNxkFaxMhQpbc9BdXa) | [source](reports/nenyaviridae_g0-coverage-audit.html) | 2026-12-23 |
+| Nenyaviridae_G0 Genome Map | [open](https://claude.ai/artifact/5o8f1dBRyfCXxqe1SbxepF) | [source](reports/nenyaviridae_g0-genome-map.html) | 2026-12-23 |
+
+Not made: PSSM registry, string collapse, vocabulary saturation.
 
 #### Orthocurvulavirus
 

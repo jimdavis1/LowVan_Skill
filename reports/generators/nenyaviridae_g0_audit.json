@@ -1,0 +1,421 @@
+{
+ "title": "Nenyaviridae_G0 Coverage Audit",
+ "eyebrow": "LowVan &middot; Nenyaviridae_G0 module &middot; 23 December 2026",
+ "h1": "Nenyaviridae G0",
+ "standfirst": "What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.",
+ "headline_tiles": [
+  [
+   "2",
+   "features, all with profiles"
+  ],
+  [
+   "275",
+   "PSSMs"
+  ],
+  [
+   "241/2624",
+   "exemplars routed"
+  ],
+  [
+   "77.9%",
+   "exemplar genomes genuinely clean"
+  ],
+  [
+   "9.0×",
+   "string collapse"
+  ],
+  [
+   "13.6×",
+   "vocabulary collapse at equal proteins sampled"
+  ]
+ ],
+ "sections": [
+  {
+   "num": "01",
+   "title": "What the module covers",
+   "lede": "A family with no annotations at all, so every gene call had to come from the nucleotides.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "The module covers <strong>Nenyaviridae G0</strong>, a routing group inside <strong>Nenyaviridae</strong> &mdash; circular ssDNA viruses of the phylum <em>Cressdnaviricota</em>, order <em>Rohanvirales</em>, associated with <em>Entamoeba</em> (PMID 36098801, PMID 32934242). The dump holds <strong>3,212</strong> genomes, <strong>3,197</strong> of them filed under the single catch-all taxon <strong>1954248</strong>, <code>Circoviridae sp.</code>"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count"
+     ],
+     "rows": [
+      [
+       "genomes in the BV-BRC protein dump",
+       "3,212"
+      ],
+      [
+       "protein features",
+       "7,533"
+      ],
+      [
+       "unique sequences",
+       "924"
+      ],
+      [
+       "genomes with a contig ≥ 5 kb",
+       "282"
+      ],
+      [
+       "species",
+       "0"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "That catch-all does not cluster. At 80&#37; nucleotide identity it breaks into roughly 2,470 clusters whose largest holds seven genomes &mdash; there is no primary cluster to build on. The group this module covers was cut a different way: by the annotator's own routing test, blastn at its own settings with the cut at 150 bits. <strong>Group 0 is 282 genomes</strong>, and <strong>25 reference contigs route 256 of them, 90.8&#37;</strong>."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Two features, 275 profiles.</strong> <code>Rep</code>, the replication-associated protein, behind 78 PSSMs; <code>Cap</code>, the capsid protein, behind 197. The genome is declared as one segment, <code>Single DNA Segment</code>, <strong>circular</strong>, 1,146&ndash;3,793 nt."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>There was nothing to bin on.</strong> BV-BRC holds 829 protein records for these 282 genomes and five of them carry a sequence; querying the data API for the whole 1954248 taxon returns 956 CDS in total. There is no annotation string to triage and no deposited protein to anchor a start. Both features were built from ORFs called on the contigs."
+    },
+    {
+     "type": "figure",
+     "from": "nenyaviridae_g0-genome-map.svg"
+    }
+   ]
+  },
+  {
+   "num": "02",
+   "title": "How it was built",
+   "lede": "Two genes, separated by a motif, not by a score.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation",
+      "symbol",
+      "collection",
+      "profiles",
+      "departures"
+     ],
+     "rows": [
+      [
+       "REP",
+       "Replication-associated protein",
+       "Rep",
+       "185",
+       "78",
+       "-m 3, -mc 0.7, -mi 0.6"
+      ],
+      [
+       "CP",
+       "Capsid protein",
+       "Cap",
+       "219",
+       "197",
+       "-m 3, -mc 0.7, -mi 0.6"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "<strong><code>Rep</code> is the rolling-circle replication protein and the motif says so.</strong> 184 of 185 collection members (<strong>99&#37;</strong>) carry the superfamily 3 helicase Walker A P-loop <code>GxxxxGK[ST]</code>, and 153 (83&#37;) a Walker B. In the <code>Cap</code> bin those figures are 2&#37; and 11&#37;. That is the discriminator between the two features, and it is measured on the collections, not inherited from a name."
+    },
+    {
+     "type": "prose",
+     "html": "<strong><code>Cap</code> is the capsid and carries the arginine-rich N-terminus.</strong> 47&#37; of its members hold R+K at or above 0.20 over the first 40 residues (median 0.17), against 3&#37; of <code>Rep</code> members (median 0.10). The ARM is the standard N-terminal feature of a CRESS capsid."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The canonical HUH endonuclease motifs are mostly absent</strong> &mdash; RCR motif I <code>FTxNN</code> in 2&#37; of Rep members and motif II <code>HUH</code> in 5&#37;. That is why the annotation reads <code>Replication-associated protein</code> and not the Circoviridae form that names an HUH endonuclease. It also matches PMID 36098801, which records that the replication and capsid genes of this family have undergone several independent non-orthologous replacements."
+    }
+   ]
+  },
+  {
+   "num": "03",
+   "title": "Where the cutoffs sit",
+   "lede": "The first capsid bin was a shadow of the replicase, and the annotator is what showed it.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "bit_cutoff",
+      "coverage_cutoff",
+      "min_len",
+      "max_len"
+     ],
+     "rows": [
+      [
+       "REP",
+       "108",
+       "0.65",
+       "192",
+       "356"
+      ],
+      [
+       "CP",
+       "37",
+       "0.5",
+       "237",
+       "613"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The first build put both features on the same locus.</strong> Installed and run over all 282 genomes at probe cutoffs, <strong>149 of the 159</strong> genomes that called both features placed the <code>Rep</code> and <code>Cap</code> calls at the same position in different reading frames on the same strand. The collections carried that overlap, so the annotator was reproducing the build faithfully."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The replicase was right and the capsid was not.</strong> The Rep bin carried the Walker A P-loop; the first Cap bin had no ARM at all (median R+K 0.10, 1&#37; of members above 0.25) and was serine- and proline-rich. It was a sense-nested alternate-frame reading of the rep locus, not a gene."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The real capsid was found on the nucleotides.</strong> Every contig was six-frame called with circularity handled by doubling; every ORF overlapping the Rep call by more than half was discarded; each genome's remaining ORFs were ranked by cross-genome blastp support and non-overlapping loci kept greedily. <strong>256 of 282 genomes carry such a primary locus</strong>, median 406 aa, and all-vs-all blastp at bit &ge; 50 links them into one component of 185 plus two of 71 and 30 whose representatives begin with a textbook ARM."
+    },
+    {
+     "type": "prose",
+     "html": "After the rebuild, same-strand <code>Rep</code>/<code>Cap</code> overlap falls from <strong>149 genomes to 4</strong>."
+    },
+    {
+     "type": "verdict",
+     "kind": "ok",
+     "html": "Self-recall against each feature's own in-range collection: <b>404 of 404 (100.0%)</b> &mdash; REP 185/185, CP 219/219. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06."
+    }
+   ]
+  },
+  {
+   "num": "04",
+   "title": "Does it route?",
+   "lede": "Cutoffs read off the annotator's own trace, not guessed.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "",
+      "count",
+      "%"
+     ],
+     "rows": [
+      [
+       "genomes ≥ 5 kb, clustered at 95% nucleotide identity",
+       "2,624",
+       "—"
+      ],
+      [
+       "routed to Nenyaviridae_G0",
+       "241",
+       "9.2%"
+      ],
+      [
+       "unrouted",
+       "2,380",
+       "90.7%"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "25 rep contigs ship with the module; 0 of them are the best BLASTn hit for at least one exemplar. Routing was measured against the ten Picornaviridae modules only &mdash; nucleotide BLASTn cannot reach the routing threshold across virus families, and leaving the other 56 modules' 558 rep contigs out cut the run time four-fold."
+    },
+    {
+     "type": "prose",
+     "html": "Both cutoffs are half the lowest <em>in-window</em> winning score in the annotator's stderr trace over all 282 genomes. For <code>Rep</code> that score is 216.5, so <strong>bit_cutoff 108</strong>; for <code>Cap</code> it is 75.1, so <strong>bit_cutoff 37</strong>. The first build's cutoffs of 400 and 80 were placeholders and were visibly truncating the distribution &mdash; the lowest observed win sat exactly on the cutoff."
+    },
+    {
+     "type": "prose",
+     "html": "<code>coverage_cutoff</code> is 0.65 for <code>Rep</code> and 0.50 for <code>Cap</code>, because cap is hypervariable where rep is conserved. Length windows are 192&ndash;356 aa and 237&ndash;613 aa."
+    },
+    {
+     "type": "prose",
+     "html": "<code>derive_cutoffs_separation.py</code> reports no inseparable pair: <code>Rep</code> scores 139 against its own members and 25 against the other feature's. Before the three remaining Rep homologues were dropped from the Cap collection it reported <code>INSEPARABLE</code>; that is what moved them."
+    }
+   ]
+  },
+  {
+   "num": "05",
+   "title": "Does it call the proteins?",
+   "lede": "Every member one per genome, and the profiles recall all of them.",
+   "blocks": [
+    {
+     "type": "bars",
+     "rows": [
+      [
+       "Rep",
+       "91.7",
+       91.7,
+       "221 of 241 routed exemplars"
+      ],
+      [
+       "Cap",
+       "100.0",
+       100.0,
+       "241 of 241 routed exemplars"
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "type": "prose",
+     "html": "<b>221 of 241 routed exemplars get every one of the 2 core features.</b> No core feature trails the best-called one by 20 points or more."
+    },
+    {
+     "type": "prose",
+     "html": "<code>Rep</code> holds <strong>185</strong> members in 185 genomes, median 274 aa; <code>Cap</code> holds <strong>219</strong> in 219, median 414 aa. Neither collection has a genome contributing two members."
+    },
+    {
+     "type": "prose",
+     "html": "<code>collect_registry.py</code> recalls <strong>185 of 185</strong> Rep members and <strong>219 of 219</strong> Cap members, every one inside its declared length window."
+    },
+    {
+     "type": "prose",
+     "html": "Both features carry <code>copy_num: 1</code>. In the final run no genome calls either feature twice."
+    }
+   ]
+  },
+  {
+   "num": "06",
+   "title": "Are the calls right?",
+   "lede": "",
+   "blocks": [
+    {
+     "type": "tiles",
+     "items": [
+      [
+       "244",
+       "exemplar genomes"
+      ],
+      [
+       "190",
+       "no genome/contig flags"
+      ],
+      [
+       "190",
+       "genuinely clean"
+      ],
+      [
+       "51",
+       "flagged"
+      ],
+      [
+       "3",
+       "called nothing"
+      ],
+      [
+       "77.9%",
+       "clean"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "The panel is 244 genomes: every Nenyaviridae contig in the dump clustered at 95&#37; nucleotide identity, one exemplar per cluster. The module is built on one routing group inside that family, so most of the panel is outside its reach by design &mdash; section 06 must be read with that in mind. <i>Genuinely clean</i> means no genome, contig or feature flag at all."
+    },
+    {
+     "type": "pre",
+     "text": "  30  Feature is too short\n   1  Feature is too long"
+    }
+   ]
+  },
+  {
+   "num": "07",
+   "title": "What it cannot do",
+   "lede": "A group that routes, a family that mostly does not, and a capsid that will not hold still.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "<strong>The module reaches one routing group, not the family.</strong> 25 references route 256 of the 282 group-0 genomes; the other 26 route to nothing at bit &gt; 150 and are reported as unrouted. Across the whole Nenyaviridae dump most contigs lie outside this group by design, and the panel number in section 06 should be read as family coverage, not module accuracy."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>37 calls do not begin with methionine.</strong> Only 9 of them have a Met within 15 residues downstream; for the rest the start is at or near a contig end and no nearby ATG exists. <code>require_met_start</code> is 0 and the annotator emits the coded residue rather than fabricating an N-terminus."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The capsid bin does not resolve into one shape.</strong> <code>audit_bins.py</code> reads it as 133 groups with the largest holding 7&#37; of members. That is expected of a CRESS capsid and is why it needs 197 profiles against the replicase's 78, but it means a divergent capsid outside the sampled range will be missed rather than mis-called."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>Four genomes still call both features on the same strand at the same locus</strong>, and one calls a 678 aa Rep that runs past the declared window. 22 Rep and 10 Cap calls fall below the length floor, almost all on contigs that end inside the gene."
+    },
+    {
+     "type": "verdict",
+     "kind": "warn",
+     "html": "Use this module on <strong>the 282 genomes of Nenyaviridae group 0 and their close relatives</strong>, where it calls the replicase in 91&#37; and the capsid in 100&#37; of routed genomes and 199 of 256 come back with no flag of any kind. Do not use it as a Nenyaviridae-wide annotator &mdash; it is one routing group of a family that does not cluster &mdash; and do not read its section 06 panel number as a quality estimate."
+    }
+   ]
+  },
+  {
+   "num": "08",
+   "title": "What the run found",
+   "lede": "Nothing here was read off a deposit.",
+   "blocks": [
+    {
+     "type": "prose",
+     "html": "This family deposits no proteins, so none of the usual anchors existed: no annotation string to bin on, no deposited start to anchor a Met, no source vocabulary to compare against. Every collection member is an ORF called on a contig in this dump, and every start is that ORF's own first Met after the upstream in-frame stop."
+    },
+    {
+     "type": "prose",
+     "html": "Members below 200 aa were dropped from <code>Rep</code> as contig-end truncations. From <code>Cap</code> the build dropped 10 outside 200&ndash;600 aa, 11 of a short 214&ndash;240 aa class that blastp does not link to the long capsids, 13 identical to a Rep member, and 3 with residual Rep homology. All are kept under <code>_dropped/</code>."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>54 secondary non-Rep loci in 53 genomes</strong>, plus that 11-member short class, are candidate third genes. They are measured and parked, not built."
+    }
+   ]
+  },
+  {
+   "num": "09",
+   "title": "What the vocabulary bought",
+   "lede": "Three papers, all found by the model.",
+   "blocks": [
+    {
+     "type": "figure",
+     "from": "nenyaviridae_g0-vocabulary-saturation.html"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "feature",
+      "annotation string",
+      "source strings absorbed"
+     ],
+     "rows": [
+      [
+       "REP",
+       "Replication-associated protein",
+       "12"
+      ],
+      [
+       "CP",
+       "Capsid protein",
+       "6"
+      ],
+      [
+       "<i>unbound</i>",
+       "—",
+       "30"
+      ]
+     ]
+    },
+    {
+     "type": "prose",
+     "html": "Rarefaction over proteins: every annotated protein in the 244 genomes both sources annotate (984 source product records, 462 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>37</b> distinct strings, the module's <b>2</b>. At the depth both reach, 462 proteins, free text has used <b>27.1 strings against 2.0 &mdash; a 13.6-fold difference.</b> The source reaches 95% of its final size after 885 proteins, the module after 11."
+    },
+    {
+     "type": "prose",
+     "html": "The family, its order and its two genes are described in PMID 36098801 (Krupovic &amp; Varsani 2022, <em>Arch Virol</em>); the 2024 taxonomic update with the conserved replication-protein motifs and the 33&ndash;44&#37; GC range is PMID 39671105; the host assignment to <em>Entamoeba</em> is PMID 32934242. All three are recorded as <code>PMID_claude_generated</code> &mdash; found by the model, not read by a person."
+    },
+    {
+     "type": "prose",
+     "html": "<strong>The GC check does not cleanly confirm the family assignment.</strong> The 282 group-0 genomes run 34.7&ndash;51.3&#37; GC with a median of 43.8; only 146 of 282 (52&#37;) fall inside the published nenyavirid range. Group 0 sits at the top of that range and spills above it, and NCBI still files these genomes as <code>Circoviridae sp.</code> under a catch-all taxon. The module is named for the routing group, not for a genus."
+    }
+   ]
+  }
+ ],
+ "source_note": "Generated from <code>nenyaviridae_g0_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Nenyaviridae/work/Nenyaviridae_G0/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator."
+}

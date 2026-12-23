@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nenyaviridae G0 — the Circoviridae sp. catch-all group PSSM Registry</title>
+<meta name="claude:search" content="The profile registry for the Nenyaviridae_G0 LowVan viral annotation module: every PSSM it ships, the feature it calls, its bit-score cutoff and length window, and how many of the feature's collection sequences fall inside that window. A reference table for auditing which profiles exist and what each one is allowed to call.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926;
+  }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:1120px; margin:0 auto; padding:40px 22px 72px; display:flex; flex-direction:column; gap:30px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  .stand { max-width:70ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .stand b { color:var(--ink); font-weight:600; }
+
+  .figs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border-top:1px solid var(--base); border-bottom:1px solid var(--grid); }
+  .fig { padding:13px 16px 13px 0; }
+  .fig+.fig { padding-left:16px; border-left:1px solid var(--grid); }
+  .fig .n { font-family:var(--mono); font-variant-numeric:tabular-nums; font-size:23px; font-weight:500; display:block; letter-spacing:-.02em; }
+  .fig .k { font-size:12px; color:var(--ink2); }
+
+  .bar { display:flex; height:10px; border-radius:2px; overflow:hidden; gap:2px; background:transparent; }
+  .bar i,.bar b { display:block; height:10px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--ink2); align-items:center; }
+  .legend span { display:inline-flex; gap:6px; align-items:center; }
+  .sw { width:10px; height:10px; border-radius:2px; }
+
+  .ctrl { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+  .ctrl button { font-family:var(--sans); font-size:12.5px; padding:5px 11px; border-radius:3px;
+    border:1px solid var(--hair); background:var(--surface); color:var(--ink2); cursor:pointer; }
+  .ctrl button[aria-pressed="true"] { background:var(--ink); color:var(--plane); border-color:var(--ink); }
+  .ctrl button:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+
+  .tax { display:flex; flex-direction:column; gap:9px; }
+  .taxhd { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; border-bottom:1px solid var(--base); padding-bottom:7px; }
+  .taxhd h2 { font-family:var(--serif); font-weight:600; font-size:20px; margin:0; }
+  .taxmeta { display:flex; gap:14px; font-family:var(--mono); font-size:11.5px; color:var(--muted); flex-wrap:wrap; }
+  .taxmeta b { color:var(--ink2); font-weight:500; }
+  .taxnote { margin:0; font-size:13.5px; color:var(--ink2); max-width:82ch; }
+
+  .tw { overflow-x:auto; border:1px solid var(--hair); border-radius:4px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th,td { padding:7px 11px; text-align:left; border-bottom:1px solid var(--grid); vertical-align:top; }
+  thead th { font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted);
+    font-weight:500; white-space:nowrap; position:sticky; top:0; background:var(--surface); }
+  tbody tr:last-child td { border-bottom:0; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.anno { min-width:19ch; }
+  td.anno .why { display:block; margin-top:3px; font-size:12.5px;
+                 line-height:1.45; color:var(--muted); max-width:62ch; }
+  td.m { font-family:var(--mono); color:var(--ink2); white-space:nowrap; }
+  td.ty { font-size:11.5px; color:var(--muted); }
+  .num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  td.pss code { font-family:var(--mono); font-size:11px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .dash { color:var(--muted); }
+  .nd { color:var(--missed); font-size:13px; }
+
+  .covcell { white-space:nowrap; min-width:110px; }
+  .cov { display:inline-flex; width:74px; height:9px; border-radius:2px; overflow:hidden; gap:2px; vertical-align:middle; }
+  .cov i { background:var(--built); } .cov b { background:var(--missed); }
+  .covn { font-family:var(--mono); font-size:11px; color:var(--ink2); margin-left:7px; font-variant-numeric:tabular-nums; }
+
+  .chip { font-family:var(--mono); font-size:10.5px; padding:2px 7px; border-radius:9px; white-space:nowrap;
+    border:1px solid var(--hair); color:var(--ink2); }
+  .chip.s-built { border-color:var(--built); color:var(--built); }
+  .chip.s-derived { border-color:var(--base); color:var(--ink2); }
+  .chip.s-too-few { border-color:var(--missed); color:var(--missed); }
+  .chip.s-no-collection { color:var(--muted); }
+
+  .gap { border-left:2px solid var(--missed); padding:3px 0 3px 15px; max-width:84ch; }
+  .gap h2 { font-family:var(--serif); font-size:19px; margin:0 0 5px; }
+  .gap p { margin:0 0 10px; font-size:14px; color:var(--ink2); }
+  .gap p:last-of-type { margin-bottom:14px; }
+  .keys code { font-family:var(--mono); font-size:10.5px; background:var(--grid); color:var(--ink2);
+    padding:1px 4px; border-radius:2px; margin:0 2px 2px 0; display:inline-block; }
+  .src { font-size:12px; color:var(--muted); border-top:1px solid var(--grid); padding-top:13px; }
+  .src code { font-family:var(--mono); }
+  @media (max-width:760px) { .figs { grid-template-columns:repeat(2,1fr); } h1 { font-size:25px; } }
+</style>
+<div class="wrap">
+ <header>
+  <div class="eyebrow">LowVan &middot; Nenyaviridae G0 — the Circoviridae sp. catch-all group module &middot; 23 December 2026</div>
+  <h1>Nenyaviridae G0 — the Circoviridae sp. catch-all group</h1>
+  <h2 style="margin:8px 0 0;font-weight:500;font-size:20px;color:var(--ink2)">Annotation strings and the PSSMs that call them</h2>
+  <p class="stand">Every feature declared in <code>Nenyaviridae_G0_Viral_PSSM.json</code>, the annotation string it emits, and the profiles built for it. <b>2 of 2 declared features have a profile</b>, giving <b>275 PSSMs</b> over 404 sequences &mdash; of which <b>100% are callable</b> by their own module. The remaining 0 cannot be satisfied from this BV-BRC dump.</p>
+ </header>
+ <div class="figs">
+  <div class="fig"><span class="n">275</span><span class="k">PSSMs built</span></div>
+  <div class="fig"><span class="n">2/2</span><span class="k">features with a profile</span></div>
+  <div class="fig"><span class="n">2</span><span class="k">of 2 annotation strings reachable</span></div>
+  <div class="fig"><span class="n">100%</span><span class="k">median per-feature call rate</span></div>
+  <div class="fig"><span class="n">0</span><span class="k">features unsatisfiable</span></div>
+ </div>
+ <div class="legend">
+  <span><i class="sw" style="background:var(--built)"></i> callable by its own module</span>
+  <span><i class="sw" style="background:var(--missed)"></i> in the collection but not called</span>
+  <span><i class="nd">&#9702;</i> non-default build parameters (2)</span>
+ </div>
+ <div class="ctrl"><span class="eyebrow" style="margin-right:4px">show</span>
+  <button aria-pressed="true" data-f="all">all 2</button>
+  <button aria-pressed="false" data-f="built">built (2)</button>
+  <button aria-pressed="false" data-f="gap">gaps (0)</button>
+  <button aria-pressed="false" data-f="derived">derived (0)</button>
+ </div>
+<section class="tax">
+ <div class="taxhd"><h2>Nenyaviridae_G0</h2><span class="taxmeta">2 of 2 features built &middot; 275 PSSMs &middot; 100% callable</span></div>
+ <div class="tw"><table><thead><tr><th>Key</th><th>Annotation string</th><th>Gene</th><th>Type</th><th class="num">Bit</th><th class="num">Length</th><th class="num">Seqs</th><th>PSSMs</th><th>Callable</th><th>Status</th></tr></thead>
+ <tbody><tr data-status="built"><td class="k">CP <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Capsid protein<span class="why">219 proteins, one per genome, median 414 aa, 197 profiles. REBUILT: the first CP bin was a sense-nested alternate-frame shadow of the rep locus -- 149 of the 159 genomes that called both put the two calls at the same locus in different frames, and the bin had no arginine-rich N-terminus (median R+K over the first 40 aa = 0.10). The real capsid was found by 6-frame calling every contig (circularity handled by doubling), discarding every ORF overlapping the REP call by >50%, and ranking each genome's remaining ORFs by cross-genome blastp support, keeping non-overlapping loci greedily. 256 of 282 genomes carry such a primary locus; all-vs-all blastp at bit>=50 links them into one component of 185 plus two of 71 and 30, and the representatives begin with a textbook ARM. Dropped on the way: 10 outside 200-600 aa, 11 of a short 214-240 aa class that blastp does not link to the long capsids, 13 identical to a REP member, 3 with residual REP homology. bit_cutoff 37 is half the lowest in-window winning score (75.1) from the annotator's trace; coverage_cutoff 0.50 because cap is hypervariable where rep is conserved.</span></td><td class="m">cap</td><td class="m ty">CDS</td><td class="m num">37</td><td class="m num">237&ndash;613</td><td class="m num">219</td><td class="pss"><code>1</code> <code>10</code> <code>100</code> <code>101</code> <code>102</code> <code>103</code> <code>104</code> <code>105</code> <code>106</code> <code>107</code> <code>108</code> <code>109</code> <code>11</code> <code>110</code> <code>111</code> <code>112</code> <code>113</code> <code>114</code> <code>115</code> <code>116</code> <code>117</code> <code>118</code> <code>119</code> <code>12</code> <code>120</code> <code>121</code> <code>122</code> <code>123</code> <code>124</code> <code>125</code> <code>126</code> <code>127</code> <code>128</code> <code>129</code> <code>13</code> <code>130</code> <code>131</code> <code>132</code> <code>133</code> <code>134</code> <code>135</code> <code>136</code> <code>137</code> <code>138</code> <code>139</code> <code>14</code> <code>140</code> <code>141</code> <code>142</code> <code>143</code> <code>144</code> <code>145</code> <code>146</code> <code>147</code> <code>148</code> <code>149</code> <code>15</code> <code>150</code> <code>151</code> <code>152</code> <code>153</code> <code>154</code> <code>155</code> <code>156</code> <code>157</code> <code>158</code> <code>159</code> <code>16</code> <code>160</code> <code>161</code> <code>162</code> <code>163</code> <code>164</code> <code>165</code> <code>166</code> <code>167</code> <code>168</code> <code>169</code> <code>17</code> <code>170</code> <code>171</code> <code>172</code> <code>173</code> <code>174</code> <code>175</code> <code>176</code> <code>177</code> <code>178</code> <code>179</code> <code>18</code> <code>180</code> <code>181</code> <code>182</code> <code>183</code> <code>184</code> <code>185</code> <code>186</code> <code>187</code> <code>188</code> <code>189</code> <code>19</code> <code>190</code> <code>191</code> <code>192</code> <code>193</code> <code>194</code> <code>195</code> <code>196</code> <code>197</code> <code>2</code> <code>20</code> <code>21</code> <code>22</code> <code>23</code> <code>24</code> <code>25</code> <code>26</code> <code>27</code> <code>28</code> <code>29</code> <code>3</code> <code>30</code> <code>31</code> <code>32</code> <code>33</code> <code>34</code> <code>35</code> <code>36</code> <code>37</code> <code>38</code> <code>39</code> <code>4</code> <code>40</code> <code>41</code> <code>42</code> <code>43</code> <code>44</code> <code>45</code> <code>46</code> <code>47</code> <code>48</code> <code>49</code> <code>5</code> <code>50</code> <code>51</code> <code>52</code> <code>53</code> <code>54</code> <code>55</code> <code>56</code> <code>57</code> <code>58</code> <code>59</code> <code>6</code> <code>60</code> <code>61</code> <code>62</code> <code>63</code> <code>64</code> <code>65</code> <code>66</code> <code>67</code> <code>68</code> <code>69</code> <code>7</code> <code>70</code> <code>71</code> <code>72</code> <code>73</code> <code>74</code> <code>75</code> <code>76</code> <code>77</code> <code>78</code> <code>79</code> <code>8</code> <code>80</code> <code>81</code> <code>82</code> <code>83</code> <code>84</code> <code>85</code> <code>86</code> <code>87</code> <code>88</code> <code>89</code> <code>9</code> <code>90</code> <code>91</code> <code>92</code> <code>93</code> <code>94</code> <code>95</code> <code>96</code> <code>97</code> <code>98</code> <code>99</code></td><td class="covcell"><div class="cov" title="219 of 219 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr>
+  <tr data-status="built"><td class="k">REP <span class="nd" title="non-default build parameters">&#9702;</span></td><td class="anno">Replication-associated protein<span class="why">185 proteins, one per genome, median 274 aa, 78 profiles. Built from ORFs: this family deposits no proteins at all, so there is no annotation string to bin on and no deposit to anchor a start. Members come from two ORF clusters that never share a contig with each other -- the seed (224 of 270 exemplars) and one divergent form at 78 bits (35) -- which is the test that they are one gene and not two. The bin is genuine: its members carry the superfamily 3 helicase Walker A P-loop (WGRSATGKS) and the YCGHANVVIDEF motif. Starts are the genome's own ORF start, the first Met after the upstream in-frame stop, wherever the reference's N-terminus fell short: 23 of 209 recovered 6-46 residues that way. Members under 200 aa were dropped as contig-end truncations. bit_cutoff 108 is half the lowest in-window winning score (216.5) read from the annotator's own stderr trace over all 282 genomes.</span></td><td class="m">rep</td><td class="m ty">CDS</td><td class="m num">108</td><td class="m num">192&ndash;356</td><td class="m num">185</td><td class="pss"><code>1</code> <code>10</code> <code>11</code> <code>12</code> <code>13</code> <code>14</code> <code>15</code> <code>16</code> <code>17</code> <code>18</code> <code>19</code> <code>2</code> <code>20</code> <code>21</code> <code>22</code> <code>23</code> <code>24</code> <code>25</code> <code>26</code> <code>27</code> <code>28</code> <code>29</code> <code>30</code> <code>31</code> <code>32</code> <code>33</code> <code>34</code> <code>35</code> <code>36</code> <code>37</code> <code>38</code> <code>39</code> <code>3_1</code> <code>3_2</code> <code>40</code> <code>41</code> <code>42</code> <code>43</code> <code>44</code> <code>45</code> <code>46</code> <code>47</code> <code>48</code> <code>49</code> <code>4_1</code> <code>5</code> <code>50</code> <code>51</code> <code>52</code> <code>53</code> <code>54</code> <code>55</code> <code>56</code> <code>57</code> <code>58</code> <code>59</code> <code>6</code> <code>60</code> <code>61</code> <code>62</code> <code>63</code> <code>64</code> <code>65</code> <code>66</code> <code>67</code> <code>68</code> <code>69</code> <code>70</code> <code>71</code> <code>72</code> <code>73</code> <code>74</code> <code>75</code> <code>76</code> <code>77</code> <code>7_1</code> <code>8</code> <code>9</code></td><td class="covcell"><div class="cov" title="185 of 185 in-range sequences callable"><i style="width:100.00%"></i><b style="width:0.00%"></b></div><span class="covn">100%</span></td><td><span class="chip s-built">built</span></td></tr></tbody></table></div>
+</section>
+ <section class="gap">
+  <h2>What was missed, and why</h2>
+  <p><b>0 features have no collection at all</b> &mdash; the protein does not appear in BV-BRC under any product string the binning rules match, so there is nothing to align.</p>
+  <div class="tw"><table><thead><tr><th>Module</th><th class="num">Features</th><th>Keys with no collection</th></tr></thead>
+  <tbody><tr><td colspan="3" class="dash">none</td></tr></tbody></table></div>
+  <p style="margin-top:14px"><b>0 features have a collection too small to profile.</b></p>
+  <div class="tw"><table><thead><tr><th>Module</th><th>Feature</th><th class="num">Seqs</th><th>Why not buildable</th></tr></thead>
+  <tbody><tr><td colspan="4" class="dash">none</td></tr></tbody></table></div>
+  
+ </section>
+ <div class="src">Generated from <code>Nenyaviridae_G0_Viral_PSSM.json</code> and the built
+ <code>Alignments/&lt;Module&gt;/&lt;Feature&gt;/pssms/</code> trees by <code>collect_registry.py</code> and
+ <code>gen_registry.py</code>. Callable measured by running each feature&rsquo;s own PSSMs back against its own
+ collection with <code>psiblast -in_pssm</code> and testing every sequence against that feature&rsquo;s
+ <code>bit_cutoff</code> &mdash; self-recall, a floor rather than a validation. PSSM labels are cluster ids;
+ files are <code>&lt;Module&gt;.&lt;Feature&gt;.&lt;cluster&gt;.pssm</code>.</div>
+</div>
+<script>
+ var btns=[].slice.call(document.querySelectorAll('.ctrl button'));
+ btns.forEach(function(b){
+   b.addEventListener('click',function(){
+     btns.forEach(function(x){x.setAttribute('aria-pressed', x===b ? 'true':'false');});
+     var f=b.getAttribute('data-f');
+     document.querySelectorAll('tbody tr').forEach(function(tr){
+       var s=tr.getAttribute('data-status'), show;
+       if(f==='all') show=true;
+       else if(f==='gap') show=(s==='no-collection'||s==='too-few');
+       else show=(s===f);
+       tr.hidden=!show;
+     });
+     document.querySelectorAll('section.tax').forEach(function(sec){
+       var any=[].slice.call(sec.querySelectorAll('tbody tr')).some(function(t){return !t.hidden;});
+       sec.hidden=!any;
+     });
+   });
+ });
+</script>

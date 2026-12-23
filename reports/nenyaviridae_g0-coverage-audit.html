@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nenyaviridae_G0 Coverage Audit</title>
+<meta name="claude:search" content="A coverage audit for the Nenyaviridae_G0 LowVan viral annotation module: how much of the taxon it calls, feature by feature, with every number read from a measurement file rather than estimated. Sections cover the genome organisation, how the collections were built, where the bit-score cutoffs sit, routing, per-feature call rates, genome quality, the module's measured limits, and what the build turned up. Includes a labelled genome map and a vocabulary saturation curve.">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Nenyaviridae_G0 module &middot; 23 December 2026</div><h1>Nenyaviridae G0</h1><p class="stand">What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.</p><div class="tiles"><div class="tile"><div class="v">2</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">275</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">241/2624</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">77.9%</div><div class="l">exemplar genomes genuinely clean</div></div><div class="tile"><div class="v">9.0×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">13.6×</div><div class="l">vocabulary collapse at equal proteins sampled</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">A family with no annotations at all, so every gene call had to come from the nucleotides.</p><p class="note">The module covers <strong>Nenyaviridae G0</strong>, a routing group inside <strong>Nenyaviridae</strong> &mdash; circular ssDNA viruses of the phylum <em>Cressdnaviricota</em>, order <em>Rohanvirales</em>, associated with <em>Entamoeba</em> (PMID 36098801, PMID 32934242). The dump holds <strong>3,212</strong> genomes, <strong>3,197</strong> of them filed under the single catch-all taxon <strong>1954248</strong>, <code>Circoviridae sp.</code></p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>3,212</td></tr><tr><td>protein features</td><td>7,533</td></tr><tr><td>unique sequences</td><td>924</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>282</td></tr><tr><td>species</td><td>0</td></tr></tbody></table></div><p class="note">That catch-all does not cluster. At 80&#37; nucleotide identity it breaks into roughly 2,470 clusters whose largest holds seven genomes &mdash; there is no primary cluster to build on. The group this module covers was cut a different way: by the annotator's own routing test, blastn at its own settings with the cut at 150 bits. <strong>Group 0 is 282 genomes</strong>, and <strong>25 reference contigs route 256 of them, 90.8&#37;</strong>.</p><p class="note"><strong>Two features, 275 profiles.</strong> <code>Rep</code>, the replication-associated protein, behind 78 PSSMs; <code>Cap</code>, the capsid protein, behind 197. The genome is declared as one segment, <code>Single DNA Segment</code>, <strong>circular</strong>, 1,146&ndash;3,793 nt.</p><p class="note"><strong>There was nothing to bin on.</strong> BV-BRC holds 829 protein records for these 282 genomes and five of them carry a sequence; querying the data API for the whole 1954248 taxon returns 956 CDS in total. There is no annotation string to triage and no deposited protein to anchor a start. Both features were built from ORFs called on the contigs.</p><figure class="lvmap"><style>.lvmap{--orf0:#2a78d6;--orf1:#eb6834;--orf2:#1baf7a;--orf3:#c3c2b7}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}}:root[data-theme="dark"] .lvmap{--orf0:#3987e5;--orf1:#d95926;--orf2:#25c48d;--orf3:#cfcec5}</style><svg viewBox="0 0 658 515" role="img" aria-label="Circoviridae sp. CN23_L19_1019 (1954248.3439, 2,612 nt) as the Nenyaviridae_G0 module annotates it: 2 features (2 essential, 0 mature peptides)."><rect x="4" y="11" width="15" height="11" rx="2" style="fill:var(--orf0)"/><text x="25" y="20" font-size="12" fill="currentColor">cap</text><rect x="306" y="11" width="15" height="11" rx="2" style="fill:var(--orf1)"/><text x="327" y="20" font-size="12" fill="currentColor">rep</text><text x="4" y="36" font-size="11" fill="currentColor" opacity="0.7">one colour per reading frame &middot; outside the ring = forward strand</text><circle cx="329" cy="282" r="186" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.4"/><line x1="329.0" y1="101.0" x2="329.0" y2="91.0" stroke="currentColor" opacity="0.4"/><line x1="497.7" y1="216.5" x2="507.0" y2="212.9" stroke="currentColor" opacity="0.4"/><text x="486.5" y="220.8" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">0.5</text><line x1="450.8" y1="415.8" x2="457.6" y2="423.2" stroke="currentColor" opacity="0.4"/><text x="442.8" y="407.0" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">1.0</text><line x1="248.0" y1="443.8" x2="243.5" y2="452.8" stroke="currentColor" opacity="0.4"/><text x="253.3" y="433.1" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">1.5</text><line x1="148.8" y1="264.6" x2="138.9" y2="263.7" stroke="currentColor" opacity="0.4"/><text x="160.8" y="265.8" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">2.0</text><line x1="280.4" y1="107.6" x2="277.7" y2="98.0" stroke="currentColor" opacity="0.4"/><text x="283.6" y="119.2" text-anchor="middle" dy="3.5" font-size="11" fill="currentColor" opacity="0.7">2.5</text><line x1="329" y1="53.0" x2="329" y2="108.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="329" y="47.0" text-anchor="middle" font-size="12" fill="currentColor">origin &middot; nt 1</text><path d="M336.0,73.1 A209.0,209.0 0 0 1 523.5,358.6 L507.6,352.4 A192.0,192.0 0 0 0 335.5,90.1 Z" style="fill:var(--orf1)"/><line x1="504.8" y1="351.3" x2="526.2" y2="359.7" stroke="var(--orf1)" stroke-width="2.5"/><path d="M494.7,352.4 A180.0,180.0 0 0 1 161.7,215.6 L177.5,221.9 A163.0,163.0 0 0 0 479.0,345.7 Z" style="fill:var(--orf0)"/><line x1="476.3" y1="344.6" x2="497.4" y2="353.6" stroke="var(--orf0)" stroke-width="2.5"/><polyline points="506.2,165.7 514.6,160.2 581.0,156.9" fill="none" stroke="var(--orf1)" stroke-width="1.4" opacity="0.9"/><circle cx="506.2" cy="165.7" r="2.8" fill="var(--orf1)"/><text x="588.0" y="156.9" dy="-3" text-anchor="start" font-size="13.5" font-weight="600" fill="currentColor">rep</text><text x="588.0" y="156.9" dy="15" text-anchor="start" font-size="10.5" fill="currentColor" opacity="0.65">264 aa</text><polyline points="265.9,435.6 244.7,487.4 77.0,464.0" fill="none" stroke="var(--orf0)" stroke-width="1.4" opacity="0.9"/><circle cx="265.9" cy="435.6" r="2.8" fill="var(--orf0)"/><text x="70.0" y="464.0" dy="-3" text-anchor="end" font-size="13.5" font-weight="600" fill="currentColor">cap</text><text x="70.0" y="464.0" dy="15" text-anchor="end" font-size="10.5" fill="currentColor" opacity="0.65">431 aa</text><text x="329" y="280" text-anchor="middle" font-size="15" font-weight="600" fill="currentColor">2,612 nt</text><text x="329" y="298" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.7">circular</text></svg><figcaption>Circoviridae sp. CN23_L19_1019 (1954248.3439, 2,612 nt) as the Nenyaviridae_G0 module annotates it: 2 features (2 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes outside the ring, reverse-strand inside, a tick at each 3&prime; end. Colour marks the reading frame, not the gene &mdash; genes sharing a stop codon share a hue, so the nested forms are visible as one frame. The origin is not biology: it is wherever the submitter cut the circle. Circoviridae sp. CN23_L19_1019 (1954248.2908), 2,612 nt, circular. Not one of the 25 reference contigs.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">Two genes, separated by a motif, not by a score.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>REP</td><td>Replication-associated protein</td><td>Rep</td><td>185</td><td>78</td><td>-m 3, -mc 0.7, -mi 0.6</td></tr><tr><td>CP</td><td>Capsid protein</td><td>Cap</td><td>219</td><td>197</td><td>-m 3, -mc 0.7, -mi 0.6</td></tr></tbody></table></div><p class="note"><strong><code>Rep</code> is the rolling-circle replication protein and the motif says so.</strong> 184 of 185 collection members (<strong>99&#37;</strong>) carry the superfamily 3 helicase Walker A P-loop <code>GxxxxGK[ST]</code>, and 153 (83&#37;) a Walker B. In the <code>Cap</code> bin those figures are 2&#37; and 11&#37;. That is the discriminator between the two features, and it is measured on the collections, not inherited from a name.</p><p class="note"><strong><code>Cap</code> is the capsid and carries the arginine-rich N-terminus.</strong> 47&#37; of its members hold R+K at or above 0.20 over the first 40 residues (median 0.17), against 3&#37; of <code>Rep</code> members (median 0.10). The ARM is the standard N-terminal feature of a CRESS capsid.</p><p class="note"><strong>The canonical HUH endonuclease motifs are mostly absent</strong> &mdash; RCR motif I <code>FTxNN</code> in 2&#37; of Rep members and motif II <code>HUH</code> in 5&#37;. That is why the annotation reads <code>Replication-associated protein</code> and not the Circoviridae form that names an HUH endonuclease. It also matches PMID 36098801, which records that the replication and capsid genes of this family have undergone several independent non-orthologous replacements.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">The first capsid bin was a shadow of the replicase, and the annotator is what showed it.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>REP</td><td>108</td><td>0.65</td><td>192</td><td>356</td></tr><tr><td>CP</td><td>37</td><td>0.5</td><td>237</td><td>613</td></tr></tbody></table></div><p class="note"><strong>The first build put both features on the same locus.</strong> Installed and run over all 282 genomes at probe cutoffs, <strong>149 of the 159</strong> genomes that called both features placed the <code>Rep</code> and <code>Cap</code> calls at the same position in different reading frames on the same strand. The collections carried that overlap, so the annotator was reproducing the build faithfully.</p><p class="note"><strong>The replicase was right and the capsid was not.</strong> The Rep bin carried the Walker A P-loop; the first Cap bin had no ARM at all (median R+K 0.10, 1&#37; of members above 0.25) and was serine- and proline-rich. It was a sense-nested alternate-frame reading of the rep locus, not a gene.</p><p class="note"><strong>The real capsid was found on the nucleotides.</strong> Every contig was six-frame called with circularity handled by doubling; every ORF overlapping the Rep call by more than half was discarded; each genome's remaining ORFs were ranked by cross-genome blastp support and non-overlapping loci kept greedily. <strong>256 of 282 genomes carry such a primary locus</strong>, median 406 aa, and all-vs-all blastp at bit &ge; 50 links them into one component of 185 plus two of 71 and 30 whose representatives begin with a textbook ARM.</p><p class="note">After the rebuild, same-strand <code>Rep</code>/<code>Cap</code> overlap falls from <strong>149 genomes to 4</strong>.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>404 of 404 (100.0%)</b> &mdash; REP 185/185, CP 219/219. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">Cutoffs read off the annotator's own trace, not guessed.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>2,624</td><td>—</td></tr><tr><td>routed to Nenyaviridae_G0</td><td>241</td><td>9.2%</td></tr><tr><td>unrouted</td><td>2,380</td><td>90.7%</td></tr></tbody></table></div><p class="note">25 rep contigs ship with the module; 0 of them are the best BLASTn hit for at least one exemplar. Routing was measured against the ten Picornaviridae modules only &mdash; nucleotide BLASTn cannot reach the routing threshold across virus families, and leaving the other 56 modules' 558 rep contigs out cut the run time four-fold.</p><p class="note">Both cutoffs are half the lowest <em>in-window</em> winning score in the annotator's stderr trace over all 282 genomes. For <code>Rep</code> that score is 216.5, so <strong>bit_cutoff 108</strong>; for <code>Cap</code> it is 75.1, so <strong>bit_cutoff 37</strong>. The first build's cutoffs of 400 and 80 were placeholders and were visibly truncating the distribution &mdash; the lowest observed win sat exactly on the cutoff.</p><p class="note"><code>coverage_cutoff</code> is 0.65 for <code>Rep</code> and 0.50 for <code>Cap</code>, because cap is hypervariable where rep is conserved. Length windows are 192&ndash;356 aa and 237&ndash;613 aa.</p><p class="note"><code>derive_cutoffs_separation.py</code> reports no inseparable pair: <code>Rep</code> scores 139 against its own members and 25 against the other feature's. Before the three remaining Rep homologues were dropped from the Cap collection it reported <code>INSEPARABLE</code>; that is what moved them.</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Every member one per genome, and the profiles recall all of them.</p><div class="bars"><div class="bar"><div class="bl">Rep</div><div class="bt"><i style="width:91.70%"></i></div><div class="bv">91.7%</div><div class="bn">221 of 241 routed exemplars</div></div><div class="bar"><div class="bl">Cap</div><div class="bt"><i style="width:100.00%"></i></div><div class="bv">100.0%</div><div class="bn">241 of 241 routed exemplars</div></div></div><p class="note"><b>221 of 241 routed exemplars get every one of the 2 core features.</b> No core feature trails the best-called one by 20 points or more.</p><p class="note"><code>Rep</code> holds <strong>185</strong> members in 185 genomes, median 274 aa; <code>Cap</code> holds <strong>219</strong> in 219, median 414 aa. Neither collection has a genome contributing two members.</p><p class="note"><code>collect_registry.py</code> recalls <strong>185 of 185</strong> Rep members and <strong>219 of 219</strong> Cap members, every one inside its declared length window.</p><p class="note">Both features carry <code>copy_num: 1</code>. In the final run no genome calls either feature twice.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede"></p><div class="tiles"><div class="tile"><div class="v">244</div><div class="l">exemplar genomes</div></div><div class="tile"><div class="v">190</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">190</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">51</div><div class="l">flagged</div></div><div class="tile"><div class="v">3</div><div class="l">called nothing</div></div><div class="tile"><div class="v">77.9%</div><div class="l">clean</div></div></div><p class="note">The panel is 244 genomes: every Nenyaviridae contig in the dump clustered at 95&#37; nucleotide identity, one exemplar per cluster. The module is built on one routing group inside that family, so most of the panel is outside its reach by design &mdash; section 06 must be read with that in mind. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><pre class="mono">  30  Feature is too short
+   1  Feature is too long</pre></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">A group that routes, a family that mostly does not, and a capsid that will not hold still.</p><p class="note"><strong>The module reaches one routing group, not the family.</strong> 25 references route 256 of the 282 group-0 genomes; the other 26 route to nothing at bit &gt; 150 and are reported as unrouted. Across the whole Nenyaviridae dump most contigs lie outside this group by design, and the panel number in section 06 should be read as family coverage, not module accuracy.</p><p class="note"><strong>37 calls do not begin with methionine.</strong> Only 9 of them have a Met within 15 residues downstream; for the rest the start is at or near a contig end and no nearby ATG exists. <code>require_met_start</code> is 0 and the annotator emits the coded residue rather than fabricating an N-terminus.</p><p class="note"><strong>The capsid bin does not resolve into one shape.</strong> <code>audit_bins.py</code> reads it as 133 groups with the largest holding 7&#37; of members. That is expected of a CRESS capsid and is why it needs 197 profiles against the replicase's 78, but it means a divergent capsid outside the sampled range will be missed rather than mis-called.</p><p class="note"><strong>Four genomes still call both features on the same strand at the same locus</strong>, and one calls a 678 aa Rep that runs past the declared window. 22 Rep and 10 Cap calls fall below the length floor, almost all on contigs that end inside the gene.</p><div class="verdict warn">Use this module on <strong>the 282 genomes of Nenyaviridae group 0 and their close relatives</strong>, where it calls the replicase in 91&#37; and the capsid in 100&#37; of routed genomes and 199 of 256 come back with no flag of any kind. Do not use it as a Nenyaviridae-wide annotator &mdash; it is one routing group of a family that does not cluster &mdash; and do not read its section 06 panel number as a quality estimate.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">Nothing here was read off a deposit.</p><p class="note">This family deposits no proteins, so none of the usual anchors existed: no annotation string to bin on, no deposited start to anchor a Met, no source vocabulary to compare against. Every collection member is an ORF called on a contig in this dump, and every start is that ORF's own first Met after the upstream in-frame stop.</p><p class="note">Members below 200 aa were dropped from <code>Rep</code> as contig-end truncations. From <code>Cap</code> the build dropped 10 outside 200&ndash;600 aa, 11 of a short 214&ndash;240 aa class that blastp does not link to the long capsids, 13 identical to a Rep member, and 3 with residual Rep homology. All are kept under <code>_dropped/</code>.</p><p class="note"><strong>54 secondary non-Rep loci in 53 genomes</strong>, plus that 11-member short class, are candidate third genes. They are measured and parked, not built.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">Three papers, all found by the model.</p><figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 37 over 984 proteins; the controlled vocabulary flattens at 2.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="267.5" x2="648" y2="267.5" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="106.5" x2="648" y2="106.5" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="271.5" text-anchor="end" class="tick">10</text><text x="47" y="191.0" text-anchor="end" class="tick">20</text><text x="47" y="110.5" text-anchor="end" class="tick">30</text><text x="47" y="30.0" text-anchor="end" class="tick">40</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="205.5" y="369" text-anchor="middle" class="tick">250</text><text x="353.0" y="369" text-anchor="middle" class="tick">500</text><text x="500.5" y="369" text-anchor="middle" class="tick">750</text><text x="648.0" y="369" text-anchor="middle" class="tick">1,000</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="330.6" y1="26" x2="330.6" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.6 339.95 L72.2 270.64 L86.9 242.87 L101.1 228.30 L115.8 210.75 L130.6 203.42 L144.7 196.42 L159.5 189.74 L173.6 181.37 L188.4 171.14 L203.1 168.89 L217.3 164.94 L232.1 161.72 L246.2 153.03 L261.0 147.88 L275.7 146.83 L289.9 142.16 L304.6 137.41 L318.8 129.52 L333.5 126.87 L348.3 125.02 L362.4 120.27 L377.2 113.66 L391.4 114.07 L406.1 108.83 L420.9 101.83 L435.0 99.34 L449.8 96.04 L463.9 90.40 L478.7 87.74 L493.4 84.04 L507.6 82.59 L522.3 73.66 L536.5 73.58 L551.2 70.19 L566.0 65.28 L580.1 63.92 L594.9 59.49 L609.1 56.11 L623.8 53.61 L638.6 50.15" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.6 339.95 L64.5 331.90 L71.6 331.90 L78.1 331.90 L85.1 331.90 L91.6 331.90 L98.7 331.90 L105.2 331.90 L112.3 331.90 L118.8 331.90 L125.8 331.90 L132.9 331.90 L139.4 331.90 L146.5 331.90 L153.0 331.90 L160.1 331.90 L166.6 331.90 L173.6 331.90 L180.1 331.90 L187.2 331.90 L194.3 331.90 L200.8 331.90 L207.9 331.90 L214.3 331.90 L221.4 331.90 L227.9 331.90 L235.0 331.90 L241.5 331.90 L248.6 331.90 L255.1 331.90 L262.1 331.90 L269.2 331.90 L275.7 331.90 L282.8 331.90 L289.3 331.90 L296.4 331.90 L302.9 331.90 L309.9 331.90 L316.4 331.90 L323.5 331.90 L330.6 331.90" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="638.6" cy="50.15" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="330.6" cy="331.90" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="648.6" y="49.15" fill="var(--src)">free text</text>
+    <text class="endsub" x="648.6" y="62.15">37 strings</text>
+    <text class="endlab" x="340.6" y="334.90" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="340.6" y="347.90">2 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 244 genomes both sources annotate: 984 source
+  product records and 462 module calls. Both curves start at zero. The dashed line
+  marks 462 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>REP</td><td>Replication-associated protein</td><td>12</td></tr><tr><td>CP</td><td>Capsid protein</td><td>6</td></tr><tr><td><i>unbound</i></td><td>—</td><td>30</td></tr></tbody></table></div><p class="note">Rarefaction over proteins: every annotated protein in the 244 genomes both sources annotate (984 source product records, 462 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>37</b> distinct strings, the module's <b>2</b>. At the depth both reach, 462 proteins, free text has used <b>27.1 strings against 2.0 &mdash; a 13.6-fold difference.</b> The source reaches 95% of its final size after 885 proteins, the module after 11.</p><p class="note">The family, its order and its two genes are described in PMID 36098801 (Krupovic &amp; Varsani 2022, <em>Arch Virol</em>); the 2024 taxonomic update with the conserved replication-protein motifs and the 33&ndash;44&#37; GC range is PMID 39671105; the host assignment to <em>Entamoeba</em> is PMID 32934242. All three are recorded as <code>PMID_claude_generated</code> &mdash; found by the model, not read by a person.</p><p class="note"><strong>The GC check does not cleanly confirm the family assignment.</strong> The 282 group-0 genomes run 34.7&ndash;51.3&#37; GC with a median of 43.8; only 146 of 282 (52&#37;) fall inside the published nenyavirid range. Group 0 sits at the top of that range and spills above it, and NCBI still files these genomes as <code>Circoviridae sp.</code> under a catch-all taxon. The module is named for the routing group, not for a genus.</p></section><p class="src">Generated from <code>nenyaviridae_g0_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Nenyaviridae/work/Nenyaviridae_G0/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>
