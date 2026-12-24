@@ -107,6 +107,12 @@ per-taxon tables below carry the dates and the source paths.
 | **HIV-1** | [live](https://claude.ai/artifact/4MYTtF1b6CK2zVFcffChS2) | [live](https://claude.ai/artifact/1m9N8qBAKsy5kA2E8FXqtS) | [live](https://claude.ai/artifact/1Cix57VHwBNRs6qCbf6Apm) | [live](https://claude.ai/artifact/7bsqucJtLNCMQdZX4Kk8pL) | [src only](reports/hiv1-genome-map.html) |
 | **HIV2** | [live](https://claude.ai/artifact/KbGvBwhAtTVTCawuggMUx9) | [live](https://claude.ai/artifact/GGGXozTRJwQRXd933xjV82) | [live](https://claude.ai/artifact/P7XMfPgbeAKkVBSRsrLNQL) | [live](https://claude.ai/artifact/9tzr7kovzhCR8WzHgBuiQN) | [src only](reports/hiv2-genome-map.html) |
 | **IctaluridHerpesvirus** | [live](https://claude.ai/artifact/T8hNGEAawu4mpuSgszn7qf) | [live](https://claude.ai/artifact/Knc8dMsav5Fv2SzdJV5HLN) | [live](https://claude.ai/artifact/T5k8tahuRay3HaoCAPM4gC) | [live](https://claude.ai/artifact/NjVkzBR6xqB13GwamQKAXi) | [live](https://claude.ai/artifact/E2efrdGnH6DR18ePDUvhxa) |
+| **Iflaviridae_G0** | [live](https://claude.ai/artifact/DmVK62kq8k7PpDUJdcCfcu) | [live](https://claude.ai/artifact/9R339CZXWm13v69qUpYHHQ) | [live](https://claude.ai/artifact/UASUbP3U3HSs5MxtGXnbqa) | [live](https://claude.ai/artifact/6VaUb4t6i2vbYyzEbPwifQ) | [src only](reports/iflaviridae_g0-genome-map.html) |
+| **Iflaviridae_G1** | [live](https://claude.ai/artifact/PBA5eXiYgqfcm4SNN3o9Tb) | [live](https://claude.ai/artifact/6ResVWCZdbM9XerxvwcwKu) | [live](https://claude.ai/artifact/4zdxe7acJUW3jSacdR1Kat) | [live](https://claude.ai/artifact/Qm4gk51Z7BbtdFXBNZV4LY) | [src only](reports/iflaviridae_g1-genome-map.html) |
+| **Iflaviridae_G15** | [live](https://claude.ai/artifact/CCEUeC1e8PazcYpxhFuU83) | [live](https://claude.ai/artifact/SfqujpPUDKo4afXuz219xT) | [live](https://claude.ai/artifact/FvSA44tndonkqrbniwEwV5) | [live](https://claude.ai/artifact/Gve2fk7j39PQRHmk2LbJ5x) | [src only](reports/iflaviridae_g15-genome-map.html) |
+| **Iflaviridae_G2** | [live](https://claude.ai/artifact/LVZDsYsWnGRVkKjdqhAZVQ) | [live](https://claude.ai/artifact/LkgkKtPxGzWtkoapEWTNCy) | [live](https://claude.ai/artifact/3SQRGWENYcWx5cBNpUyuk9) | [live](https://claude.ai/artifact/73RaipypkEjQzx4dxkQzbw) | [src only](reports/iflaviridae_g2-genome-map.html) |
+| **Iflaviridae_G3** | [live](https://claude.ai/artifact/XKzMRxrTxfP27Jv2eCJ1UU) | [live](https://claude.ai/artifact/QUxQpha17EdDxL7mpGrZqQ) | [live](https://claude.ai/artifact/3DSsxAtd9K71wgovsdbwUS) | [live](https://claude.ai/artifact/AE7U4CjEgGrCEGPstX6joU) | [src only](reports/iflaviridae_g3-genome-map.html) |
+| **Iflaviridae_G5** | [live](https://claude.ai/artifact/1bDJLbiqKXFKVPp5rMBbUM) | [live](https://claude.ai/artifact/SeBCnu5c7vQhGvRZJSpVK5) | [live](https://claude.ai/artifact/M8sEDjvUiHLGv6GsMmsCSC) | [live](https://claude.ai/artifact/4X5Q2qAgLWwJGkmVUv6rbT) | [src only](reports/iflaviridae_g5-genome-map.html) |
 | **Iltovirus** | [live](https://claude.ai/artifact/DwcC7SMpiANbK6DsPriQUP) | [live](https://claude.ai/artifact/H1m4drZthGGNAT5wmx7Rrb) | [live](https://claude.ai/artifact/QDEhWNoNHoLDJ1wQhdUwVQ) | [live](https://claude.ai/artifact/Y8gAgvCXyzcCpsjVVDX2To) | [live](https://claude.ai/artifact/Jrrtb48FmgW6shdFH3XNPR) |
 | **IotaKappatorquevirus** | [src only](reports/iotakappatorquevirus-string-collapse.html) | [src only](reports/iotakappatorquevirus-pssm-registry.html) | [src only](reports/iotakappatorquevirus-vocabulary-saturation.html) | [src only](reports/iotakappatorquevirus-coverage-audit.html) | [src only](reports/iotakappatorquevirus-genome-map.html) |
 | **Jingmen Tick Virus** | [live](https://claude.ai/artifact/FmpifbWbfyurbBd12uwPbR) | [live](https://claude.ai/artifact/55CQKLoUJ1tJNmZMfgPFsd) | [live](https://claude.ai/artifact/9mbRejkpoYywrYZUKGifLW) | [live](https://claude.ai/artifact/3MAVcGkRcd7x8Ydqkhjteo) | [live](https://claude.ai/artifact/DT413nVoaG1TZXtwnPbiTA) |
@@ -2165,6 +2171,72 @@ Built but never published, source is here: [genome map](reports/caulimoviridae_g
 | Dicistroviridae_G1 Vocabulary Saturation | [open](https://claude.ai/artifact/ThuPvB6JedzDpvkeE3YMsr) | [source](reports/dicistroviridae_g1-vocabulary-saturation.html) | 2026-12-24 |
 | Dicistroviridae_G1 Genome Map | [open](https://claude.ai/artifact/TP8BA7Hbs79kC6YbQhBMCP) | [source](reports/dicistroviridae_g1-genome-map.html) | 2026-12-24 |
 
+#### Iflaviridae_G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G0 Coverage Audit | [open](https://claude.ai/artifact/6VaUb4t6i2vbYyzEbPwifQ) | [source](reports/iflaviridae_g0-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G0 PSSM Registry | [open](https://claude.ai/artifact/9R339CZXWm13v69qUpYHHQ) | [source](reports/iflaviridae_g0-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G0 String Collapse | [open](https://claude.ai/artifact/DmVK62kq8k7PpDUJdcCfcu) | [source](reports/iflaviridae_g0-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G0 Vocabulary Saturation | [open](https://claude.ai/artifact/UASUbP3U3HSs5MxtGXnbqa) | [source](reports/iflaviridae_g0-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/iflaviridae_g0-genome-map.html).
+
+#### Iflaviridae_G1
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G1 Coverage Audit | [open](https://claude.ai/artifact/Qm4gk51Z7BbtdFXBNZV4LY) | [source](reports/iflaviridae_g1-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G1 PSSM Registry | [open](https://claude.ai/artifact/6ResVWCZdbM9XerxvwcwKu) | [source](reports/iflaviridae_g1-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G1 String Collapse | [open](https://claude.ai/artifact/PBA5eXiYgqfcm4SNN3o9Tb) | [source](reports/iflaviridae_g1-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G1 Vocabulary Saturation | [open](https://claude.ai/artifact/4zdxe7acJUW3jSacdR1Kat) | [source](reports/iflaviridae_g1-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/iflaviridae_g1-genome-map.html).
+
+#### Iflaviridae_G15
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G15 Coverage Audit | [open](https://claude.ai/artifact/Gve2fk7j39PQRHmk2LbJ5x) | [source](reports/iflaviridae_g15-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G15 PSSM Registry | [open](https://claude.ai/artifact/SfqujpPUDKo4afXuz219xT) | [source](reports/iflaviridae_g15-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G15 String Collapse | [open](https://claude.ai/artifact/CCEUeC1e8PazcYpxhFuU83) | [source](reports/iflaviridae_g15-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G15 Vocabulary Saturation | [open](https://claude.ai/artifact/FvSA44tndonkqrbniwEwV5) | [source](reports/iflaviridae_g15-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/iflaviridae_g15-genome-map.html).
+
+#### Iflaviridae_G2
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G2 Coverage Audit | [open](https://claude.ai/artifact/73RaipypkEjQzx4dxkQzbw) | [source](reports/iflaviridae_g2-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G2 PSSM Registry | [open](https://claude.ai/artifact/LkgkKtPxGzWtkoapEWTNCy) | [source](reports/iflaviridae_g2-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G2 String Collapse | [open](https://claude.ai/artifact/LVZDsYsWnGRVkKjdqhAZVQ) | [source](reports/iflaviridae_g2-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G2 Vocabulary Saturation | [open](https://claude.ai/artifact/3SQRGWENYcWx5cBNpUyuk9) | [source](reports/iflaviridae_g2-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/iflaviridae_g2-genome-map.html).
+
+#### Iflaviridae_G3
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G3 Coverage Audit | [open](https://claude.ai/artifact/AE7U4CjEgGrCEGPstX6joU) | [source](reports/iflaviridae_g3-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G3 PSSM Registry | [open](https://claude.ai/artifact/QUxQpha17EdDxL7mpGrZqQ) | [source](reports/iflaviridae_g3-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G3 String Collapse | [open](https://claude.ai/artifact/XKzMRxrTxfP27Jv2eCJ1UU) | [source](reports/iflaviridae_g3-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G3 Vocabulary Saturation | [open](https://claude.ai/artifact/3DSsxAtd9K71wgovsdbwUS) | [source](reports/iflaviridae_g3-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/iflaviridae_g3-genome-map.html).
+
+#### Iflaviridae_G5
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G5 Coverage Audit | [open](https://claude.ai/artifact/4X5Q2qAgLWwJGkmVUv6rbT) | [source](reports/iflaviridae_g5-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G5 PSSM Registry | [open](https://claude.ai/artifact/SeBCnu5c7vQhGvRZJSpVK5) | [source](reports/iflaviridae_g5-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G5 String Collapse | [open](https://claude.ai/artifact/1bDJLbiqKXFKVPp5rMBbUM) | [source](reports/iflaviridae_g5-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G5 Vocabulary Saturation | [open](https://claude.ai/artifact/M8sEDjvUiHLGv6GsMmsCSC) | [source](reports/iflaviridae_g5-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/iflaviridae_g5-genome-map.html).
+
 #### Luteovirus
 
 | page | live | source | updated |
@@ -2262,6 +2334,12 @@ Not made: PSSM registry, string collapse, vocabulary saturation.
 | Caulimoviridae_G0 genome map | [open](https://claude.ai/artifact/MKZ6svRChmzH8LkhaUZhgN) | [source](reports/caulimoviridae_g0-genome-map.html) | 2026-12-24 |
 | Caulimoviridae_G1 genome map | [open](https://claude.ai/artifact/8CSBc9kCgQ8tiCVQQsMEcv) | [source](reports/caulimoviridae_g1-genome-map.html) | 2026-12-24 |
 | Caulimoviridae_G2 genome map | [open](https://claude.ai/artifact/FuNKwisjWszxsh9Nsnxu9R) | [source](reports/caulimoviridae_g2-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G0 genome map | [open](https://claude.ai/artifact/Lxj1kzVT9dHFdK3uNy1dkz) | [source](reports/iflaviridae_g0-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G1 genome map | [open](https://claude.ai/artifact/4wyR5GCUvzvdsmfBEUeyku) | [source](reports/iflaviridae_g1-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G2 genome map | [open](https://claude.ai/artifact/QhLNatdHEjdjyQD9KXssjU) | [source](reports/iflaviridae_g2-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G3 genome map | [open](https://claude.ai/artifact/49iFEp8BUDQW9GzpZuLYbf) | [source](reports/iflaviridae_g3-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G5 genome map | [open](https://claude.ai/artifact/BUoyFZ7UMGBGF1Y79XPWoQ) | [source](reports/iflaviridae_g5-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G15 genome map | [open](https://claude.ai/artifact/BZTfPLEb9RaTMnHMsLPdYK) | [source](reports/iflaviridae_g15-genome-map.html) | 2026-12-24 |
 | Alpharetrovirus — avian leukosis and sarcoma viruses Coverage Audit | [open](https://claude.ai/artifact/AnobFFvUDqjQfPHECo2bPp) | [source](reports/alpharetrovirus-coverage-audit.html) | 2026-11-17 |
 | Betaretrovirus — mouse mammary tumour and type B/D viruses Coverage Audit | [open](https://claude.ai/artifact/WG4UHp5QzR5NqYy5RFvStr) | [source](reports/betaretrovirus-coverage-audit.html) | 2026-11-17 |
 | Deltaretrovirus — human and simian T-lymphotropic viruses and bovine leukaemia virus Coverage Audit | [open](https://claude.ai/artifact/2tWi5E9gm5KWRKspYdJgDA) | [source](reports/deltaretrovirus-coverage-audit.html) | 2026-11-17 |
