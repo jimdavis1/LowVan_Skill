@@ -111,6 +111,12 @@ Treat them as leads, not references.
 | **HIV-1** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv1-genome-map.html) |
 | **HIV2** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/hiv2-genome-map.html) |
 | **IctaluridHerpesvirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/ictaluridherpesvirus-genome-map.html) |
+| **Iflaviridae_G0** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-genome-map.html) |
+| **Iflaviridae_G1** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-genome-map.html) |
+| **Iflaviridae_G15** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-genome-map.html) |
+| **Iflaviridae_G2** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-genome-map.html) |
+| **Iflaviridae_G3** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-genome-map.html) |
+| **Iflaviridae_G5** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-genome-map.html) |
 | **Iltovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iltovirus-genome-map.html) |
 | **IotaKappatorquevirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/iotakappatorquevirus-genome-map.html) |
 | **Jingmen Tick Virus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/jingmen-tick-virus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/jingmen-tick-virus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/jingmen-tick-virus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/jingmen-tick-virus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/jingmen-tick-virus-genome-map.html) |
@@ -2169,6 +2175,72 @@ Built but never published, source is here: [genome map](https://jimdavis1.github
 | Dicistroviridae_G1 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dicistroviridae_g1-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dicistroviridae_g1-vocabulary-saturation.html) | 2026-12-24 |
 | Dicistroviridae_G1 Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/dicistroviridae_g1-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/dicistroviridae_g1-genome-map.html) | 2026-12-24 |
 
+#### Iflaviridae_G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G0 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G0 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G0 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G0 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-genome-map.html).
+
+#### Iflaviridae_G1
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G1 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G1 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G1 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G1 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-genome-map.html).
+
+#### Iflaviridae_G15
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G15 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G15 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G15 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G15 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-genome-map.html).
+
+#### Iflaviridae_G2
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G2 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G2 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G2 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G2 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-genome-map.html).
+
+#### Iflaviridae_G3
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G3 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G3 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G3 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G3 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-genome-map.html).
+
+#### Iflaviridae_G5
+
+| page | live | source | updated |
+|---|---|---|---|
+| Iflaviridae_G5 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-coverage-audit.html) | 2026-12-24 |
+| Iflaviridae_G5 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-pssm-registry.html) | 2026-12-24 |
+| Iflaviridae_G5 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-string-collapse.html) | 2026-12-24 |
+| Iflaviridae_G5 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-genome-map.html).
+
 #### Luteovirus
 
 | page | live | source | updated |
@@ -2266,6 +2338,12 @@ Not made: PSSM registry, string collapse, vocabulary saturation.
 | Caulimoviridae_G0 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-genome-map.html) | 2026-12-24 |
 | Caulimoviridae_G1 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-genome-map.html) | 2026-12-24 |
 | Caulimoviridae_G2 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G0 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g0-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G1 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g1-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G2 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g2-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G3 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g3-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G5 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g5-genome-map.html) | 2026-12-24 |
+| Iflaviridae_G15 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/iflaviridae_g15-genome-map.html) | 2026-12-24 |
 | Alpharetrovirus — avian leukosis and sarcoma viruses Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-coverage-audit.html) | 2026-11-17 |
 | Betaretrovirus — mouse mammary tumour and type B/D viruses Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-coverage-audit.html) | 2026-11-17 |
 | Deltaretrovirus — human and simian T-lymphotropic viruses and bovine leukaemia virus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-coverage-audit.html) | 2026-11-17 |
