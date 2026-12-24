@@ -80,6 +80,8 @@ per-taxon tables below carry the dates and the source paths.
 | **DensovirinaeMono** | [live](https://claude.ai/artifact/W8KtrAP7RKtxyPFnc7b8f6) | [live](https://claude.ai/artifact/VGQzYmcXAUzaRhK1FR3oid) | [live](https://claude.ai/artifact/Kz2VW7uAUBXqhrzbUWVG5c) | [live](https://claude.ai/artifact/Nx6tVfTiXDRPF2LrHdKKgV) | [src only](reports/densovirinaemono-genome-map.html) |
 | **Dependoparvovirus** | [live](https://claude.ai/artifact/2yjAcCjsvQdjp7BYYsw7by) | [live](https://claude.ai/artifact/FgbPhV6JWJF3vEuGmAzhJV) | [live](https://claude.ai/artifact/H8oTo9CBskJLahQgv7EUC9) | [live](https://claude.ai/artifact/DQHm1ikoc4QR8R74LLryKB) | [src only](reports/dependoparvovirus-genome-map.html) |
 | **Dianthovirus** | [live](https://claude.ai/artifact/V3zWz691qr8trtbdxkHgCd) | [live](https://claude.ai/artifact/8UcriKceo7m3bH3J9Ck2mA) | [live](https://claude.ai/artifact/Kqvfpkctuu4HWoSMMzWDqR) | [live](https://claude.ai/artifact/CEVbHR6oCpSEyfHxaJBpmb) | [live](https://claude.ai/artifact/BeLoWM1MoG6YBxAhDH4iAU) |
+| **Dicistroviridae_G0** | [live](https://claude.ai/artifact/4BiKdY1eqFr2zGpiH9F722) | [live](https://claude.ai/artifact/YE3MbMgBcS2rbqVJuJ1PGr) | [live](https://claude.ai/artifact/GdByVPszrvwN2tyMPueMiw) | [live](https://claude.ai/artifact/Ls7MKUB5SmacQww27WhchT) | [live](https://claude.ai/artifact/2aNwVQGBJjWEibnXhFTRkj) |
+| **Dicistroviridae_G1** | [live](https://claude.ai/artifact/J36nmLpaweVJFHMrMUvnqR) | [live](https://claude.ai/artifact/CBYmRsqbVrw1wQDdeEFuDJ) | [live](https://claude.ai/artifact/ThuPvB6JedzDpvkeE3YMsr) | [live](https://claude.ai/artifact/CruAipmVqTQQGL9MPF761L) | [live](https://claude.ai/artifact/TP8BA7Hbs79kC6YbQhBMCP) |
 | **Dyoiotapapillomavirus** | [live](https://claude.ai/artifact/Jk3G6d7LRqkzwkcTPrJ3Yn) | [live](https://claude.ai/artifact/DcFdWiDpbpMB6R7NtjsfJZ) | [live](https://claude.ai/artifact/Sk28TPZM24tMA24Ea5VWgg) | [live](https://claude.ai/artifact/4qVHzGWc18reheha6TAbmA) | — |
 | **EIAV** | [live](https://claude.ai/artifact/DQXCqiqr1tfpqnk8XL4GNP) | [live](https://claude.ai/artifact/XLLxyNv5KE6HYkH5cZxby6) | [live](https://claude.ai/artifact/Y7TcE3b757coYzcJbXyVbc) | [live](https://claude.ai/artifact/7yuZ1wHaM3ksJTmMcePeUU) | [src only](reports/eiav-genome-map.html) |
 | **Enterovirus** | [live](https://claude.ai/artifact/6iXjyobG19rthE7t53XumV) | [live](https://claude.ai/artifact/U5iDzUcPAhDqpGXnv1qEiQ) | [live](https://claude.ai/artifact/MwEpMLxryNdhDAyzvpvyC2) | [live](https://claude.ai/artifact/ABCfyDMkAY9UscvKzVQBkk) | — |
@@ -2106,6 +2108,26 @@ Not made: genome map.
 | Dianthovirus String Collapse | [open](https://claude.ai/artifact/V3zWz691qr8trtbdxkHgCd) | [source](reports/dianthovirus-string-collapse.html) | 2026-12-22 |
 | Dianthovirus Vocabulary Saturation | [open](https://claude.ai/artifact/Kqvfpkctuu4HWoSMMzWDqR) | [source](reports/dianthovirus-vocabulary-saturation.html) | 2026-12-22 |
 | Dianthovirus Genome Map | [open](https://claude.ai/artifact/BeLoWM1MoG6YBxAhDH4iAU) | [source](reports/dianthovirus-genome-map.html) | 2026-12-22 |
+
+#### Dicistroviridae_G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Dicistroviridae_G0 Coverage Audit | [open](https://claude.ai/artifact/Ls7MKUB5SmacQww27WhchT) | [source](reports/dicistroviridae_g0-coverage-audit.html) | 2026-12-24 |
+| Dicistroviridae_G0 PSSM Registry | [open](https://claude.ai/artifact/YE3MbMgBcS2rbqVJuJ1PGr) | [source](reports/dicistroviridae_g0-pssm-registry.html) | 2026-12-24 |
+| Dicistroviridae_G0 String Collapse | [open](https://claude.ai/artifact/4BiKdY1eqFr2zGpiH9F722) | [source](reports/dicistroviridae_g0-string-collapse.html) | 2026-12-24 |
+| Dicistroviridae_G0 Vocabulary Saturation | [open](https://claude.ai/artifact/GdByVPszrvwN2tyMPueMiw) | [source](reports/dicistroviridae_g0-vocabulary-saturation.html) | 2026-12-24 |
+| Dicistroviridae_G0 Genome Map | [open](https://claude.ai/artifact/2aNwVQGBJjWEibnXhFTRkj) | [source](reports/dicistroviridae_g0-genome-map.html) | 2026-12-24 |
+
+#### Dicistroviridae_G1
+
+| page | live | source | updated |
+|---|---|---|---|
+| Dicistroviridae_G1 Coverage Audit | [open](https://claude.ai/artifact/CruAipmVqTQQGL9MPF761L) | [source](reports/dicistroviridae_g1-coverage-audit.html) | 2026-12-24 |
+| Dicistroviridae_G1 PSSM Registry | [open](https://claude.ai/artifact/CBYmRsqbVrw1wQDdeEFuDJ) | [source](reports/dicistroviridae_g1-pssm-registry.html) | 2026-12-24 |
+| Dicistroviridae_G1 String Collapse | [open](https://claude.ai/artifact/J36nmLpaweVJFHMrMUvnqR) | [source](reports/dicistroviridae_g1-string-collapse.html) | 2026-12-24 |
+| Dicistroviridae_G1 Vocabulary Saturation | [open](https://claude.ai/artifact/ThuPvB6JedzDpvkeE3YMsr) | [source](reports/dicistroviridae_g1-vocabulary-saturation.html) | 2026-12-24 |
+| Dicistroviridae_G1 Genome Map | [open](https://claude.ai/artifact/TP8BA7Hbs79kC6YbQhBMCP) | [source](reports/dicistroviridae_g1-genome-map.html) | 2026-12-24 |
 
 #### Luteovirus
 
