@@ -1,0 +1,43 @@
+{
+ "Iflaviridae_G1": {
+  "close_genomes": {
+   "Iflaviridae_G1.1.dna": {
+    "genome_ids": "3121200.8.con.0001",
+    "genome_name": "Ixodes turdus iflavirus 22EhTi4"
+   }
+  },
+  "features": {
+   "POLYPROTEIN": {
+    "anno": "Polyprotein",
+    "bit_cutoff": 1566,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "kmers": 1,
+    "max_len": 3281,
+    "min_len": 2451,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 0,
+    "PMID_claude_generated": [
+     "28382900",
+     "21939663",
+     "34705109",
+     "34075444",
+     "34960741",
+     "25557929",
+     "30539047"
+    ],
+    "copy_num": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 10262,
+    "min_len": 7849,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

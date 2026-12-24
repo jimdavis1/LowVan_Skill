@@ -1,0 +1,131 @@
+{
+ "Iflaviridae_G0": {
+  "close_genomes": {
+   "Iflaviridae_G0.1.dna": {
+    "genome_ids": "198112.2785.con.0001",
+    "genome_name": "Deformed wing virus Egypt-1977"
+   },
+   "Iflaviridae_G0.10.dna": {
+    "genome_ids": "2832145.3.con.0001",
+    "genome_name": "Hypera postica associated iflavirus 2 Restinclieres/2015"
+   },
+   "Iflaviridae_G0.11.dna": {
+    "genome_ids": "1955145.70.con.0001",
+    "genome_name": "Iflaviridae sp. XZN321"
+   },
+   "Iflaviridae_G0.12.dna": {
+    "genome_ids": "3232240.3.con.0001",
+    "genome_name": "Chicharrita del maiz iflavirus 1"
+   },
+   "Iflaviridae_G0.13.dna": {
+    "genome_ids": "1916690.26.con.0001",
+    "genome_name": "Iflavirus sp. WUR33"
+   },
+   "Iflaviridae_G0.14.dna": {
+    "genome_ids": "2936572.3.con.0001",
+    "genome_name": "Lycorma delicatula iflavirus 1 Xiangshan"
+   },
+   "Iflaviridae_G0.15.dna": {
+    "genome_ids": "2905476.7.con.0001",
+    "genome_name": "Sanya nezara viridula iflavirus 1 XDHSY86"
+   },
+   "Iflaviridae_G0.16.dna": {
+    "genome_ids": "2970556.5.con.0001",
+    "genome_name": "Pedersore iflavirus FIN/KP-2018/33"
+   },
+   "Iflaviridae_G0.17.dna": {
+    "genome_ids": "2905292.3.con.0001",
+    "genome_name": "Fushun cicadella viridis iflavirus 1 DQYCFS95"
+   },
+   "Iflaviridae_G0.18.dna": {
+    "genome_ids": "1955145.67.con.0001",
+    "genome_name": "Iflaviridae sp. XZN143281"
+   },
+   "Iflaviridae_G0.19.dna": {
+    "genome_ids": "3083302.3.con.0001",
+    "genome_name": "Jingmen bat iflavirus 4 JM_Mi.schreibersii_ifla_5"
+   },
+   "Iflaviridae_G0.2.dna": {
+    "genome_ids": "2802958.3.con.0001",
+    "genome_name": "Soybean thrips iflavirus 8 STN1"
+   },
+   "Iflaviridae_G0.20.dna": {
+    "genome_ids": "3083299.4.con.0001",
+    "genome_name": "Jingmen bat iflavirus 1 JM_Mi.schreibersii_ifla_1"
+   },
+   "Iflaviridae_G0.21.dna": {
+    "genome_ids": "3076957.3.con.0001",
+    "genome_name": "Uberaba ifla-like virus Tm113"
+   },
+   "Iflaviridae_G0.22.dna": {
+    "genome_ids": "2905474.3.con.0001",
+    "genome_name": "Guiyang srgiope bruennichi iflavirus 1 YZZGZ279736"
+   },
+   "Iflaviridae_G0.23.dna": {
+    "genome_ids": "2873547.3.con.0001",
+    "genome_name": "Apis iflavirus 1 No9-AM-069-HB2018-5"
+   },
+   "Iflaviridae_G0.3.dna": {
+    "genome_ids": "1783547.4.con.0001",
+    "genome_name": "Antheraea mylitta iflavirus Am-War2015"
+   },
+   "Iflaviridae_G0.4.dna": {
+    "genome_ids": "2905298.3.con.0001",
+    "genome_name": "Hangzhou iflavirus 3 ZHCJFY185"
+   },
+   "Iflaviridae_G0.5.dna": {
+    "genome_ids": "1916690.102.con.0001",
+    "genome_name": "Iflavirus sp. MPYL/5"
+   },
+   "Iflaviridae_G0.6.dna": {
+    "genome_ids": "2970555.3.con.0001",
+    "genome_name": "Mekrijarvi iflavirus FIN/PK-2018/69"
+   },
+   "Iflaviridae_G0.7.dna": {
+    "genome_ids": "2675213.4.con.0001",
+    "genome_name": "Aedes vexans iflavirus Mediterranean_2015"
+   },
+   "Iflaviridae_G0.8.dna": {
+    "genome_ids": "458132.6.con.0001",
+    "genome_name": "Slow bee paralysis virus Harpenden"
+   },
+   "Iflaviridae_G0.9.dna": {
+    "genome_ids": "89463.712.con.0001",
+    "genome_name": "Sacbrood virus SBV_No8_AM-080-HN2017-6"
+   }
+  },
+  "features": {
+   "POLYPROTEIN": {
+    "anno": "Polyprotein",
+    "bit_cutoff": 255,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "kmers": 1,
+    "max_len": 3504,
+    "min_len": 1726,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "28382900",
+     "21939663",
+     "34705109",
+     "34075444",
+     "34960741",
+     "25557929",
+     "30539047"
+    ],
+    "copy_num": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 13506,
+    "min_len": 7605,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

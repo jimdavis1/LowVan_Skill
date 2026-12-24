@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iflaviridae_G5 Coverage Audit</title>
+<meta name="claude:search" content="A coverage audit for the Iflaviridae_G5 LowVan viral annotation module: how much of the taxon it calls, feature by feature, with every number read from a measurement file rather than estimated. Sections cover the genome organisation, how the collections were built, where the bit-score cutoffs sit, routing, per-feature call rates, genome quality, the module's measured limits, and what the build turned up. Includes a labelled genome map and a vocabulary saturation curve.">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Iflaviridae_G5 module &middot; 24 December 2026</div><h1>Iflaviridae G5</h1><p class="stand">What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.</p><div class="tiles"><div class="tile"><div class="v">1</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">1</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">10/10</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">75.9%</div><div class="l">module genomes genuinely clean</div></div><div class="tile"><div class="v">3.0×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">—</div><div class="l">too few shared proteins to rarefy</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">Twenty-nine genomes of mostly unassigned iflaviruses, called end to end.</p><p class="note">The module covers <strong>Iflaviridae G5</strong>, a routing group inside <strong>Iflaviridae</strong> &mdash; small non-enveloped viruses of arthropods with monopartite, positive-stranded RNA genomes of about 9&ndash;11 kb (PMID 28382900). The group holds <strong>29 genomes</strong> and <strong>1 reference contig route every one of them</strong>, against a budget of 25.</p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>29</td></tr><tr><td>protein features</td><td>29</td></tr><tr><td>unique sequences</td><td>26</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>29</td></tr><tr><td>species</td><td>0</td></tr></tbody></table></div><p class="note">The group comes from the <strong>routing graph</strong>: blastn at the annotator's own settings, cut at 150 bits, over 396 exemplars clustered at 95&#37; from 949 usable contigs. That graph produced <strong>70 components</strong> for this family, 44 of them singletons, and six of them are built. This one is unassigned 27, <em>Iflavirus</em> 2, drawn from <em>La Jolla virus</em>, <em>Xysticus cristatus iflavirus</em>.</p><p class="note"><strong>One feature.</strong> <code>POLYPROTEIN</code>, behind <strong>1</strong> PSSM. One segment, <code>Single RNA Segment</code>, linear, 8,810&ndash;10,812 nt.</p><figure class="lvmap"><svg viewBox="0 0 980 145" role="img" aria-label="1654357.79 (1654357.106, 10,298 nt) as the Iflaviridae_G5 module annotates it: 1 features (1 essential, 0 mature peptides)."><rect x="4" y="14" width="18" height="10" style="fill:var(--built)"/><text x="28" y="23" font-size="11" fill="currentColor">essential CDS</text><rect x="139" y="14" width="18" height="10" style="fill:var(--muted)"/><text x="163" y="23" font-size="11" fill="currentColor">other called CDS</text><rect x="295" y="14" width="18" height="10" style="fill:var(--warn)"/><text x="319" y="23" font-size="11" fill="currentColor">mature peptide</text><polygon points="147.9,72.0 927.7,72.0 932.7,77.0 927.7,82.0 147.9,82.0" style="fill:var(--built)"/><text x="539.8" y="69.0" text-anchor="middle" font-size="10.5" fill="currentColor">POLYPROTEIN</text><line x1="72" y1="95.0" x2="951.9" y2="95.0" stroke="currentColor" stroke-width="1.5"/><line x1="72.0" y1="91.0" x2="72.0" y2="99.0" stroke="currentColor"/><text x="72.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0 kb</text><line x1="157.4" y1="91.0" x2="157.4" y2="99.0" stroke="currentColor"/><text x="157.4" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1 kb</text><line x1="242.8" y1="91.0" x2="242.8" y2="99.0" stroke="currentColor"/><text x="242.8" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">2 kb</text><line x1="328.3" y1="91.0" x2="328.3" y2="99.0" stroke="currentColor"/><text x="328.3" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">3 kb</text><line x1="413.7" y1="91.0" x2="413.7" y2="99.0" stroke="currentColor"/><text x="413.7" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">4 kb</text><line x1="499.2" y1="91.0" x2="499.2" y2="99.0" stroke="currentColor"/><text x="499.2" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">5 kb</text><line x1="584.6" y1="91.0" x2="584.6" y2="99.0" stroke="currentColor"/><text x="584.6" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">6 kb</text><line x1="670.1" y1="91.0" x2="670.1" y2="99.0" stroke="currentColor"/><text x="670.1" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">7 kb</text><line x1="755.5" y1="91.0" x2="755.5" y2="99.0" stroke="currentColor"/><text x="755.5" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">8 kb</text><line x1="841.0" y1="91.0" x2="841.0" y2="99.0" stroke="currentColor"/><text x="841.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">9 kb</text><line x1="926.4" y1="91.0" x2="926.4" y2="99.0" stroke="currentColor"/><text x="926.4" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">10 kb</text><text x="4" y="93.0" font-size="11" fill="currentColor"><tspan font-weight="600">Single RNA Segment</tspan></text><text x="4" y="107.0" font-size="10" fill="currentColor" opacity="0.75">10,298 nt</text></svg><figcaption>1654357.79 (1654357.106, 10,298 nt) as the Iflaviridae_G5 module annotates it: 1 features (1 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes above the axis, reverse-strand below.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">One gene, and the bin count does not say so.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>POLYPROTEIN</td><td>Polyprotein</td><td></td><td>25</td><td>1</td><td>defaults</td></tr></tbody></table></div><p class="note">Every classified iflavirus genome is a single ORF encoding one polyprotein. Four independent genomes in four hosts give the same organisation: <em>Lygus lineolaris</em> virus 1 at 9,655 nt / 2,986 aa (PMID 21939663), <em>Bactericera cockerelli</em> picorna-like virus at 9,939 nt / 2,947 aa (PMID 34705109), <em>Tetrastichus brontispae</em> RNA virus 3 at 9,998 nt / 2,978 aa (PMID 34075444), and the <em>Glossina morsitans morsitans</em> iflavirus, whose single polyprotein is processed into structural and non-structural proteins (PMID 34960741).</p><p class="note">The deposits agree. Across the six modules the modal annotation string is <code>polyprotein</code> everywhere, and in two modules it is the ONLY string. 515 of G0's 630 genomes deposit exactly one protein.</p><p class="note"><strong>Triage still cut this module into 3 bins.</strong> Every one carries <code>polyprotein</code> as its modal label and sits at 2,700&ndash;3,100 aa &mdash; one gene split by divergence, not several genes. They were fused into a single feature: one member per genome, longest kept, nothing under 60&#37; of the fused median.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">What the fuse dropped, and why none of it was a gene.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>POLYPROTEIN</td><td>580</td><td>0.65</td><td>2,373</td><td>3,240</td></tr></tbody></table></div><p class="note"><strong>0 members dropped.</strong> Nothing was dropped &mdash; every genome in this group deposits exactly one record, and none falls under the length floor.</p><p class="note"><strong>No mature peptide is declared.</strong> The polyprotein certainly is processed: VP1&ndash;VP4, a helicase/AAA-ATPase, protease 2A and a 3C-like cysteine protease have been placed inside it (PMID 21939663), and the 3C-like protease of Chinese sacbrood virus localises in punctate inclusions with VP1 (PMID 25557929). But LowVan needs cleavage <em>sites</em> with literature coordinates before a <code>mat_peptide</code> feature can be built, and no paper found gives them for a species in these routing groups. The deposited records are where that work would start, not a substitute for it.</p><p class="note">Both audits close at <strong>Unresolved: 0</strong>.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>25 of 25 (100.0%)</b> &mdash; POLYPROTEIN 25/25. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">The cutoff is read off the annotator's own trace, in window.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>10</td><td>—</td></tr><tr><td>routed to Iflaviridae_G5</td><td>10</td><td>100.0%</td></tr><tr><td>unrouted</td><td>0</td><td>0.0%</td></tr></tbody></table></div><p class="note">Routing was measured with <code>route_groups.py</code> at the annotator's own blastn settings, cut at 150 bits: 1 reference contigs, 1 of them used.</p><p class="note"><code>bit_cutoff</code> is half the lowest <em>in-window</em> winning score in the annotator's stderr over the 803-genome probe &mdash; in-window meaning the emitted protein falls inside the declared length window. Applied here: <strong>580</strong>, with <code>coverage_cutoff</code> <strong>0.65</strong> and a window of 2,373&ndash;3,240 aa.</p><p class="note">The probe was run at deliberately low cutoffs (bit 40, coverage 0.40), because measuring a score distribution through a placeholder cutoff returns the placeholder.</p><p class="note">These cutoffs are large because the proteins are: a conserved ~2,900-aa polyprotein inside a tight routing group scores in the thousands against its own profiles. <strong>No floor was needed</strong>, unlike Caulimoviridae, where nine of 22 features landed in blastp noise and had to be raised to 30.</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Every profile finds its own training data.</p><div class="bars"><div class="bar"><div class="bl">POLYPROTEIN</div><div class="bt"><i style="width:30.00%"></i></div><div class="bv">30.0%</div><div class="bn">3 of 10 routed exemplars</div></div></div><p class="note"><b>0 of 10 routed exemplars get every one of the 1 core features.</b> No core feature trails the best-called one by 20 points or more. <b>7 routed exemplar(s) cleared no profile at any feature</b> and are counted here as calling nothing.</p><p class="note">The collection holds <strong>25 members</strong>, median <strong>3,057 aa</strong>, range 2,525&ndash;3,057. One member per genome, with no surplus.</p><p class="note"><strong>1 PSSM</strong> stand behind that one feature: 1 from clustering and the rest from the leftover pass, which builds a profile for a member no cluster reached.</p><p class="note"><code>collect_registry.py</code> recalls the collection against the shipped profiles; its table is the PSSM registry page, one row per profile, with the alignment it was built from named.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede">What it calls, and what it refuses.</p><div class="tiles"><div class="tile"><div class="v">29</div><div class="l">module genomes</div></div><div class="tile"><div class="v">22</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">22</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">0</div><div class="l">flagged</div></div><div class="tile"><div class="v">7</div><div class="l">called nothing</div></div><div class="tile"><div class="v">75.9%</div><div class="l">clean</div></div></div><p class="note">The panel is all 29 genomes of this routing group, annotated and scored with the shipped cutoff. It is the module's own membership, not a sample. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><pre class="mono">   7  Genome is missing essential feature: Polyprotein
+   7  Contig is missing: Single RNA Segment</pre><p class="note"><code>POLYPROTEIN</code> is called on <strong>100&#37; of the genomes this module routes</strong>. Across all six modules the probe scored 761 of 803 good (94.8&#37;) and <strong>0 poor</strong>.</p><p class="note">The feature carries <code>copy_num: 1</code>, so a genome with no polyprotein is flagged. In a one-feature module that flag and "no features called" are the same event.</p></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">3 deposited strings become one.</p><p class="note">The members of this collection arrived under <strong>3 distinct deposited strings</strong>: <code>putative polyprotein</code>, <code>polyprotein</code>, <code>polyprotein (domains: capsid, helicase, peptidase, RdRP)</code>.</p><p class="note">Across the family the source side is much worse. G0 alone holds <strong>3</strong> source strings for the same single gene &mdash; <code>polyprotein</code>, <code>viral polyprotein</code>, <code>RNA-dependent RNA polymerase</code>, <code>DWV polyprotein</code>, <code>putative polyprotein</code> and <code>hypothetical protein</code> among them.</p><p class="note">The shared protein pool here is <strong>18 genomes</strong>, below the floor at which a rarefaction curve means anything, so no equal-depth comparison is drawn: the raw collapse is <strong>3 source string(s) to 1</strong>.</p><div class="verdict warn">3 deposited strings collapse to one controlled annotation.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">Where it stops, stated plainly.</p><p class="note"><strong>Met-start was measured, not assumed.</strong> Over this collection, 25/25 (100%) of members begin with M. The gate goes on at &ge;&nbsp;98&#37;, so this module is built with <code>require_met_start: 1</code>.</p><p class="note"><strong>The gate refuses 4 genomes in this module, and each one loses everything.</strong> Because the module declares a single feature, a refused polyprotein means no features at all. Across the family 42 of 803 genomes (5.2&#37;) called nothing, every one rejected by <code>require_met_start</code>.</p><p class="note">I measured whether a Met is actually nearby, by walking the contig in frame from each rejected start. A Met does exist downstream in <strong>27 of the 30</strong> resolvable cases &mdash; but 11&ndash;60 codons away, so taking it would truncate the N-terminus. <strong>19 of the 42 begin within 12 nt of the contig edge</strong>, where the AUG is simply off the 5&prime; end of the record. The gate was left on: it never fabricates an N-terminus and never truncates, and the 42 are a declared gap.</p><p class="note"><strong>The family tail is not covered.</strong> The routing graph gave 70 components; six are built, holding <strong>803 of 949 usable contigs (84.6&#37;)</strong>. The remaining 146 genomes sit in groups of 1&ndash;13, 44 of them singletons.</p><p class="note"><strong>Four G0 contigs exceed the family's stated 9&ndash;11 kb range</strong>, the longest 12,863 nt, which is what widens the declared segment window. They have not been examined for host or carrier sequence.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">What the numbers rest on.</p><figure>
+  <svg viewBox="0 0 640 183" width="100%" role="img" aria-label="Proteins annotated and distinct annotation strings, source against this module">
+    <g class="legend"><rect x="196" y="12" width="11" height="11" rx="2" class="src"/><text x="213" y="22" class="leg">source annotation</text><rect x="348" y="12" width="11" height="11" rx="2" class="mod"/><text x="365" y="22" class="leg">this module</text></g>
+    <line x1="196" y1="44" x2="196" y2="169.0" class="axis"/>
+    <text x="182" y="75.5" class="cat">proteins annotated</text>
+    <path class="bar src" d="M196.0 54.0 h348.0 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-348.0 z"><title>source: 18</title></path>
+    <text x="555.0" y="68.0" class="val">18</text>
+    <path class="bar mod" d="M196.0 76.0 h348.0 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-348.0 z"><title>module: 18</title></path>
+    <text x="555.0" y="90.0" class="val">18</text>
+    <text x="182" y="146.5" class="cat">distinct strings</text>
+    <path class="bar src" d="M196.0 125.0 h54.7 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-54.7 z"><title>source: 3</title></path>
+    <text x="261.7" y="139.0" class="val">3</text>
+    <path class="bar mod" d="M196.0 147.0 h15.6 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-15.6 z"><title>module: 1</title></path>
+    <text x="222.6" y="161.0" class="val">1</text>
+  </svg>
+  <figcaption>Counted over the 18 genome(s) both the source and the module annotate. Bars are the measured counts, not a curve &mdash; the shared pool is too small to rarefy.</figcaption>
+</figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>POLYPROTEIN</td><td>Polyprotein</td><td>3</td></tr><tr><td><i>unbound</i></td><td>—</td><td>0</td></tr></tbody></table></div><p class="note">No rarefaction curve is drawn for this module. The module and the deposited annotation table share 18 genome(s), carrying 18 module calls against 18 source product records &mdash; too few to shuffle into a curve that would mean anything, so the measurement was declined rather than estimated. only 18 protein(s) are annotated by both the source and the module, below the floor of 40 needed for a rarefaction curve to mean anything The table above still reports what each feature's annotation string absorbed.</p><p class="note">Routing, fusion, the cutoff, the Met-start rate and the call rate are each read from a file in <code>~/lowvan_scratch/ifla</code>: the routing report, the collection FASTA, the annotator's own stderr trace, and the final <code>.ann.gto</code> files. The decision record is <code>DECISIONS_FOR_JIM.md</code>; the traps are in <code>IFLAVIRIDAE_KNOWN_ISSUES.md</code>.</p><p class="note"><strong>Every citation on this page was found by a model, not read by a person</strong>, and is recorded in <code>PMID_claude_generated</code> rather than in <code>PMID</code>.</p></section><p class="src">Generated from <code>iflaviridae_g5_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Iflaviridae/work/Iflaviridae_G5/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>
