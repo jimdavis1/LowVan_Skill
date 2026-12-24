@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caulimoviridae_G0 Vocabulary Saturation</title>
+<meta name="claude:search" content="A rarefaction curve for the Caulimoviridae_G0 LowVan annotation module's vocabulary: how many distinct protein names appear as more proteins are sampled, for the source database's strings against the module's controlled ones. Shows whether the naming has saturated and by what factor the module reduces it. A species-accumulation style curve applied to annotation text.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --src:#eb6834; --mod:#2a78d6;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --src:#d95926; --mod:#3987e5;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#383835; --hair:rgba(255,255,255,.10);
+    --src:#d95926; --mod:#3987e5;
+  }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:900px; margin:0 auto; padding-block:40px 72px; padding-left:22px; padding-right:22px;
+           display:flex; flex-direction:column; gap:28px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  .stand { max-width:68ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .stand b { color:var(--ink); font-weight:600; }
+
+  .figs { display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+           border-top:1px solid var(--base); border-bottom:1px solid var(--grid); }
+  .fig { padding:13px 16px 13px 0; }
+  .fig+.fig { padding-left:16px; border-left:1px solid var(--grid); }
+  .fig .n { font-family:var(--mono); font-variant-numeric:tabular-nums; font-size:23px;
+             font-weight:500; display:block; letter-spacing:-.02em; }
+  .fig .k { font-size:12px; color:var(--ink2); }
+
+  figure { margin:0; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface); padding:6px 4px 2px; position:relative; }
+  svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:9px; max-width:74ch; }
+
+  .legend { display:flex; gap:18px; flex-wrap:wrap; font-size:13px; color:var(--ink2);
+             align-items:center; margin-bottom:10px; }
+  .legend span { display:inline-flex; gap:7px; align-items:center; }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; }
+
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+          background:var(--surface); border:1px solid var(--base); border-radius:4px;
+          padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+          font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+  details { border-top:1px solid var(--grid); padding-top:14px; }
+  summary { cursor:pointer; font-size:13.5px; color:var(--ink2); }
+  summary:focus-visible { outline:2px solid var(--mod); outline-offset:3px; }
+  .tw { overflow-x:auto; margin-top:12px; border:1px solid var(--hair); border-radius:4px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th,td { padding:6px 11px; text-align:right; border-bottom:1px solid var(--grid); }
+  th:first-child, td:first-child { text-align:left; }
+  thead th { font-size:10.5px; letter-spacing:.07em; text-transform:uppercase;
+              color:var(--muted); font-weight:500; }
+  tbody td { font-family:var(--mono); font-variant-numeric:tabular-nums; color:var(--ink2); }
+  tbody tr:last-child td { border-bottom:0; }
+  .note { font-size:13.5px; color:var(--ink2); max-width:74ch; }
+  .note b { color:var(--ink); }
+  .src { font-size:12px; color:var(--muted); border-top:1px solid var(--grid); padding-top:13px; }
+  .src code { font-family:var(--mono); }
+  @media (max-width:620px) { .figs { grid-template-columns:repeat(2,1fr); } h1 { font-size:25px; } }
+</style>
+<div class="wrap">
+ <header>
+  <div class="eyebrow">LowVan &middot; Caulimoviridae_G0 module &middot; 24 December 2026</div>
+  <h1>Caulimoviridae_G0</h1>
+  <h2 style="margin:8px 0 0;font-weight:500;font-size:20px;color:var(--ink2)">A controlled vocabulary stops growing. Free text does not.</h2>
+  <p class="stand">Take every annotated protein from 373 Caulimoviridae_G0 genomes, shuffle
+  them, and draw them one at a time, counting the distinct annotation strings seen so far.
+  A curated vocabulary needs exactly 7 names however many proteins you read, so its
+  curve flattens; free-text product strings have no ceiling, because each submitter spells
+  the same proteins a new way. Over 100 random orderings the module reaches 95% of its
+  vocabulary after <b>82 proteins</b>; the source after
+  <b>1,030</b> of its 1,160.</p>
+ </header>
+
+ <div class="figs">
+  <div class="fig"><span class="n" style="color:var(--mod)">7</span><span class="k">strings, controlled vocabulary</span></div>
+  <div class="fig"><span class="n" style="color:var(--src)">105</span><span class="k">strings, BV-BRC free text</span></div>
+  <div class="fig"><span class="n">15.0&times;</span><span class="k">collapse at 1,160 proteins sampled</span></div>
+  <div class="fig"><span class="n">1,030</span><span class="k">proteins before free text reaches 95%</span></div>
+ </div>
+
+ <figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 105 over 1160 proteins; the controlled vocabulary flattens at 7.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="266.4" x2="648" y2="266.4" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="107.6" x2="648" y2="107.6" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="270.4" text-anchor="end" class="tick">38</text><text x="47" y="191.0" text-anchor="end" class="tick">75</text><text x="47" y="111.6" text-anchor="end" class="tick">112</text><text x="47" y="30.0" text-anchor="end" class="tick">150</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="205.5" y="369" text-anchor="middle" class="tick">375</text><text x="353.0" y="369" text-anchor="middle" class="tick">750</text><text x="500.5" y="369" text-anchor="middle" class="tick">1,125</text><text x="648.0" y="369" text-anchor="middle" class="tick">1,500</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="514.3" y1="26" x2="514.3" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.0 348.00 L59.2 342.29 L60.4 338.02 L61.5 334.73 L62.7 331.36 L63.9 328.87 L64.7 327.22 L65.9 324.56 L67.0 322.07 L68.2 319.58 L69.4 317.37 L70.6 314.96 L71.8 313.12 L72.9 311.03 L74.1 309.51 L75.3 307.73 L76.5 305.99 L77.3 305.02 L78.5 303.67 L79.6 302.15 L80.8 300.54 L82.0 298.71 L83.2 297.38 L84.4 295.62 L85.5 294.10 L86.7 292.59 L87.9 291.29 L88.7 290.34 L89.9 289.03 L91.0 287.66 L92.2 286.63 L93.4 285.51 L94.6 284.33 L95.8 283.08 L96.9 281.73 L98.1 280.42 L99.3 279.46 L100.5 278.28 L101.3 277.76 L102.4 276.41 L103.6 275.40 L104.8 274.30 L106.0 273.02 L107.2 272.09 L108.3 271.13 L109.5 270.20 L110.7 269.28 L111.9 268.53 L113.1 267.93 L113.9 267.26 L115.0 266.38 L116.2 265.31 L117.4 264.47 L118.6 263.59 L119.8 262.76 L120.9 261.81 L122.1 261.23 L123.3 260.42 L124.5 259.43 L125.7 258.42 L126.4 257.97 L127.6 257.07 L128.8 256.34 L130.0 255.50 L131.2 254.56 L132.3 253.61 L133.5 252.69 L134.7 251.55 L135.9 250.88 L137.1 250.20 L138.2 249.43 L139.0 248.85 L140.2 247.97 L141.4 247.19 L142.6 246.76 L143.7 245.93 L144.9 245.17 L146.1 244.57 L147.3 243.69 L148.5 243.03 L149.6 242.47 L150.4 242.15 L151.6 241.63 L152.8 240.88 L154.0 240.26 L155.2 239.40 L156.3 238.67 L157.5 237.96 L158.7 237.38 L159.9 236.76 L161.1 236.05 L162.2 235.41 L163.0 234.87 L164.2 234.25 L165.4 233.88 L166.6 233.30 L167.7 232.60 L168.9 232.08 L170.1 231.39 L171.3 230.81 L172.5 230.11 L173.6 229.48 L174.8 228.73 L175.6 228.37 L176.8 227.74 L178.0 227.23 L179.1 226.52 L180.3 225.92 L181.5 225.36 L182.7 224.85 L183.9 224.27 L185.0 223.47 L186.2 222.85 L187.4 222.31 L188.2 221.99 L189.4 221.33 L190.6 220.85 L191.7 220.45 L192.9 219.93 L194.1 219.26 L195.3 218.58 L196.5 218.02 L197.6 217.55 L198.8 216.95 L200.0 216.45 L200.8 216.11 L202.0 215.44 L203.1 214.69 L204.3 214.11 L205.5 213.73 L206.7 213.23 L207.9 212.78 L209.0 212.24 L210.2 211.64 L211.4 211.24 L212.2 210.87 L213.4 210.31 L214.5 209.80 L215.7 209.26 L216.9 208.77 L218.1 208.19 L219.3 207.67 L220.4 207.24 L221.6 206.68 L222.8 206.17 L224.0 205.63 L224.8 205.25 L226.0 204.82 L227.1 204.39 L228.3 204.04 L229.5 203.59 L230.7 203.04 L231.9 202.56 L233.0 201.98 L234.2 201.62 L235.4 201.25 L236.6 200.72 L237.4 200.44 L238.5 199.84 L239.7 199.45 L240.9 199.11 L242.1 198.59 L243.3 198.21 L244.4 197.84 L245.6 197.28 L246.8 196.81 L248.0 196.51 L249.2 196.14 L249.9 195.78 L251.1 195.35 L252.3 194.88 L253.5 194.47 L254.7 194.04 L255.8 193.63 L257.0 193.18 L258.2 192.88 L259.4 192.43 L260.6 192.04 L261.4 191.83 L262.5 191.34 L263.7 190.97 L264.9 190.56 L266.1 190.01 L267.3 189.60 L268.4 189.04 L269.6 188.61 L270.8 188.05 L272.0 187.73 L273.2 187.21 L273.9 186.94 L275.1 186.51 L276.3 186.01 L277.5 185.73 L278.7 185.28 L279.8 184.92 L281.0 184.36 L282.2 183.95 L283.4 183.57 L284.6 183.09 L285.7 182.56 L286.5 182.23 L287.7 181.68 L288.9 181.23 L290.1 180.86 L291.2 180.54 L292.4 180.07 L293.6 179.53 L294.8 179.19 L296.0 178.63 L297.1 178.31 L298.3 177.90 L299.1 177.60 L300.3 177.15 L301.5 176.63 L302.7 176.35 L303.8 176.01 L305.0 175.73 L306.2 175.34 L307.4 175.09 L308.6 174.68 L309.7 174.29 L310.9 173.86 L311.7 173.63 L312.9 173.33 L314.1 172.92 L315.2 172.57 L316.4 172.19 L317.6 171.76 L318.8 171.42 L320.0 171.07 L321.1 170.64 L322.3 170.26 L323.1 169.98 L324.3 169.63 L325.5 169.27 L326.6 168.84 L327.8 168.39 L329.0 168.04 L330.2 167.66 L331.4 167.38 L332.5 166.91 L333.7 166.56 L334.9 166.13 L335.7 165.94 L336.9 165.64 L338.1 165.28 L339.2 165.02 L340.4 164.72 L341.6 164.44 L342.8 164.12 L344.0 163.71 L345.1 163.49 L346.3 163.11 L347.5 162.87 L348.3 162.57 L349.5 162.33 L350.6 162.12 L351.8 161.76 L353.0 161.37 L354.2 160.96 L355.4 160.47 L356.5 160.08 L357.7 159.80 L358.9 159.46 L360.1 159.20 L360.9 158.96 L362.0 158.58 L363.2 158.38 L364.4 158.00 L365.6 157.61 L366.8 157.40 L367.9 157.08 L369.1 156.86 L370.3 156.37 L371.5 156.11 L372.3 155.94 L373.5 155.57 L374.6 155.36 L375.8 154.99 L377.0 154.67 L378.2 154.33 L379.4 153.98 L380.5 153.71 L381.7 153.38 L382.9 153.00 L384.1 152.85 L384.9 152.74 L386.0 152.40 L387.2 152.01 L388.4 151.75 L389.6 151.34 L390.8 151.02 L391.9 150.74 L393.1 150.53 L394.3 150.31 L395.5 150.03 L396.7 149.84 L397.4 149.50 L398.6 149.20 L399.8 148.96 L401.0 148.55 L402.2 148.36 L403.3 148.17 L404.5 147.76 L405.7 147.48 L406.9 147.11 L408.1 146.69 L409.2 146.36 L410.0 146.26 L411.2 146.02 L412.4 145.74 L413.6 145.46 L414.8 145.05 L415.9 144.73 L417.1 144.37 L418.3 144.11 L419.5 143.79 L420.7 143.59 L421.8 143.34 L422.6 143.19 L423.8 142.89 L425.0 142.61 L426.2 142.26 L427.3 141.98 L428.5 141.71 L429.7 141.47 L430.9 141.08 L432.1 140.74 L433.2 140.42 L434.0 140.27 L435.2 140.07 L436.4 139.84 L437.6 139.71 L438.7 139.37 L439.9 139.11 L441.1 138.81 L442.3 138.61 L443.5 138.36 L444.6 137.95 L445.8 137.67 L446.6 137.50 L447.8 137.22 L449.0 137.05 L450.2 136.70 L451.3 136.40 L452.5 136.04 L453.7 135.76 L454.9 135.52 L456.1 135.35 L457.2 135.14 L458.4 134.90 L459.2 134.60 L460.4 134.49 L461.6 134.26 L462.7 133.93 L463.9 133.61 L465.1 133.40 L466.3 133.10 L467.5 132.84 L468.6 132.58 L469.8 132.15 L471.0 131.81 L471.8 131.70 L473.0 131.19 L474.1 130.84 L475.3 130.61 L476.5 130.29 L477.7 129.96 L478.9 129.68 L480.0 129.49 L481.2 129.28 L482.4 129.13 L483.6 128.87 L484.4 128.74 L485.6 128.55 L486.7 128.31 L487.9 128.18 L489.1 127.92 L490.3 127.64 L491.5 127.52 L492.6 127.30 L493.8 126.94 L495.0 126.74 L495.8 126.44 L497.0 126.14 L498.1 125.80 L499.3 125.56 L500.5 125.41 L501.7 125.13 L502.9 124.98 L504.0 124.77 L505.2 124.47 L506.4 124.23 L507.6 123.93 L508.4 123.80 L509.5 123.46 L510.7 123.22 L511.9 123.03 L513.1 122.81 L514.3 122.60" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.0 348.00 L59.2 343.02 L60.8 339.95 L61.9 338.62 L63.1 337.80 L64.7 337.33 L65.9 336.79 L67.0 336.56 L68.6 336.26 L69.8 336.00 L71.4 335.70 L72.6 335.55 L73.7 335.44 L75.3 335.25 L76.5 335.18 L77.7 334.99 L79.2 334.82 L80.4 334.76 L81.6 334.60 L83.2 334.39 L84.4 334.24 L85.5 334.18 L87.1 334.03 L88.3 333.90 L89.5 333.79 L91.0 333.68 L92.2 333.66 L93.8 333.51 L95.0 333.49 L96.2 333.45 L97.7 333.38 L98.9 333.32 L100.1 333.30 L101.7 333.25 L102.8 333.23 L104.0 333.19 L105.6 333.17 L106.8 333.17 L108.0 333.17 L109.5 333.17 L110.7 333.17 L111.9 333.12 L113.5 333.08 L114.6 333.08 L116.2 333.08 L117.4 333.08 L118.6 333.08 L120.1 333.08 L121.3 333.08 L122.5 333.08 L124.1 333.08 L125.3 333.08 L126.4 333.08 L128.0 333.08 L129.2 333.08 L130.4 333.08 L131.9 333.06 L133.1 333.06 L134.3 333.06 L135.9 333.06 L137.1 333.06 L138.6 333.06 L139.8 333.04 L141.0 333.04 L142.6 333.04 L143.7 333.04 L144.9 333.04 L146.5 333.04 L147.7 333.04 L148.9 333.04 L150.4 333.04 L151.6 333.04 L152.8 333.04 L154.4 333.04 L155.5 333.04 L157.1 333.02 L158.3 333.02 L159.5 333.02 L161.1 333.02 L162.2 332.99 L163.4 332.99 L165.0 332.99 L166.2 332.99 L167.3 332.99 L168.9 332.99 L170.1 332.97 L171.3 332.97 L172.9 332.97 L174.0 332.97 L175.2 332.97 L176.8 332.97 L178.0 332.97 L179.5 332.97 L180.7 332.97 L181.9 332.97 L183.5 332.97 L184.7 332.97 L185.8 332.97 L187.4 332.97 L188.6 332.97 L189.8 332.97 L191.3 332.97 L192.5 332.97 L193.7 332.97 L195.3 332.97 L196.5 332.97 L197.6 332.97 L199.2 332.97 L200.4 332.97 L202.0 332.97 L203.1 332.97 L204.3 332.97 L205.9 332.97 L207.1 332.97 L208.3 332.97 L209.8 332.97 L211.0 332.97 L212.2 332.97 L213.8 332.97 L214.9 332.97 L216.1 332.97 L217.7 332.97 L218.9 332.97 L220.1 332.97 L221.6 332.97 L222.8 332.97 L224.4 332.97 L225.6 332.97 L226.7 332.97 L228.3 332.97 L229.5 332.97 L230.7 332.97 L232.2 332.97 L233.4 332.97 L234.6 332.97 L236.2 332.97 L237.4 332.97 L238.5 332.97 L240.1 332.97 L241.3 332.97 L242.5 332.97 L244.0 332.97 L245.2 332.97 L246.8 332.97 L248.0 332.97 L249.2 332.97 L250.7 332.97 L251.9 332.97 L253.1 332.97 L254.7 332.97 L255.8 332.97 L257.0 332.97 L258.6 332.97 L259.8 332.97 L261.0 332.97 L262.5 332.97 L263.7 332.97 L264.9 332.97 L266.5 332.97 L267.6 332.97 L269.2 332.97 L270.4 332.97 L271.6 332.97 L273.2 332.97 L274.3 332.97 L275.5 332.97 L277.1 332.97 L278.3 332.97 L279.4 332.97 L281.0 332.97 L282.2 332.97 L283.4 332.97 L285.0 332.97 L286.1 332.97 L287.3 332.97 L288.9 332.97 L290.1 332.97 L291.6 332.97 L292.8 332.97 L294.0 332.97 L295.6 332.97 L296.8 332.97 L297.9 332.97 L299.5 332.97 L300.7 332.97 L301.9 332.97 L303.4 332.97 L304.6 332.97 L305.8 332.97 L307.4 332.97 L308.6 332.97 L309.7 332.97 L311.3 332.97 L312.5 332.97 L314.1 332.97 L315.2 332.97 L316.4 332.97 L318.0 332.97 L319.2 332.97 L320.4 332.97 L321.9 332.97 L323.1 332.97 L324.3 332.97 L325.9 332.97 L327.0 332.97 L328.2 332.97 L329.8 332.97 L331.0 332.97 L332.5 332.97 L333.7 332.97 L334.9 332.97 L336.5 332.97 L337.7 332.97 L338.8 332.97 L340.4 332.97 L341.6 332.97 L342.8 332.97 L344.3 332.97 L345.5 332.97 L346.7 332.97 L348.3 332.97 L349.5 332.97 L350.6 332.97 L352.2 332.97 L353.4 332.97 L355.0 332.97 L356.1 332.97 L357.3 332.97 L358.9 332.97 L360.1 332.97 L361.3 332.97 L362.8 332.97 L364.0 332.97 L365.2 332.97 L366.8 332.97 L367.9 332.97 L369.1 332.97 L370.7 332.97 L371.9 332.97 L373.1 332.97 L374.6 332.97 L375.8 332.97 L377.4 332.97 L378.6 332.97 L379.7 332.97 L381.3 332.97 L382.5 332.97 L383.7 332.97 L385.3 332.97 L386.4 332.97 L387.6 332.97 L389.2 332.97 L390.4 332.97 L391.5 332.97 L393.1 332.97 L394.3 332.97 L395.5 332.97 L397.1 332.97 L398.2 332.97 L399.8 332.97 L401.0 332.97 L402.2 332.97 L403.7 332.97 L404.9 332.97 L406.1 332.97 L407.7 332.97 L408.9 332.97 L410.0 332.97 L411.6 332.97 L412.8 332.97 L414.0 332.97 L415.5 332.97 L416.7 332.97 L417.9 332.97 L419.5 332.97 L420.7 332.97 L422.2 332.97 L423.4 332.97 L424.6 332.97 L426.2 332.97 L427.3 332.97 L428.5 332.97 L430.1 332.97 L431.3 332.97 L432.5 332.97 L434.0 332.97 L435.2 332.97 L436.4 332.97 L438.0 332.97 L439.1 332.97 L440.3 332.97 L441.9 332.97 L443.1 332.97 L444.6 332.97 L445.8 332.97 L447.0 332.97 L448.6 332.97 L449.8 332.97 L450.9 332.97 L452.5 332.97 L453.7 332.97 L454.9 332.97 L456.4 332.97 L457.6 332.97 L458.8 332.97 L460.4 332.97 L461.6 332.97 L462.7 332.97 L464.3 332.97 L465.5 332.97 L467.1 332.97 L468.2 332.97 L469.4 332.97 L471.0 332.97 L472.2 332.97 L473.4 332.97 L474.9 332.97 L476.1 332.97 L477.3 332.97 L478.9 332.97 L480.0 332.97 L481.2 332.97 L482.8 332.97 L484.0 332.97 L485.2 332.97 L486.7 332.97 L487.9 332.97 L489.5 332.97 L490.7 332.97 L491.8 332.97 L493.4 332.97 L494.6 332.97 L495.8 332.97 L497.4 332.97 L498.5 332.97 L499.7 332.97 L501.3 332.97 L502.5 332.97 L503.6 332.97 L505.2 332.97 L506.4 332.97 L508.0 332.97 L509.2 332.97 L510.3 332.97 L511.9 332.97 L513.1 332.97 L514.3 332.97 L515.8 332.97 L517.0 332.97 L518.2 332.97 L519.8 332.97 L521.0 332.97 L522.1 332.97 L523.7 332.97 L524.9 332.97 L526.1 332.97 L527.6 332.97 L528.8 332.97 L530.4 332.97 L531.6 332.97 L532.8 332.97 L534.3 332.97 L535.5 332.97 L536.7 332.97 L538.3 332.97 L539.4 332.97 L540.6 332.97 L542.2 332.97 L543.4 332.97 L544.6 332.97 L546.1 332.97 L547.3 332.97 L548.5 332.97 L550.1 332.97 L551.2 332.97 L552.8 332.97 L554.0 332.97 L555.2 332.97 L556.7 332.97 L557.9 332.97 L559.1 332.97 L560.7 332.97 L561.9 332.97 L563.0 332.97 L564.6 332.97 L565.8 332.97 L567.0 332.97 L568.5 332.97 L569.7 332.97 L570.9 332.97 L572.5 332.97 L573.7 332.97 L575.2 332.97 L576.4 332.97 L577.6 332.97 L579.2 332.97 L580.3 332.97 L581.5 332.97 L583.1 332.97 L584.3 332.97" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="514.3" cy="122.60" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="584.3" cy="332.97" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="524.3" y="121.60" fill="var(--src)">free text</text>
+    <text class="endsub" x="524.3" y="134.60">105 strings</text>
+    <text class="endlab" x="594.3" y="335.97" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="594.3" y="348.97">7 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 373 genomes both sources annotate: 1,160 source
+  product records and 1,338 module calls. Both curves start at zero. The dashed line
+  marks 1,160 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure>
+
+ <p class="note">Compared at the same sampling depth, 1,160 proteins, free text has
+ used <b>105.0 distinct strings</b> and the controlled vocabulary
+ <b>7.0</b> &mdash; a <b>15.0-fold collapse</b>. The
+ source vocabulary reaches 95% of its final size after 1,030 of its 1,160 proteins;
+ the module after 82 of 1,338.</p>
+
+ <details>
+  <summary>Table view &mdash; proteins sampled</summary>
+  <div class="tw"><table>
+   <thead><tr><th>proteins sampled</th><th>free text</th><th>controlled</th><th>ratio</th></tr></thead>
+   <tbody>
+   <tr><td>2</td><td>1.77</td><td>1.55</td><td>1.15&times;</td></tr><tr><td>12</td><td>7.75</td><td>4.62</td><td>1.68&times;</td></tr><tr><td>23</td><td>12.08</td><td>5.33</td><td>2.27&times;</td></tr><tr><td>58</td><td>22.11</td><td>6.19</td><td>3.57&times;</td></tr><tr><td>116</td><td>33.82</td><td>6.89</td><td>4.91&times;</td></tr><tr><td>232</td><td>49.07</td><td>6.97</td><td>7.04&times;</td></tr><tr><td>348</td><td>60.18</td><td>7.00</td><td>8.60&times;</td></tr><tr><td>580</td><td>77.14</td><td>7.00</td><td>11.02&times;</td></tr><tr><td>870</td><td>92.78</td><td>7.00</td><td>13.25&times;</td></tr><tr><td>1,160</td><td>105.00</td><td>7.00</td><td>15.00&times;</td></tr>
+   </tbody>
+  </table></div>
+ </details>
+
+ <div class="src">Generated by <code>skill/scripts/gen_rarefaction.py</code> from
+ <code>rarefaction.json</code>, written by the kit&rsquo;s
+ <code>annotation_rarefaction.py</code> at 100 replicates. Categorical pair
+ <code>#2a78d6</code>/<code>#eb6834</code> (light) and <code>#3987e5</code>/<code>#d95926</code>
+ (dark), validated by <code>validate_palette.py</code>: worst CVD &Delta;E 24.7,
+ normal-vision &Delta;E 31.8, contrast &ge;3.12:1.</div>
+</div>
+<script>
+ var SX=[0, 3, 6, 9, 12, 15, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 49, 52, 55, 58, 61, 64, 67, 70, 73, 76, 78, 81, 84, 87, 90, 93, 96, 99, 102, 105, 108, 110, 113, 116, 119, 122, 125, 128, 131, 134, 137, 140, 142, 145, 148, 151, 154, 157, 160, 163, 166, 169, 172, 174, 177, 180, 183, 186, 189, 192, 195, 198, 201, 204, 206, 209, 212, 215, 218, 221, 224, 227, 230, 233, 235, 238, 241, 244, 247, 250, 253, 256, 259, 262, 265, 267, 270, 273, 276, 279, 282, 285, 288, 291, 294, 297, 299, 302, 305, 308, 311, 314, 317, 320, 323, 326, 329, 331, 334, 337, 340, 343, 346, 349, 352, 355, 358, 361, 363, 366, 369, 372, 375, 378, 381, 384, 387, 390, 392, 395, 398, 401, 404, 407, 410, 413, 416, 419, 422, 424, 427, 430, 433, 436, 439, 442, 445, 448, 451, 454, 456, 459, 462, 465, 468, 471, 474, 477, 480, 483, 486, 488, 491, 494, 497, 500, 503, 506, 509, 512, 515, 517, 520, 523, 526, 529, 532, 535, 538, 541, 544, 547, 549, 552, 555, 558, 561, 564, 567, 570, 573, 576, 579, 581, 584, 587, 590, 593, 596, 599, 602, 605, 608, 611, 613, 616, 619, 622, 625, 628, 631, 634, 637, 640, 643, 645, 648, 651, 654, 657, 660, 663, 666, 669, 672, 674, 677, 680, 683, 686, 689, 692, 695, 698, 701, 704, 706, 709, 712, 715, 718, 721, 724, 727, 730, 733, 736, 738, 741, 744, 747, 750, 753, 756, 759, 762, 765, 768, 770, 773, 776, 779, 782, 785, 788, 791, 794, 797, 799, 802, 805, 808, 811, 814, 817, 820, 823, 826, 829, 831, 834, 837, 840, 843, 846, 849, 852, 855, 858, 861, 863, 866, 869, 872, 875, 878, 881, 884, 887, 890, 893, 895, 898, 901, 904, 907, 910, 913, 916, 919, 922, 925, 927, 930, 933, 936, 939, 942, 945, 948, 951, 954, 956, 959, 962, 965, 968, 971, 974, 977, 980, 983, 986, 988, 991, 994, 997, 1000, 1003, 1006, 1009, 1012, 1015, 1018, 1020, 1023, 1026, 1029, 1032, 1035, 1038, 1041, 1044, 1047, 1050, 1052, 1055, 1058, 1061, 1064, 1067, 1070, 1073, 1076, 1079, 1082, 1084, 1087, 1090, 1093, 1096, 1099, 1102, 1105, 1108, 1111, 1113, 1116, 1119, 1122, 1125, 1128, 1131, 1134, 1137, 1140, 1143, 1145, 1148, 1151, 1154, 1157, 1160], SY=[0.0, 2.66, 4.65, 6.18, 7.75, 8.91, 9.68, 10.92, 12.08, 13.24, 14.27, 15.39, 16.25, 17.22, 17.93, 18.76, 19.57, 20.02, 20.65, 21.36, 22.11, 22.96, 23.58, 24.4, 25.11, 25.81, 26.42, 26.86, 27.47, 28.11, 28.59, 29.11, 29.66, 30.24, 30.87, 31.48, 31.93, 32.48, 32.72, 33.35, 33.82, 34.33, 34.93, 35.36, 35.81, 36.24, 36.67, 37.02, 37.3, 37.61, 38.02, 38.52, 38.91, 39.32, 39.71, 40.15, 40.42, 40.8, 41.26, 41.73, 41.94, 42.36, 42.7, 43.09, 43.53, 43.97, 44.4, 44.93, 45.24, 45.56, 45.92, 46.19, 46.6, 46.96, 47.16, 47.55, 47.9, 48.18, 48.59, 48.9, 49.16, 49.31, 49.55, 49.9, 50.19, 50.59, 50.93, 51.26, 51.53, 51.82, 52.15, 52.45, 52.7, 52.99, 53.16, 53.43, 53.76, 54.0, 54.32, 54.59, 54.92, 55.21, 55.56, 55.73, 56.02, 56.26, 56.59, 56.87, 57.13, 57.37, 57.64, 58.01, 58.3, 58.55, 58.7, 59.01, 59.23, 59.42, 59.66, 59.97, 60.29, 60.55, 60.77, 61.05, 61.28, 61.44, 61.75, 62.1, 62.37, 62.55, 62.78, 62.99, 63.24, 63.52, 63.71, 63.88, 64.14, 64.38, 64.63, 64.86, 65.13, 65.37, 65.57, 65.83, 66.07, 66.32, 66.5, 66.7, 66.9, 67.06, 67.27, 67.53, 67.75, 68.02, 68.19, 68.36, 68.61, 68.74, 69.02, 69.2, 69.36, 69.6, 69.78, 69.95, 70.21, 70.43, 70.57, 70.74, 70.91, 71.11, 71.33, 71.52, 71.72, 71.91, 72.12, 72.26, 72.47, 72.65, 72.75, 72.98, 73.15, 73.34, 73.6, 73.79, 74.05, 74.25, 74.51, 74.66, 74.9, 75.03, 75.23, 75.46, 75.59, 75.8, 75.97, 76.23, 76.42, 76.6, 76.82, 77.07, 77.22, 77.48, 77.69, 77.86, 78.01, 78.23, 78.48, 78.64, 78.9, 79.05, 79.24, 79.38, 79.59, 79.83, 79.96, 80.12, 80.25, 80.43, 80.55, 80.74, 80.92, 81.12, 81.23, 81.37, 81.56, 81.72, 81.9, 82.1, 82.26, 82.42, 82.62, 82.8, 82.93, 83.09, 83.26, 83.46, 83.67, 83.83, 84.01, 84.14, 84.36, 84.52, 84.72, 84.81, 84.95, 85.12, 85.24, 85.38, 85.51, 85.66, 85.85, 85.95, 86.13, 86.24, 86.38, 86.49, 86.59, 86.76, 86.94, 87.13, 87.36, 87.54, 87.67, 87.83, 87.95, 88.06, 88.24, 88.33, 88.51, 88.69, 88.79, 88.94, 89.04, 89.27, 89.39, 89.47, 89.64, 89.74, 89.91, 90.06, 90.22, 90.38, 90.51, 90.66, 90.84, 90.91, 90.96, 91.12, 91.3, 91.42, 91.61, 91.76, 91.89, 91.99, 92.09, 92.22, 92.31, 92.47, 92.61, 92.72, 92.91, 93.0, 93.09, 93.28, 93.41, 93.58, 93.78, 93.93, 93.98, 94.09, 94.22, 94.35, 94.54, 94.69, 94.86, 94.98, 95.13, 95.22, 95.34, 95.41, 95.55, 95.68, 95.84, 95.97, 96.1, 96.21, 96.39, 96.55, 96.7, 96.77, 96.86, 96.97, 97.03, 97.19, 97.31, 97.45, 97.54, 97.66, 97.85, 97.98, 98.06, 98.19, 98.27, 98.43, 98.57, 98.74, 98.87, 98.98, 99.06, 99.16, 99.27, 99.41, 99.46, 99.57, 99.72, 99.87, 99.97, 100.11, 100.23, 100.35, 100.55, 100.71, 100.76, 101.0, 101.16, 101.27, 101.42, 101.57, 101.7, 101.79, 101.89, 101.96, 102.08, 102.14, 102.23, 102.34, 102.4, 102.52, 102.65, 102.71, 102.81, 102.98, 103.07, 103.21, 103.35, 103.51, 103.62, 103.69, 103.82, 103.89, 103.99, 104.13, 104.24, 104.38, 104.44, 104.6, 104.71, 104.8, 104.9, 105.0], MX=[0, 3, 7, 10, 13, 17, 20, 23, 27, 30, 34, 37, 40, 44, 47, 50, 54, 57, 60, 64, 67, 70, 74, 77, 80, 84, 87, 91, 94, 97, 101, 104, 107, 111, 114, 117, 121, 124, 127, 131, 134, 137, 141, 144, 148, 151, 154, 158, 161, 164, 168, 171, 174, 178, 181, 184, 188, 191, 194, 198, 201, 205, 208, 211, 215, 218, 221, 225, 228, 231, 235, 238, 241, 245, 248, 252, 255, 258, 262, 265, 268, 272, 275, 278, 282, 285, 288, 292, 295, 298, 302, 305, 309, 312, 315, 319, 322, 325, 329, 332, 335, 339, 342, 345, 349, 352, 355, 359, 362, 366, 369, 372, 376, 379, 382, 386, 389, 392, 396, 399, 402, 406, 409, 412, 416, 419, 423, 426, 429, 433, 436, 439, 443, 446, 449, 453, 456, 459, 463, 466, 469, 473, 476, 480, 483, 486, 490, 493, 496, 500, 503, 506, 510, 513, 516, 520, 523, 526, 530, 533, 537, 540, 543, 547, 550, 553, 557, 560, 563, 567, 570, 573, 577, 580, 583, 587, 590, 594, 597, 600, 604, 607, 610, 614, 617, 620, 624, 627, 630, 634, 637, 640, 644, 647, 651, 654, 657, 661, 664, 667, 671, 674, 677, 681, 684, 687, 691, 694, 698, 701, 704, 708, 711, 714, 718, 721, 724, 728, 731, 734, 738, 741, 744, 748, 751, 755, 758, 761, 765, 768, 771, 775, 778, 781, 785, 788, 791, 795, 798, 801, 805, 808, 812, 815, 818, 822, 825, 828, 832, 835, 838, 842, 845, 848, 852, 855, 858, 862, 865, 869, 872, 875, 879, 882, 885, 889, 892, 895, 899, 902, 905, 909, 912, 915, 919, 922, 926, 929, 932, 936, 939, 942, 946, 949, 952, 956, 959, 962, 966, 969, 972, 976, 979, 983, 986, 989, 993, 996, 999, 1003, 1006, 1009, 1013, 1016, 1019, 1023, 1026, 1029, 1033, 1036, 1040, 1043, 1046, 1050, 1053, 1056, 1060, 1063, 1066, 1070, 1073, 1076, 1080, 1083, 1086, 1090, 1093, 1097, 1100, 1103, 1107, 1110, 1113, 1117, 1120, 1123, 1127, 1130, 1133, 1137, 1140, 1144, 1147, 1150, 1154, 1157, 1160, 1164, 1167, 1170, 1174, 1177, 1180, 1184, 1187, 1190, 1194, 1197, 1201, 1204, 1207, 1211, 1214, 1217, 1221, 1224, 1227, 1231, 1234, 1237, 1241, 1244, 1247, 1251, 1254, 1258, 1261, 1264, 1268, 1271, 1274, 1278, 1281, 1284, 1288, 1291, 1294, 1298, 1301, 1304, 1308, 1311, 1315, 1318, 1321, 1325, 1328, 1331, 1335, 1338], MY=[0.0, 2.32, 3.75, 4.37, 4.75, 4.97, 5.22, 5.33, 5.47, 5.59, 5.73, 5.8, 5.85, 5.94, 5.97, 6.06, 6.14, 6.17, 6.24, 6.34, 6.41, 6.44, 6.51, 6.57, 6.62, 6.67, 6.68, 6.75, 6.76, 6.78, 6.81, 6.84, 6.85, 6.87, 6.88, 6.9, 6.91, 6.91, 6.91, 6.91, 6.91, 6.93, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.95, 6.96, 6.96, 6.96, 6.96, 6.96, 6.96, 6.97, 6.97, 6.97, 6.97, 6.97, 6.97, 6.97, 6.97, 6.97, 6.97, 6.97, 6.97, 6.97, 6.98, 6.98, 6.98, 6.98, 6.99, 6.99, 6.99, 6.99, 6.99, 6.99, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0];
+ var Lm=58, PWm=590, XT=1500.0, VB=780;
+ var cb=document.getElementById('cb'), hit=document.getElementById('hit'),
+     xh=document.getElementById('xh'), ds=document.getElementById('ds'),
+     dm=document.getElementById('dm'), tip=document.getElementById('tip');
+ var svg=cb.querySelector('svg');
+ function X(x){ return Lm + PWm*x/XT; }
+ function at(xa,ya,x){ if(x>xa[xa.length-1]) return null; var i=0; while(xa[i]<x) i++;
+   if(xa[i]===x||i===0) return ya[i]; return ya[i-1]+(ya[i]-ya[i-1])*(x-xa[i-1])/(xa[i]-xa[i-1]); }
+ function Y(v){ return 26 + 322*(1 - v/150.0); }
+ function show(e){
+   var r=svg.getBoundingClientRect(), sx=(e.clientX-r.left)*VB/r.width;
+   var k=Math.round((sx-Lm)/PWm*XT); var top=Math.max(SX[SX.length-1],MX[MX.length-1]);
+   if(k<0) k=0; if(k>top) k=top;
+   var x=X(k), s=at(SX,SY,k), m=at(MX,MY,k);
+   xh.setAttribute('x1',x); xh.setAttribute('x2',x); xh.setAttribute('opacity','1');
+   if(s!==null){ ds.setAttribute('cx',x); ds.setAttribute('cy',Y(s)); ds.setAttribute('opacity','1'); } else ds.setAttribute('opacity','0');
+   if(m!==null){ dm.setAttribute('cx',x); dm.setAttribute('cy',Y(m)); dm.setAttribute('opacity','1'); } else dm.setAttribute('opacity','0');
+   tip.innerHTML='<div style="color:var(--muted);margin-bottom:3px">'+k.toLocaleString()+
+     ' protein'+(k===1?'':'s')+' sampled</div>'+
+     '<div class="tiprow"><i class="sw" style="background:var(--src)"></i>free text <b>'+(s===null?'&mdash;':s.toFixed(2))+'</b></div>'+
+     '<div class="tiprow"><i class="sw" style="background:var(--mod)"></i>controlled <b>'+(m===null?'&mdash;':m.toFixed(2))+'</b></div>';
+   tip.style.opacity='1';
+   var px=x*r.width/VB, tw=tip.offsetWidth;
+   tip.style.left=Math.min(Math.max(px+12,4), r.width-tw-4)+'px';
+   tip.style.top='14px';
+ }
+ function hide(){ xh.setAttribute('opacity','0'); ds.setAttribute('opacity','0');
+                  dm.setAttribute('opacity','0'); tip.style.opacity='0'; }
+ hit.addEventListener('mousemove',show);
+ hit.addEventListener('mouseleave',hide);
+ hit.addEventListener('touchmove',function(e){ if(e.touches[0]) show(e.touches[0]); },{passive:true});
+ hit.addEventListener('touchend',hide);
+</script>

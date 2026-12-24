@@ -1,0 +1,162 @@
+{
+ "Caulimoviridae_G1": {
+  "close_genomes": {
+   "Caulimoviridae_G1.1.dna": {
+    "genome_ids": "10641.415.con.0001",
+    "genome_name": "Cauliflower mosaic virus IRNKorC1"
+   }
+  },
+  "features": {
+   "ORF1": {
+    "anno": "Movement protein",
+    "bit_cutoff": 70,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "MP",
+    "kmers": 1,
+    "max_len": 350,
+    "min_len": 296,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "10438886",
+     "24477592",
+     "32940596"
+    ],
+    "copy_num": 1
+   },
+   "ORF2": {
+    "anno": "Aphid transmission factor",
+    "bit_cutoff": 49,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ATF",
+    "kmers": 1,
+    "max_len": 185,
+    "min_len": 135,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "20181714",
+     "22982205",
+     "32940596"
+    ],
+    "copy_num": 1
+   },
+   "ORF3": {
+    "anno": "Virion-associated protein",
+    "bit_cutoff": 32,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "VAP",
+    "kmers": 1,
+    "max_len": 148,
+    "min_len": 91,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "20181714",
+     "22982205",
+     "32940596"
+    ],
+    "copy_num": 1
+   },
+   "ORF4": {
+    "anno": "Capsid protein precursor",
+    "bit_cutoff": 82,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "CP",
+    "kmers": 1,
+    "max_len": 573,
+    "min_len": 442,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "32940596",
+     "9847360"
+    ],
+    "copy_num": 1
+   },
+   "ORF5": {
+    "anno": "Polymerase polyprotein",
+    "bit_cutoff": 310,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "POL",
+    "kmers": 1,
+    "max_len": 874,
+    "min_len": 572,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "32940596"
+    ],
+    "copy_num": 1
+   },
+   "ORF6": {
+    "anno": "Translational transactivator",
+    "bit_cutoff": 46,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "TAV",
+    "kmers": 1,
+    "max_len": 597,
+    "min_len": 408,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "15746075",
+     "26687180",
+     "32940596",
+     "33197754"
+    ],
+    "copy_num": 1
+   },
+   "ORF7": {
+    "anno": "Uncharacterized lineage-specific ORF7 protein",
+    "bit_cutoff": 30,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF7",
+    "kmers": 1,
+    "max_len": 113,
+    "min_len": 88,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "22982205",
+     "32940596"
+    ]
+   }
+  },
+  "segments": {
+   "Single DNA Segment": {
+    "max_len": 10126,
+    "min_len": 5934,
+    "replicon_geometry": "circular"
+   }
+  }
+ }
+}

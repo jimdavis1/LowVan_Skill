@@ -1,0 +1,165 @@
+{
+ "Caulimoviridae_G0": {
+  "close_genomes": {
+   "Caulimoviridae_G0.1.dna": {
+    "genome_ids": "2303158.3.con.0001",
+    "genome_name": "Enset leaf streak virus Holetta"
+   },
+   "Caulimoviridae_G0.2.dna": {
+    "genome_ids": "10654.5.con.0001",
+    "genome_name": "Rice tungro bacilliform virus Serdang"
+   },
+   "Caulimoviridae_G0.3.dna": {
+    "genome_ids": "2303485.4.con.0001",
+    "genome_name": "Dioscorea nummularia-associated virus DNUaV-WSM01_DN"
+   }
+  },
+  "features": {
+   "ORF1": {
+    "anno": "Uncharacterized lineage-specific ORF1 protein",
+    "bit_cutoff": 30,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF1",
+    "kmers": 1,
+    "max_len": 212,
+    "min_len": 100,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "22160939",
+     "24005374",
+     "32940596"
+    ]
+   },
+   "ORF2": {
+    "anno": "Nucleic acid-binding protein",
+    "bit_cutoff": 30,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF2",
+    "kmers": 1,
+    "max_len": 178,
+    "min_len": 92,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "22160939",
+     "32940596",
+     "35051194"
+    ]
+   },
+   "ORF3": {
+    "anno": "Polyprotein",
+    "bit_cutoff": 250,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF3",
+    "kmers": 1,
+    "max_len": 2488,
+    "min_len": 1094,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "24005374",
+     "25791736",
+     "32940596",
+     "35051194"
+    ],
+    "copy_num": 1
+   },
+   "ORF4": {
+    "anno": "Uncharacterized lineage-specific ORF4 protein",
+    "bit_cutoff": 30,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF4",
+    "kmers": 1,
+    "max_len": 235,
+    "min_len": 108,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 0,
+    "PMID_claude_generated": [
+     "24005374",
+     "32940596"
+    ]
+   },
+   "ORF5": {
+    "anno": "Uncharacterized lineage-specific ORF5 protein",
+    "bit_cutoff": 30,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF5",
+    "kmers": 1,
+    "max_len": 154,
+    "min_len": 64,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "24005374",
+     "32940596"
+    ]
+   },
+   "ORF6": {
+    "anno": "Uncharacterized lineage-specific ORF6 protein",
+    "bit_cutoff": 30,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF6",
+    "kmers": 1,
+    "max_len": 237,
+    "min_len": 144,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "24005374",
+     "32940596"
+    ]
+   },
+   "ORF7": {
+    "anno": "Uncharacterized lineage-specific ORF7 protein",
+    "bit_cutoff": 377,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF7",
+    "kmers": 1,
+    "max_len": 460,
+    "min_len": 355,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 0,
+    "PMID_claude_generated": [
+     "24005374",
+     "32940596"
+    ]
+   }
+  },
+  "segments": {
+   "Single DNA Segment": {
+    "max_len": 9688,
+    "min_len": 5713,
+    "replicon_geometry": "circular"
+   }
+  }
+ }
+}

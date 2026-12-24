@@ -1,0 +1,185 @@
+{
+ "Caulimoviridae_G2": {
+  "close_genomes": {
+   "Caulimoviridae_G2.1.dna": {
+    "genome_ids": "2912877.3.con.0001",
+    "genome_name": "Malva associated soymovirus 1 SP"
+   }
+  },
+  "features": {
+   "ORF1": {
+    "anno": "Uncharacterized lineage-specific ORF1 protein",
+    "bit_cutoff": 30,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF1",
+    "kmers": 1,
+    "max_len": 213,
+    "min_len": 133,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "12417951",
+     "32940596",
+     "35471489"
+    ],
+    "copy_num": 1
+   },
+   "ORF2": {
+    "anno": "Uncharacterized lineage-specific ORF2 protein",
+    "bit_cutoff": 30,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF2",
+    "kmers": 1,
+    "max_len": 210,
+    "min_len": 167,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "12417951",
+     "32940596",
+     "35471489"
+    ]
+   },
+   "ORF3": {
+    "anno": "Capsid protein precursor",
+    "bit_cutoff": 118,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "CP",
+    "kmers": 1,
+    "max_len": 531,
+    "min_len": 414,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "12417951",
+     "32940596",
+     "35471489"
+    ],
+    "copy_num": 1
+   },
+   "ORF4": {
+    "anno": "Polymerase polyprotein",
+    "bit_cutoff": 344,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "POL",
+    "kmers": 1,
+    "max_len": 784,
+    "min_len": 604,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "12417951",
+     "32940596",
+     "35471489"
+    ],
+    "copy_num": 1
+   },
+   "ORF5": {
+    "anno": "Translational transactivator",
+    "bit_cutoff": 46,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "TAV",
+    "kmers": 1,
+    "max_len": 562,
+    "min_len": 384,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "12417951",
+     "32940596",
+     "35471489"
+    ],
+    "copy_num": 1
+   },
+   "ORF6": {
+    "anno": "Uncharacterized lineage-specific ORF6 protein",
+    "bit_cutoff": 40,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF6",
+    "kmers": 1,
+    "max_len": 183,
+    "min_len": 133,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "12417951",
+     "32940596",
+     "35471489"
+    ],
+    "copy_num": 1
+   },
+   "ORF7": {
+    "anno": "Movement protein",
+    "bit_cutoff": 73,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "MP",
+    "kmers": 1,
+    "max_len": 421,
+    "min_len": 275,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "12417951",
+     "32940596",
+     "35471489"
+    ],
+    "copy_num": 1
+   },
+   "ORF8": {
+    "anno": "Uncharacterized lineage-specific ORF8 protein",
+    "bit_cutoff": 34,
+    "coverage_cutoff": 0.65,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "ORF8",
+    "kmers": 1,
+    "max_len": 129,
+    "min_len": 96,
+    "segment": "Single DNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1,
+    "require_met_start": 1,
+    "PMID_claude_generated": [
+     "12417951",
+     "32940596",
+     "35471489"
+    ]
+   }
+  },
+  "segments": {
+   "Single DNA Segment": {
+    "max_len": 10049,
+    "min_len": 7158,
+    "replicon_geometry": "circular"
+   }
+  }
+ }
+}
