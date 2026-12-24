@@ -63,6 +63,9 @@ Treat them as leads, not references.
 | **Cardiovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/cardiovirus-coverage-audit.html) | — |
 | **Carlavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carlavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carlavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carlavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carlavirus-coverage-audit.html) | — |
 | **Carmovirus_II** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-genome-map.html) |
+| **Caulimoviridae_G0** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-genome-map.html) |
+| **Caulimoviridae_G1** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-genome-map.html) |
+| **Caulimoviridae_G2** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-genome-map.html) |
 | **Centapoxvirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/centapoxvirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/centapoxvirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/centapoxvirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/centapoxvirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/centapoxvirus-genome-map.html) |
 | **Chipapillomavirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/chipapillomavirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/chipapillomavirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/chipapillomavirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/chipapillomavirus-coverage-audit.html) | — |
 | **Circovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/circovirus-genome-map.html) |
@@ -2103,6 +2106,39 @@ Not made: genome map.
 | Carmovirus_II Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-vocabulary-saturation.html) | 2026-12-23 |
 | Carmovirus_II Genome Map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/carmovirus_ii-genome-map.html) | 2026-12-23 |
 
+#### Caulimoviridae_G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Caulimoviridae_G0 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-coverage-audit.html) | 2026-12-24 |
+| Caulimoviridae_G0 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-pssm-registry.html) | 2026-12-24 |
+| Caulimoviridae_G0 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-string-collapse.html) | 2026-12-24 |
+| Caulimoviridae_G0 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-genome-map.html).
+
+#### Caulimoviridae_G1
+
+| page | live | source | updated |
+|---|---|---|---|
+| Caulimoviridae_G1 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-coverage-audit.html) | 2026-12-24 |
+| Caulimoviridae_G1 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-pssm-registry.html) | 2026-12-24 |
+| Caulimoviridae_G1 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-string-collapse.html) | 2026-12-24 |
+| Caulimoviridae_G1 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-genome-map.html).
+
+#### Caulimoviridae_G2
+
+| page | live | source | updated |
+|---|---|---|---|
+| Caulimoviridae_G2 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-coverage-audit.html) | 2026-12-24 |
+| Caulimoviridae_G2 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-pssm-registry.html) | 2026-12-24 |
+| Caulimoviridae_G2 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-string-collapse.html) | 2026-12-24 |
+| Caulimoviridae_G2 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-genome-map.html).
+
 #### Dianthovirus
 
 | page | live | source | updated |
@@ -2227,6 +2263,9 @@ Not made: PSSM registry, string collapse, vocabulary saturation.
 
 | page | live | source | updated |
 |---|---|---|---|
+| Caulimoviridae_G0 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-genome-map.html) | 2026-12-24 |
+| Caulimoviridae_G1 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-genome-map.html) | 2026-12-24 |
+| Caulimoviridae_G2 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-genome-map.html) | 2026-12-24 |
 | Alpharetrovirus — avian leukosis and sarcoma viruses Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/alpharetrovirus-coverage-audit.html) | 2026-11-17 |
 | Betaretrovirus — mouse mammary tumour and type B/D viruses Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/betaretrovirus-coverage-audit.html) | 2026-11-17 |
 | Deltaretrovirus — human and simian T-lymphotropic viruses and bovine leukaemia virus Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/deltaretrovirus-coverage-audit.html) | 2026-11-17 |
