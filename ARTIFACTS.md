@@ -59,6 +59,9 @@ per-taxon tables below carry the dates and the source paths.
 | **Cardiovirus** | [live](https://claude.ai/artifact/44d26MFMAYpvzfoKyDjqS7) | [live](https://claude.ai/artifact/WuCYigqaWqd7yeoyQ4PMN5) | [live](https://claude.ai/artifact/SiYcBoWrvoLUSpYcuBk47P) | [live](https://claude.ai/artifact/CWpYjvdg3sbjLaRp68LFti) | — |
 | **Carlavirus** | [live](https://claude.ai/artifact/DMcy8JVZfFPimPkWsXTMQ1) | [live](https://claude.ai/artifact/8X8vzYkkKzKaGhL5Z35kgd) | [live](https://claude.ai/artifact/CanGWVzZ16524CDkMgP3P3) | [live](https://claude.ai/artifact/NmFkgdqungA9QQqwo4vnxk) | — |
 | **Carmovirus_II** | [live](https://claude.ai/artifact/FTkUg1LUigag7eXSxUSng8) | [live](https://claude.ai/artifact/9VM5TBYqg9bYVzgm7BNYYg) | [live](https://claude.ai/artifact/5h5zE6GERzqkTfGU6WhS7H) | [live](https://claude.ai/artifact/UZFwqZAgGQGRpZT4EGkdcP) | [live](https://claude.ai/artifact/WLcpEB4REp2QM8DXFNjB6k) |
+| **Caulimoviridae_G0** | [live](https://claude.ai/artifact/KHkFgriAShc1M3c5WEd6ix) | [live](https://claude.ai/artifact/XqJtsZ6ztXwizxMkH5k6hS) | [live](https://claude.ai/artifact/VueZ1wpozC3xYnK5gaiGH4) | [live](https://claude.ai/artifact/W8qKA6EwVXZUEBy5heaJef) | [src only](reports/caulimoviridae_g0-genome-map.html) |
+| **Caulimoviridae_G1** | [live](https://claude.ai/artifact/JeWjY3Z81YHFipjPPhFhBo) | [live](https://claude.ai/artifact/RP1Y48Rnagm6HnyCym2gFh) | [live](https://claude.ai/artifact/Bb4uC28hfejXQhuX96SY8M) | [live](https://claude.ai/artifact/NTw8LqNkqaHqJtrHwwv4Wy) | [src only](reports/caulimoviridae_g1-genome-map.html) |
+| **Caulimoviridae_G2** | [live](https://claude.ai/artifact/J3fuuW69ZA9anddWryhCmm) | [live](https://claude.ai/artifact/Y84AJULfRfcamqfMRfw1Md) | [live](https://claude.ai/artifact/7NbxaCXBUCTChYFJ9yw2ch) | [live](https://claude.ai/artifact/P6zN1a9Wg66CcPQBhLNnkP) | [src only](reports/caulimoviridae_g2-genome-map.html) |
 | **Centapoxvirus** | [live](https://claude.ai/artifact/VvKpHRU7xGYfbQowLHERhY) | [live](https://claude.ai/artifact/TLZneBDWH8ostEk2nmKpfg) | [live](https://claude.ai/artifact/PU27a5P6BqW6Y79rNdNgox) | [live](https://claude.ai/artifact/47FyRHWZxaWkh3bKXS8Dti) | [src only](reports/centapoxvirus-genome-map.html) |
 | **Chipapillomavirus** | [live](https://claude.ai/artifact/CNnhBFv8gMRM7iG9nKNnRQ) | [live](https://claude.ai/artifact/E9poUxiDWn7aWoAHcbxRhy) | [live](https://claude.ai/artifact/FUwqY13TNRqeTkqqvVbE5g) | [live](https://claude.ai/artifact/JXuLQ9yHgnMw2xz9WnPu6a) | — |
 | **Circovirus** | [live](https://claude.ai/artifact/3F3Gk2mNYZLYqQy6mFQ3QR) | [live](https://claude.ai/artifact/67pEKLuoifqcbdyNyL6mp7) | [live](https://claude.ai/artifact/6f9edkkZJGCSbNAtRK5YZX) | [live](https://claude.ai/artifact/DArYdkRhvq5JoSUMhdSd4t) | [live](https://claude.ai/artifact/VaHMykD6D24xk5gmEoHAjQ) |
@@ -2099,6 +2102,39 @@ Not made: genome map.
 | Carmovirus_II Vocabulary Saturation | [open](https://claude.ai/artifact/5h5zE6GERzqkTfGU6WhS7H) | [source](reports/carmovirus_ii-vocabulary-saturation.html) | 2026-12-23 |
 | Carmovirus_II Genome Map | [open](https://claude.ai/artifact/WLcpEB4REp2QM8DXFNjB6k) | [source](reports/carmovirus_ii-genome-map.html) | 2026-12-23 |
 
+#### Caulimoviridae_G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Caulimoviridae_G0 Coverage Audit | [open](https://claude.ai/artifact/W8qKA6EwVXZUEBy5heaJef) | [source](reports/caulimoviridae_g0-coverage-audit.html) | 2026-12-24 |
+| Caulimoviridae_G0 PSSM Registry | [open](https://claude.ai/artifact/XqJtsZ6ztXwizxMkH5k6hS) | [source](reports/caulimoviridae_g0-pssm-registry.html) | 2026-12-24 |
+| Caulimoviridae_G0 String Collapse | [open](https://claude.ai/artifact/KHkFgriAShc1M3c5WEd6ix) | [source](reports/caulimoviridae_g0-string-collapse.html) | 2026-12-24 |
+| Caulimoviridae_G0 Vocabulary Saturation | [open](https://claude.ai/artifact/VueZ1wpozC3xYnK5gaiGH4) | [source](reports/caulimoviridae_g0-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/caulimoviridae_g0-genome-map.html).
+
+#### Caulimoviridae_G1
+
+| page | live | source | updated |
+|---|---|---|---|
+| Caulimoviridae_G1 Coverage Audit | [open](https://claude.ai/artifact/NTw8LqNkqaHqJtrHwwv4Wy) | [source](reports/caulimoviridae_g1-coverage-audit.html) | 2026-12-24 |
+| Caulimoviridae_G1 PSSM Registry | [open](https://claude.ai/artifact/RP1Y48Rnagm6HnyCym2gFh) | [source](reports/caulimoviridae_g1-pssm-registry.html) | 2026-12-24 |
+| Caulimoviridae_G1 String Collapse | [open](https://claude.ai/artifact/JeWjY3Z81YHFipjPPhFhBo) | [source](reports/caulimoviridae_g1-string-collapse.html) | 2026-12-24 |
+| Caulimoviridae_G1 Vocabulary Saturation | [open](https://claude.ai/artifact/Bb4uC28hfejXQhuX96SY8M) | [source](reports/caulimoviridae_g1-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/caulimoviridae_g1-genome-map.html).
+
+#### Caulimoviridae_G2
+
+| page | live | source | updated |
+|---|---|---|---|
+| Caulimoviridae_G2 Coverage Audit | [open](https://claude.ai/artifact/P6zN1a9Wg66CcPQBhLNnkP) | [source](reports/caulimoviridae_g2-coverage-audit.html) | 2026-12-24 |
+| Caulimoviridae_G2 PSSM Registry | [open](https://claude.ai/artifact/Y84AJULfRfcamqfMRfw1Md) | [source](reports/caulimoviridae_g2-pssm-registry.html) | 2026-12-24 |
+| Caulimoviridae_G2 String Collapse | [open](https://claude.ai/artifact/J3fuuW69ZA9anddWryhCmm) | [source](reports/caulimoviridae_g2-string-collapse.html) | 2026-12-24 |
+| Caulimoviridae_G2 Vocabulary Saturation | [open](https://claude.ai/artifact/7NbxaCXBUCTChYFJ9yw2ch) | [source](reports/caulimoviridae_g2-vocabulary-saturation.html) | 2026-12-24 |
+
+Built but never published, source is here: [genome map](reports/caulimoviridae_g2-genome-map.html).
+
 #### Dianthovirus
 
 | page | live | source | updated |
@@ -2223,6 +2259,9 @@ Not made: PSSM registry, string collapse, vocabulary saturation.
 
 | page | live | source | updated |
 |---|---|---|---|
+| Caulimoviridae_G0 genome map | [open](https://claude.ai/artifact/MKZ6svRChmzH8LkhaUZhgN) | [source](reports/caulimoviridae_g0-genome-map.html) | 2026-12-24 |
+| Caulimoviridae_G1 genome map | [open](https://claude.ai/artifact/8CSBc9kCgQ8tiCVQQsMEcv) | [source](reports/caulimoviridae_g1-genome-map.html) | 2026-12-24 |
+| Caulimoviridae_G2 genome map | [open](https://claude.ai/artifact/FuNKwisjWszxsh9Nsnxu9R) | [source](reports/caulimoviridae_g2-genome-map.html) | 2026-12-24 |
 | Alpharetrovirus — avian leukosis and sarcoma viruses Coverage Audit | [open](https://claude.ai/artifact/AnobFFvUDqjQfPHECo2bPp) | [source](reports/alpharetrovirus-coverage-audit.html) | 2026-11-17 |
 | Betaretrovirus — mouse mammary tumour and type B/D viruses Coverage Audit | [open](https://claude.ai/artifact/WG4UHp5QzR5NqYy5RFvStr) | [source](reports/betaretrovirus-coverage-audit.html) | 2026-11-17 |
 | Deltaretrovirus — human and simian T-lymphotropic viruses and bovine leukaemia virus Coverage Audit | [open](https://claude.ai/artifact/2tWi5E9gm5KWRKspYdJgDA) | [source](reports/deltaretrovirus-coverage-audit.html) | 2026-11-17 |
