@@ -1,0 +1,136 @@
+{
+ "Narnaviridae_G10": {
+  "close_genomes": {
+   "Narnaviridae_G10.1.dna": {
+    "genome_ids": "2886236.3.con.0001",
+    "genome_name": "Xiangshan narna-like virus Novel_6"
+   },
+   "Narnaviridae_G10.10.dna": {
+    "genome_ids": "2583949.381.con.0001",
+    "genome_name": "Narnaviridae sp. 154-k141_392394"
+   },
+   "Narnaviridae_G10.11.dna": {
+    "genome_ids": "2905313.3.con.0001",
+    "genome_name": "Sanya narnavirus 12 DFSLS116033"
+   },
+   "Narnaviridae_G10.12.dna": {
+    "genome_ids": "2021872.3.con.0001",
+    "genome_name": "Barns Ness serrated wrack narna-like virus 1 L81"
+   },
+   "Narnaviridae_G10.13.dna": {
+    "genome_ids": "2583949.137.con.0001",
+    "genome_name": "Narnaviridae sp. 278R-k141_305969"
+   },
+   "Narnaviridae_G10.14.dna": {
+    "genome_ids": "2719493.3.con.0001",
+    "genome_name": "Plasmopara viticola lesion associated narnavirus 10 DMS4_DN19505"
+   },
+   "Narnaviridae_G10.15.dna": {
+    "genome_ids": "2583949.274.con.0001",
+    "genome_name": "Narnaviridae sp. 373R-k141_88951"
+   },
+   "Narnaviridae_G10.16.dna": {
+    "genome_ids": "2976299.3.con.0001",
+    "genome_name": "Phytophthora palustris narna-like virus 7 SU1474"
+   },
+   "Narnaviridae_G10.17.dna": {
+    "genome_ids": "3066970.3.con.0001",
+    "genome_name": "Moss associated narna-like virus 11 DICBIL"
+   },
+   "Narnaviridae_G10.18.dna": {
+    "genome_ids": "2592748.3.con.0001",
+    "genome_name": "Puccinia narnavirus A Won"
+   },
+   "Narnaviridae_G10.19.dna": {
+    "genome_ids": "2789507.3.con.0001",
+    "genome_name": "Praha narna-like virus 4 Czetp-10"
+   },
+   "Narnaviridae_G10.2.dna": {
+    "genome_ids": "2719498.3.con.0001",
+    "genome_name": "Plasmopara viticola lesion associated narnavirus 15 DMG-E_DN24203"
+   },
+   "Narnaviridae_G10.20.dna": {
+    "genome_ids": "2859885.4.con.0001",
+    "genome_name": "Cane toad associated narna-like virus FG1"
+   },
+   "Narnaviridae_G10.21.dna": {
+    "genome_ids": "2905534.3.con.0001",
+    "genome_name": "Sanya ochthera mantis narnavirus 1 TSYSY281"
+   },
+   "Narnaviridae_G10.22.dna": {
+    "genome_ids": "2941138.3.con.0001",
+    "genome_name": "Flumine narna-like virus 48 CMU2_DN77239_c0_g1_i1"
+   },
+   "Narnaviridae_G10.23.dna": {
+    "genome_ids": "2970211.3.con.0001",
+    "genome_name": "Sanya narna-like virus 8 YSCLS250"
+   },
+   "Narnaviridae_G10.24.dna": {
+    "genome_ids": "3067106.3.con.0001",
+    "genome_name": "Yellow silver pine associated narna-like virus 47 LEPINT"
+   },
+   "Narnaviridae_G10.25.dna": {
+    "genome_ids": "3129318.3.con.0001",
+    "genome_name": "Chrocabost virus CC1A_k141_120133"
+   },
+   "Narnaviridae_G10.3.dna": {
+    "genome_ids": "2583949.261.con.0001",
+    "genome_name": "Narnaviridae sp. 201-k141_76582"
+   },
+   "Narnaviridae_G10.4.dna": {
+    "genome_ids": "2719519.3.con.0001",
+    "genome_name": "Plasmopara viticola lesion associated narnavirus 34 DMG-A_DN33584"
+   },
+   "Narnaviridae_G10.5.dna": {
+    "genome_ids": "2583949.113.con.0001",
+    "genome_name": "Narnaviridae sp. 375R-k141_237704"
+   },
+   "Narnaviridae_G10.6.dna": {
+    "genome_ids": "2736377.3.con.0001",
+    "genome_name": "Erysiphe necator associated narnavirus 20 PMS14_10"
+   },
+   "Narnaviridae_G10.7.dna": {
+    "genome_ids": "2583949.270.con.0001",
+    "genome_name": "Narnaviridae sp. 174-k141_85636"
+   },
+   "Narnaviridae_G10.8.dna": {
+    "genome_ids": "3129451.3.con.0001",
+    "genome_name": "Chrocalesc virus CC1B_k141_24264"
+   },
+   "Narnaviridae_G10.9.dna": {
+    "genome_ids": "3133489.4.con.0001",
+    "genome_name": "Zootermopsis nevadensis narna-like virus 1 US2013"
+   }
+  },
+  "features": {
+   "RDRP": {
+    "PMID_claude_generated": [
+     "31784609",
+     "25048081",
+     "36560866"
+    ],
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 23,
+    "copy_num": 1,
+    "coverage_cutoff": 0.4,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "RdRp",
+    "kmers": 1,
+    "max_len": 1162,
+    "min_len": 620,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 4683,
+    "min_len": 1816,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

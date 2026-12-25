@@ -1,0 +1,102 @@
+{
+ "Narnaviridae_G12.1.dna": {
+  "genome_ids": "2583949.237.con.0001",
+  "genome_name": "Narnaviridae sp. R45-k141_63608"
+ },
+ "Narnaviridae_G12.2.dna": {
+  "genome_ids": "2583949.336.con.0001",
+  "genome_name": "Narnaviridae sp. 56-k141_150467"
+ },
+ "Narnaviridae_G12.3.dna": {
+  "genome_ids": "2583949.130.con.0001",
+  "genome_name": "Narnaviridae sp. s43-k141_27973"
+ },
+ "Narnaviridae_G12.4.dna": {
+  "genome_ids": "2583949.239.con.0001",
+  "genome_name": "Narnaviridae sp. R40-k141_637203"
+ },
+ "Narnaviridae_G12.5.dna": {
+  "genome_ids": "3062771.4.con.0001",
+  "genome_name": "Leptosphaeria biglobosa narnavirus 14 Lbc-1"
+ },
+ "Narnaviridae_G12.6.dna": {
+  "genome_ids": "3062768.4.con.0001",
+  "genome_name": "Leptosphaeria biglobosa narnavirus 11 Lbc-1"
+ },
+ "Narnaviridae_G12.7.dna": {
+  "genome_ids": "2587225.21.con.0001",
+  "genome_name": "Narnavirus sp. H2_Bulk_Litter_12_scaffold_23"
+ },
+ "Narnaviridae_G12.8.dna": {
+  "genome_ids": "2583949.118.con.0001",
+  "genome_name": "Narnaviridae sp. 374R-k141_250456"
+ },
+ "Narnaviridae_G12.9.dna": {
+  "genome_ids": "2583949.560.con.0001",
+  "genome_name": "Narnaviridae sp. TIGMIC_4"
+ },
+ "Narnaviridae_G12.10.dna": {
+  "genome_ids": "2600322.3.con.0001",
+  "genome_name": "Sherlock virus AFV1"
+ },
+ "Narnaviridae_G12.11.dna": {
+  "genome_ids": "2583949.89.con.0001",
+  "genome_name": "Narnaviridae sp. 358R-k141_185825"
+ },
+ "Narnaviridae_G12.12.dna": {
+  "genome_ids": "1985159.3.con.0001",
+  "genome_name": "Neofusicoccum luteum mitovirus 1 CAP037"
+ },
+ "Narnaviridae_G12.13.dna": {
+  "genome_ids": "2716645.3.con.0001",
+  "genome_name": "Knope narna-like virus GudgCC_DN40323-16"
+ },
+ "Narnaviridae_G12.14.dna": {
+  "genome_ids": "2587225.80.con.0001",
+  "genome_name": "Narnavirus sp."
+ },
+ "Narnaviridae_G12.15.dna": {
+  "genome_ids": "3130617.3.con.0001",
+  "genome_name": "Ripaglup virus KCAP2_k141_215409"
+ },
+ "Narnaviridae_G12.16.dna": {
+  "genome_ids": "2704182.3.con.0001",
+  "genome_name": "Plasmodium vivax Narna-Like virus 1 BL03_8hr"
+ },
+ "Narnaviridae_G12.17.dna": {
+  "genome_ids": "2719516.3.con.0001",
+  "genome_name": "Plasmopara viticola lesion associated narnavirus 31 DMS10_DN25457"
+ },
+ "Narnaviridae_G12.18.dna": {
+  "genome_ids": "2583949.305.con.0001",
+  "genome_name": "Narnaviridae sp. 56-k141_166793_2"
+ },
+ "Narnaviridae_G12.19.dna": {
+  "genome_ids": "3028987.3.con.0001",
+  "genome_name": "Hangzhou narna-like virus 1 gl201"
+ },
+ "Narnaviridae_G12.20.dna": {
+  "genome_ids": "3067021.3.con.0001",
+  "genome_name": "Moss associated narna-like virus 62 DICBIL"
+ },
+ "Narnaviridae_G12.21.dna": {
+  "genome_ids": "2736398.3.con.0001",
+  "genome_name": "Erysiphe necator associated narnavirus 41 PMS7_51"
+ },
+ "Narnaviridae_G12.22.dna": {
+  "genome_ids": "2814331.3.con.0001",
+  "genome_name": "Grapevine-associated narna-like virus 3"
+ },
+ "Narnaviridae_G12.23.dna": {
+  "genome_ids": "2903034.3.con.0001",
+  "genome_name": "Rhizoctonia solani narnavirus 15 R6(12)"
+ },
+ "Narnaviridae_G12.24.dna": {
+  "genome_ids": "2933115.3.con.0001",
+  "genome_name": "Heterosiphonia pulchra narna-like virus"
+ },
+ "Narnaviridae_G12.25.dna": {
+  "genome_ids": "2941148.3.con.0001",
+  "genome_name": "Flumine narna-like virus 57 CMU2_DN80391_c0_g1_i1"
+ }
+}

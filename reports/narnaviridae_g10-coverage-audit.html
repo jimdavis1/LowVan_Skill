@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narnaviridae_G10 Coverage Audit</title>
+<meta name="claude:search" content="A coverage audit for the Narnaviridae_G10 LowVan viral annotation module: how much of the taxon it calls, feature by feature, with every number read from a measurement file rather than estimated. Sections cover the genome organisation, how the collections were built, where the bit-score cutoffs sit, routing, per-feature call rates, genome quality, the module's measured limits, and what the build turned up. Includes a labelled genome map and a vocabulary saturation curve.">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Narnaviridae_G10 module &middot; 24 December 2026</div><h1>Narnaviridae G10</h1><p class="stand">What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.</p><div class="tiles"><div class="tile"><div class="v">1</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">33</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">49/49</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">93.1%</div><div class="l">module contigs genuinely clean</div></div><div class="tile"><div class="v">4.0×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">4.9×</div><div class="l">vocabulary collapse at equal proteins sampled</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">71 genomes of a family that will not partition on homology, and 25 reference contigs that route every one.</p><p class="note">The module covers <strong>Narnaviridae G10</strong>, inside <strong>Narnaviridae</strong> &mdash; capsidless positive-sense RNA viruses of fungi, oomycetes, plants and arthropods whose genome is a single RNA of about 3 kb encoding only an RNA-dependent RNA polymerase, carried as a ribonucleoprotein of the genome and its own polymerase and nothing else (PMID 25048081). The module holds <strong>71 contigs</strong> and <strong>25 reference contigs</strong>.</p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>71</td></tr><tr><td>protein features</td><td>78</td></tr><tr><td>unique sequences</td><td>71</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>71</td></tr><tr><td>species</td><td>0</td></tr></tbody></table></div><p class="note"><strong>The module is a routing bucket, not a clade, and that is deliberate.</strong> 1,004 exemplars, clustered at 95&#37; from 1,223 usable contigs, fall into <strong>397 blastn components</strong> at the annotator's own settings cut at 150 bits. The largest holds 39 exemplars and <strong>290 are singletons</strong>; <strong>378 of the 397 are routed by a single reference</strong>. The family needs 420 references in all, and at 25 per module that sets the floor at <strong>17 modules</strong>. This module carries 25 of those components. The name therefore claims nothing about relatedness.</p><p class="note">Its genus mix is unassigned 51, <em>Narnavirus</em> 20. Its commonest organism names are <em>Barns Ness serrated wrack narna-like virus 1 L81</em> (1); <em>Narnaviridae sp. 375R-k141_237704</em> (1); <em>Narnaviridae sp. 278R-k141_305969</em> (1); <em>Narnaviridae sp. 200-k141_438310</em> (1).</p><p class="note"><strong>1 feature.</strong> <code>RDRP</code> (RNA-dependent RNA polymerase, 33 PSSMs)</p><p class="note"><strong>1 segment:</strong> <code>Single RNA Segment</code> 1,816&ndash;4,683 nt. <code>replicon_geometry</code> is <strong>linear</strong>.</p><figure class="lvmap"><svg viewBox="0 0 980 145" role="img" aria-label="2583949.113 (2583949.718, 4,460 nt) as the Narnaviridae_G10 module annotates it: 1 features (1 essential, 0 mature peptides)."><rect x="4" y="14" width="18" height="10" style="fill:var(--built)"/><text x="28" y="23" font-size="11" fill="currentColor">essential CDS</text><rect x="139" y="14" width="18" height="10" style="fill:var(--muted)"/><text x="163" y="23" font-size="11" fill="currentColor">other called CDS</text><rect x="295" y="14" width="18" height="10" style="fill:var(--warn)"/><text x="319" y="23" font-size="11" fill="currentColor">mature peptide</text><polygon points="79.5,72.0 657.8,72.0 662.8,77.0 657.8,82.0 79.5,82.0" style="fill:var(--built)"/><text x="370.6" y="69.0" text-anchor="middle" font-size="10.5" fill="currentColor">RdRp</text><line x1="72" y1="95.0" x2="951.8" y2="95.0" stroke="currentColor" stroke-width="1.5"/><line x1="72.0" y1="91.0" x2="72.0" y2="99.0" stroke="currentColor"/><text x="72.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.0 kb</text><line x1="170.5" y1="91.0" x2="170.5" y2="99.0" stroke="currentColor"/><text x="170.5" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0.5 kb</text><line x1="269.1" y1="91.0" x2="269.1" y2="99.0" stroke="currentColor"/><text x="269.1" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.0 kb</text><line x1="367.8" y1="91.0" x2="367.8" y2="99.0" stroke="currentColor"/><text x="367.8" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1.5 kb</text><line x1="466.4" y1="91.0" x2="466.4" y2="99.0" stroke="currentColor"/><text x="466.4" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">2.0 kb</text><line x1="565.1" y1="91.0" x2="565.1" y2="99.0" stroke="currentColor"/><text x="565.1" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">2.5 kb</text><line x1="663.7" y1="91.0" x2="663.7" y2="99.0" stroke="currentColor"/><text x="663.7" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">3.0 kb</text><line x1="762.4" y1="91.0" x2="762.4" y2="99.0" stroke="currentColor"/><text x="762.4" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">3.5 kb</text><line x1="861.0" y1="91.0" x2="861.0" y2="99.0" stroke="currentColor"/><text x="861.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">4.0 kb</text><text x="4" y="93.0" font-size="11" fill="currentColor"><tspan font-weight="600">Single RNA Segment</tspan></text><text x="4" y="107.0" font-size="10" fill="currentColor" opacity="0.75">4,460 nt</text></svg><figcaption>2583949.113 (2583949.718, 4,460 nt) as the Narnaviridae_G10 module annotates it: 1 features (1 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes above the axis, reverse-strand below.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">Why seventeen modules, and why packing them by protein mattered.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>RDRP</td><td>RNA-dependent RNA polymerase</td><td>RdRp</td><td>48</td><td>33</td><td>-m 2</td></tr></tbody></table></div><p class="note">Merging modules would buy nothing. One feature key carries many PSSMs &mdash; <code>build_features.py</code> builds one profile per cluster of the collection &mdash; so a module holding several divergent polymerase lineages still declares <strong>one</strong> <code>RDRP</code> feature. Homology is not the limit here; <em>references</em> are, because a routing component that brings no reference cannot be routed at all. Seventeen is the floor, and the only lever that moves it is the per-module reference budget.</p><p class="note"><strong>The first packing failed on a measurement.</strong> Keeping protein-family order, so that related components sat adjacent, put every protein-poor component at the tail and left two modules with <strong>zero deposited proteins</strong> &mdash; nothing at all to build a profile from. Components are now dealt out so the deposited proteins are level across the seventeen, inside the same 25-reference budget: every module holds 59&ndash;87 genomes and 74&ndash;123 proteins.</p><p class="note">This costs nothing in routing. The components are disjoint at 150 bits by construction, so a contig can only be routed by references from its own component, and a component lies wholly inside one module. What it costs is biological meaning: a feature's length window spans the family rather than a lineage.</p><p class="note"><strong>The alternative that was not taken</strong> was one module per protein family, merging routing components whose proteins already cluster at 30&#37; identity. That is protein-coherent and gives <strong>134 modules</strong>, 92 of them holding fewer than five genomes.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">Bins bound by homology and by position on the contig, never by the deposited string.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>RDRP</td><td>23</td><td>0.4</td><td>620</td><td>1,162</td></tr></tbody></table></div><p class="note">A bin joins <code>RDRP</code> when most of its members carry a polymerase-like deposited string, or when its representatives hit the polymerase collection at &ge;&nbsp;45 bits by blastp. Everything that does neither is ranked by genome count into <code>UNC1</code> onwards, and a bin under three genomes is dropped rather than shipped.</p><p class="note"><strong>Homology can never find the reverse ORF.</strong> An ambigrammatic reverse ORF shares no amino-acid sequence with the gene it overlaps, by construction: the best blastp between <code>Narnaviridae_G0</code>'s polymerase bin and its reverse-ORF bin is <strong>22.7 bits</strong>, indistinguishable from noise. What settles it is placing both proteins on their own genome's contig with tblastn. In genome 2562539.3 the polymerase runs 214&nbsp;&rarr;&nbsp;3,300 and the other protein runs <strong>3,315&nbsp;&rarr;&nbsp;205</strong> &mdash; opposite strand, the same span, 100&#37; identity to its own contig.</p><p class="note">Screened that way across all seventeen modules, <strong>5 bins holding 57 proteins</strong> are antisense over the polymerase, and ten more same-length bins sit elsewhere on the contig on the same strand. The ten are a separate gene, not an artefact of the frame.</p><p class="note"><strong>Fragments were dropped, not accommodated.</strong> A member is treated as a truncated genome, rather than a short lineage, when it aligns to the collection's long members at &ge;&nbsp;60&#37; identity over &ge;&nbsp;90&#37; of its own length starting past subject residue 50: eleven members met that test and were dropped, five did not and were kept and signed off. All seventeen modules close at <strong>Unresolved: 0</strong> on both the length audit and the bin audit.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>48 of 48 (100.0%)</b> &mdash; RDRP 48/48. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">Cutoffs read off the annotator's own trace, in window.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>49</td><td>—</td></tr><tr><td>routed to Narnaviridae_G10</td><td>49</td><td>100.0%</td></tr><tr><td>unrouted</td><td>0</td><td>0.0%</td></tr></tbody></table></div><p class="note">Routing was measured with <code>route_groups.py</code> at the annotator's own blastn settings, cut at 150 bits: 25 reference contigs, of which 21 were used by the exemplar set.</p><p class="note">Each <code>bit_cutoff</code> is half the lowest <em>in-window</em> winning score in the annotator's stderr over the 1,223-contig probe &mdash; in-window meaning the emitted protein falls inside the feature's declared length window. The probe was run at deliberately low cutoffs (bit 40, coverage 0.40), because measuring a score distribution through a placeholder cutoff returns the placeholder.</p><p class="note">Applied here: <code>RDRP</code> <strong>23</strong>. <code>coverage_cutoff</code> is <strong>0.65</strong> on every feature.</p><p class="note">Length windows run from 620 aa (<code>RDRP</code>) to 1,162 aa (<code>RDRP</code>).</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Every profile finds its own training data &mdash; and here the clustering nearly did not.</p><div class="bars"><div class="bar"><div class="bl">RdRp</div><div class="bt"><i style="width:91.80%"></i></div><div class="bv">91.8%</div><div class="bn">45 of 49 routed exemplars</div></div></div><p class="note"><b>45 of 49 routed exemplars get every one of the 1 core features.</b> No core feature trails the best-called one by 20 points or more. <b>4 routed exemplar(s) cleared no profile at any feature</b> and are counted here as calling nothing.</p><p class="note">The collections hold <code>RDRP</code> <strong>48</strong> members, median 960 aa.</p><p class="note"><strong>33 PSSMs</strong> stand behind those 1 feature.</p><p class="note"><strong>Eight of the family's thirty-six features built nothing from clustering.</strong> <code>Narnaviridae_G6</code>'s polymerase is the clearest case: 52 sequences fall into 45 mmseqs clusters at 80&#37; identity and not one reaches the member floor, so <code>build_features.py</code> reports <code>no output directory carries &lt;KEY&gt; profiles</code> and leaves its whole working directory under a hash-named name. The leftover builder then cannot find <code>Leftover_Seqs.aa</code>, and the feature would ship declared with no profile at all &mdash; reported missing on every genome. The directories were matched back to their keys by sequence set, the leftover builder re-run, and <code>single_seq_pssms.py</code> used where not even a cluster of two exists. Every feature in the family now carries at least one profile.</p><p class="note"><strong>A lineage with one deposited protein needed a profile of its own.</strong> The first probe routed every contig correctly and then left <strong>272 of them with no profile above threshold</strong>; 99 of those genomes had contributed a protein to a collection, and nothing was searching for it, because the leftover builder needs a cluster of two and 290 of the family's 397 routing components are singletons. <code>build_leftover_pssms.py --min-seqs 1</code> builds one profile per leftover group, groups of one included, and the family went from 145 profiles to 687. The remaining 176 contributed no protein at all and are a declared gap: they are routed, so the taxon is recorded, but nothing can be built to reach them.</p><p class="note"><code>collect_registry.py</code> recalls the collections' members against the shipped profiles; its table is the PSSM registry page, one row per profile, with the alignment it was built from named.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede">What it calls, and what it refuses.</p><div class="tiles"><div class="tile"><div class="v">72</div><div class="l">module contigs</div></div><div class="tile"><div class="v">68</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">67</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">1</div><div class="l">flagged</div></div><div class="tile"><div class="v">4</div><div class="l">called nothing</div></div><div class="tile"><div class="v">93.1%</div><div class="l">clean</div></div></div><p class="note">The panel is all 72 contigs of this module, annotated and scored with the shipped cutoffs. It is the module's own membership, not a sample. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><pre class="mono">   4  Genome is missing essential feature: RNA-dependent RNA polymerase
+   4  Contig is missing: Single RNA Segment</pre><p class="note">Over the module's own 71 contigs, annotated at the shipped cutoffs: <code>RDRP</code> <strong>94.4&#37;</strong>. <strong>4 contigs</strong> come back with no feature at all.</p><p class="note"><strong>1 of 1 feature carries <code>copy_num: 1</code></strong> (<code>RDRP</code>), so a genome missing one is flagged. Each was measured on complete routed genomes and carries one copy or none &mdash; never two.</p></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">4 deposited strings become 1 controlled annotation.</p><p class="note">The members of these collections arrived under <strong>4 distinct deposited strings</strong> across 1 feature. They are exactly the mess the module exists to resolve.</p><p class="note"><code>RDRP</code> alone carries <strong>4</strong> of them &mdash; <code>RNA-dependent RNA polymerase</code>, <code>putative RNA-dependent RNA polymerase</code>, <code>hypothetical protein</code>, <code>RNA dependent RNA polymerase</code> and more, all one gene.</p><p class="note">At the depth both vocabularies reach (67 proteins) the source side holds <strong>4.91</strong> strings against the module's <strong>1</strong>.</p><div class="verdict warn">4 deposited strings collapse to 1 controlled annotation.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">Where it stops, stated plainly.</p><p class="note"><strong>Met-start was measured, not assumed.</strong> Of the deposited proteins in this module's collections, <strong>34/48 (70.8%)</strong> begin with M; across the family it is <strong>739/953 (77.5&#37;)</strong>. This family is almost entirely metagenomic &mdash; the dump's commonest organism name is <em>Narnaviridae environmental sample</em> &mdash; and a contig assembled from reads often does not reach the start codon. A deposit that begins mid-gene is a property of the deposit, not of the virus.</p><p class="note"><strong>What that costs was measured, not assumed.</strong> The probe was run with <code>require_met_start</code> ON over all 1,223 contigs, and the gate rejected <strong>258 calls across 250 genomes</strong> &mdash; of which <strong>215 (83.3&#37;)</strong> start within 6 nt of the contig edge, where the ORF runs off the end of the assembly and there is no Met to walk to. Those rejections left <strong>219 genomes with no feature at all</strong>. The gate therefore ships <strong>off</strong>. It does not abandon Met starts: the annotator still scans for a Met and moves the start to it when one is there, and the switch only decides what happens when the scan fails.</p><p class="note"><strong>Robin is not in this build.</strong> The dump carries 44 genomes with a <code>putative Robin</code> protein &mdash; Culex narnavirus 1's second, 0.8-kb segment (PMID 33762418) &mdash; and not one of them has a contig in the dump's <code>Contigs/</code>. Nothing here declares Robin, and nothing should until those contigs are fetched.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">What the numbers rest on.</p><figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 5 over 74 proteins; the controlled vocabulary flattens at 1.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="240.7" x2="648" y2="240.7" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="133.3" x2="648" y2="133.3" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="244.7" text-anchor="end" class="tick">2</text><text x="47" y="191.0" text-anchor="end" class="tick">3</text><text x="47" y="137.3" text-anchor="end" class="tick">4</text><text x="47" y="30.0" text-anchor="end" class="tick">6</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="205.5" y="369" text-anchor="middle" class="tick">20</text><text x="353.0" y="369" text-anchor="middle" class="tick">40</text><text x="500.5" y="369" text-anchor="middle" class="tick">60</text><text x="648.0" y="369" text-anchor="middle" class="tick">80</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="552.1" y1="26" x2="552.1" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.0 348.00 L65.4 294.33 L72.8 269.65 L80.1 254.62 L87.5 246.57 L94.9 234.23 L102.2 224.57 L109.6 212.76 L117.0 205.25 L124.4 195.59 L131.8 190.22 L139.1 187.00 L146.5 183.24 L153.9 181.63 L161.2 177.88 L168.6 169.29 L176.0 165.00 L183.4 161.78 L190.8 158.56 L198.1 155.34 L205.5 152.12 L212.9 149.43 L220.2 148.36 L227.6 144.07 L235.0 141.38 L242.4 140.31 L249.8 139.77 L257.1 138.16 L264.5 136.55 L271.9 136.02 L279.2 133.33 L286.6 132.26 L294.0 131.72 L301.4 131.19 L308.8 130.65 L316.1 129.58 L323.5 128.50 L330.9 127.97 L338.2 125.82 L345.6 122.60 L353.0 118.84 L360.4 117.77 L367.8 117.77 L375.1 117.23 L382.5 116.70 L389.9 116.70 L397.2 116.16 L404.6 114.55 L412.0 112.94 L419.4 110.79 L426.8 110.26 L434.1 108.11 L441.5 105.96 L448.9 105.43 L456.2 104.35 L463.6 103.82 L471.0 101.67 L478.4 100.06 L485.8 97.38 L493.1 96.84 L500.5 96.30 L507.9 95.77 L515.2 94.16 L522.6 90.94 L530.0 89.33 L537.4 87.72 L544.8 85.57 L552.1 84.50 L559.5 83.42 L566.9 82.89 L574.2 82.35 L581.6 80.74 L589.0 80.74 L596.4 80.20 L603.8 79.67" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.0 348.00 L65.4 294.33 L72.8 294.33 L80.1 294.33 L87.5 294.33 L94.9 294.33 L102.2 294.33 L109.6 294.33 L117.0 294.33 L124.4 294.33 L131.8 294.33 L139.1 294.33 L146.5 294.33 L153.9 294.33 L161.2 294.33 L168.6 294.33 L176.0 294.33 L183.4 294.33 L190.8 294.33 L198.1 294.33 L205.5 294.33 L212.9 294.33 L220.2 294.33 L227.6 294.33 L235.0 294.33 L242.4 294.33 L249.8 294.33 L257.1 294.33 L264.5 294.33 L271.9 294.33 L279.2 294.33 L286.6 294.33 L294.0 294.33 L301.4 294.33 L308.8 294.33 L316.1 294.33 L323.5 294.33 L330.9 294.33 L338.2 294.33 L345.6 294.33 L353.0 294.33 L360.4 294.33 L367.8 294.33 L375.1 294.33 L382.5 294.33 L389.9 294.33 L397.2 294.33 L404.6 294.33 L412.0 294.33 L419.4 294.33 L426.8 294.33 L434.1 294.33 L441.5 294.33 L448.9 294.33 L456.2 294.33 L463.6 294.33 L471.0 294.33 L478.4 294.33 L485.8 294.33 L493.1 294.33 L500.5 294.33 L507.9 294.33 L515.2 294.33 L522.6 294.33 L530.0 294.33 L537.4 294.33 L544.8 294.33 L552.1 294.33" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="603.8" cy="79.67" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="552.1" cy="294.33" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="613.8" y="78.67" fill="var(--src)">free text</text>
+    <text class="endsub" x="613.8" y="91.67">5 strings</text>
+    <text class="endlab" x="562.1" y="297.33" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="562.1" y="310.33">1 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 67 genomes both sources annotate: 74 source
+  product records and 67 module calls. Both curves start at zero. The dashed line
+  marks 67 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>RDRP</td><td>RNA-dependent RNA polymerase</td><td>4</td></tr><tr><td><i>unbound</i></td><td>—</td><td>0</td></tr></tbody></table></div><p class="note">Rarefaction over proteins: every annotated protein in the 67 genomes both sources annotate (74 source product records, 67 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>5</b> distinct strings, the module's <b>1</b>. At the depth both reach, 67 proteins, free text has used <b>4.9 strings against 1.0 &mdash; a 4.9-fold difference.</b> The source reaches 95% of its final size after 63 proteins, the module after 1.</p><p class="note">Routing, binding, cutoffs, Met-start rates and call rates on this page are each read from a file in <code>~/lowvan_scratch/nar</code>: the routing report, the bound-bin tables, the annotator's own stderr trace, the collection FASTAs, and the final <code>.ann.gto</code> files. The decision record with the full tables is <code>DECISIONS_FOR_JIM.md</code>; the traps are written up in <code>NARNAVIRIDAE_KNOWN_ISSUES.md</code>.</p><p class="note"><strong>Every citation on this page was found by a model, not read by a person</strong>, and is recorded in <code>PMID_claude_generated</code> rather than in <code>PMID</code>.</p></section><p class="src">Generated from <code>narnaviridae_g10_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Narnaviridae/work/Narnaviridae_G10/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>

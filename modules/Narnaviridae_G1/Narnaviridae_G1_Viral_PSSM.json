@@ -1,0 +1,136 @@
+{
+ "Narnaviridae_G1": {
+  "close_genomes": {
+   "Narnaviridae_G1.1.dna": {
+    "genome_ids": "2587531.3.con.0001",
+    "genome_name": "Alternaria tenuissima narnavirus 1 CREA-VE-4AS3"
+   },
+   "Narnaviridae_G1.10.dna": {
+    "genome_ids": "2583949.290.con.0001",
+    "genome_name": "Narnaviridae sp. 169-k141_91492"
+   },
+   "Narnaviridae_G1.11.dna": {
+    "genome_ids": "2747489.4.con.0001",
+    "genome_name": "Aspergillus lentulus narnavirus 1 J-YC"
+   },
+   "Narnaviridae_G1.12.dna": {
+    "genome_ids": "2583949.575.con.0001",
+    "genome_name": "Narnaviridae sp. TIGMIC_3"
+   },
+   "Narnaviridae_G1.13.dna": {
+    "genome_ids": "2583949.102.con.0001",
+    "genome_name": "Narnaviridae sp. 126-k141_21016"
+   },
+   "Narnaviridae_G1.14.dna": {
+    "genome_ids": "2716639.3.con.0001",
+    "genome_name": "Annperkins narna-like virus GUNSasp_DN25873-26"
+   },
+   "Narnaviridae_G1.15.dna": {
+    "genome_ids": "2719866.3.con.0001",
+    "genome_name": "Erysiphales narna-like virus 3 PM-A_DN30008"
+   },
+   "Narnaviridae_G1.16.dna": {
+    "genome_ids": "2583949.545.con.0001",
+    "genome_name": "Narnaviridae sp. s80-k141_17911"
+   },
+   "Narnaviridae_G1.17.dna": {
+    "genome_ids": "3066888.3.con.0001",
+    "genome_name": "Dracophyllum associated narna-like virus 50 DRALON"
+   },
+   "Narnaviridae_G1.18.dna": {
+    "genome_ids": "2583949.87.con.0001",
+    "genome_name": "Narnaviridae sp. s3-k141_182672"
+   },
+   "Narnaviridae_G1.19.dna": {
+    "genome_ids": "2784743.3.con.0001",
+    "genome_name": "Mito-like bionusvirus"
+   },
+   "Narnaviridae_G1.2.dna": {
+    "genome_ids": "2719492.3.con.0001",
+    "genome_name": "Downy mildew lesion associated splipalmivirus 1 DMG-C_DN28788"
+   },
+   "Narnaviridae_G1.20.dna": {
+    "genome_ids": "2830862.4.con.0001",
+    "genome_name": "Sclerotinia sclerotiorum narnavirus 3"
+   },
+   "Narnaviridae_G1.21.dna": {
+    "genome_ids": "2905323.3.con.0001",
+    "genome_name": "Hangzhou narnavirus 1 JM1FY93109"
+   },
+   "Narnaviridae_G1.22.dna": {
+    "genome_ids": "2941121.3.con.0001",
+    "genome_name": "Flumine narna-like virus 32 CMP1_DN128236_c0_g1_i1"
+   },
+   "Narnaviridae_G1.23.dna": {
+    "genome_ids": "2970207.3.con.0001",
+    "genome_name": "Sanya narna-like virus 4 YXSCLS320"
+   },
+   "Narnaviridae_G1.24.dna": {
+    "genome_ids": "3067059.3.con.0001",
+    "genome_name": "Streptophyte associated narna-like virus 15 PSECRA"
+   },
+   "Narnaviridae_G1.25.dna": {
+    "genome_ids": "3082400.3.con.0001",
+    "genome_name": "Leishmania narnavirus TKM-1964 LSgyLV247-Tur"
+   },
+   "Narnaviridae_G1.3.dna": {
+    "genome_ids": "2972243.3.con.0001",
+    "genome_name": "Lianyungang Narna tick virus 1 TIGMIC 1"
+   },
+   "Narnaviridae_G1.4.dna": {
+    "genome_ids": "2771458.3.con.0001",
+    "genome_name": "Serbia narna-like virus 3 72060"
+   },
+   "Narnaviridae_G1.5.dna": {
+    "genome_ids": "2364200.3.con.0001",
+    "genome_name": "Blechomonas luni narnavirus 1 OSU2"
+   },
+   "Narnaviridae_G1.6.dna": {
+    "genome_ids": "1856767.4.con.0001",
+    "genome_name": "Leptomonas seymouri Narna-like virus 1"
+   },
+   "Narnaviridae_G1.7.dna": {
+    "genome_ids": "2719501.3.con.0001",
+    "genome_name": "Plasmopara viticola lesion associated narnavirus 18 DMG-A_DN31094"
+   },
+   "Narnaviridae_G1.8.dna": {
+    "genome_ids": "2903031.3.con.0001",
+    "genome_name": "Rhizoctonia solani narnavirus 12 RN136"
+   },
+   "Narnaviridae_G1.9.dna": {
+    "genome_ids": "2830863.4.con.0001",
+    "genome_name": "Sclerotinia sclerotiorum narnavirus 4"
+   }
+  },
+  "features": {
+   "RDRP": {
+    "PMID_claude_generated": [
+     "31784609",
+     "25048081",
+     "36560866"
+    ],
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 25,
+    "copy_num": 1,
+    "coverage_cutoff": 0.4,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "RdRp",
+    "kmers": 1,
+    "max_len": 987,
+    "min_len": 512,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 5090,
+    "min_len": 1726,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

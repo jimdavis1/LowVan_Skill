@@ -1,0 +1,154 @@
+{
+ "Narnaviridae_G14": {
+  "close_genomes": {
+   "Narnaviridae_G14.1.dna": {
+    "genome_ids": "2736381.3.con.0001",
+    "genome_name": "Erysiphe necator associated narnavirus 24 PMS2_168"
+   },
+   "Narnaviridae_G14.10.dna": {
+    "genome_ids": "2583949.114.con.0001",
+    "genome_name": "Narnaviridae sp. 373R-k141_239784"
+   },
+   "Narnaviridae_G14.11.dna": {
+    "genome_ids": "3028988.3.con.0001",
+    "genome_name": "Hangzhou narna-like virus 2 gm100"
+   },
+   "Narnaviridae_G14.12.dna": {
+    "genome_ids": "2905321.3.con.0001",
+    "genome_name": "Sanya narnavirus 9 QCYXYSY353"
+   },
+   "Narnaviridae_G14.13.dna": {
+    "genome_ids": "2250642.3.con.0001",
+    "genome_name": "Melbourne fly narnavirus 1 MEL214N"
+   },
+   "Narnaviridae_G14.14.dna": {
+    "genome_ids": "2695336.3.con.0001",
+    "genome_name": "Erysiphe necator associated narnavirus 3 PMS-18_DN49939"
+   },
+   "Narnaviridae_G14.15.dna": {
+    "genome_ids": "2719511.3.con.0001",
+    "genome_name": "Plasmopara viticola lesion associated narnavirus 27 DMG-B_DN50722"
+   },
+   "Narnaviridae_G14.16.dna": {
+    "genome_ids": "2583949.292.con.0001",
+    "genome_name": "Narnaviridae sp. 221-k141_12893"
+   },
+   "Narnaviridae_G14.17.dna": {
+    "genome_ids": "2992853.3.con.0001",
+    "genome_name": "Lentinula edodes narnavirus 1 LED2-11"
+   },
+   "Narnaviridae_G14.18.dna": {
+    "genome_ids": "3067002.3.con.0001",
+    "genome_name": "Moss associated narna-like virus 43 DICBIL"
+   },
+   "Narnaviridae_G14.19.dna": {
+    "genome_ids": "2592752.3.con.0001",
+    "genome_name": "Gigaspora narnavirus A Won"
+   },
+   "Narnaviridae_G14.2.dna": {
+    "genome_ids": "2587225.3.con.0001",
+    "genome_name": "Narnavirus sp."
+   },
+   "Narnaviridae_G14.20.dna": {
+    "genome_ids": "2814325.3.con.0001",
+    "genome_name": "Grapevine-associated narna-like virus 11"
+   },
+   "Narnaviridae_G14.21.dna": {
+    "genome_ids": "2903030.3.con.0001",
+    "genome_name": "Rhizoctonia solani narnavirus 11 RN138"
+   },
+   "Narnaviridae_G14.22.dna": {
+    "genome_ids": "2912703.3.con.0001",
+    "genome_name": "Halia narna-like virus Halia_1"
+   },
+   "Narnaviridae_G14.23.dna": {
+    "genome_ids": "2941142.3.con.0001",
+    "genome_name": "Flumine narna-like virus 51 CMU2_DN77572_c0_g1_i1"
+   },
+   "Narnaviridae_G14.24.dna": {
+    "genome_ids": "2972238.3.con.0001",
+    "genome_name": "Nanning Narna tick virus 4 TIGMIC 1"
+   },
+   "Narnaviridae_G14.25.dna": {
+    "genome_ids": "3067822.3.con.0001",
+    "genome_name": "Suillus luteus narnavirus 3 SlNV3"
+   },
+   "Narnaviridae_G14.3.dna": {
+    "genome_ids": "2695334.3.con.0001",
+    "genome_name": "Erysiphe necator associated narnavirus 1 PMS-18_DN58259"
+   },
+   "Narnaviridae_G14.4.dna": {
+    "genome_ids": "2583949.258.con.0001",
+    "genome_name": "Narnaviridae sp. R45-k141_727192"
+   },
+   "Narnaviridae_G14.5.dna": {
+    "genome_ids": "3062768.3.con.0001",
+    "genome_name": "Leptosphaeria biglobosa narnavirus 11 Lbc-1"
+   },
+   "Narnaviridae_G14.6.dna": {
+    "genome_ids": "2583949.451.con.0001",
+    "genome_name": "Narnaviridae sp. 325bR-k141_97687"
+   },
+   "Narnaviridae_G14.7.dna": {
+    "genome_ids": "2587225.6.con.0001",
+    "genome_name": "Narnavirus sp. H2_Rhizo_33_scaffold_183"
+   },
+   "Narnaviridae_G14.8.dna": {
+    "genome_ids": "3016425.3.con.0001",
+    "genome_name": "Heterobasidion narna-like virus 4 CZ1987"
+   },
+   "Narnaviridae_G14.9.dna": {
+    "genome_ids": "2583949.194.con.0001",
+    "genome_name": "Narnaviridae sp. 237b-k141_451462"
+   }
+  },
+  "features": {
+   "RDRP": {
+    "PMID_claude_generated": [
+     "31784609",
+     "25048081",
+     "36560866"
+    ],
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 27,
+    "coverage_cutoff": 0.4,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "RdRp",
+    "kmers": 1,
+    "max_len": 1158,
+    "min_len": 536,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "UNC1": {
+    "PMID_claude_generated": [
+     "31784609",
+     "25048081"
+    ],
+    "anno": "Uncharacterized protein 1",
+    "bit_cutoff": 65,
+    "coverage_cutoff": 0.4,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "UNC1",
+    "kmers": 1,
+    "max_len": 414,
+    "min_len": 352,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 12168,
+    "min_len": 1817,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "Narnaviridae_G15": {
+  "close_genomes": {
+   "Narnaviridae_G15.1.dna": {
+    "genome_ids": "2736385.3.con.0001",
+    "genome_name": "Erysiphe necator associated narnavirus 28 PMS2_DN11824"
+   },
+   "Narnaviridae_G15.10.dna": {
+    "genome_ids": "2583949.307.con.0001",
+    "genome_name": "Narnaviridae sp. 185-k141_156676_2"
+   },
+   "Narnaviridae_G15.11.dna": {
+    "genome_ids": "2875494.4.con.0001",
+    "genome_name": "Aspergillus creber narnavirus 1 J-YC"
+   },
+   "Narnaviridae_G15.12.dna": {
+    "genome_ids": "2021871.3.con.0001",
+    "genome_name": "Barns Ness serrated wrack bunya/phlebo-like virus 1 C71"
+   },
+   "Narnaviridae_G15.13.dna": {
+    "genome_ids": "2583949.134.con.0001",
+    "genome_name": "Narnaviridae sp. 200-k141_299465"
+   },
+   "Narnaviridae_G15.14.dna": {
+    "genome_ids": "2716644.3.con.0001",
+    "genome_name": "Jeanralphio narna-like virus GudgCC_DN40006-28"
+   },
+   "Narnaviridae_G15.15.dna": {
+    "genome_ids": "2736386.3.con.0001",
+    "genome_name": "Erysiphe necator associated narnavirus 29 PMS2_DN3611"
+   },
+   "Narnaviridae_G15.16.dna": {
+    "genome_ids": "2583949.558.con.0001",
+    "genome_name": "Narnaviridae sp. TIGMIC_1"
+   },
+   "Narnaviridae_G15.17.dna": {
+    "genome_ids": "3066967.3.con.0001",
+    "genome_name": "Mbeech associated narna-like virus 9 NOTSOL"
+   },
+   "Narnaviridae_G15.18.dna": {
+    "genome_ids": "2587225.4.con.0001",
+    "genome_name": "Narnavirus sp. BdNV/HX-1"
+   },
+   "Narnaviridae_G15.19.dna": {
+    "genome_ids": "2789506.3.con.0001",
+    "genome_name": "Praha narna-like virus 3 Czetp-9"
+   },
+   "Narnaviridae_G15.2.dna": {
+    "genome_ids": "2905310.3.con.0001",
+    "genome_name": "Sanya narnavirus 1 DEFHSY200"
+   },
+   "Narnaviridae_G15.20.dna": {
+    "genome_ids": "2859885.3.con.0001",
+    "genome_name": "Cane toad associated narna-like virus FG1"
+   },
+   "Narnaviridae_G15.21.dna": {
+    "genome_ids": "2905329.3.con.0001",
+    "genome_name": "Sanya eysarcoris guttigerus narnavirus 1 EXCSY165"
+   },
+   "Narnaviridae_G15.22.dna": {
+    "genome_ids": "2941130.3.con.0001",
+    "genome_name": "Flumine narna-like virus 40 CMU2_DN70490_c0_g1_i1"
+   },
+   "Narnaviridae_G15.23.dna": {
+    "genome_ids": "2970210.3.con.0001",
+    "genome_name": "Sanya narna-like virus 7 YSCLS235"
+   },
+   "Narnaviridae_G15.24.dna": {
+    "genome_ids": "3067073.3.con.0001",
+    "genome_name": "Streptophyte associated narna-like virus 8 DRALON"
+   },
+   "Narnaviridae_G15.25.dna": {
+    "genome_ids": "3118308.3.con.0001",
+    "genome_name": "Burswood narna-like virus mosONgb"
+   },
+   "Narnaviridae_G15.3.dna": {
+    "genome_ids": "2719496.3.con.0001",
+    "genome_name": "Plasmopara viticola lesion associated narnavirus 13 DMG-D_DN28377"
+   },
+   "Narnaviridae_G15.4.dna": {
+    "genome_ids": "2830863.3.con.0001",
+    "genome_name": "Sclerotinia sclerotiorum narnavirus 4"
+   },
+   "Narnaviridae_G15.5.dna": {
+    "genome_ids": "2832215.3.con.0001",
+    "genome_name": "Mute swan feces associated narna-like virus 1 Abbotsbury/A/2016"
+   },
+   "Narnaviridae_G15.6.dna": {
+    "genome_ids": "2021868.3.con.0001",
+    "genome_name": "Barns Ness breadcrumb sponge narna-like virus 6 L14"
+   },
+   "Narnaviridae_G15.7.dna": {
+    "genome_ids": "2583949.26.con.0001",
+    "genome_name": "Narnaviridae sp. PANNV01"
+   },
+   "Narnaviridae_G15.8.dna": {
+    "genome_ids": "2970205.3.con.0001",
+    "genome_name": "Sanya narna-like virus 2 QJZLS922"
+   },
+   "Narnaviridae_G15.9.dna": {
+    "genome_ids": "2972240.3.con.0001",
+    "genome_name": "Baoding Narna tick virus 3 TIGMIC 4"
+   }
+  },
+  "features": {
+   "RDRP": {
+    "PMID_claude_generated": [
+     "31784609",
+     "25048081",
+     "36560866"
+    ],
+    "anno": "RNA-dependent RNA polymerase",
+    "bit_cutoff": 40,
+    "copy_num": 1,
+    "coverage_cutoff": 0.4,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "RdRp",
+    "kmers": 1,
+    "max_len": 1210,
+    "min_len": 539,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   },
+   "REVERSE_ORF": {
+    "PMID_claude_generated": [
+     "31784609",
+     "33762418",
+     "34055388",
+     "33827061",
+     "36527233"
+    ],
+    "anno": "Ambigrammatic reverse open reading frame protein",
+    "bit_cutoff": 571,
+    "coverage_cutoff": 0.4,
+    "downstream_ext": 1,
+    "feature_type": "CDS",
+    "gene_symbol": "rORF",
+    "kmers": 1,
+    "max_len": 785,
+    "min_len": 512,
+    "require_met_start": 0,
+    "segment": "Single RNA Segment",
+    "type": "CDS",
+    "upstream_ext": 1
+   }
+  },
+  "segments": {
+   "Single RNA Segment": {
+    "max_len": 7325,
+    "min_len": 1803,
+    "replicon_geometry": "linear"
+   }
+  }
+ }
+}
