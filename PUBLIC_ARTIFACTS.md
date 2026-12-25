@@ -149,6 +149,23 @@ Treat them as leads, not references.
 | **Melianvirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/melianvirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/melianvirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/melianvirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/melianvirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/melianvirus-genome-map.html) |
 | **Molluscipoxvirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/molluscipoxvirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/molluscipoxvirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/molluscipoxvirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/molluscipoxvirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/molluscipoxvirus-genome-map.html) |
 | **Muromegalovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/muromegalovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/muromegalovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/muromegalovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/muromegalovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/muromegalovirus-genome-map.html) |
+| **Narnaviridae_G0** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-genome-map.html) |
+| **Narnaviridae_G1** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-genome-map.html) |
+| **Narnaviridae_G10** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-genome-map.html) |
+| **Narnaviridae_G11** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-genome-map.html) |
+| **Narnaviridae_G12** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-genome-map.html) |
+| **Narnaviridae_G13** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-genome-map.html) |
+| **Narnaviridae_G14** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-genome-map.html) |
+| **Narnaviridae_G15** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-genome-map.html) |
+| **Narnaviridae_G16** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-genome-map.html) |
+| **Narnaviridae_G2** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-genome-map.html) |
+| **Narnaviridae_G3** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-genome-map.html) |
+| **Narnaviridae_G4** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-genome-map.html) |
+| **Narnaviridae_G5** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-genome-map.html) |
+| **Narnaviridae_G6** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-genome-map.html) |
+| **Narnaviridae_G7** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-genome-map.html) |
+| **Narnaviridae_G8** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-genome-map.html) |
+| **Narnaviridae_G9** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-genome-map.html) |
 | **Nebovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/nebovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/nebovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/nebovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/nebovirus-coverage-audit.html) | — |
 | **Necrovirus** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/necrovirus-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/necrovirus-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/necrovirus-vocabulary-saturation.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/necrovirus-coverage-audit.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/necrovirus-genome-map.html) |
 | **Nenyaviridae G0** | [live](https://jimdavis1.github.io/LowVan_Skill/reports/nenyaviridae_g0-string-collapse.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/nenyaviridae_g0-pssm-registry.html) | [live](https://jimdavis1.github.io/LowVan_Skill/reports/nenyaviridae_g0-vocabulary-saturation.html) | — | [live](https://jimdavis1.github.io/LowVan_Skill/reports/nenyaviridae_g0-genome-map.html) |
@@ -1068,6 +1085,195 @@ Built but never published, source is here: [genome map](https://jimdavis1.github
 
 Built but never published, source is here: [string collapse](https://jimdavis1.github.io/LowVan_Skill/reports/matonaviridae-string-collapse.html).
 Not made: genome map.
+
+### Narnaviridae
+
+#### Narnaviridae_G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G0 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G0 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G0 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G0 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-genome-map.html).
+
+#### Narnaviridae_G1
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G1 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G1 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G1 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G1 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-genome-map.html).
+
+#### Narnaviridae_G10
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G10 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G10 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G10 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G10 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-genome-map.html).
+
+#### Narnaviridae_G11
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G11 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G11 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G11 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G11 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-genome-map.html).
+
+#### Narnaviridae_G12
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G12 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G12 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G12 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G12 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-genome-map.html).
+
+#### Narnaviridae_G13
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G13 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G13 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G13 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G13 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-genome-map.html).
+
+#### Narnaviridae_G14
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G14 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G14 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G14 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G14 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-genome-map.html).
+
+#### Narnaviridae_G15
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G15 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G15 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G15 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G15 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-genome-map.html).
+
+#### Narnaviridae_G16
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G16 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G16 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G16 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G16 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-genome-map.html).
+
+#### Narnaviridae_G2
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G2 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G2 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G2 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G2 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-genome-map.html).
+
+#### Narnaviridae_G3
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G3 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G3 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G3 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G3 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-genome-map.html).
+
+#### Narnaviridae_G4
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G4 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G4 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G4 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G4 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-genome-map.html).
+
+#### Narnaviridae_G5
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G5 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G5 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G5 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G5 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-genome-map.html).
+
+#### Narnaviridae_G6
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G6 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G6 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G6 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G6 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-genome-map.html).
+
+#### Narnaviridae_G7
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G7 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G7 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G7 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G7 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-genome-map.html).
+
+#### Narnaviridae_G8
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G8 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G8 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G8 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G8 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-genome-map.html).
+
+#### Narnaviridae_G9
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G9 Coverage Audit | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-coverage-audit.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G9 PSSM Registry | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-pssm-registry.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G9 String Collapse | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-string-collapse.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G9 Vocabulary Saturation | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-vocabulary-saturation.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-genome-map.html).
 
 ### Nenyaviridae
 
@@ -2417,6 +2623,23 @@ Not made: genome map.
 
 | page | live | source | updated |
 |---|---|---|---|
+| Narnaviridae_G0 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g0-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G1 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g1-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G2 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g2-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G3 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g3-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G4 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g4-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G5 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g5-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G6 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g6-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G7 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g7-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G8 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g8-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G9 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g9-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G10 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g10-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G11 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g11-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G12 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g12-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G13 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g13-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G14 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g14-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G15 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g15-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G16 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/narnaviridae_g16-genome-map.html) | 2026-12-25 |
 | Caulimoviridae_G0 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g0-genome-map.html) | 2026-12-24 |
 | Caulimoviridae_G1 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g1-genome-map.html) | 2026-12-24 |
 | Caulimoviridae_G2 genome map | [open](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-genome-map.html) | [source](https://jimdavis1.github.io/LowVan_Skill/reports/caulimoviridae_g2-genome-map.html) | 2026-12-24 |
