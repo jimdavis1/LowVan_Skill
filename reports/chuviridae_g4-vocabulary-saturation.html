@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chuviridae_G4 Vocabulary Saturation</title>
+<meta name="claude:search" content="A rarefaction curve for the Chuviridae_G4 LowVan annotation module's vocabulary: how many distinct protein names appear as more proteins are sampled, for the source database's strings against the module's controlled ones. Shows whether the naming has saturated and by what factor the module reduces it. A species-accumulation style curve applied to annotation text.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --hair:rgba(11,11,11,.10); --src:#eb6834; --mod:#2a78d6;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) { color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --hair:rgba(255,255,255,.10); --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --hair:rgba(255,255,255,.10); --src:#d95926; --mod:#3987e5; }
+  body { background:var(--plane); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  .wrap { max-width:900px; margin:0 auto; padding-block:40px 72px; padding-left:22px; padding-right:22px;
+          display:flex; flex-direction:column; gap:26px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:var(--serif); font-weight:600; font-size:31px; margin:7px 0 0; text-wrap:balance; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:19px; margin:0 0 10px; }
+  .stand { max-width:68ch; color:var(--ink2); font-size:15.5px; margin:11px 0 0; }
+  .card { background:var(--surface); border:1px solid var(--hair); border-radius:10px; padding:20px 22px; }
+  .note { border-left:3px solid var(--src); padding:14px 18px; background:var(--surface); border-radius:0 8px 8px 0; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  td { padding:7px 4px; border-bottom:1px solid var(--grid); }
+  td.n { text-align:right; font-family:var(--mono); font-variant-numeric:tabular-nums; }
+  tr:last-child td { border-bottom:0; }
+  .cols { display:flex; flex-wrap:wrap; gap:26px; }
+  .cols > div { flex:1 1 260px; min-width:0; }
+  ul { margin:8px 0 0; padding-left:20px; } li { margin:4px 0; }
+  code { font-family:var(--mono); font-size:12.5px; }
+  p { margin:0 0 10px; } p:last-child { margin-bottom:0; }
+  .foot { color:var(--muted); font-size:12.5px; }
+  figure { margin:0; }
+  figcaption { color:var(--muted); font-size:12.5px; margin-top:10px; max-width:68ch; }
+  svg .bar.src, svg rect.src { fill:var(--src); }
+  svg .bar.mod, svg rect.mod { fill:var(--mod); }
+  svg .axis { stroke:var(--grid); stroke-width:1; }
+  svg text { font-family:var(--sans); fill:var(--ink); }
+  svg text.cat { font-size:13px; text-anchor:end; fill:var(--ink2); }
+  svg text.val { font-family:var(--mono); font-size:12.5px; font-variant-numeric:tabular-nums; }
+  svg text.leg { font-size:12px; fill:var(--ink2); }
+</style>
+<div class="wrap">
+  <div>
+    <div class="eyebrow">LowVan &middot; Chuviridae_G4 module &middot; 24 December 2026</div>
+    <h1>Chuviridae_G4 Vocabulary Saturation</h1>
+    <p class="stand">Every other module in this series answers the vocabulary question with a
+    rarefaction curve. Chuviridae_G4 is too small for one, and that is the finding on this page
+    rather than a reason to omit it.</p>
+  </div>
+  <div class="note">
+    <p><b>No curve was drawn.</b> only 20 protein(s) are annotated by both the source and the module, below the floor of 40 needed for a rarefaction curve to mean anything</p>
+    <p>A rarefaction asks how fast distinct annotation strings accumulate as proteins are
+    drawn. With a pool this small the curve would be a handful of points and its plateau an
+    artefact of running out of proteins, not evidence that a vocabulary had saturated.</p>
+  </div>
+  <div class="card">
+    <h2>What was measured</h2>
+    <figure>
+  <svg viewBox="0 0 640 183" width="100%" role="img" aria-label="Proteins annotated and distinct annotation strings, source against this module">
+    <g class="legend"><rect x="196" y="12" width="11" height="11" rx="2" class="src"/><text x="213" y="22" class="leg">source annotation</text><rect x="348" y="12" width="11" height="11" rx="2" class="mod"/><text x="365" y="22" class="leg">this module</text></g>
+    <line x1="196" y1="44" x2="196" y2="169.0" class="axis"/>
+    <text x="182" y="75.5" class="cat">proteins annotated</text>
+    <path class="bar src" d="M196.0 54.0 h348.0 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-348.0 z"><title>source: 22</title></path>
+    <text x="555.0" y="68.0" class="val">22</text>
+    <path class="bar mod" d="M196.0 76.0 h316.0 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-316.0 z"><title>module: 20</title></path>
+    <text x="523.0" y="90.0" class="val">20</text>
+    <text x="182" y="146.5" class="cat">distinct strings</text>
+    <path class="bar src" d="M196.0 125.0 h92.0 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-92.0 z"><title>source: 6</title></path>
+    <text x="299.0" y="139.0" class="val">6</text>
+    <path class="bar mod" d="M196.0 147.0 h44.0 a4.0 4.0 0 0 1 4.0 4.0 v11.0 a4.0 4.0 0 0 1 -4.0 4.0 h-44.0 z"><title>module: 3</title></path>
+    <text x="251.0" y="161.0" class="val">3</text>
+  </svg>
+  <figcaption>Counted over the 8 genome(s) both the source and the module annotate. Bars are the measured counts, not a curve &mdash; the shared pool is too small to rarefy.</figcaption>
+</figure>
+    <table style="margin-top:18px"><tr><td>genomes annotated by both</td><td class=n>8</td></tr><tr><td>proteins, source annotation</td><td class=n>22</td></tr><tr><td>proteins, this module</td><td class=n>20</td></tr><tr><td>distinct strings, source</td><td class=n>6</td></tr><tr><td>distinct strings, module</td><td class=n>3</td></tr></table>
+  </div>
+  <div class="card">
+    <h2>The collapse, stated directly</h2>
+    <div class="cols">
+      <div><b>Source strings</b><ul><li><code>RNA-dependent RNA polymerase</code></li><li><code>RdRp</code></li><li><code>glycoprotein</code></li><li><code>hypothetical protein</code></li><li><code>nucleoprotein</code></li><li><code>putative glycoprotein</code></li></ul></div>
+      <div><b>This module</b><ul><li><code>Glycoprotein</code></li><li><code>Nucleoprotein</code></li><li><code>RNA-dependent RNA polymerase L</code></li></ul></div>
+    </div>
+    <p class="foot" style="margin-top:14px">Counted over the proteins both the source and the
+    module annotate. The string-collapse page carries the same comparison across the whole
+    dump, which for a taxon this size is the more informative of the two.</p>
+  </div>
+</div>

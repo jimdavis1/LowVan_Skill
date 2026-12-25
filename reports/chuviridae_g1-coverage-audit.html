@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chuviridae_G1 Coverage Audit</title>
+<meta name="claude:search" content="A coverage audit for the Chuviridae_G1 LowVan viral annotation module: how much of the taxon it calls, feature by feature, with every number read from a measurement file rather than estimated. Sections cover the genome organisation, how the collections were built, where the bit-score cutoffs sit, routing, per-feature call rates, genome quality, the module's measured limits, and what the build turned up. Includes a labelled genome map and a vocabulary saturation curve.">
+<style>
+  :root {
+    color-scheme: light;
+    --plane:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --base:#c3c2b7; --hair:rgba(11,11,11,.10);
+    --built:#2a78d6; --missed:#eb6834; --warn:#b07d18;
+    --serif:"IBM Plex Serif",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  } }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --plane:#0d0d0d; --surface:#1a1a19; --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+    --grid:#2c2c2a; --base:#4a4a46; --hair:rgba(255,255,255,.10);
+    --built:#3987e5; --missed:#d95926; --warn:#d3a445;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:var(--sans); font-size:15px; line-height:1.62;
+         -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 26px 90px; }
+  header { padding:54px 0 30px; border-bottom:2px solid var(--ink); margin-bottom:34px; }
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.13em;
+              text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  h1 { font-family:var(--serif); font-weight:600; font-size:clamp(30px,5.2vw,46px);
+        line-height:1.1; margin:0 0 16px; letter-spacing:-.015em; text-wrap:balance; }
+  .stand { font-size:17px; line-height:1.58; color:var(--ink2); max-width:64ch; margin:0; }
+  .stand b { color:var(--ink); font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(146px,1fr));
+            gap:1px; background:var(--hair); border:1px solid var(--hair); margin:30px 0 0; }
+  .tile { background:var(--surface); padding:15px 16px 14px; }
+  .tile .v { font-family:var(--mono); font-size:25px; font-weight:500; line-height:1.1;
+              font-variant-numeric:tabular-nums; }
+  .tile .l { font-size:11.5px; color:var(--muted); margin-top:5px; line-height:1.35; }
+  section { margin:46px 0 0; }
+  h2 { font-family:var(--serif); font-weight:600; font-size:23px; line-height:1.25;
+        margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance; }
+  h2 .num { font-family:var(--mono); font-size:12px; color:var(--muted);
+             letter-spacing:.08em; display:block; margin-bottom:7px; font-weight:400; }
+  h3 { font-family:var(--sans); font-weight:600; font-size:14px; letter-spacing:.02em;
+        margin:30px 0 8px; color:var(--ink); }
+  p { max-width:68ch; margin:14px 0; }
+  .lede { color:var(--ink2); }
+  code, .mono { font-family:var(--mono); font-size:.89em; }
+  code { background:var(--surface); border:1px solid var(--hair); padding:.08em .32em; border-radius:2px; }
+  .scroll { overflow-x:auto; margin:20px 0; border:1px solid var(--hair); background:var(--surface); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th { text-align:left; font-family:var(--mono); font-weight:500; font-size:10.5px;
+        letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
+        padding:10px 11px; border-bottom:1px solid var(--base); white-space:nowrap; }
+  td { padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; }
+  tr:last-child td { border-bottom:none; }
+  td.k { font-family:var(--mono); font-weight:500; white-space:nowrap; }
+  td.n { font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.a { color:var(--ink2); }
+  td.src { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .dim { color:var(--muted); }
+  figure { margin:22px 0; }
+  figure svg { width:100%; height:auto; display:block; }
+  figcaption { font-size:12.5px; color:var(--muted); margin-top:10px; max-width:68ch; line-height:1.5; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:12px; color:var(--ink2);
+             font-family:var(--mono); margin-top:12px; }
+  .legend i { width:9px; height:9px; display:inline-block; border-radius:2px; margin-right:6px;
+               vertical-align:baseline; }
+  .verdict { border-left:3px solid var(--built); background:var(--surface);
+              padding:15px 18px; margin:22px 0; }
+  .verdict.warn { border-left-color:var(--warn); }
+  .verdict.stop { border-left-color:var(--missed); }
+  .verdict h4 { margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:.02em; }
+  .verdict p { margin:0; font-size:14px; color:var(--ink2); max-width:none; }
+  .verdict p + p { margin-top:9px; }
+  pre { font-family:var(--mono); font-size:12px; line-height:1.55; background:var(--surface);
+         border:1px solid var(--hair); padding:14px 16px; overflow-x:auto; margin:18px 0;
+         color:var(--ink2); }
+  ul { max-width:68ch; padding-left:19px; }
+  li { margin:7px 0; }
+  footer { margin-top:60px; padding-top:20px; border-top:1px solid var(--base);
+            font-size:12.5px; color:var(--muted); }
+  a { color:var(--built); }
+  a:focus-visible, [tabindex]:focus-visible { outline:2px solid var(--built); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+
+  .bars { display:flex; flex-direction:column; gap:9px; margin:18px 0 0; }
+  .bar { display:grid; grid-template-columns:132px 1fr 62px; gap:11px; align-items:center; }
+  .bl { font-size:13px; color:var(--ink2); }
+  .bt { height:9px; background:var(--grid); position:relative; overflow:hidden; }
+  .bt i { display:block; height:100%; background:var(--built); }
+  .bv { font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
+        text-align:right; color:var(--ink); }
+  .bn { grid-column:2/4; font-size:11.5px; color:var(--muted); margin-top:-4px; }
+  pre.mono { font-family:var(--mono); font-size:12.5px; line-height:1.55; color:var(--ink2);
+             background:var(--surface); border:1px solid var(--hair); padding:14px 15px;
+             overflow-x:auto; margin:18px 0 0; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; margin:18px 0 0; }
+  thead th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--muted); font-weight:500; border-bottom:1px solid var(--grid);
+             padding:0 12px 7px 0; white-space:nowrap; }
+  tbody td { padding:7px 12px 7px 0; border-bottom:1px solid var(--hair); color:var(--ink2);
+             vertical-align:top; }
+  tbody td:first-child { color:var(--ink); font-family:var(--mono); font-size:12.5px;
+                         white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  @media (max-width:560px) { .bar { grid-template-columns:104px 1fr 56px; } }
+
+  /*  The embedded rarefaction figure is lifted verbatim out of the taxon's
+      saturation page, so it depends on that page's tokens and classes. The
+      first version of the "figure" block shipped without these: the chart
+      container rendered, the two curves were stroked with an undefined
+      var(--src)/var(--mod), and an invalid stroke paints nothing -- the
+      figure was present in the HTML and invisible on screen. */
+  :root { --src:#eb6834; --mod:#2a78d6; }
+  @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) {
+    --src:#d95926; --mod:#3987e5; } }
+  :root[data-theme="dark"] { --src:#d95926; --mod:#3987e5; }
+  .chartbox { border:1px solid var(--hair); border-radius:4px; background:var(--surface);
+              padding:6px 4px 2px; position:relative; }
+  .chartbox svg { display:block; width:100%; height:auto; max-width:100%; }
+  .tick { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .axtitle { font-family:var(--sans); font-size:11.5px; fill:var(--ink2); }
+  .endlab { font-family:var(--sans); font-size:12px; font-weight:600; }
+  .endsub { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+  .sw { width:14px; height:3px; border-radius:2px; flex:none; display:inline-block; }
+  .tip { position:absolute; pointer-events:none; opacity:0; transition:opacity .08s;
+         background:var(--surface); border:1px solid var(--base); border-radius:4px;
+         padding:7px 10px; font-size:12px; box-shadow:0 2px 8px rgba(0,0,0,.10);
+         font-variant-numeric:tabular-nums; white-space:nowrap; z-index:2; }
+  .tip b { font-family:var(--mono); font-weight:500; }
+  .tiprow { display:flex; gap:7px; align-items:center; }
+  @media (prefers-reduced-motion:reduce) { .tip { transition:none; } }
+
+</style>
+<div class="wrap"><header><div class="eyebrow">LowVan &middot; Chuviridae_G1 module &middot; 24 December 2026</div><h1>Chuviridae G1</h1><p class="stand">What this module calls, what it was built from, and where it stops. Every number on this page is read from a measurement file in the build directory; nothing is estimated.</p><div class="tiles"><div class="tile"><div class="v">1</div><div class="l">features, all with profiles</div></div><div class="tile"><div class="v">8</div><div class="l">PSSMs</div></div><div class="tile"><div class="v">37/49</div><div class="l">exemplars routed</div></div><div class="tile"><div class="v">73.2%</div><div class="l">module contigs genuinely clean</div></div><div class="tile"><div class="v">7.0×</div><div class="l">string collapse</div></div><div class="tile"><div class="v">3.0×</div><div class="l">vocabulary collapse at equal proteins sampled</div></div></div></header><section><h2><span class="num">01</span>What the module covers</h2><p class="lede">Eighty-two large segments carrying the L protein alone &mdash; one gene, measured on the segment that holds it.</p><p class="note">The module covers <strong>Chuviridae G1</strong>, inside <strong>Chuviridae</strong> &mdash; negative-sense RNA viruses of arthropods, fish and reptiles in the order <em>Jingchuvirales</em>, whose genomes run 9.1&ndash;15.3 kb and carry two to four ORFs encoding a glycoprotein, a nucleoprotein and a large (L) protein with an RdRP domain (PMID 38112154). The module holds <strong>82 contigs</strong> and <strong>10 reference contigs</strong>.</p><div class="scroll"><table><thead><tr><th></th><th>count</th></tr></thead><tbody><tr><td>genomes in the BV-BRC protein dump</td><td>82</td></tr><tr><td>protein features</td><td>84</td></tr><tr><td>unique sequences</td><td>66</td></tr><tr><td>genomes with a contig ≥ 5 kb</td><td>82</td></tr><tr><td>species</td><td>0</td></tr></tbody></table></div><p class="note">The group was not cut by taxonomy. It comes from the <strong>routing graph</strong> &mdash; blastn at the annotator's own settings, cut at 150 bits, over 190 exemplars clustered at 95&#37; from 480 usable contigs &mdash; and then by <strong>measured genome organisation</strong>, because this family comes in two. Its genus mix is unassigned 41, <em>Scarabeuvirus</em> 13, <em>Chuvivirus</em> 8, <em>Culicidavirus</em> 8, <em>Mivirus</em> 4, <em>Boscovirus</em> 4, <em>Doliuvirus</em> 2, <em>Pterovirus</em> 1, <em>Demapteravirus</em> 1 &mdash; eight named genera, one organisation. Its commonest members are <em>Lishi spider virus 1</em>; <em>Wenzhou crab virus 2</em>; <em>Wuchang Cockroach Virus 3</em>; <em>Culex mosquito virus 4</em>.</p><p class="note"><strong>1 features.</strong> <code>L_PROTEIN</code> (RNA-dependent RNA polymerase L, 8 PSSMs)</p><p class="note"><strong>1 segment:</strong> <code>Segment L</code> 4,949&ndash;8,886 nt. <code>replicon_geometry</code> is <strong>linear</strong>.</p><figure class="lvmap"><svg viewBox="0 0 980 145" role="img" aria-label="2900480.3 (2900480.6, 7,921 nt) as the Chuviridae_G1 module annotates it: 1 features (1 essential, 0 mature peptides)."><rect x="4" y="14" width="18" height="10" style="fill:var(--built)"/><text x="28" y="23" font-size="11" fill="currentColor">essential CDS</text><rect x="139" y="14" width="18" height="10" style="fill:var(--muted)"/><text x="163" y="23" font-size="11" fill="currentColor">other called CDS</text><rect x="295" y="14" width="18" height="10" style="fill:var(--warn)"/><text x="319" y="23" font-size="11" fill="currentColor">mature peptide</text><polygon points="91.7,72.0 828.1,72.0 833.1,77.0 828.1,82.0 91.7,82.0" style="fill:var(--built)"/><text x="461.9" y="69.0" text-anchor="middle" font-size="10.5" fill="currentColor">L</text><line x1="72" y1="95.0" x2="951.9" y2="95.0" stroke="currentColor" stroke-width="1.5"/><line x1="72.0" y1="91.0" x2="72.0" y2="99.0" stroke="currentColor"/><text x="72.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">0 kb</text><line x1="183.0" y1="91.0" x2="183.0" y2="99.0" stroke="currentColor"/><text x="183.0" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">1 kb</text><line x1="294.1" y1="91.0" x2="294.1" y2="99.0" stroke="currentColor"/><text x="294.1" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">2 kb</text><line x1="405.2" y1="91.0" x2="405.2" y2="99.0" stroke="currentColor"/><text x="405.2" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">3 kb</text><line x1="516.3" y1="91.0" x2="516.3" y2="99.0" stroke="currentColor"/><text x="516.3" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">4 kb</text><line x1="627.4" y1="91.0" x2="627.4" y2="99.0" stroke="currentColor"/><text x="627.4" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">5 kb</text><line x1="738.5" y1="91.0" x2="738.5" y2="99.0" stroke="currentColor"/><text x="738.5" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">6 kb</text><line x1="849.6" y1="91.0" x2="849.6" y2="99.0" stroke="currentColor"/><text x="849.6" y="112.0" text-anchor="middle" font-size="10.5" fill="currentColor">7 kb</text><text x="4" y="93.0" font-size="11" fill="currentColor"><tspan font-weight="600">Segment L</tspan></text><text x="4" y="107.0" font-size="10" fill="currentColor" opacity="0.75">7,921 nt</text></svg><figcaption>2900480.3 (2900480.6, 7,921 nt) as the Chuviridae_G1 module annotates it: 1 features (1 essential, 0 mature peptides). Drawn to scale from this genome&rsquo;s own calls; forward-strand genes above the axis, reverse-strand below.</figcaption></figure></section><section><h2><span class="num">02</span>How it was built</h2><p class="lede">The family holds two genome organisations, and one module cannot hold both.</p><div class="scroll"><table><thead><tr><th>feature</th><th>annotation</th><th>symbol</th><th>collection</th><th>profiles</th><th>departures</th></tr></thead><tbody><tr><td>L_PROTEIN</td><td>RNA-dependent RNA polymerase L</td><td>L</td><td>53</td><td>8</td><td>-m 2</td></tr></tbody></table></div><p class="note">Measured over the 480 kept contigs: <strong>317 are unsegmented</strong> (8,536&ndash;22,791 nt, carrying L and G and N), <strong>104 are an L segment</strong> (5,000&ndash;8,500 nt, L only, never G or N) and <strong>34 are an S segment</strong> (3,192&ndash;4,879 nt, G and/or N, never L). The pairing is in the deposits: <em>Wuchang Cockroach Virus 3</em> DE2016 is a 7,156 nt contig carrying only the polymerase and a 4,790 nt contig carrying the glycoprotein and the nucleoprotein.</p><p class="note"><strong>Routing cannot find the second segment.</strong> The two segments share no nucleotide homology, and of 18 strain names deposited as a long plus a short contig, <strong>17 put the two contigs in different blastn components</strong>. The pairing had to come from the deposit &mdash; same strain, complementary gene content &mdash; not from the routing graph.</p><p class="note">Every feature in a module JSON names exactly one segment, and the quality step resolves a feature's completeness floor through the segments block, so a module mixing the two organisations would declare a floor no genome meets. Organisation is therefore a second axis of the partition, applied inside the routing component.</p><p class="note"><strong>The split then confirmed itself.</strong> Before the split, the segmented component held all four features together. Every one of its 53 <code>L_PROTEIN</code> members sits on a Segment L contig, and every one of its 33 <code>GLYCOPROTEIN</code>, <code>NUCLEOPROTEIN</code> and <code>UNC1</code> members sits on a Segment S contig &mdash; <strong>zero straddling</strong>. Nothing told the binder which contig a protein came from; the two groups fell out of homology alone, and that is the line <code>Chuviridae_G1</code> and <code>Chuviridae_G5</code> were cut on.</p></section><section><h2><span class="num">03</span>Where the cutoffs sit</h2><p class="lede">Bins bound by homology, never by the deposited string.</p><div class="scroll"><table><thead><tr><th>feature</th><th>bit_cutoff</th><th>coverage_cutoff</th><th>min_len</th><th>max_len</th></tr></thead><tbody><tr><td>L_PROTEIN</td><td>500</td><td>0.65</td><td>1,611</td><td>2,461</td></tr></tbody></table></div><p class="note">The deposits call the polymerase <code>polymerase</code> (211), <code>RNA-dependent RNA polymerase</code> (199), <code>L protein</code> (35) and <code>RdRp</code> (13) &mdash; four strings for one gene &mdash; and the other two genes fare no better. Triage cut this module on those strings; binding put it back together on blastp.</p><p class="note"><strong>Seeds and homology.</strong> The bins with the most genomes that are pairwise NON-homologous (best blastp between representatives under 50 bits) are the seeds, one per gene. Every other bin goes to the seed it hits best at &ge;&nbsp;45 bits, provided their genome sets are disjoint. In <code>Chuviridae_G0</code> that bound 36 bins into 7.</p><p class="note"><strong>The small modules needed a lower seed floor.</strong> A bin must hold <code>--min-genomes</code> genomes to be a seed, the default is 3, and the nucleoprotein bins of G1, G2 and G3 hold 2. At the default those three modules came out with a polymerase and a glycoprotein and no nucleoprotein at all. Re-run at 2, each gained its <code>NUCLEOPROTEIN</code> and a small ORF. Nothing about the sequences changed.</p><p class="note"><strong>Fragments were dropped, not accommodated.</strong> The G0 length audit named 24 &mdash; a 128 aa polymerase against a taxon median of 2,189 &mdash; and in G1 the <em>Hattula chuvirus</em> deposits split into 1,713&ndash;1,741 aa and 2,218 aa L proteins, where the short ones come from 5,244 and 5,415 nt contigs and the gene runs off the end. All five modules close at <strong>Unresolved: 0</strong> on both the length audit and the bin audit.</p><div class="verdict">Self-recall against each feature's own in-range collection: <b>53 of 53 (100.0%)</b> &mdash; L_PROTEIN 53/53. This is a floor, not a validation; the genome-level figures are in &sect;05 and &sect;06.</div></section><section><h2><span class="num">04</span>Does it route?</h2><p class="lede">Cutoffs read off the annotator's own trace, in window.</p><div class="scroll"><table><thead><tr><th></th><th>count</th><th>%</th></tr></thead><tbody><tr><td>genomes ≥ 5 kb, clustered at 95% nucleotide identity</td><td>49</td><td>—</td></tr><tr><td>routed to Chuviridae_G1</td><td>37</td><td>75.5%</td></tr><tr><td>routed to Chuviridae_G0</td><td>12</td><td>24.5%</td></tr><tr><td>unrouted</td><td>0</td><td>0.0%</td></tr></tbody></table></div><p class="note">Routing was measured with <code>route_groups.py</code> at the annotator's own blastn settings, cut at 150 bits: 10 reference contigs, of which 10 were used by the exemplar set.</p><p class="note">Each <code>bit_cutoff</code> is half the lowest <em>in-window</em> winning score in the annotator's stderr over the 412-contig probe &mdash; in-window meaning the emitted protein falls inside the feature's declared length window. The probe was run at deliberately low cutoffs (bit 40, coverage 0.40), because measuring a score distribution through a placeholder cutoff returns the placeholder.</p><p class="note">Applied here: <code>L_PROTEIN</code> <strong>500</strong>. <code>coverage_cutoff</code> is <strong>0.65</strong> on every feature.</p><p class="note">Length windows run from 1,611 aa (<code>L_PROTEIN</code>) to 2,461 aa (<code>L_PROTEIN</code>).</p></section><section><h2><span class="num">05</span>Does it call the proteins?</h2><p class="lede">Every profile finds its own training data.</p><div class="bars"><div class="bar"><div class="bl">L</div><div class="bt"><i style="width:94.60%"></i></div><div class="bv">94.6%</div><div class="bn">35 of 37 routed exemplars</div></div></div><p class="note"><b>35 of 37 routed exemplars get every one of the 1 core features.</b> No core feature trails the best-called one by 20 points or more. <b>2 routed exemplar(s) cleared no profile at any feature</b> and are counted here as calling nothing.</p><p class="note">The collections hold <code>L_PROTEIN</code> <strong>53</strong> members, median 2,203 aa.</p><p class="note"><strong>8 PSSMs</strong> stand behind those 1 features.</p><p class="note"><strong>Clustering alone could not build them.</strong> Twelve features across the five modules &mdash; every feature of <code>Chuviridae_G4</code> among them &mdash; had no mmseqs cluster at or above the member floor, because their collections are a handful of divergent sequences that cluster into singletons. <code>build_features.py</code> reports that as <code>no output directory carries &lt;KEY&gt; profiles</code> and leaves a hash-named directory behind. <code>single_seq_pssms.py</code> built those profiles from one-member groups, writing each sequence twice because <code>psiblast -in_msa</code> needs two rows. Every one of them has a measured cutoff, never an inherited floor.</p><p class="note"><code>collect_registry.py</code> recalls the collections' members against the shipped profiles; its table is the PSSM registry page, one row per profile, with the alignment it was built from named.</p></section><section><h2><span class="num">06</span>Are the calls right?</h2><p class="lede">What it calls, and what it refuses.</p><div class="tiles"><div class="tile"><div class="v">82</div><div class="l">module contigs</div></div><div class="tile"><div class="v">60</div><div class="l">no genome/contig flags</div></div><div class="tile"><div class="v">60</div><div class="l">genuinely clean</div></div><div class="tile"><div class="v">16</div><div class="l">flagged</div></div><div class="tile"><div class="v">6</div><div class="l">called nothing</div></div><div class="tile"><div class="v">73.2%</div><div class="l">clean</div></div></div><p class="note">The panel is all 82 contigs of this module, annotated and scored with the shipped cutoffs. It is the module's own membership, not a sample. <i>Genuinely clean</i> means no genome, contig or feature flag at all.</p><pre class="mono">  16  Contig is too short
+   5  Genome is missing essential feature: RNA-dependent RNA polymerase L
+   5  Contig is missing: Segment L
+   1  Contig is missing: Single RNA Segment</pre><p class="note">Over the module's own 82 contigs, annotated at the shipped cutoffs: <code>L_PROTEIN</code> <strong>89.0&#37;</strong>. <strong>9 contigs</strong> come back with no feature at all.</p><p class="note"><strong>1 of 1 features carry <code>copy_num: 1</code></strong> (<code>L_PROTEIN</code>), so a genome missing one is flagged. Each was measured on complete routed genomes and carries one copy or none &mdash; never two.</p></section><section><h2><span class="num">07</span>What it cannot do</h2><p class="lede">7 deposited strings become 1 controlled annotations.</p><p class="note">The members of these collections arrived under <strong>7 distinct deposited strings</strong> across 1 features. They are exactly the mess the module exists to resolve.</p><p class="note"><code>L_PROTEIN</code> alone carries <strong>7</strong> of them &mdash; <code>RNA-dependent RNA polymerase</code>, <code>polymerase</code>, <code>RdRp</code>, <code>putative RNA-dependent RNA polymerase</code>, <code>RNA-directed RNA polymerase</code> and more, all one gene.</p><p class="note">At the depth both vocabularies reach (77 proteins) the source side holds <strong>8.95</strong> strings against the module's <strong>3</strong>.</p><div class="verdict warn">7 deposited strings collapse to 1 controlled annotation.</div></section><section><h2><span class="num">08</span>What the run found</h2><p class="lede">Where it stops, stated plainly.</p><p class="note"><strong>Met-start was measured, not assumed.</strong> Of the deposited proteins in this module's collections, <strong>50/53 (94.3%)</strong> begin with M. The gate is on for every feature; the exceptions are proteins whose ORF runs off the end of a short contig, which is what the gate is for.</p><p class="note"><strong>The glycoprotein profile will hit host DNA.</strong> Dezordi <em>et al.</em> 2020 (PMID 33193616) found 428 chuvirus-derived endogenous viral elements across 37 mosquito genomes and <strong>409 of them are glycoprotein-derived</strong>, mostly carried inside BEL-Pao retrotransposons. This module annotates deposited viral contigs, so it is not affected &mdash; but a glycoprotein hit in a host assembly is not evidence of infection.</p><p class="note"><strong>Circularity stays undeclared.</strong> The original description (PMID 25633976) reports "a putative circular form", and a 2026 tick-virome paper (PMID 43092432) says outright that a chuvirus assembly's circular configuration "remains putative". Every module here ships <code>replicon_geometry: linear</code>. Four contigs of 21&ndash;22 kb are consistent with a concatemeric assembly of an ~11 kb genome; they sit inside the declared window and are watched, not folded.</p><p class="note"><strong>Ten references cover all 82 contigs.</strong> They were chosen on Segment L alone. Choosing references over the segmented component as a whole spends the budget on the long segment and starves the short one, which is one more reason the two segments are two modules.</p><p class="note"><strong>68 of 480 contigs are not in any module</strong> (85.8&#37; placed). They are singleton and two-member routing components, plus 25 contigs whose length and gene content disagree &mdash; a 3,057 nt contig annotated only as a polymerase is a partial L, not a segment. They are a declared gap, listed by component in <code>partition.json</code>.</p></section><section><h2><span class="num">09</span>What the vocabulary bought</h2><p class="lede">What the numbers rest on.</p><figure>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--src)"></i> BV-BRC product strings (free text)</span>
+   <span><i class="sw" style="background:var(--mod)"></i> LowVan annotation strings (controlled)</span>
+  </div>
+  <div class="chartbox" id="cb">
+   <svg viewBox="0 0 780 400" role="img" aria-label="Rarefaction curves: distinct annotation strings against number of proteins sampled. Both start at zero. Free-text strings rise to 9 over 78 proteins; the controlled vocabulary flattens at 3.">
+    <line x1="58" y1="348.0" x2="648" y2="348.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="283.6" x2="648" y2="283.6" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="187.0" x2="648" y2="187.0" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="90.4" x2="648" y2="90.4" stroke="var(--grid)" stroke-width="1"/><line x1="58" y1="26.0" x2="648" y2="26.0" stroke="var(--grid)" stroke-width="1"/>
+    <line x1="58" y1="348" x2="648" y2="348" stroke="var(--base)" stroke-width="1"/>
+    <text x="47" y="352.0" text-anchor="end" class="tick">0</text><text x="47" y="287.6" text-anchor="end" class="tick">2</text><text x="47" y="191.0" text-anchor="end" class="tick">5</text><text x="47" y="94.4" text-anchor="end" class="tick">8</text><text x="47" y="30.0" text-anchor="end" class="tick">10</text><text x="58.0" y="369" text-anchor="middle" class="tick">0</text><text x="205.5" y="369" text-anchor="middle" class="tick">25</text><text x="353.0" y="369" text-anchor="middle" class="tick">50</text><text x="500.5" y="369" text-anchor="middle" class="tick">75</text><text x="648.0" y="369" text-anchor="middle" class="tick">100</text>
+    <text class="axtitle" x="58" y="392">proteins sampled</text>
+    <text class="axtitle" x="47" y="16" text-anchor="end">strings</text>
+
+    <line x1="512.3" y1="26" x2="512.3" y2="348" stroke="var(--base)" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M58.0 348.00 L63.9 315.80 L69.8 296.80 L75.7 284.57 L81.6 275.87 L87.5 266.21 L93.4 259.77 L99.3 252.69 L105.2 246.57 L111.1 242.06 L117.0 235.94 L122.9 231.76 L128.8 227.89 L134.7 223.39 L140.6 219.52 L146.5 215.01 L152.4 208.57 L158.3 202.13 L164.2 198.27 L170.1 195.05 L176.0 192.47 L181.9 188.29 L187.8 181.85 L193.7 177.02 L199.6 172.83 L205.5 168.32 L211.4 164.46 L217.3 159.63 L223.2 155.44 L229.1 151.58 L235.0 149.65 L240.9 146.11 L246.8 143.53 L252.7 139.99 L258.6 137.73 L264.5 132.90 L270.4 129.68 L276.3 126.46 L282.2 123.24 L288.1 119.06 L294.0 116.16 L299.9 114.55 L305.8 112.30 L311.7 109.08 L317.6 106.18 L323.5 104.57 L329.4 103.28 L335.3 101.67 L341.2 100.38 L347.1 99.42 L353.0 96.84 L358.9 94.59 L364.8 92.98 L370.7 91.37 L376.6 89.76 L382.5 88.15 L388.4 85.89 L394.3 84.60 L400.2 82.03 L406.1 80.74 L412.0 78.49 L417.9 77.20 L423.8 75.59 L429.7 73.33 L435.6 72.05 L441.5 70.76 L447.4 69.15 L453.3 68.18 L459.2 67.22 L465.1 66.25 L471.0 65.61 L476.9 64.64 L482.8 63.03 L488.7 62.06 L494.6 60.78 L500.5 60.45 L506.4 60.13 L512.3 59.81 L518.2 58.20" fill="none" stroke="var(--src)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58.0 348.00 L63.9 315.80 L69.8 311.61 L75.7 310.00 L81.6 307.11 L87.5 303.89 L93.4 300.99 L99.3 299.06 L105.2 296.80 L111.1 293.90 L117.0 292.94 L122.9 291.97 L128.8 290.68 L134.7 290.68 L140.6 288.43 L146.5 287.46 L152.4 285.53 L158.3 283.28 L164.2 282.63 L170.1 281.02 L176.0 280.06 L181.9 279.74 L187.8 278.45 L193.7 276.52 L199.6 275.23 L205.5 275.23 L211.4 273.94 L217.3 272.97 L223.2 271.69 L229.1 271.04 L235.0 269.75 L240.9 269.43 L246.8 267.82 L252.7 267.82 L258.6 266.53 L264.5 265.25 L270.4 264.28 L276.3 263.31 L282.2 262.99 L288.1 262.99 L294.0 262.35 L299.9 261.70 L305.8 260.74 L311.7 260.74 L317.6 260.42 L323.5 260.42 L329.4 259.77 L335.3 258.81 L341.2 258.16 L347.1 257.84 L353.0 256.55 L358.9 256.23 L364.8 255.91 L370.7 255.26 L376.6 254.94 L382.5 254.62 L388.4 254.62 L394.3 254.30 L400.2 254.30 L406.1 254.30 L412.0 254.30 L417.9 253.65 L423.8 253.65 L429.7 253.65 L435.6 253.01 L441.5 252.69 L447.4 252.04 L453.3 252.04 L459.2 252.04 L465.1 252.04 L471.0 251.72 L476.9 251.72 L482.8 251.72 L488.7 251.72 L494.6 251.40 L500.5 251.40 L506.4 251.40 L512.3 251.40" fill="none" stroke="var(--mod)" stroke-width="2" stroke-linejoin="round"/>
+
+    <circle cx="518.2" cy="58.20" r="4.5" fill="var(--src)" stroke="var(--surface)" stroke-width="2"/>
+    <circle cx="512.3" cy="251.40" r="4.5" fill="var(--mod)" stroke="var(--surface)" stroke-width="2"/>
+    <text class="endlab" x="528.2" y="57.20" fill="var(--src)">free text</text>
+    <text class="endsub" x="528.2" y="70.20">9 strings</text>
+    <text class="endlab" x="522.3" y="254.40" fill="var(--mod)">controlled</text>
+    <text class="endsub" x="522.3" y="267.40">3 strings</text>
+
+    <line id="xh" x1="0" y1="26" x2="0" y2="348" stroke="var(--base)" stroke-width="1" opacity="0"/>
+    <circle id="ds" r="4" fill="var(--src)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <circle id="dm" r="4" fill="var(--mod)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+    <rect id="hit" x="58" y="26" width="590" height="322" fill="transparent" style="cursor:crosshair"/>
+   </svg>
+   <div class="tip" id="tip"></div>
+  </div>
+  <figcaption>Mean distinct annotation strings over 100 random orderings of every
+  annotated protein in the 75 genomes both sources annotate: 78 source
+  product records and 77 module calls. Both curves start at zero. The dashed line
+  marks 77 proteins, the depth both curves reach, where the two are compared.</figcaption>
+ </figure><div class="scroll"><table><thead><tr><th>feature</th><th>annotation string</th><th>source strings absorbed</th></tr></thead><tbody><tr><td>L_PROTEIN</td><td>RNA-dependent RNA polymerase L</td><td>7</td></tr><tr><td><i>unbound</i></td><td>—</td><td>0</td></tr></tbody></table></div><p class="note">Rarefaction over proteins: every annotated protein in the 75 genomes both sources annotate (78 source product records, 77 module calls) shuffled 100 times and drawn one at a time. Both curves start at zero. The source vocabulary reaches <b>9</b> distinct strings, the module's <b>3</b>. At the depth both reach, 77 proteins, free text has used <b>8.9 strings against 3.0 &mdash; a 3.0-fold difference.</b> The source reaches 95% of its final size after 64 proteins, the module after 51.</p><p class="note">Routing, binding, cutoffs, Met-start rates and call rates on this page are each read from a file in <code>~/lowvan_scratch/chu</code>: the routing report, the bound-bin tables, the annotator's own stderr trace, the collection FASTAs, and the final <code>.ann.gto</code> files. The decision record with the full tables is <code>DECISIONS_FOR_JIM.md</code>; the traps are written up in <code>CHUVIRIDAE_KNOWN_ISSUES.md</code>.</p><p class="note"><strong>Every citation on this page was found by a model, not read by a person</strong>, and is recorded in <code>PMID_claude_generated</code> rather than in <code>PMID</code>.</p></section><p class="src">Generated from <code>chuviridae_g1_audit.json</code> by <code>gen_coverage_audit.py</code>; the numbers by <code>gen_facts.py</code> from collect_registry.py, evaluate_coverage.py, run_gto_eval.py, collect_synmap.py and annotation_rarefaction.py output in <code>Chuviridae/work/Chuviridae_G1/</code>. All citations in this module are model-proposed and carried in PMID_claude_generated; none has been read and confirmed by a curator.</p></div>
