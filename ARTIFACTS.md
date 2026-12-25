@@ -145,6 +145,23 @@ per-taxon tables below carry the dates and the source paths.
 | **Melianvirus** | [live](https://claude.ai/artifact/DGYY6bVV9rwCyCGNa5ToEB) | [live](https://claude.ai/artifact/8av8aHD28mZot8Bpe6UDxc) | [live](https://claude.ai/artifact/8PEgAspxvpfgAMqzSA2wB9) | [live](https://claude.ai/artifact/CSC6G3awCvCKnjag6JnMVL) | [live](https://claude.ai/artifact/7oodnB7o4HhqDpnwTVf34X) |
 | **Molluscipoxvirus** | [live](https://claude.ai/artifact/7GoLa6PTNuQ4b7umrKTfBR) | [live](https://claude.ai/artifact/6EtN7jN41GAmaT84BfEMqT) | [live](https://claude.ai/artifact/7ZeWkHhvtR2XCa7XwCVBNi) | [live](https://claude.ai/artifact/VKVjFTsMz5McAscaGs711k) | [src only](reports/molluscipoxvirus-genome-map.html) |
 | **Muromegalovirus** | [live](https://claude.ai/artifact/GN3kDwqNt5hAAkKVsAr2Ax) | [live](https://claude.ai/artifact/Xhe8ku3RhdB6vJmMibo2zK) | [live](https://claude.ai/artifact/1RJyCn9SdH4iN2qAmi219c) | [live](https://claude.ai/artifact/FZzgiV3ZTA1xPJdUt2WZX8) | [live](https://claude.ai/artifact/K5DDtzjka7rzQkKa8XTzhi) |
+| **Narnaviridae_G0** | [live](https://claude.ai/artifact/EB4wcWeoxiWsMxUgFj2HFH) | [live](https://claude.ai/artifact/MuHRFQcQ8T1riPP5XEsh6s) | [live](https://claude.ai/artifact/MDswAUFeZNo5iZtoUAJMus) | [live](https://claude.ai/artifact/2YcNCg7cWjaKKhzYWd9H9q) | [src only](reports/narnaviridae_g0-genome-map.html) |
+| **Narnaviridae_G1** | [live](https://claude.ai/artifact/EJr9orSSSaJym5AmEP6gRF) | [live](https://claude.ai/artifact/GgYvByWKPJJstjidxXkwVq) | [live](https://claude.ai/artifact/JhFqEkfbkur4ApqYdWzRqX) | [live](https://claude.ai/artifact/NE6KFfsn4VetDgSdGpBLHr) | [src only](reports/narnaviridae_g1-genome-map.html) |
+| **Narnaviridae_G10** | [live](https://claude.ai/artifact/1kqah5Aen1rQ9caMRoCPtg) | [live](https://claude.ai/artifact/TUhCbHw7P2TwAwZb2VRHLx) | [live](https://claude.ai/artifact/WE6UARUGceJL4SZPFvx4ss) | [live](https://claude.ai/artifact/Czp1hMyRYYjSTqaTFr3T5H) | [src only](reports/narnaviridae_g10-genome-map.html) |
+| **Narnaviridae_G11** | [live](https://claude.ai/artifact/VMrLNxQqjJ9zxpcpHg6bc9) | [live](https://claude.ai/artifact/N1nh5oY7QBPPSd3GjSFXt8) | [live](https://claude.ai/artifact/3aKgE7QGYjzrdwfGveLaw2) | [live](https://claude.ai/artifact/RuK4Eh9JURoLvXspVSS3VT) | [src only](reports/narnaviridae_g11-genome-map.html) |
+| **Narnaviridae_G12** | [live](https://claude.ai/artifact/TJ5vk9fN21FT9fSBYFJEgN) | [live](https://claude.ai/artifact/GDc9u2Pfzckh8gedYZCJyv) | [live](https://claude.ai/artifact/BKiQrEtQkvaaXtxdVhbrZy) | [live](https://claude.ai/artifact/3Azun45PhXdhhVjQ93GpRx) | [src only](reports/narnaviridae_g12-genome-map.html) |
+| **Narnaviridae_G13** | [live](https://claude.ai/artifact/5wwZwsRFXeHB9tXt8UkGPM) | [live](https://claude.ai/artifact/5tooycUEgzxdgYnuMvo7YB) | [live](https://claude.ai/artifact/7zxG8Tv8vnZTEioSQSYFmF) | [live](https://claude.ai/artifact/9aswMFFvTxa6Q8FYuj5Giv) | [src only](reports/narnaviridae_g13-genome-map.html) |
+| **Narnaviridae_G14** | [live](https://claude.ai/artifact/TVQRq24f46McPyPTtCy6t3) | [live](https://claude.ai/artifact/NVJewpf7NxpAtTHLxRhaWf) | [live](https://claude.ai/artifact/KFfFY44auKhf3DfxtyRyjg) | [live](https://claude.ai/artifact/Y4FUb94D6gVixRa9FQmhWc) | [src only](reports/narnaviridae_g14-genome-map.html) |
+| **Narnaviridae_G15** | [live](https://claude.ai/artifact/LUd9eCGiHbi4c3Z7LuzHvP) | [live](https://claude.ai/artifact/1ncsJu9iMHjbV5bbBRR86D) | [live](https://claude.ai/artifact/UHaeEQqFppRrvrNVK94nZT) | [live](https://claude.ai/artifact/LwDsFQ7qsynLN9sxkZc5We) | [src only](reports/narnaviridae_g15-genome-map.html) |
+| **Narnaviridae_G16** | [live](https://claude.ai/artifact/FxDvUv4wpfyWF6ye15btkw) | [live](https://claude.ai/artifact/YZN39eoJYg9WqvT2cbftQD) | [live](https://claude.ai/artifact/PG5QyyckAuCtoytQXodzUQ) | [live](https://claude.ai/artifact/PyQo4PsSQDLS9s2FPGho9s) | [src only](reports/narnaviridae_g16-genome-map.html) |
+| **Narnaviridae_G2** | [live](https://claude.ai/artifact/XX1GSgeuD1kCM3TcJTK3My) | [live](https://claude.ai/artifact/5tPcBkuMq1pRf2JJaNEknd) | [live](https://claude.ai/artifact/NEbKUvcC1osps6pxg8nKkV) | [live](https://claude.ai/artifact/LEmQw1hwewKXUPk4c3TS1S) | [src only](reports/narnaviridae_g2-genome-map.html) |
+| **Narnaviridae_G3** | [live](https://claude.ai/artifact/GBtJHF5v6n6yLFzJP2sbDv) | [live](https://claude.ai/artifact/SuqdJShS431vf2ZUNtmVZF) | [live](https://claude.ai/artifact/CSnJ2emDiJieh7V3XyUwC5) | [live](https://claude.ai/artifact/DrUu8hsHrxfyVvHoovZ14N) | [src only](reports/narnaviridae_g3-genome-map.html) |
+| **Narnaviridae_G4** | [live](https://claude.ai/artifact/LGZ9A7QNUnhjtKYx7AJdso) | [live](https://claude.ai/artifact/8GFVppkQGzxRwSk4DYeT6i) | [live](https://claude.ai/artifact/6WBRZzQ8fi4PiSFoftDSjX) | [live](https://claude.ai/artifact/1iPV2obi1Y6ozKni9utFme) | [src only](reports/narnaviridae_g4-genome-map.html) |
+| **Narnaviridae_G5** | [live](https://claude.ai/artifact/8S3h4uhmp2JR9TijcAzwYC) | [live](https://claude.ai/artifact/JTKhtjXxSCeoPfBCLLTfos) | [live](https://claude.ai/artifact/SUu3HMK6YkLawgXXK1qAAG) | [live](https://claude.ai/artifact/16vEVpeDJ5FCJy5jjUqkPQ) | [src only](reports/narnaviridae_g5-genome-map.html) |
+| **Narnaviridae_G6** | [live](https://claude.ai/artifact/DqeKbcLWWXuXVpk6YpMqeB) | [live](https://claude.ai/artifact/9KCT2zAvBqWBXRN8y25XJQ) | [live](https://claude.ai/artifact/3nHsudr3EYHea1Dzw7UgDc) | [live](https://claude.ai/artifact/1EvVnh2pWTgBMP4gT9itft) | [src only](reports/narnaviridae_g6-genome-map.html) |
+| **Narnaviridae_G7** | [live](https://claude.ai/artifact/UuAAMs2Fk8DCxEqXgyFwsr) | [live](https://claude.ai/artifact/VyMF5P9B5jExh6efDup24H) | [live](https://claude.ai/artifact/NoP1tzv7ek3j1wveyCvwDv) | [live](https://claude.ai/artifact/Q83aLFEZTRp6YX9K6VaqZm) | [src only](reports/narnaviridae_g7-genome-map.html) |
+| **Narnaviridae_G8** | [live](https://claude.ai/artifact/7Y6RE6Rrdfn8twbHrhtByz) | [live](https://claude.ai/artifact/5qh23CzFjMcnypUTGLP13L) | [live](https://claude.ai/artifact/T9GqK5vGiFbLize56QJe2U) | [live](https://claude.ai/artifact/DdRJtawTrCgjv8hQgF9Z3c) | [src only](reports/narnaviridae_g8-genome-map.html) |
+| **Narnaviridae_G9** | [live](https://claude.ai/artifact/FrHEBYyWUfn7ssbMk982KN) | [live](https://claude.ai/artifact/49uo3nqnxoM98AUhvwCPoq) | [live](https://claude.ai/artifact/9pm8im7ywVkEoeMqBVzjGB) | [live](https://claude.ai/artifact/Mu3XukXxueSKAJeoEVjV5A) | [src only](reports/narnaviridae_g9-genome-map.html) |
 | **Nebovirus** | [live](https://claude.ai/artifact/UM2uLTVXGZJimoJhruyBsz) | [live](https://claude.ai/artifact/1bdXnM1rCLsXkbtxWZggJ5) | [live](https://claude.ai/artifact/FFj8ghLrhRcUrA6StNwJXA) | [live](https://claude.ai/artifact/DFYiHRbbnEhBn5ASPREF4Z) | — |
 | **Necrovirus** | [live](https://claude.ai/artifact/TCG1ax9EZzXT3qoNqXySPn) | [live](https://claude.ai/artifact/SWP8xvnk7KjxomtjuwXepP) | [live](https://claude.ai/artifact/HHx7yw2zSpbTS499QzXGyt) | [live](https://claude.ai/artifact/8R3PbaubxxP413kqpfNkVG) | [live](https://claude.ai/artifact/HDdL8F2FYe3JwiUf3K6Wvb) |
 | **Nenyaviridae G0** | [live](https://claude.ai/artifact/7tDJcDMpZwfG7xu412orGi) | [live](https://claude.ai/artifact/PGAA1wiBpJXJyUEsZQDwzt) | [live](https://claude.ai/artifact/FbFBLQB4ejQbhV57gVquS4) | — | [src only](reports/nenyaviridae_g0-genome-map.html) |
@@ -1064,6 +1081,195 @@ Built but never published, source is here: [genome map](reports/iflaviridae_g5-g
 
 Built but never published, source is here: [string collapse](reports/matonaviridae-string-collapse.html).
 Not made: genome map.
+
+### Narnaviridae
+
+#### Narnaviridae_G0
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G0 Coverage Audit | [open](https://claude.ai/artifact/2YcNCg7cWjaKKhzYWd9H9q) | [source](reports/narnaviridae_g0-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G0 PSSM Registry | [open](https://claude.ai/artifact/MuHRFQcQ8T1riPP5XEsh6s) | [source](reports/narnaviridae_g0-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G0 String Collapse | [open](https://claude.ai/artifact/EB4wcWeoxiWsMxUgFj2HFH) | [source](reports/narnaviridae_g0-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G0 Vocabulary Saturation | [open](https://claude.ai/artifact/MDswAUFeZNo5iZtoUAJMus) | [source](reports/narnaviridae_g0-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g0-genome-map.html).
+
+#### Narnaviridae_G1
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G1 Coverage Audit | [open](https://claude.ai/artifact/NE6KFfsn4VetDgSdGpBLHr) | [source](reports/narnaviridae_g1-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G1 PSSM Registry | [open](https://claude.ai/artifact/GgYvByWKPJJstjidxXkwVq) | [source](reports/narnaviridae_g1-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G1 String Collapse | [open](https://claude.ai/artifact/EJr9orSSSaJym5AmEP6gRF) | [source](reports/narnaviridae_g1-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G1 Vocabulary Saturation | [open](https://claude.ai/artifact/JhFqEkfbkur4ApqYdWzRqX) | [source](reports/narnaviridae_g1-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g1-genome-map.html).
+
+#### Narnaviridae_G10
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G10 Coverage Audit | [open](https://claude.ai/artifact/Czp1hMyRYYjSTqaTFr3T5H) | [source](reports/narnaviridae_g10-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G10 PSSM Registry | [open](https://claude.ai/artifact/TUhCbHw7P2TwAwZb2VRHLx) | [source](reports/narnaviridae_g10-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G10 String Collapse | [open](https://claude.ai/artifact/1kqah5Aen1rQ9caMRoCPtg) | [source](reports/narnaviridae_g10-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G10 Vocabulary Saturation | [open](https://claude.ai/artifact/WE6UARUGceJL4SZPFvx4ss) | [source](reports/narnaviridae_g10-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g10-genome-map.html).
+
+#### Narnaviridae_G11
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G11 Coverage Audit | [open](https://claude.ai/artifact/RuK4Eh9JURoLvXspVSS3VT) | [source](reports/narnaviridae_g11-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G11 PSSM Registry | [open](https://claude.ai/artifact/N1nh5oY7QBPPSd3GjSFXt8) | [source](reports/narnaviridae_g11-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G11 String Collapse | [open](https://claude.ai/artifact/VMrLNxQqjJ9zxpcpHg6bc9) | [source](reports/narnaviridae_g11-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G11 Vocabulary Saturation | [open](https://claude.ai/artifact/3aKgE7QGYjzrdwfGveLaw2) | [source](reports/narnaviridae_g11-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g11-genome-map.html).
+
+#### Narnaviridae_G12
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G12 Coverage Audit | [open](https://claude.ai/artifact/3Azun45PhXdhhVjQ93GpRx) | [source](reports/narnaviridae_g12-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G12 PSSM Registry | [open](https://claude.ai/artifact/GDc9u2Pfzckh8gedYZCJyv) | [source](reports/narnaviridae_g12-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G12 String Collapse | [open](https://claude.ai/artifact/TJ5vk9fN21FT9fSBYFJEgN) | [source](reports/narnaviridae_g12-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G12 Vocabulary Saturation | [open](https://claude.ai/artifact/BKiQrEtQkvaaXtxdVhbrZy) | [source](reports/narnaviridae_g12-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g12-genome-map.html).
+
+#### Narnaviridae_G13
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G13 Coverage Audit | [open](https://claude.ai/artifact/9aswMFFvTxa6Q8FYuj5Giv) | [source](reports/narnaviridae_g13-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G13 PSSM Registry | [open](https://claude.ai/artifact/5tooycUEgzxdgYnuMvo7YB) | [source](reports/narnaviridae_g13-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G13 String Collapse | [open](https://claude.ai/artifact/5wwZwsRFXeHB9tXt8UkGPM) | [source](reports/narnaviridae_g13-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G13 Vocabulary Saturation | [open](https://claude.ai/artifact/7zxG8Tv8vnZTEioSQSYFmF) | [source](reports/narnaviridae_g13-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g13-genome-map.html).
+
+#### Narnaviridae_G14
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G14 Coverage Audit | [open](https://claude.ai/artifact/Y4FUb94D6gVixRa9FQmhWc) | [source](reports/narnaviridae_g14-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G14 PSSM Registry | [open](https://claude.ai/artifact/NVJewpf7NxpAtTHLxRhaWf) | [source](reports/narnaviridae_g14-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G14 String Collapse | [open](https://claude.ai/artifact/TVQRq24f46McPyPTtCy6t3) | [source](reports/narnaviridae_g14-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G14 Vocabulary Saturation | [open](https://claude.ai/artifact/KFfFY44auKhf3DfxtyRyjg) | [source](reports/narnaviridae_g14-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g14-genome-map.html).
+
+#### Narnaviridae_G15
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G15 Coverage Audit | [open](https://claude.ai/artifact/LwDsFQ7qsynLN9sxkZc5We) | [source](reports/narnaviridae_g15-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G15 PSSM Registry | [open](https://claude.ai/artifact/1ncsJu9iMHjbV5bbBRR86D) | [source](reports/narnaviridae_g15-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G15 String Collapse | [open](https://claude.ai/artifact/LUd9eCGiHbi4c3Z7LuzHvP) | [source](reports/narnaviridae_g15-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G15 Vocabulary Saturation | [open](https://claude.ai/artifact/UHaeEQqFppRrvrNVK94nZT) | [source](reports/narnaviridae_g15-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g15-genome-map.html).
+
+#### Narnaviridae_G16
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G16 Coverage Audit | [open](https://claude.ai/artifact/PyQo4PsSQDLS9s2FPGho9s) | [source](reports/narnaviridae_g16-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G16 PSSM Registry | [open](https://claude.ai/artifact/YZN39eoJYg9WqvT2cbftQD) | [source](reports/narnaviridae_g16-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G16 String Collapse | [open](https://claude.ai/artifact/FxDvUv4wpfyWF6ye15btkw) | [source](reports/narnaviridae_g16-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G16 Vocabulary Saturation | [open](https://claude.ai/artifact/PG5QyyckAuCtoytQXodzUQ) | [source](reports/narnaviridae_g16-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g16-genome-map.html).
+
+#### Narnaviridae_G2
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G2 Coverage Audit | [open](https://claude.ai/artifact/LEmQw1hwewKXUPk4c3TS1S) | [source](reports/narnaviridae_g2-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G2 PSSM Registry | [open](https://claude.ai/artifact/5tPcBkuMq1pRf2JJaNEknd) | [source](reports/narnaviridae_g2-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G2 String Collapse | [open](https://claude.ai/artifact/XX1GSgeuD1kCM3TcJTK3My) | [source](reports/narnaviridae_g2-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G2 Vocabulary Saturation | [open](https://claude.ai/artifact/NEbKUvcC1osps6pxg8nKkV) | [source](reports/narnaviridae_g2-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g2-genome-map.html).
+
+#### Narnaviridae_G3
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G3 Coverage Audit | [open](https://claude.ai/artifact/DrUu8hsHrxfyVvHoovZ14N) | [source](reports/narnaviridae_g3-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G3 PSSM Registry | [open](https://claude.ai/artifact/SuqdJShS431vf2ZUNtmVZF) | [source](reports/narnaviridae_g3-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G3 String Collapse | [open](https://claude.ai/artifact/GBtJHF5v6n6yLFzJP2sbDv) | [source](reports/narnaviridae_g3-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G3 Vocabulary Saturation | [open](https://claude.ai/artifact/CSnJ2emDiJieh7V3XyUwC5) | [source](reports/narnaviridae_g3-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g3-genome-map.html).
+
+#### Narnaviridae_G4
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G4 Coverage Audit | [open](https://claude.ai/artifact/1iPV2obi1Y6ozKni9utFme) | [source](reports/narnaviridae_g4-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G4 PSSM Registry | [open](https://claude.ai/artifact/8GFVppkQGzxRwSk4DYeT6i) | [source](reports/narnaviridae_g4-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G4 String Collapse | [open](https://claude.ai/artifact/LGZ9A7QNUnhjtKYx7AJdso) | [source](reports/narnaviridae_g4-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G4 Vocabulary Saturation | [open](https://claude.ai/artifact/6WBRZzQ8fi4PiSFoftDSjX) | [source](reports/narnaviridae_g4-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g4-genome-map.html).
+
+#### Narnaviridae_G5
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G5 Coverage Audit | [open](https://claude.ai/artifact/16vEVpeDJ5FCJy5jjUqkPQ) | [source](reports/narnaviridae_g5-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G5 PSSM Registry | [open](https://claude.ai/artifact/JTKhtjXxSCeoPfBCLLTfos) | [source](reports/narnaviridae_g5-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G5 String Collapse | [open](https://claude.ai/artifact/8S3h4uhmp2JR9TijcAzwYC) | [source](reports/narnaviridae_g5-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G5 Vocabulary Saturation | [open](https://claude.ai/artifact/SUu3HMK6YkLawgXXK1qAAG) | [source](reports/narnaviridae_g5-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g5-genome-map.html).
+
+#### Narnaviridae_G6
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G6 Coverage Audit | [open](https://claude.ai/artifact/1EvVnh2pWTgBMP4gT9itft) | [source](reports/narnaviridae_g6-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G6 PSSM Registry | [open](https://claude.ai/artifact/9KCT2zAvBqWBXRN8y25XJQ) | [source](reports/narnaviridae_g6-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G6 String Collapse | [open](https://claude.ai/artifact/DqeKbcLWWXuXVpk6YpMqeB) | [source](reports/narnaviridae_g6-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G6 Vocabulary Saturation | [open](https://claude.ai/artifact/3nHsudr3EYHea1Dzw7UgDc) | [source](reports/narnaviridae_g6-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g6-genome-map.html).
+
+#### Narnaviridae_G7
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G7 Coverage Audit | [open](https://claude.ai/artifact/Q83aLFEZTRp6YX9K6VaqZm) | [source](reports/narnaviridae_g7-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G7 PSSM Registry | [open](https://claude.ai/artifact/VyMF5P9B5jExh6efDup24H) | [source](reports/narnaviridae_g7-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G7 String Collapse | [open](https://claude.ai/artifact/UuAAMs2Fk8DCxEqXgyFwsr) | [source](reports/narnaviridae_g7-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G7 Vocabulary Saturation | [open](https://claude.ai/artifact/NoP1tzv7ek3j1wveyCvwDv) | [source](reports/narnaviridae_g7-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g7-genome-map.html).
+
+#### Narnaviridae_G8
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G8 Coverage Audit | [open](https://claude.ai/artifact/DdRJtawTrCgjv8hQgF9Z3c) | [source](reports/narnaviridae_g8-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G8 PSSM Registry | [open](https://claude.ai/artifact/5qh23CzFjMcnypUTGLP13L) | [source](reports/narnaviridae_g8-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G8 String Collapse | [open](https://claude.ai/artifact/7Y6RE6Rrdfn8twbHrhtByz) | [source](reports/narnaviridae_g8-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G8 Vocabulary Saturation | [open](https://claude.ai/artifact/T9GqK5vGiFbLize56QJe2U) | [source](reports/narnaviridae_g8-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g8-genome-map.html).
+
+#### Narnaviridae_G9
+
+| page | live | source | updated |
+|---|---|---|---|
+| Narnaviridae_G9 Coverage Audit | [open](https://claude.ai/artifact/Mu3XukXxueSKAJeoEVjV5A) | [source](reports/narnaviridae_g9-coverage-audit.html) | 2026-12-25 |
+| Narnaviridae_G9 PSSM Registry | [open](https://claude.ai/artifact/49uo3nqnxoM98AUhvwCPoq) | [source](reports/narnaviridae_g9-pssm-registry.html) | 2026-12-25 |
+| Narnaviridae_G9 String Collapse | [open](https://claude.ai/artifact/FrHEBYyWUfn7ssbMk982KN) | [source](reports/narnaviridae_g9-string-collapse.html) | 2026-12-25 |
+| Narnaviridae_G9 Vocabulary Saturation | [open](https://claude.ai/artifact/9pm8im7ywVkEoeMqBVzjGB) | [source](reports/narnaviridae_g9-vocabulary-saturation.html) | 2026-12-25 |
+
+Built but never published, source is here: [genome map](reports/narnaviridae_g9-genome-map.html).
 
 ### Nenyaviridae
 
@@ -2413,6 +2619,23 @@ Not made: genome map.
 
 | page | live | source | updated |
 |---|---|---|---|
+| Narnaviridae_G0 genome map | [open](https://claude.ai/artifact/Pert1qHT7bi9J8b3SB3Qw7) | [source](reports/narnaviridae_g0-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G1 genome map | [open](https://claude.ai/artifact/Pv3vUWJZaXm9oBDNe3jjpq) | [source](reports/narnaviridae_g1-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G2 genome map | [open](https://claude.ai/artifact/Cv1yG97iesQfek37rh1dHt) | [source](reports/narnaviridae_g2-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G3 genome map | [open](https://claude.ai/artifact/6RMWyECMxeDbHTz5Q6fmRs) | [source](reports/narnaviridae_g3-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G4 genome map | [open](https://claude.ai/artifact/CxJ8G6ZdtGnHy6JGKHLiuM) | [source](reports/narnaviridae_g4-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G5 genome map | [open](https://claude.ai/artifact/QiKJKWuTjPDMCpqAAiB3f6) | [source](reports/narnaviridae_g5-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G6 genome map | [open](https://claude.ai/artifact/PpdNnjXdceApth5pLoKpto) | [source](reports/narnaviridae_g6-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G7 genome map | [open](https://claude.ai/artifact/BhQmvQ3mwfXhGWrQv6swYH) | [source](reports/narnaviridae_g7-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G8 genome map | [open](https://claude.ai/artifact/PAGhYiNs5AumUZR8jZ7kxL) | [source](reports/narnaviridae_g8-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G9 genome map | [open](https://claude.ai/artifact/CpDqhvKhBbUcgyPAHbBwoQ) | [source](reports/narnaviridae_g9-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G10 genome map | [open](https://claude.ai/artifact/HGbBnQX39Pf7pvyu3sC1ZE) | [source](reports/narnaviridae_g10-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G11 genome map | [open](https://claude.ai/artifact/2sGvJfvCLkoCvBotFMERhg) | [source](reports/narnaviridae_g11-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G12 genome map | [open](https://claude.ai/artifact/JZdgibvPDVhEmU5hJcFxSP) | [source](reports/narnaviridae_g12-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G13 genome map | [open](https://claude.ai/artifact/TpBj7Qz1DwUTdMQfYMX7tR) | [source](reports/narnaviridae_g13-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G14 genome map | [open](https://claude.ai/artifact/LmNqUNuud2XUQExfCRxjLo) | [source](reports/narnaviridae_g14-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G15 genome map | [open](https://claude.ai/artifact/7R3nnDWnHWcQeX6pX3fQj7) | [source](reports/narnaviridae_g15-genome-map.html) | 2026-12-25 |
+| Narnaviridae_G16 genome map | [open](https://claude.ai/artifact/UVqNjtqku8sxMWhPg5EQxP) | [source](reports/narnaviridae_g16-genome-map.html) | 2026-12-25 |
 | Caulimoviridae_G0 genome map | [open](https://claude.ai/artifact/MKZ6svRChmzH8LkhaUZhgN) | [source](reports/caulimoviridae_g0-genome-map.html) | 2026-12-24 |
 | Caulimoviridae_G1 genome map | [open](https://claude.ai/artifact/8CSBc9kCgQ8tiCVQQsMEcv) | [source](reports/caulimoviridae_g1-genome-map.html) | 2026-12-24 |
 | Caulimoviridae_G2 genome map | [open](https://claude.ai/artifact/FuNKwisjWszxsh9Nsnxu9R) | [source](reports/caulimoviridae_g2-genome-map.html) | 2026-12-24 |
